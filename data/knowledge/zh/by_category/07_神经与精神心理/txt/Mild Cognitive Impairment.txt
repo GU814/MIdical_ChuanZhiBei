@@ -1,0 +1,56 @@
+轻度认知障碍
+======
+
+又称：MCI
+分类：心理健康与行为；老年人；脑与神经
+概要：轻度认知障碍（MCI）时，你的记忆力和思维能力比同龄人差，但不会干扰日常生活
+
+一些健忘可能是衰老的正常部分。然而，有些人比同龄人有更多记忆问题。这种情况被称为轻度认知障碍（MCI）。患有MCI的人可以照顾自己并进行日常活动。
+
+MCI的记忆问题可能包括：
+
+• 经常遗失物品
+
+• 忘记参加活动和约会
+
+• 比同龄人更难想出词语
+
+记忆问题也可能由其他原因引起，包括某些药物以及影响供应脑部血管的疾病的病因。这些条件引起的一些问题可以得到管理或逆转。
+
+医护人员可以通过进行思维、记忆和语言测试来判断你是否患有MCI。你可能还需要看专科医生进行更多检查。由于MCI可能是阿尔茨海默病早期的征兆，因此每6到12个月看一次医护人员非常重要。
+
+目前尚无证明有效的药物治疗MCI。医护人员可以定期检查你的记忆或思维技能是否有变化。
+
+NIH：美国国家老龄化研究所
+
+MeSH：认知功能障碍
+相关主题：
+  - 阿尔茨海默病 (https://medlineplus.gov/alzheimersdisease.html)
+  - 痴呆症 (https://medlineplus.gov/dementia.html)
+  - 记忆 (https://medlineplus.gov/memory.html)
+参见：MCI
+
+参考文献：
+  - 脑健康: https://www.nia.nih.gov/health/brain-health
+  - ClinicalTrials.gov：轻度认知障碍: https://clinicaltrials.gov/search?cond=%22Mild+Cognitive+Impairment%22&aggFilters=status:not%20rec
+  - 认知健康与老年人: https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults
+  - 老年人认知功能障碍：筛查: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening
+  - 认知测试: https://medlineplus.gov/lab-tests/cognitive-testing/
+  - 老化大脑对思维的影响: https://www.nia.nih.gov/health/brain-health/how-aging-brain-affects-thinking
+  - 记忆问题、健忘与衰老: https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging
+  - 精神状态测试: https://medlineplus.gov/ency/article/003326.htm
+  - 轻度认知障碍: https://www.alz.org/alzheimers-dementia/what-is-dementia/related_conditions/mild-cognitive-impairment
+  - 轻度认知障碍（MCI）: https://www.mayoclinic.org/diseases-conditions/mild-cognitive-impairment/symptoms-causes/syc-20354578?p=1
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 美国国家老龄化研究所: https://www.nia.nih.gov/
+  - 轻度认知障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cognitive+Dysfunction%22%5Bmajr%3Anoexp%5D+AND+aged+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 诈骗易感性可能预示认知衰退风险: https://www.nia.nih.gov/news/scam-susceptibility-may-signal-risk-cognitive-decline
+  - 设定目标增加活动量可减缓非洲裔美国人记忆力衰退: https://www.nia.nih.gov/news/setting-goals-be-more-active-slows-memory-decline-older-african-americans
+  - 健康老去：维持认知健康: https://newsinhealth.nih.gov/2019/10/well-aged-mind
+  - 什么是轻度认知障碍？: https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+  - 什么是轻度认知障碍？: https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/what-mild-cognitive-impairment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mildcognitiveimpairment.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

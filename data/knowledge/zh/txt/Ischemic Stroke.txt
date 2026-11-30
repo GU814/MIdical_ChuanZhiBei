@@ -1,0 +1,105 @@
+缺血性卒中
+=====
+
+又称：栓塞性卒中；凝血性卒中
+分类：血液、心脏与循环；脑与神经
+概要：卒中是一种需要立即治疗的医疗紧急情况。了解缺血性卒中的原因、症状和治疗方法
+
+什么是缺血性卒中？
+
+卒中是由于脑部某部分的血液供应中断所引起的。你的脑细胞无法从血液中获取所需的氧气和营养，几分钟内就会开始死亡。这可能导致脑部永久性损伤、长期残疾甚至死亡。
+
+卒中主要有两种类型，即缺血性和出血性。缺血性卒中更为常见。当脑部血管被血栓阻塞时，就会发生缺血性卒中。及时治疗可以挽救生命并提高恢复的机会。
+
+缺血性卒中的原因是什么？
+
+缺血性卒中通常由以下一种或多种情况引起：
+
+• 血栓。血栓可能在供应脑部的动脉内形成（血栓形成），也可能从身体其他部位移动到脑部（栓塞）。
+
+• 动脉粥样硬化。这是一种血管内积聚斑块的疾病，斑块由胆固醇、脂肪及其他物质组成，呈粘性状。
+
+• 心律不齐。如心房颤动等状况可能导致心脏形成血栓，这些血栓可能移动到脑部。
+
+• 其他心脏和血液疾病。如心脏瓣膜疾病或镰状细胞病。
+
+短暂性脑缺血发作（TIA）是由脑部血液供应暂时中断引起的。通常持续几分钟。发生TIA意味着你有可能会经历更严重的卒中。
+
+缺血性卒中的症状是什么？
+
+卒中的症状通常会突然出现，包括：
+
+• 突然面部、手臂或腿部（尤其是身体一侧）麻木或无力
+
+• 突然言语不清或理解语言困难
+
+• 突然视力模糊或丧失一只或两只眼睛的视力
+
+• 突然行走困难、头晕、失去平衡或协调能力
+
+• 突然剧烈头痛且无明显原因
+
+如果你怀疑有人正在经历卒中，可以使用F.A.S.T.测试来帮助你记住需要观察的症状。思考“F.A.S.T.”并寻找：
+
+• 微笑时面部一侧下垂。
+
+• 抬起手臂时出现一侧无力，另一只手臂向下滑落。
+
+• 说话含糊不清或奇怪。
+
+• 时间紧迫，立即拨打911。
+
+缺血性卒中的诊断方法是什么？
+
+为了诊断，医护人员可能会进行体格检查、询问你的症状和病史，并使用影像学检查。其他心脏检查可能有助于找出导致卒中的原因。
+
+缺血性卒中如何治疗？
+
+尽快治疗卒中非常重要。最常用的治疗方法包括：
+
+• 抗凝药或溶栓药（可以溶解已存在的血栓）等药物可能用于预防或治疗缺血性卒中。
+
+• 手术或支架植入可能用于开通狭窄的血管，或者从颈动脉移除斑块，颈动脉是向脑部供血的主要血管。
+
+治疗后，康复可以帮助你恢复失去的技能和独立性。医护人员还可能会开其他药物来管理你的血压、胆固醇或其他如糖尿病等可能增加卒中风险的健康问题。
+
+缺血性卒中可以预防吗？
+
+预防卒中的最好方法是通过健康的生活方式改变降低风险。如果生活方式的改变不够充分，医护人员可能会开药来帮助管理你的危险因素。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：缺血性卒中
+相关主题：
+  - 出血性卒中 (https://medlineplus.gov/hemorrhagicstroke.html)
+  - 脑卒中 (https://medlineplus.gov/stroke.html)
+  - 脑卒中康复 (https://medlineplus.gov/strokerehabilitation.html)
+参见：颈动脉内膜剥脱术
+
+参考文献：
+  - 腺苷脱氨酶2缺陷：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/adenosine-deaminase-2-deficiency/
+  - 阿司匹林与双重抗血小板治疗: https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/aspirin-and-heart-disease
+  - 动脉粥样硬化与中风: https://www.stroke.org/en/about-stroke/stroke-risk-factors/atherosclerosis-and-stroke
+  - CADASIL（伴皮质下梗死和白质脑病的常染色体显性遗传性脑动脉病）: https://www.ninds.nih.gov/health-information/disorders/cadasil
+  - 颈动脉手术-开放手术: https://medlineplus.gov/ency/article/002951.htm
+  - 遗传性颅内动脉粥样硬化性血管病伴亚皮质梗死和白质脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cerebral-autosomal-recessive-arteriopathy-with-subcortical-infarcts-and-leukoencephalopathy/
+  - ClinicalTrials.gov：脑缺血: https://clinicaltrials.gov/search?cond=%22Brain+Ischemia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 颈动脉狭窄: https://clinicaltrials.gov/search?cond=%22Carotid+Stenosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：缺血性卒中: https://clinicaltrials.gov/search?cond=%22Ischemic+Stroke%22&aggFilters=status:not%20rec
+  - 缺血性卒中（血栓）: https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots
+  - 让我们谈谈缺血性卒中: https://www.stroke.org/en/help-and-support/resource-library/lets-talk-about-stroke/ischemic-stroke
+  - 预防中风: https://medlineplus.gov/ency/patientinstructions/000678.htm
+  - 缺血性卒中: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ischemic+Stroke%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脑卒中: https://medlineplus.gov/ency/anatomyvideos/000123.htm
+  - 中风-出院指导: https://medlineplus.gov/ency/patientinstructions/000132.htm
+  - 由心源性栓塞引起的卒中: https://medlineplus.gov/ency/anatomyvideos/000124.htm
+  - 卒中系列: https://medlineplus.gov/ency/presentations/100218_1.htm
+  - 卒中事实: https://www.cdc.gov/stroke/data-research/facts-stats/
+  - 溶栓治疗: https://medlineplus.gov/ency/article/007089.htm
+  - 什么是抗凝血剂和抗血小板药物？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-are-anticoagulants-and-antiplatelet-agents.pdf
+  - 年轻成人学习如何在缺血性卒中后生活: https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots/melodys-story
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ischemicstroke.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

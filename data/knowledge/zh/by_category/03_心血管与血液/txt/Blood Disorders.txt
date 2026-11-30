@@ -1,0 +1,121 @@
+血液疾病
+====
+
+又称：血液系统疾病
+分类：血液、心脏与循环
+概要：血液疾病影响血液的一个或多个部分并阻止血液正常工作。了解不同类型、病因及治疗方法
+
+你的血液是一种活组织，由液体和固体组成。液体部分称为血浆，主要由水、盐和蛋白质构成。超过一半的血液是血浆。血液的固体部分包含红细胞、白细胞和血小板。
+
+血液障碍会影响血液的一个或多个部分，从而妨碍血液正常工作。它们可能是急性的也可能是慢性的。许多血液障碍是遗传的。其他病因包括其他疾病、药物的副作用以及饮食中缺乏某些营养素。
+
+血液障碍的类型包括：
+
+• 血小板障碍、过度凝血和出血问题，影响血液的凝固过程
+
+• 贫血，当你的血液不能向身体其他部位输送足够的氧气时发生
+
+• 血液癌症，如白血病和多发性骨髓瘤
+
+• 嗜酸性粒细胞障碍，涉及一种白血球的问题
+
+MeSH：血液疾病
+相关主题：
+  - 贫血 (https://medlineplus.gov/anemia.html)
+  - 出血性疾病 (https://medlineplus.gov/bleedingdisorders.html)
+  - 血液 (https://medlineplus.gov/blood.html)
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+  - 血细胞计数检查 (https://medlineplus.gov/bloodcounttests.html)
+  - 输血与献血 (https://medlineplus.gov/bloodtransfusionanddonation.html)
+  - 儿童白血病 (https://medlineplus.gov/childhoodleukemia.html)
+  - 嗜酸粒细胞增多性疾病 (https://medlineplus.gov/eosinophilicdisorders.html)
+  - 血色病 (https://medlineplus.gov/hemochromatosis.html)
+  - 血友病 (https://medlineplus.gov/hemophilia.html)
+  - 白血病 (https://medlineplus.gov/leukemia.html)
+  - Rh 血型不合 (https://medlineplus.gov/rhincompatibility.html)
+  - 地中海贫血 (https://medlineplus.gov/thalassemia.html)
+参见：血液系统疾病
+
+参考文献：
+  - 铁粒幼细胞性贫血：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/aceruloplasminemia
+  - 粒细胞缺乏症: https://medlineplus.gov/ency/article/001295.htm
+  - 动脉穿刺: https://medlineplus.gov/ency/article/003422.htm
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 血液分类检测: https://medlineplus.gov/ency/article/003657.htm
+  - 血液疾病: https://www.niddk.nih.gov/health-information/blood-diseases
+  - 血涂片检查: https://medlineplus.gov/ency/article/003665.htm
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 血型鉴定: https://medlineplus.gov/ency/article/003345.htm
+  - 毛细血管采血: https://medlineplus.gov/ency/article/003427.htm
+  - 血常规检测: https://medlineplus.gov/ency/article/003642.htm
+  - ClinicalTrials.gov: 血细胞: https://clinicaltrials.gov/search?cond=%22Blood+Cells%22&aggFilters=status:not%20rec
+  - 临床试验.gov：血液系统疾病: https://clinicaltrials.gov/search?cond=%22Hematologic+Diseases%22&aggFilters=status:not%20rec
+  - CLPB缺陷：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/clpb-deficiency
+  - 先天性纤溶酶原缺乏症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/congenital-plasminogen-deficiency
+  - 库姆斯试验: https://medlineplus.gov/ency/article/003344.htm
+  - 脐带血检测: https://medlineplus.gov/ency/article/003403.htm
+  - Donath-Landsteiner 试验: https://medlineplus.gov/ency/article/003668.htm
+  - 溶血性贫血和血小板减少症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/dyserythropoietic-anemia-and-thrombocytopenia
+  - 嗜酸粒细胞增多症: https://www.mayoclinic.org/symptoms/eosinophilia/basics/definition/SYM-20050752?p=1
+  - 家族性红细胞增多症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/familial-erythrocytosis
+  - 寻找血液科医生: https://www.hematology.org/education/patients/find-a-hematologist
+  - 转铁蛋白 (HP) 检测: https://medlineplus.gov/lab-tests/haptoglobin-hp-test/
+  - 转铁蛋白检测: https://medlineplus.gov/ency/article/003634.htm
+  - 重链病: https://www.merckmanuals.com/home/blood-disorders/plasma-cell-disorders/heavy-chain-diseases
+  - 血细胞比容: https://medlineplus.gov/ency/article/003646.htm
+  - 血液学词汇表: https://www.hematology.org/education/patients/blood-basics/hematology-glossary
+  - 血红蛋白: https://medlineplus.gov/ency/article/003645.htm
+  - 血红蛋白 C 疾病: https://medlineplus.gov/ency/article/000572.htm
+  - 血红蛋白 C、S-C 和 E 疾病: https://www.merckmanuals.com/home/blood-disorders/anemia/hemoglobin-c-s-c-and-e-diseases
+  - 红细胞电泳: https://medlineplus.gov/ency/article/003639.htm
+  - 红细胞电泳: https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/
+  - 血红蛋白病: https://medlineplus.gov/ency/article/001291.htm
+  - 溶血危机: https://medlineplus.gov/ency/article/003270.htm
+  - 新生儿溶血病: https://medlineplus.gov/ency/article/001298.htm
+  - 遗传性椭圆形红细胞增多症: https://medlineplus.gov/ency/article/000563.htm
+  - 遗传性卵圆形红细胞增多症: https://medlineplus.gov/ency/article/000566.htm
+  - 遗传性球形红细胞增多症: https://kidshealth.org/en/parents/hereditary-spherocytosis.html
+  - 遗传性球形红细胞增多症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-spherocytosis
+  - 红细胞计数升高: https://www.mayoclinic.org/symptoms/high-red-blood-cell-count/basics/definition/SYM-20050858?p=1
+  - 核型基因检测: https://medlineplus.gov/lab-tests/karyotype-genetic-test/
+  - 白细胞计数低: https://www.mayoclinic.org/symptoms/low-white-blood-cell-count/basics/definition/SYM-20050615?p=1
+  - 白细胞计数低与癌症: https://medlineplus.gov/ency/patientinstructions/000675.htm
+  - 系统性红斑狼疮与心脏、肺部及血液系统: https://www.lupus.org/resources/how-lupus-affects-the-heart-and-circulation
+  - 淋巴细胞增多（淋巴细胞计数高）: https://www.mayoclinic.org/symptoms/lymphocytosis/basics/definition/SYM-20050660?p=1
+  - McLeod神经棘红细胞增多症综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/mcleod-neuroacanthocytosis-syndrome
+  - 高铁血红蛋白血症: https://medlineplus.gov/ency/article/000562.htm
+  - 获得性高铁血红蛋白血症: https://medlineplus.gov/ency/article/000561.htm
+  - β-珠蛋白型高铁血红蛋白血症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/methemoglobinemia-beta-globin-type
+  - 苯甲蓝试验: https://medlineplus.gov/ency/article/003412.htm
+  - 单克隆丙种球蛋白病: https://www.hopkinsmedicine.org/health/conditions-and-diseases/monoclonal-gammopathies
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 铁蛋白神经病：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/neuroferritinopathy
+  - 中性粒细胞减少（中性粒细胞计数低）: https://www.mayoclinic.org/symptoms/neutropenia/basics/definition/SYM-20050854?p=1
+  - 婴儿中性粒细胞减少: https://medlineplus.gov/ency/article/007230.htm
+  - 渗透脆性试验: https://medlineplus.gov/ency/article/003641.htm
+  - 浆细胞疾病概览: https://www.merckmanuals.com/home/blood-disorders/plasma-cell-disorders/overview-of-plasma-cell-disorders
+  - 白细胞疾病概述: https://www.merckmanuals.com/home/blood-disorders/white-blood-cell-disorders/overview-of-white-blood-cell-disorders
+  - 周期性寒冷性血红蛋白尿 (PCH): https://medlineplus.gov/ency/article/000557.htm
+  - 周期性夜间性血红蛋白尿 (PNH): https://www.aamds.org/pnh
+  - 周期性夜间性血红蛋白尿 (PNH): https://medlineplus.gov/ency/article/000534.htm
+  - 周期性夜间性血红蛋白尿: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/paroxysmal-nocturnal-hemoglobinuria
+  - 多形红细胞增多症: https://medlineplus.gov/ency/article/001318.htm
+  - 新生儿多血症: https://medlineplus.gov/ency/article/000536.htm
+  - 慢性粒细胞增多症: https://www.mayoclinic.org/diseases-conditions/polycythemia-vera/symptoms-causes/syc-20355850?p=1
+  - 慢性粒细胞增多症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/polycythemia-vera
+  - 血液疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hematologic+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞计数: https://medlineplus.gov/ency/article/003644.htm
+  - 红细胞指数: https://medlineplus.gov/ency/article/003648.htm
+  - 血清游离血红蛋白检测: https://medlineplus.gov/ency/article/003677.htm
+  - 糖水溶血试验: https://medlineplus.gov/ency/article/003673.htm
+  - 血液系统疾病的症状: https://www.merckmanuals.com/home/blood-disorders/symptoms-and-diagnosis-of-blood-disorders/symptoms-of-blood-disorders
+  - 双胎输血综合征: https://medlineplus.gov/ency/article/001595.htm
+  - 采血（静脉穿刺）: https://medlineplus.gov/ency/article/003423.htm
+  - 白细胞计数: https://medlineplus.gov/ency/article/003643.htm
+  - 什么是淋巴细胞减少？: https://www.nhlbi.nih.gov/health/lymphopenia
+  - X 连锁铁粒幼细胞性贫血：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-sideroblastic-anemia
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/blooddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,45 @@
+膀胱过度活动症
+=======
+
+分类：肾脏与泌尿系统
+概要：膀胱过度活动症（或多尿）会导致一天内排尿8次以上或夜间2次以上。阅读可用的治疗方法
+
+膀胱过度活动症是一种膀胱在不适当的时间收缩并排出尿液的情况。如果你有以下两种或两种以上症状，可能患有膀胱过度活动症：
+
+• 你每天排尿8次或更多，或者夜间排尿2次或更多
+
+• 突然强烈地感到需要立即排尿
+
+• 在突然强烈地感到需要排尿后漏尿
+
+你可能还会出现尿失禁，即失去对膀胱的控制。神经问题、过多的液体摄入或过多的咖啡因都可能导致这种情况。通常情况下，病因不明。
+
+医生可能会开一些能够镇静肌肉和神经的药物。这些药物可以以药片、液体或贴片的形式提供。这些药物可能会导致眼睛干燥、口干以及便秘。为了应对这些副作用，可以使用眼药水保持眼睛湿润，如果口干让你感到不适，可以嚼无糖口香糖或含无糖硬糖，同时每天分次少量饮水。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：尿道括约肌过度活动
+相关主题：
+  - 膀胱疾病 (https://medlineplus.gov/bladderdiseases.html)
+  - 尿失禁 (https://medlineplus.gov/urinaryincontinence.html)
+
+参考文献：
+  - 控制膀胱：生活方式策略缓解问题: https://www.mayoclinic.org/diseases-conditions/urinary-incontinence/in-depth/bladder-control-problem/art-20046597?utm_source=chatgpt.com&p=1
+  - 尿失禁膀胱训练: https://familydoctor.org/bladder-training-urinary-incontinence/
+  - ClinicalTrials.gov: 膀胱过度活动: https://clinicaltrials.gov/search?cond=%22Urinary+Bladder,+Overactive%22&aggFilters=status:not%20rec
+  - 日常膀胱日记: https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/diary_508.pdf
+  - 频繁或急迫性尿意: https://medlineplus.gov/ency/article/003140.htm
+  - 凯格尔运动: https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises
+  - 男性凯格尔锻炼：了解其益处: https://www.mayoclinic.org/healthy-lifestyle/mens-health/in-depth/kegel-exercises-for-men/art-20045074?p=1
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 膀胱过度活动症: https://www.mayoclinic.org/diseases-conditions/overactive-bladder/symptoms-causes/syc-20355715?p=1
+  - 膀胱过度活动症：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/overactive-bladder/diagnosis-treatment/drc-20355721?p=1
+  - 膀胱过度活动症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urinary+Bladder%2C+Overactive%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 急迫性尿失禁: https://medlineplus.gov/ency/article/001270.htm
+  - 尿失禁： MEDLINEplus 健康主题: https://medlineplus.gov/urinaryincontinence.html
+  - 泌尿系统及其功能: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/overactivebladder.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

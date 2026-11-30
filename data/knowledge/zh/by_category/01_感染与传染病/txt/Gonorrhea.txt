@@ -1,0 +1,47 @@
+淋病
+===
+
+又称：淋病
+分类：感染；性健康问题；女性生殖系统；男性生殖系统
+概要：淋病是一种性传播疾病，男女均可感染。它并不总是引起症状。了解检测、预防和治疗方法
+
+淋病是一种性传播感染（STI），在年轻人中最为常见。引起淋病的细菌可以感染生殖道、口腔或肛门。你可以在与感染者的性行为（包括阴道、口交或肛交）中感染淋病。孕妇在分娩时可能会将淋病传给婴儿。
+
+淋病不一定总是会引起症状。在男性中，淋病可能导致排尿疼痛和尿道分泌物。如果不治疗，它可能会导致前列腺和睾丸的问题。
+
+在女性中，淋病的早期症状通常较轻。后来可能会出现月经期间出血、排尿疼痛以及阴道分泌物增多。如果不治疗，它可能会导致盆腔炎症性疾病，从而影响妊娠和生育能力。
+
+医护人员会通过实验室检查来诊断淋病。治疗淋病需要使用抗生素。由于耐药菌株的增加，治疗淋病变得越来越困难。正确使用乳胶避孕套可以大大降低感染或传播淋病的风险，但并不能完全消除这种风险。如果你或你的伴侣对乳胶过敏，可以使用聚氨酯避孕套。避免感染最可靠的方法是不进行肛交、阴道性交或口交。
+
+疾病控制与预防中心（CDC）
+
+MeSH：淋病
+相关主题：
+  - 性传播感染 (https://medlineplus.gov/sexuallytransmittedinfections.html)
+参见：淋病
+
+参考文献：
+  - 淋病简介: https://www.cdc.gov/gonorrhea/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 淋病、梅毒和衣原体感染: https://www.acog.org/womens-health/faqs/chlamydia-gonorrhea-and-syphilis
+  - ClinicalTrials.gov: 淋病: https://clinicaltrials.gov/search?cond=%22Gonorrhea%22&aggFilters=status:not%20rec
+  - 避孕套使用：概览: https://www.cdc.gov/condom-use/
+  - 抗药性淋病: https://www.cdc.gov/gonorrhea/hcp/drug-resistant/
+  - 内宫颈革兰氏染色: https://medlineplus.gov/ency/article/003753.htm
+  - 睾丸炎: https://www.mayoclinic.org/diseases-conditions/epididymitis/symptoms-causes/syc-20363853?p=1
+  - 淋菌性关节炎: https://medlineplus.gov/ency/article/000453.htm
+  - 淋病: https://womenshealth.gov/a-z-topics/gonorrhea
+  - 淋病: https://medlineplus.gov/ency/article/007267.htm
+  - 淋病: https://kidshealth.org/en/teens/std-gonorrhea.html
+  - 淋病检测: https://medlineplus.gov/lab-tests/gonorrhea-test/
+  - 尿道分泌物革兰染色: https://medlineplus.gov/ency/article/003749.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 原发性淋病感染: https://skinsight.com/skin-conditions/primary-infection-gonorrhea/?Imiw9cApl=1
+  - 淋病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gonorrhea%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 直肠培养: https://medlineplus.gov/ency/article/003759.htm
+  - 尿道分泌物培养: https://medlineplus.gov/ency/article/003750.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gonorrhea.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

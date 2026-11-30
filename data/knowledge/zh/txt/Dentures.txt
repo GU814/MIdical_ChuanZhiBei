@@ -1,0 +1,40 @@
+假牙
+===
+
+又称：假牙
+分类：口腔与牙齿
+概要：假牙是用于替代缺失牙齿的人工牙齿。假牙可以是部分的也可以是全部的。了解更多关于如何正确护理和适应它们的方法
+
+假牙是用于替换你失去的牙齿的人造牙。它们可以是全口的或部分的。全口假牙覆盖你的整个上颌或下颌。部分假牙则替换一两颗或多颗牙齿。
+
+刚开始佩戴假牙时，可能会感觉不自然。说话和进食的方式可能会有所不同。佩戴假牙时要小心，因为它们可能使你难以感知食物中的热食和热饮。此外，你可能不会注意到咬到食物中的骨头。
+
+最初，你的牙医可能会频繁检查以确保假牙合适。随着时间的推移，你的口腔会发生变化，你可能需要调整或更换假牙。请务必让牙医进行这些调整。
+
+如果假牙在口腔中移动过多，可以使用假牙胶水来固定。在某些情况下，牙医可能会建议你换成种植牙。种植牙是永久性的，可以替换牙齿的根和牙齿本身。
+
+保持假牙清洁，避免食物残渣导致变色、口臭或牙龈肿胀。每天用专用的假牙护理产品刷洗假牙。晚上取下假牙，并将其放在水中或假牙清洁液中。
+
+NIH：美国国家老龄化研究所
+
+MeSH：假牙
+相关主题：
+  - 口腔健康 (https://medlineplus.gov/dentalhealth.html)
+  - 牙齿疾病 (https://medlineplus.gov/toothdisorders.html)
+参见：牙齿植入物；假牙
+
+参考文献：
+  - ClinicalTrials.gov：种植牙: https://clinicaltrials.gov/search?intr=%22dental+implants%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：假牙: https://clinicaltrials.gov/search?intr=dentures&aggFilters=status:not%20rec
+  - 种植牙手术: https://myoms.org/what-we-do/dental-implant-surgery/
+  - 假牙粘合剂: https://www.fda.gov/medical-devices/dental-devices/denture-adhesives
+  - 假牙问题: https://medlineplus.gov/ency/article/002037.htm
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 种植体周围疾病: https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/peri-implant-diseases/
+  - 假牙: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dentures%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关注牙齿和口腔护理: https://www.nia.nih.gov/health/teeth-and-mouth/taking-care-your-teeth-and-mouth
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dentures.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

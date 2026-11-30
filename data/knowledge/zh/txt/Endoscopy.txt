@@ -1,0 +1,67 @@
+内镜检查
+====
+
+分类：诊断检查；外科与康复
+概要：内窥镜检查是一种让医生观察体内情况的程序。了解更多关于内窥镜检查如何进行以及为何需要进行的信息
+
+内镜检查是一种让医生查看你体内情况的程序。它使用一种叫做内镜的仪器，简称就是“内镜”。内镜连接了一个小型摄像头，通过一根细长的管子伸入体内通道或开口，以观察器官内部。有时内镜还会用于手术，比如从结肠中取出息肉。
+
+内镜检查有很多种类型。这里列举一些及其检查部位：
+
+• 关节镜：关节
+
+• 支气管镜：肺
+
+• 结肠镜和乙状结肠镜：大肠
+
+• 膀胱镜和输尿管镜：泌尿系统
+
+• 腹腔镜：腹部或骨盆
+
+• 上消化道内镜检查：食道和胃
+
+MeSH：内镜检查
+
+参考文献：
+  - 肾上腺切除术（腺叶切除）: https://www.sages.org/publications/patient-information/adrenal-gland-removal-adrenalectomy-patient-information-from-sages/
+  - 踝关节镜检查: https://medlineplus.gov/ency/article/007584.htm
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 支气管镜检查: https://medlineplus.gov/ency/article/003857.htm
+  - 支气管镜检查和支气管肺泡灌洗（BAL）: https://medlineplus.gov/lab-tests/bronchoscopy-and-bronchoalveolar-lavage-bal/
+  - 胶囊内镜: https://medlineplus.gov/ency/article/007642.htm
+  - ClinicalTrials.gov: 内镜检查: https://clinicaltrials.gov/search?intr=endoscopy&aggFilters=status:not%20rec
+  - 结肠镜检查：梅林戴尔健康主题: https://medlineplus.gov/colonoscopy.html
+  - 阴道镜检查: https://medlineplus.gov/lab-tests/colposcopy/
+  - 膀胱镜检查: https://medlineplus.gov/ency/article/003903.htm
+  - 膀胱镜和输尿管镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy
+  - 诊断性腹腔镜检查: https://www.sages.org/publications/patient-information/patient-information-for-diagnostic-laparoscopy-from-sages/
+  - 诊断性腹腔镜检查: https://medlineplus.gov/ency/article/003918.htm
+  - EGD - 食管胃十二指肠镜检查: https://medlineplus.gov/ency/article/003888.htm
+  - EGD出院指导: https://medlineplus.gov/ency/patientinstructions/000898.htm
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜超声: https://medlineplus.gov/ency/article/007646.htm
+  - 内镜检查: https://medlineplus.gov/ency/article/003338.htm
+  - 内镜检查: https://www.cancer.org/cancer/diagnosis-staging/tests/endoscopy.html
+  - 上消化道内镜检查（儿童）: https://gikids.org/tests-procedures/endoscopy-upper/
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 宫腔镜检查: https://medlineplus.gov/ency/article/007571.htm
+  - 宫腔镜检查: https://medlineplus.gov/lab-tests/hysteroscopy/
+  - 腹腔镜手术系列: https://medlineplus.gov/ency/presentations/100166_1.htm
+  - 腹腔镜手术——是什么？: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Laparoscopic-Surgery---What-is-it-.aspx
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 喉镜检查: https://kidshealth.org/en/parents/laryngoscopy.html
+  - 喉镜检查系列: https://medlineplus.gov/ency/presentations/100167_1.htm
+  - 鼻内镜检查: https://medlineplus.gov/ency/article/007627.htm
+  - 盆腔腹腔镜检查: https://medlineplus.gov/ency/article/002916.htm
+  - 盆腔腹腔镜检查系列: https://medlineplus.gov/ency/presentations/100131_1.htm
+  - 内镜检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Endoscopy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 消化内镜检查镇静: https://gi.org/topics/sedation/
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 尿道镜检查: https://medlineplus.gov/ency/article/007593.htm
+  - 腹股沟疝修补手术: https://www.sages.org/publications/patient-information/patient-information-for-laparoscopic-ventral-hernia-repair-from-sages/
+  - 腕关节镜检查: https://medlineplus.gov/ency/article/007585.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/endoscopy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

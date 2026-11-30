@@ -1,0 +1,66 @@
+父母育儿
+====
+
+分类：儿童与青少年；社会与家庭问题
+概要：父母的教养方式各不相同。然而，你始终应关注的是孩子的安全。了解更多育儿建议
+
+如果你是家长，会收到很多关于如何养育孩子的建议。从专家到其他家长，总有人愿意提供意见。育儿小贴士、父母生存指南、该做与不该做的事项——新的建议每天都在出现。
+
+事实上，成为好家长的方式不止一种。良好的育儿包括：
+
+• 保障孩子安全
+
+• 关爱孩子并倾听他们的想法
+
+• 提供秩序和一致性
+
+• 设定并执行界限
+
+• 与孩子共度时光
+
+• 监督孩子的友谊和活动
+
+• 身教示范
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：父母育儿
+相关主题：
+  - 儿童发展 (https://medlineplus.gov/childdevelopment.html)
+  - 家庭问题 (https://medlineplus.gov/familyissues.html)
+
+参考文献：
+  - 完美的父母神话: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/A-Perfect-Parent.aspx
+  - 采用与寄养: https://www.healthychildren.org/English/family-life/family-dynamics/adoption-and-foster-care/Pages/default.aspx
+  - 临床试验资料库：育儿: https://clinicaltrials.gov/search?intr=%22Parenting%22&aggFilters=status:not%20rec
+  - 常年在线：媒体使用如何影响孩子: https://www.healthychildren.org/English/family-life/Media/Pages/adverse-Effects-of-Television-Commercials.aspx
+  - 探索设备：儿童与屏幕时间: https://newsinhealth.nih.gov/2022/02/delving-into-devices
+  - 育儿青少年必备知识: https://www.cdc.gov/parenting-teens/about/index.html
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 如何与孩子谈论悲剧和其他创伤性新闻事件: https://www.healthychildren.org/English/family-life/Media/Pages/talking-to-children-about-tragedies-and-other-news-events.aspx
+  - 家庭常规的重要性: https://www.healthychildren.org/English/family-life/family-dynamics/pages/The-Importance-of-Family-Routines.aspx
+  - 孩子与媒体使用：如何建立健康习惯: https://kidshealth.org/en/parents/tv-habits.html
+  - 儿童健康: https://kidshealth.org/
+  - 更有效的育儿九步法: https://kidshealth.org/en/parents/nine-steps.html
+  - 收养或寄养父母如何养育遭受性虐待的儿童：指南: https://cwlibrary.childwelfare.gov/discovery/delivery/01CWIG_INST:01CWIG/1218593380007651
+  - 育儿青少年：引导孩子度过动荡时期: https://newsinhealth.nih.gov/2019/06/parenting-teens
+  - 育养你收养的青少年: https://cwlibrary.childwelfare.gov/discovery/delivery/01CWIG_INST:01CWIG/1218709090007651
+  - 积极育儿：与孩子建立健康关系: https://newsinhealth.nih.gov/2018/07/positive-parenting
+  - 同伴的力量：谁影响你的健康？: https://newsinhealth.nih.gov/2021/09/power-peers
+  - 父母育儿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Parenting%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 性教育：与青少年谈论性: https://www.mayoclinic.org/healthy-lifestyle/sexual-health/in-depth/sex-education/art-20044034?p=1
+  - 形成家庭习惯：帮助孩子做出健康选择: https://newsinhealth.nih.gov/2018/07/shape-your-family-s-habits
+  - 分享你的价值观: https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Share-Your-Values.aspx
+  - 与孩子谈论性与健康关系: https://odphp.health.gov/myhealthfinder/healthy-living/sexual-health/talk-your-kids-about-sex-and-healthy-relationships
+  - 与孩子谈论烟草、酒精和毒品: https://odphp.health.gov/myhealthfinder/healthy-living/mental-health-and-relationships/talk-your-kids-about-tobacco-alcohol-and-drugs
+  - 向孩子讲解种族和种族主义: https://kidshealth.org/en/parents/talk-about-race.html
+  - 与青少年讨论饮酒问题: https://medlineplus.gov/ency/patientinstructions/000505.htm
+  - 教会孩子自我控制: https://kidshealth.org/en/parents/self-control.html
+  - 定时休息: https://medlineplus.gov/ency/patientinstructions/000756.htm
+  - 让青少年开始恋爱的最佳时机: https://www.healthychildren.org/english/ages-stages/teen/dating-sex/pages/when-to-let-your-teenager-start-dating.aspx
+  - 孩子的自尊心: https://kidshealth.org/en/parents/self-esteem.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/parenting.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

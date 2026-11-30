@@ -1,0 +1,110 @@
+远程医疗
+====
+
+又称：远程医疗
+分类：卫生体系
+概要：远程医疗是通过通讯技术提供远程医疗服务。了解远程医疗的优势、问题及可用的服务类型
+
+什么是远程医疗？
+
+远程医疗是利用通讯技术提供远程医疗服务。这些技术包括计算机、摄像头、视频会议、互联网以及卫星和无线通信。远程医疗的一些例子包括：
+
+• 通过电话或视频聊天与医护人员进行“虚拟访问”
+
+• 远程患者监测，让医护人员在你在家时也能检查你的状况。例如，你可能佩戴一个测量心率的设备，并将信息发送给医护人员。
+
+• 外科医生使用机器人技术在不同地点进行手术
+
+• 能够在老年人离开住所时发出警报的传感器
+
+• 通过电子健康记录（EHR）向医护人员发送消息
+
+• 观看医护人员发送给你的关于如何正确使用吸入器的在线视频
+
+• 收到电子邮件、电话或短信提醒，告知你该进行癌症筛查了
+
+远程医疗和远程医疗保健有什么区别？
+
+有时人们会将“远程医疗”与“远程医疗保健”视为同义词。远程医疗是一个更广泛的概念，它包含了远程医疗，还包括医护人员的培训、医疗行政会议以及药剂师和社会工作者提供的服务。
+
+远程医疗有哪些好处？
+
+远程医疗的一些好处包括：
+
+• 在家接受治疗，特别是对于那些难以前往医生办公室的人
+
+• 从附近没有的专科医生那里获得治疗
+
+• 在工作时间以外也能获得治疗
+
+• 与医护人员沟通更多
+
+• 医护人员之间的沟通和协调更好
+
+• 对于管理自身健康状况的人，尤其是糖尿病等慢性病患者，提供更多的支持
+
+• 成本更低，因为虚拟访问可能比面对面访问更便宜
+
+远程医疗有哪些问题？
+
+远程医疗的一些问题包括：
+
+• 如果你的虚拟访问不是由你的常规医生进行的，他们可能不了解你的全部病史
+
+• 虚拟访问后，你可能需要自己协调与常规医生的治疗计划
+
+• 有时，医护人员可能无法在亲自检查你后做出正确的诊断。或者，医护人员可能需要你来做实验室检查。
+
+• 可能会遇到技术问题，例如，如果你断开了连接，软件出现问题等。
+
+• 有些保险公司可能不涵盖远程医疗服务费用
+
+我可以通过远程医疗获得哪些类型的护理？
+
+你可以通过远程医疗获得的护理类型可能包括：
+
+• 常规健康护理，如体检
+
+• 处方药
+
+• 皮肤科护理
+
+• 眼部检查
+
+• 营养咨询
+
+• 心理健康咨询
+
+• 急诊情况，如鼻窦炎、泌尿系统感染、常见皮疹等。
+
+对于远程医疗服务，就像亲自就诊一样，准备充分并与医护人员保持良好的沟通非常重要。
+
+MeSH：远程医疗
+相关主题：
+  - 与医生沟通 (https://medlineplus.gov/talkingwithyourdoctor.html)
+
+参考文献：
+  - 10条妇科远程医疗就诊建议: https://www.acog.org/womens-health/infographics/10-telehealth-tips-for-an-ob-gyn-visit
+  - 远程医疗“视频就诊”是否适合我的孩子？它们是如何运作的？: https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/Can-video-visits-be-good-for-my-child.aspx
+  - ClinicalTrials.gov: 远程医疗: https://clinicaltrials.gov/search?intr=telehealth&aggFilters=status:not%20rec
+  - 通过远程医疗获得所需护理: https://www.ncoa.org/article/getting-the-care-you-need-via-telemedicine/
+  - 如何充分利用远程医疗就诊: https://www.kidney.org/sites/default/files/telemedicineworksheet.pdf
+  - 如何预约远程医疗门诊: https://telehealth.hhs.gov/patients/how-do-i-schedule-telehealth-appointment
+  - 远程医疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Telemedicine%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 安全在家获得所需护理: https://www.cms.gov/files/document/c2c-covid-care-home.pdf
+  - 与医生交谈：梅德林普斯健康主题: https://medlineplus.gov/talkingwithyourdoctor.html
+  - 远程医疗: https://medlineplus.gov/ency/patientinstructions/000919.htm
+  - 远程医疗（医疗保险B部分覆盖）: https://www.medicare.gov/coverage/telehealth
+  - 远程医疗与我的孩子: https://kidshealth.org/en/parents/telemedicine.html
+  - 远程医疗：科技与医疗的结合: https://www.mayoclinic.org/healthy-lifestyle/consumer-health/in-depth/telehealth/art-20044878?p=1
+  - VAMC远程医疗服务: https://telehealth.va.gov/
+  - 可通过远程医疗治疗什么疾病？: https://telehealth.hhs.gov/patients/what-can-be-treated-through-telehealth
+  - 什么是远程心理健康服务？: https://www.nimh.nih.gov/sites/default/files/health/publications/what-is-telemental-health/what-is-telemental-health.pdf
+  - 远程医疗就诊前我应该了解什么？: https://telehealth.hhs.gov/patients/what-should-i-know-before-my-telehealth-visit
+  - 远程医疗就诊时家长应预期什么？: https://kidshealth.org/en/parents/telehealth-how-to.html
+  - 为什么使用远程医疗？: https://telehealth.hhs.gov/patients/why-use-telehealth
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/telehealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

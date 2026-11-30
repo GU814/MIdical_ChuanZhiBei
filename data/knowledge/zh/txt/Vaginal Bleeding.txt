@@ -1,0 +1,56 @@
+阴道出血
+====
+
+又称：功能性子宫出血；子宫出血
+分类：女性；症状；女性生殖系统
+概要：阴道出血不同于月经。它可能持续数周，或在月经之间、青春期前、怀孕期间或绝经后出现。了解其原因
+
+月经，或称来月经，是女性每月一次的出血。异常阴道出血与正常月经不同，可能表现为周期之间的出血、出血量特别大或持续时间比平时长。还包括在青春期前或绝经后发生的出血。病因可能包括：
+
+• 子宫肌瘤或息肉
+
+• 激素问题
+
+• 如避孕药和绝经激素治疗等激素药物
+
+• 宫颈、卵巢、子宫或阴道的癌症
+
+• 甲状腺问题
+
+妊娠期间出血可能有多种原因。虽然不总是严重，但为了安全起见，你应该立即联系医护人员。
+
+盆腔检查、血液检查、影像学检查和其他程序可以帮助医护人员诊断问题。治疗方法取决于病因，可能包括药物、激素和手术。
+
+MeSH：子宫出血
+相关主题：
+  - 月经 (https://medlineplus.gov/menstruation.html)
+参见：功能性子宫出血；子宫出血
+
+参考文献：
+  - 异常子宫出血: https://medlineplus.gov/ency/article/000903.htm
+  - 异常子宫出血 (AUB): https://kidshealth.org/en/teens/aub.html
+  - 异常子宫出血 (AUB): https://familydoctor.org/condition/abnormal-uterine-bleeding-aub/
+  - 妊娠期间出血: https://www.mayoclinic.org/symptoms/bleeding-during-pregnancy/basics/causes/sym-20050636?p=1
+  - 妊娠期间出血: https://www.marchofdimes.org/find-support/topics/pregnancy/bleeding-during-pregnancy
+  - ClinicalTrials.gov：子宫出血: https://clinicaltrials.gov/search?cond=%22Uterine+Hemorrhage%22&aggFilters=status:not%20rec
+  - 吸宫术: https://medlineplus.gov/ency/article/002914.htm
+  - 吸宫术 - 系列: https://medlineplus.gov/ency/presentations/100013_1.htm
+  - 扩张和刮宫（D&C）: https://www.mayoclinic.org/tests-procedures/dilation-and-curettage/about/pac-20384910?p=1
+  - 子宫内膜活检: https://medlineplus.gov/ency/article/003917.htm
+  - 腹部超声检查 - 盆腔: https://medlineplus.gov/ency/article/007667.htm
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 阴道出血: https://pubmed.ncbi.nlm.nih.gov/?term=%22Uterine+Hemorrhage%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 宫腔声学造影: https://www.radiologyinfo.org/en/info/hysterosono
+  - 阴道超声检查: https://medlineplus.gov/ency/article/003779.htm
+  - 阴道出血: https://www.mayoclinic.org/symptoms/vaginal-bleeding/basics/definition/sym-20050756?p=1
+  - 月经周期中间阴道出血: https://medlineplus.gov/ency/article/003156.htm
+  - 妊娠早期阴道出血: https://medlineplus.gov/ency/patientinstructions/000614.htm
+  - 妊娠晚期阴道出血: https://medlineplus.gov/ency/patientinstructions/000627.htm
+  - 妊娠期间阴道出血: https://medlineplus.gov/ency/article/003264.htm
+  - 阴道或子宫出血: https://medlineplus.gov/ency/article/007496.htm
+  - 您就诊时：功能失调性子宫出血: https://www.health.harvard.edu/womens-health/when-you-visit-your-doctor-dysfunctional-uterine-bleeding
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vaginalbleeding.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

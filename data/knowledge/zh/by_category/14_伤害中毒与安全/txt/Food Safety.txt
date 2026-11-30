@@ -1,0 +1,87 @@
+食品安全
+====
+
+分类：食品与营养；中毒、毒理与环境健康；安全问题
+概要：在食物处理、烹饪和储存方面的安全步骤可以预防食源性疾病。了解食品安全的基本四步
+
+食品安全的关键步骤包括食品处理、烹饪和储存，可以预防食物中毒。在家中的食品安全有四个基本步骤：
+
+• 清洁 - 始终清洗水果和蔬菜、双手、台面和烹饪用具。
+
+• 分开 - 保持生食分开。细菌可以从一种食物传播到另一种食物。
+
+• 烹饪 - 食物需要加热并保持高温。高温可以杀死细菌。
+
+• 冷藏 - 新鲜食品应立即放入冰箱。
+
+在超市购物时，避免选择膨胀的罐头或有裂痕或松盖的玻璃瓶。检查包装以确保食物未过期。
+
+美国农业部（USDA）
+
+MeSH：食品安全
+相关主题：
+  - 克雅氏病（CJD） (https://medlineplus.gov/creutzfeldtjakobdisease.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+
+参考文献：
+  - 关于C. perfringens食物中毒: https://www.cdc.gov/clostridium-perfringens/about/
+  - 大肠埃希菌感染简介: https://www.cdc.gov/ecoli/about/
+  - 关于食品安全的四个步骤: https://www.cdc.gov/food-safety/prevention/
+  - 黄曲霉毒素: https://medlineplus.gov/ency/article/002429.htm
+  - 您是否安全储存食品？: https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely
+  - 烧烤基础知识：预防食源性疾病的提示: https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 烧烤肉类中的化学物质与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet
+  - ClinicalTrials.gov：食品安全: https://clinicaltrials.gov/search?cond=%22Food+Safety%22&aggFilters=status:not%20rec
+  - 冷藏食品存储图表: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+  - 肉类和禽类的颜色: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/color-meat-and-poultry
+  - 烹饪用具与营养: https://medlineplus.gov/ency/article/002461.htm
+  - 切菜板与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards
+  - 药物耐药性、食品与食品动物: https://www.cdc.gov/food-safety/about/drug-resistance.html
+  - 外出就餐及带入食物 - 妈妈们的食品安全: https://www.fda.gov/food/people-risk-foodborne-illness/eating-out-bringing-food-safety-moms-be
+  - 鸡蛋制品与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/egg-products-and-food-safety
+  - 火灾与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/fires-and-food-safety
+  - 面粉是一种生食及其他安全事实: https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 食品安全: https://medlineplus.gov/ency/article/002434.htm
+  - 食品安全与生牛奶: https://www.cdc.gov/food-safety/foods/raw-milk.html
+  - 家庭食品安全: https://www.fda.gov/consumers/womens-health-topics/food-safety-home
+  - 孕期食品安全: https://kidshealth.org/en/parents/foods-pregnancy.html
+  - 妈妈们的食品安全: https://www.fda.gov/food/people-risk-foodborne-illness/food-safety-moms-be
+  - 食品安全.gov: https://www.foodsafety.gov/
+  - 冷冻与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety
+  - 转基因生物 - GMOs: https://medlineplus.gov/ency/article/002432.htm
+  - 安全烧烤准备: https://www.cdc.gov/foodsafety/pdfs/grill-safety-infographic-508c.pdf
+  - 生牛肉和食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/ground-beef-and-food-safety
+  - 情人节食品的安全提示给家长: https://www.fda.gov/food/buy-store-serve-safe-food/halloween-food-safety-tips-parents
+  - 安全处理面粉：你需要了解的事项: https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know
+  - 高海拔烹饪与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking
+  - 颜料添加剂的安全性如何？: https://www.fda.gov/consumers/consumer-updates/how-safe-are-color-additives
+  - 动物的故意基因改造：消费者问答: https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/qa-consumers-intentional-genomic-alterations-animals
+  - 化学物质残留的食物是否安全？: https://www.fda.gov/consumers/consumer-updates/food-safe-if-it-has-chemicals
+  - 灾难后确保食物安全: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
+  - 保持食物安全！食品安全基础知识: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/steps-keep-food-safe
+  - 紧急情况下的食品保存：断电、洪水和火灾: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/emergencies/keep-your-food-safe-during-emergencies
+  - 从青草到玻璃杯的安全牛奶: https://www.fda.gov/consumers/consumer-updates/keeping-your-milk-safe-grass-glass
+  - 烹饪温度计: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/kitchen-thermometers
+  - 宝宝到来之后: https://www.fda.gov/food/people-risk-foodborne-illness/once-baby-arrives-food-safety-moms-be
+  - 风险人群：五岁以下儿童: https://www.foodsafety.gov/people-at-risk/children-under-five
+  - 氯酸盐问答: https://www.fda.gov/food/environmental-contaminants-food/perchlorate-questions-and-answers
+  - 安全处理感恩节火鸡: https://www.cdc.gov/food-safety/foods/holiday-turkey.html
+  - 预防食物中毒: https://medlineplus.gov/ency/article/007441.htm
+  - 预防食物中毒: https://newsinhealth.nih.gov/2024/12/preventing-food-poisoning
+  - 食品安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Food+Safety%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 生面粉和生面团: https://www.cdc.gov/food-safety/foods/no-raw-dough.html
+  - 召回、市场撤回及安全警报: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+  - 冷藏与食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/refrigeration
+  - 安全最低内部温度表: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
+  - 65岁及以上成人更安全的食物选择: https://www.cdc.gov/food-safety/foods/adults-65-older.html
+  - 安全选择和提供新鲜及冷冻海鲜: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely
+  - 长期保存食物的安全性: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food
+  - 美国农业部肉类和禽类热线: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/usda-meat-and-poultry-hotline
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/foodsafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

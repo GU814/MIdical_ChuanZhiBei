@@ -1,0 +1,105 @@
+青少年心理健康
+=======
+
+分类：儿童与青少年；心理健康与行为
+概要：青春期压力很大，一些青少年可能会面临心理健康问题。但帮助是可用的。了解预警信号及何时寻求帮助
+
+当你是青少年时，压力很大。你需要被喜欢、在学校表现好、与家人和睦相处，并做出重大决定。你无法避免大多数这些压力，担心它们是正常的。但如果你感到非常悲伤、绝望或无价值，可能是心理健康问题的预警信号。
+
+心理健康问题是真实的、痛苦的，有时还很严重。如果你有上述体征，或者有以下情况时，可能需要帮助：
+
+• 经常感到非常愤怒或非常担忧
+
+• 在失去或死亡后长时间感到悲伤
+
+• 认为自己被控制或无法控制自己的思维
+
+• 使用酒精或毒品
+
+• 痴迷于运动、饮食或暴饮暴食
+
+• 伤害他人或破坏财物
+
+• 做出可能危害自己或他人的鲁莽行为
+
+• 抑郁（悲伤和绝望）
+
+心理健康问题可以治疗。要寻求帮助，请与父母、学校辅导员或医护人员交谈。
+
+MeSH：青少年心理学；青少年精神病学
+相关主题：
+  - 欺凌与网络欺凌 (https://medlineplus.gov/bullyingandcyberbullying.html)
+  - 儿童心理健康 (https://medlineplus.gov/childmentalhealth.html)
+  - 药物与年轻人 (https://medlineplus.gov/drugsandyoungpeople.html)
+  - 精神障碍 (https://medlineplus.gov/mentaldisorders.html)
+  - 心理健康 (https://medlineplus.gov/mentalhealth.html)
+  - 自伤 (https://medlineplus.gov/selfharm.html)
+  - 青少年抑郁 (https://medlineplus.gov/teendepression.html)
+  - 青少年暴力 (https://medlineplus.gov/teenviolence.html)
+  - 未成年饮酒 (https://medlineplus.gov/underagedrinking.html)
+参见：青少年心理健康
+
+参考文献：
+  - 提升正面情绪的三种方法: https://kidshealth.org/en/teens/positive-emotions.html
+  - 认识你情感的五种方式: https://kidshealth.org/en/teens/emotional-awareness.html
+  - 988自杀与危机生命线: https://988lifeline.org/
+  - 关于儿童心理健康: https://www.cdc.gov/children-mental-health/about/
+  - 暴力：如果我现在需要帮助怎么办？: https://kidshealth.org/en/teens/abuse-help.html
+  - 殴打关系: https://kidshealth.org/en/teens/abuse.html
+  - 美国儿童和青少年精神病学院: https://www.aacap.org/
+  - 儿童和青少年使用抗抑郁药: https://www.mayoclinic.org/diseases-conditions/teen-depression/in-depth/antidepressants/art-20047502?p=1
+  - 焦虑：梅林德尔普健康主题: https://medlineplus.gov/anxiety.html
+  - 儿童和青少年双相障碍: https://www.nimh.nih.gov/health/publications/bipolar-disorder-in-children-and-teens
+  - 青少年和年轻成人双相障碍：了解症状: https://www.nimh.nih.gov/health/publications/bipolar-disorder-in-teens-and-young-adults-know-the-signs
+  - 体像障碍（BDD）: https://kidshealth.org/en/teens/body-image-problem.html
+  - 体像与自尊: https://kidshealth.org/en/teens/body-image.html
+  - 儿童和青少年心理健康: https://www.nimh.nih.gov/health/topics/child-and-adolescent-mental-health
+  - 临床试验资料库：青少年心理健康: https://clinicaltrials.gov/search?term=%22mental+health%22+AND+teen&aggFilters=status:not%20rec
+  - 全面精神科评估: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Comprehensive-Psychiatric-Evaluation-052.aspx
+  - 应对困难情绪: https://kidshealth.org/en/teens/stressful-feelings.html
+  - 青少年辩证行为疗法（DBT）: https://kidshealth.org/en/parents/dialectical-therapy-teens.html
+  - 情绪调节障碍: https://www.nimh.nih.gov/health/topics/disruptive-mood-dysregulation-disorder-dmdd
+  - 恐惧与恐惧症: https://kidshealth.org/en/teens/phobias.html
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 就诊心理治疗师: https://kidshealth.org/en/teens/therapist.html
+  - 引导想象：应对压力: https://www.nimh.nih.gov/news/media/2021/guided-visualization-dealing-with-stress
+  - 健康的社交媒体习惯：使用方式很重要: https://newsinhealth.nih.gov/2022/09/healthy-social-media-habits
+  - 帮助儿童和青少年应对创伤事件: https://www.nimh.nih.gov/health/publications/helping-children-and-adolescents-cope-with-disasters-and-other-traumatic-events
+  - 我如何感觉不那么孤独？: https://kidshealth.org/en/teens/lonely-help.html
+  - 如何在危机中获得帮助？: https://kidshealth.org/en/teens/crisis-support.html
+  - 如何帮助一个有切割行为的朋友？: https://kidshealth.org/en/teens/friend-cuts.html
+  - 如何停止切割？: https://kidshealth.org/en/teens/resisting-cutting.html
+  - 社交联系如何减少孤独感: https://kidshealth.org/en/teens/lonely.html
+  - 负面情绪的作用: https://kidshealth.org/en/teens/negative-emotions-help.html
+  - 如何在创伤后愈合: https://kidshealth.org/en/teens/heal-trauma.html
+  - 如何过上幸福的生活: https://kidshealth.org/en/teens/happy-life.html
+  - 你的自尊如何？（测验）: https://kidshealth.org/en/teens/self-esteem-quiz.html
+  - 儿童健康: https://kidshealth.org/
+  - 媒体与体像: https://www.acog.org/womens-health/faqs/media-and-body-image
+  - 心理健康与社交媒体使用：父母能做什么: https://kidshealth.org/en/parents/mental-health-social-media.html
+  - 精神健康急诊护理: https://www.childrensmn.org/services/care-specialties-departments/mental-health-program/emergency-care/
+  - 心理健康药物: https://www.nimh.nih.gov/health/topics/mental-health-medications
+  - 心理健康筛查: https://medlineplus.gov/lab-tests/mental-health-screening/
+  - 美国国家精神卫生研究所: https://www.nimh.nih.gov/
+  - 强迫障碍（OCD）: https://kidshealth.org/en/teens/ocd.html
+  - 心理学家查找器: https://locator.apa.org/?partner=nlm
+  - 儿童和青少年的心理治疗：不同种类: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Psychotherapies-For-Children-And-Adolescents-086.aspx
+  - 青少年心理健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Psychology%2C+Adolescent%22%5Bmajr%3Anoexp%5D+OR+%22Adolescent+Psychiatry%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 居家治疗项目: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Residential-Treatment-Programs-097.aspx
+  - 季节性情感障碍 (SAD): https://kidshealth.org/en/teens/sad.html
+  - 社交焦虑: https://kidshealth.org/en/teens/social-phobia.html
+  - 压力：梅林德尔普健康主题: https://medlineplus.gov/stress.html
+  - 自杀：梅林德尔普健康主题: https://medlineplus.gov/suicide.html
+  - 青少年大脑：你需要知道的7件事: https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know
+  - 青少年抑郁：梅林PLUS健康主题: https://medlineplus.gov/teendepression.html
+  - 青少年心理健康：何时需要帮助: https://www.healthychildren.org/English/ages-stages/teen/pages/Mental-Health-and-Teens-Watch-for-Danger-Signs.aspx
+  - 青少年在谈论心理健康: https://magazine.medlineplus.gov/article/teens-are-talking-about-mental-health
+  - 毛发拔除障碍: https://medlineplus.gov/ency/article/001517.htm
+  - 拔毛癖（拔毛）: https://kidshealth.org/en/teens/trichotillomania.html
+  - 了解小团体: https://kidshealth.org/en/parents/understanding-cliques.html
+  - 儿童和青少年自残时怎么办: https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/when-children-and-teens-self-harm.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/teenmentalhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,40 @@
+维生素E
+====
+
+分类：食品与营养
+概要：维生素E是一种抗氧化剂。它在免疫系统和代谢过程中发挥作用。某些疾病患者可能需要额外的维生素E
+
+维生素是人体生长发育所必需的物质。维生素E是一种抗氧化剂，在免疫系统和代谢过程中发挥着作用。
+
+维生素E的良好来源包括：
+
+• 植物油
+
+• 人造黄油
+
+• 坚果和种子
+
+• 蔬菜叶类
+
+某些障碍患者，如肝病、囊性纤维化和克罗恩病患者，可能需要额外的维生素E。
+
+服用抗凝药或其他药物的人应避免服用维生素E补充剂。在服用前，请咨询医护人员。
+
+NIH：美国国立卫生研究院膳食补充剂办公室
+
+MeSH：维生素E
+参见：α-生育酚
+
+参考文献：
+  - ClinicalTrials.gov：维生素E: https://clinicaltrials.gov/search?intr=%22Vitamin+E%22&aggFilters=status:not%20rec
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 维生素E: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vitamin+E%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 维生素E: https://ods.od.nih.gov/factsheets/VitaminE-Consumer/
+  - 维生素E: https://medlineplus.gov/ency/article/002406.htm
+  - 维生素E: https://www.hsph.harvard.edu/nutritionsource/vitamins/vitamin-e/
+  - 维生素E（生育酚）检测: https://medlineplus.gov/lab-tests/vitamin-e-tocopherol-test/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vitamine.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

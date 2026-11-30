@@ -1,0 +1,72 @@
+健康老龄化
+=====
+
+分类：老年人；健康与生活方式
+概要：随着年龄增长，慢性疾病的风险增加。健康的生活方式和慢性病管理可以帮助你晚年更独立地生活
+
+美国人的寿命越来越长，老年人口的数量也在增长。随着年龄的增长，我们的身心会发生变化。拥有健康的生活方式可以帮助你应对这些变化，也可能预防一些健康问题，让你更好地享受生活。
+
+老年人的健康生活方式包括：
+
+• 合理饮食。随着年龄的增长，你的营养需求可能会发生变化。你可能需要摄入较少的热量，但仍需确保获得足够的营养素。一个健康的饮食计划包括
+
+• 摄入富含营养但热量较低的食物。这包括水果、蔬菜、全谷物、瘦肉、低脂奶制品、坚果和种子。
+
+• 避免空热量食物，例如薯片、糖果、烘焙食品、碳酸饮料和酒精
+
+• 选择胆固醇和脂肪含量较低的食物
+
+• 充分饮水，以防脱水
+
+• 定期身体活动。定期的身体活动可以帮助你保持健康的体重并避免慢性健康问题。如果你之前不活跃，可以从慢慢开始做起，并逐渐达到目标。你需要多少运动取决于你的年龄和健康状况。请咨询你的医护人员以确定适合你的运动量。
+
+• 保持健康的体重。无论是超重还是偏瘦都可能导致健康问题。请向你的医护人员询问你理想的体重是多少。合理饮食和锻炼可以帮助你达到这个体重。
+
+• 保持大脑活跃。许多活动都可以让你的大脑保持活跃并改善记忆力，包括学习新技能、阅读和玩游戏。
+
+• 把心理健康放在首位。通过练习冥想、放松技巧或感恩等方式来提升你的心理健康。了解可能出现问题的预警信号，并在遇到困难时寻求帮助。
+
+• 参与你喜欢的活动。参与爱好以及社交和休闲活动的人可能更容易避免某些健康问题。做你喜欢的事情可以帮助你感到更快乐并提高思维能力。
+
+• 积极参与你的健康管理。确保定期接受体检和必要的健康筛查。你应该知道你正在服用哪些药物、为什么需要这些药物以及如何正确服用。
+
+• 戒烟。如果你是吸烟者，戒烟是你能为健康做的最重要的事情之一。这可以降低患多种癌症、某些肺部疾病和心脏病的风险。
+
+• 采取措施预防跌倒。老年人跌倒的风险较高。他们跌倒时更容易骨折（断裂）。定期进行眼科检查、进行身体活动以及使家庭环境更安全可以降低跌倒风险。
+
+遵循这些建议可以帮助你在年老时保持健康。即使你以前从未这样做过，也不晚开始关注你的健康。如果你对这些生活方式的改变有疑问或需要帮助来实施它们，请咨询医护人员。
+
+MeSH：健康老龄化
+相关主题：
+  - 老年人锻炼 (https://medlineplus.gov/exerciseforolderadults.html)
+  - 老年人营养 (https://medlineplus.gov/nutritionforolderadults.html)
+  - 老年健康 (https://medlineplus.gov/olderadulthealth.html)
+
+参考文献：
+  - AAAs (区域老龄事务机构) & Title VI 老龄项目: https://www.usaging.org/ourmembers
+  - 老年健康基金会: https://www.healthinaging.org/
+  - 美国老年医学学会: https://www.americangeriatrics.org/
+  - 脑健康: https://www.nia.nih.gov/health/brain-health
+  - 健康术语定义：一般健康: https://medlineplus.gov/definitions/generalhealthdefinitions.html
+  - 老年护理定位服务: https://www.usaging.org/eldercareloc
+  - 健康筛查：梅德林普斯健康主题: https://medlineplus.gov/healthscreening.html
+  - 65岁及以上男性应进行的健康筛查: https://medlineplus.gov/ency/article/007466.htm
+  - 65岁及以上女性的健康筛查: https://medlineplus.gov/ency/article/007463.htm
+  - 老年人健康小贴士: https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-older-adults
+  - 活得长久，活得健康：科学建议助你健康老化: https://magazine.medlineplus.gov/article/live-long-be-well-science-based-tips-for-healthy-aging
+  - 记忆力减退：7 条提高记忆力的建议: https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/memory-loss/art-20046518?p=1
+  - 美国国家老龄化研究所: https://www.nia.nih.gov/
+  - 老年人营养：MedlinePlus 健康主题: https://medlineplus.gov/nutritionforseniors.html
+  - 年龄增长时参与你喜欢的活动: https://www.nia.nih.gov/health/healthy-aging/participating-activities-you-enjoy-you-age
+  - 预防: https://www.healthinaging.org/a-z-topic/prevention
+  - 长期保护你的健康: https://odphp.health.gov/myhealthfinder/healthy-living/physical-activity/protect-your-health-you-grow-older
+  - 健康老龄化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Healthy+Aging%22%5Bmajr%3Anoexp%5D+AND+aged+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老年消费者安全：家庭安全检查清单: https://www.cpsc.gov/s3fs-public/701.pdf
+  - 设定目标增加活动量可减缓非洲裔美国人记忆力衰退: https://www.nia.nih.gov/news/setting-goals-be-more-active-slows-memory-decline-older-african-americans
+  - 健康老去：维持认知健康: https://newsinhealth.nih.gov/2019/10/well-aged-mind
+  - 我们对健康老化了解多少？: https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthyaging.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

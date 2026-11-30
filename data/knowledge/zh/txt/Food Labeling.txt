@@ -1,0 +1,69 @@
+食品标签
+====
+
+又称：食品营养标签
+分类：食品与营养
+概要：大多数美国包装食品都有食品标签。标签可以帮助你维持健康、均衡的饮食。了解更多
+
+美国所有包装食品和饮料都有食品标签。这些“营养成分”标签可以帮助你做出更明智的食物选择，吃一个健康的饮食。
+
+在阅读食品标签之前，你应该了解一些事情：
+
+• 份量大小是基于人们一次通常会吃多少和喝多少
+
+• 份量数告诉你在容器中有多少份量。有些标签会提供整个包装和每份量的热量及营养成分信息。但许多标签只提供了每份量的信息。你需要在决定吃多少或喝多少时考虑份量大小。例如，如果一瓶果汁有两份量，你一口气喝完了整瓶，那你摄入的糖是标签上列出的两倍。
+
+• 每日营养素参考值（%DV）是一个数字，帮助你了解一份食物中含有的营养素有多少。专家建议你应该每天摄取不同营养素的一定数量。%DV 告诉你从一份食物中你得到了多少每日推荐量的营养素。通过这个信息，你可以判断一种食物在某种营养素上是高还是低：5%或以下为低，20%或以上为高。
+
+食品标签上的信息可以帮助你看清某种食物或饮料如何融入你的整体饮食中。标签列出了每份量的：
+
+• 热量的数量
+
+• 脂肪，包括总脂肪、饱和脂肪和反式脂肪
+
+• 胆固醇
+
+• 钠
+
+• 碳水化合物，包括膳食纤维、总糖和添加糖
+
+• 蛋白质
+
+• 维生素和矿物质
+
+食品和药物管理局
+
+MeSH：食品标签
+相关主题：
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+参见：食品营养标签
+
+参考文献：
+  - 畜禽产品中的添加剂: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/additives-meat-and-poultry
+  - 菜单上的卡路里: https://www.fda.gov/food/nutrition-education-resources-materials/calories-menu
+  - ClinicalTrials.gov：食品标签信息: https://clinicaltrials.gov/search?cond=%22Food+Labeling%22&aggFilters=status:not%20rec
+  - 读懂食品标签（给孩子们）: https://kidshealth.org/en/kids/labels.html
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 食品标签: https://medlineplus.gov/ency/article/002459.htm
+  - 食品产品日期标示: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+  - 食品无麸质标签: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/gluten-free-labeling-foods
+  - 有食物过敏？请阅读标签: https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label
+  - 如何阅读食品和饮料标签: https://www.nia.nih.gov/health/healthy-eating-nutrition-and-diet/how-read-food-and-beverage-labels
+  - 如何阅读食品标签: https://medlineplus.gov/ency/patientinstructions/000107.htm
+  - 如何理解并使用营养成分表: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
+  - 畜禽产品的标签术语: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/meat-and-poultry-labeling-terms
+  - 牛奶及植物基奶制品替代品：了解营养差异: https://www.fda.gov/consumers/consumer-updates/milk-and-plant-based-milk-alternatives-know-nutrient-difference
+  - 肉类和禽类标签上的天然风味: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/natural-flavors-meat-and-poultry
+  - 营养成分标签解读：给家长的提示: https://www.fda.gov/media/128913/download
+  - 营养成分标签与您的健康: https://www.cdc.gov/healthy-weight-growth/healthy-eating/nutrition-label.html
+  - 食品标签上您可能看到的其他术语: https://www.cancer.org/cancer/risk-prevention/diet-physical-activity/eat-healthy/understanding-food-labels.html#other-terms-you-might-see-on-a-food-label
+  - 食品标签: https://pubmed.ncbi.nlm.nih.gov/?term=%22Food+Labeling%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 理解食品标签上的成分: https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/understanding-ingredients-on-food-labels
+  - 食品标签上“健康”声明的使用: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/use-healthy-claim-food-labeling
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/foodlabeling.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

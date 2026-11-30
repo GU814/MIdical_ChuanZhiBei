@@ -1,0 +1,44 @@
+低体温症
+====
+
+又称：寒冷相关疾病
+分类：损伤与创伤；症状
+概要：低体温症患者会出现体温过低的情况，通常低于95华氏度。了解常见的导致低体温的方式
+
+寒冷天气会以不同方式影响你的身体。你可能会出现冻伤，这是由于低温导致的身体损伤。你的体温也可能比你产生的更快地散失，从而引发低体温症，即异常低的体温。这会让你感到困倦、困惑和笨拙。因为这种状况是逐渐发生的，并且会影响你的思维能力，你可能意识不到自己需要帮助。因此它尤其危险。体温低于95 °F（35 °C）属于医疗紧急情况，如果不及时治疗可能会导致死亡。
+
+在寒冷天气中长时间待在户外的人容易出现低体温症。你也可能因为寒冷和潮湿或长时间浸泡在冷水中而出现这种情况。婴幼儿和老年人特别容易受到影响。婴幼儿可能因为在寒冷的房间睡觉而出现低体温症。
+
+疾病控制与预防中心（CDC）
+
+MeSH：低体温症
+相关主题：
+  - 冻伤 (https://medlineplus.gov/frostbite.html)
+  - 寒冷天气紧急情况 (https://medlineplus.gov/winterweatheremergencies.html)
+参见：寒冷（温度）
+
+参考文献：
+  - 防止冻伤和低体温症: https://www.nsc.org/community-safety/safety-topics/seasonal-safety/winter-safety/frostbite
+  - 临床试验资料库：低温: https://clinicaltrials.gov/search?cond=%22Hypothermia%22&aggFilters=status:not%20rec
+  - 寒冷与工作：类型、原因及准备: https://www.cdc.gov/niosh/cold-stress/about/
+  - 寒冷耐受不良: https://medlineplus.gov/ency/article/003095.htm
+  - 寒冷应激可以预防: https://www.osha.gov/winter-weather/cold-stress
+  - 老年人寒冷天气安全指南: https://www.nia.nih.gov/health/safety/cold-weather-safety-older-adults
+  - 户外锻炼：老年人的安全提示: https://www.nia.nih.gov/health/exercise-and-physical-activity/safety-tips-exercising-outdoors-older-adults
+  - 如何预防冻伤和低体温症: https://medlineplus.gov/ency/patientinstructions/000866.htm
+  - 低体温症: https://medlineplus.gov/ency/article/000038.htm
+  - 低体温症与冻伤：比你想象中更容易发生: https://magazine.medlineplus.gov/article/hypothermia-and-frostbite-easier-to-develop-than-you-might-think
+  - 低温急救: https://www.mayoclinic.org/first-aid/first-aid-hypothermia/basics/art-20056624?p=1
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 美国国家老龄化研究所: https://www.nia.nih.gov/
+  - 职业安全与健康管理局: https://www.osha.gov/
+  - 冬季户外玩耍：让孩子保持温暖和安全的小贴士: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx
+  - 预防低温: https://www.cdc.gov/winter-weather/prevention/
+  - 低体温症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hypothermia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 低温的危害：寒冷天气保暖: https://newsinhealth.nih.gov/2023/12/hazards-hypothermia
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hypothermia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

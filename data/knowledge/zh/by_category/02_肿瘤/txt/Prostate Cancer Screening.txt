@@ -1,0 +1,125 @@
+前列腺癌筛查
+======
+
+分类：癌症；男性；男性生殖系统
+概要：前列腺癌筛查可能包括PSA血液检测，有助于早期发现前列腺癌。与医生讨论是否需要进行筛查
+
+癌症筛查是什么？
+
+癌症是一种细胞不受控制地生长的疾病。癌症筛查是指在出现症状之前进行检查，以寻找可能的癌症迹象。等到癌症引起症状时，它可能已经扩散到身体其他部位。筛查测试可以帮助早期发现癌症，此时治疗可能更容易。
+
+癌症筛查只能告诉你是否可能患有癌症。它不能诊断癌症。如果筛查测试显示有癌症迹象，你还需要进行其他检查来确定是否真的患有癌症以及病情的严重程度。
+
+前列腺癌筛查是什么？
+
+前列腺癌筛查是寻找前列腺中可能存在的癌症迹象。前列腺是男性生殖系统中的一个腺体，位于膀胱下方，产生精液的一部分。
+
+前列腺癌在50岁以上的人群中最常见。它通常生长缓慢，并不会引起健康问题。事实上，有可能长期患有前列腺癌而不知情。但在某些情况下，前列腺癌可能会扩散到身体其他部位并变得非常严重。
+
+前列腺癌筛查的目标是发现可能更容易扩散的前列腺癌，以便早期治疗。
+
+哪些检查可以筛查前列腺癌？
+
+通常用于筛查前列腺癌的有两种检查：
+
+• 前列腺特异性抗原测试，又称PSA血液检查。PSA是一种由前列腺产生的蛋白质。血液中PSA水平较高可能意味着患有前列腺癌，但这并不是癌症的确诊依据。因为许多其他因素也可能导致PSA水平升高，包括：
+
+• 前列腺增生（良性前列腺增生或BPH）
+
+• 其他常见的前列腺问题
+
+• 使用某些药物
+
+一般来说，PSA水平越高，患癌的可能性越大。但血液中PSA水平低并不能保证你没有癌症。
+
+• 数字直肠检查（DRE）。DRE是一种前列腺检查。在该检查中，医护人员会将润滑过的戴手套的手指插入你的直肠，以触摸前列腺是否有结节或其他异常情况。DRE只能检查前列腺的一侧。
+
+前列腺特异性抗原（PSA）检查或直肠指检（DRE）可能在早期检测到前列腺癌。但尚不清楚早期发现和治疗是否能降低因前列腺癌死亡的风险。你应该与医护人员讨论前列腺癌筛查的益处和风险。
+
+前列腺癌筛查可能有哪些益处和风险？
+
+前列腺癌筛查可能的益处包括：
+
+• 在癌症扩散前发现并治疗前列腺癌
+
+• 通过PSA检查了解你的前列腺癌风险
+
+• 如果筛查结果显示你目前不太可能患有前列腺癌，可以得到安心
+
+• 如果筛查显示你可能有癌症，可以选择进一步检查并密切监测前列腺
+
+前列腺癌筛查可能的弊端包括：
+
+• 获得假阳性结果。这意味着你的PSA检查显示你可能患有前列腺癌但实际上没有。假阳性可能导致：
+
+• 检查焦虑，因为需要进一步检查以寻找癌症体征。
+
+• 前列腺活检。在活检过程中，医生会从你的前列腺中取出组织，然后在显微镜下研究以查找癌细胞。这是诊断癌症的唯一方法。前列腺活检可能带来的风险包括：
+
+• 发热
+
+• 疼痛
+
+• 精液中带血
+
+• 泌尿道感染
+
+• 你可能不需要但接受了前列腺癌治疗。前列腺癌筛查可能会导致癌症诊断，但并不总是清楚这种癌症是否会生长和扩散。你可能会为从未引起健康问题的癌症接受不必要的治疗。而常见的前列腺癌治疗方法可能有严重的、永久性的并发症，如：
+
+• 尿失禁
+
+• 勃起功能障碍
+
+• 排便控制问题
+
+我需要进行前列腺癌筛查吗？
+
+由于前列腺筛查既有益处也有风险，你应该与医护人员讨论是否适合进行筛查。你们应该考虑：
+
+• 你的年龄。50岁以后前列腺癌的风险增加。
+
+• 你的家族健康史。如果你的家人中有前列腺癌患者，你的风险可能更高。
+
+• 你的种族。前列腺癌在非裔美国人中更为常见。他们还比其他种族更早出现前列腺癌，并且病情更为严重。
+
+• 你的整体健康状况。如果你被诊断出患有前列腺癌，你是否足够健康能够接受治疗？
+
+• 你的偏好。你如何看待筛查、诊断和治疗可能带来的益处和风险？
+
+NIH：美国国家癌症研究所
+
+MeSH：前列腺特异性抗原；数字肛门指检
+相关主题：
+  - 前列腺癌 (https://medlineplus.gov/prostatecancer.html)
+
+参考文献：
+  - 美国癌症协会: https://www.cancer.org/
+  - 美国癌症协会前列腺癌早期筛查建议: https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html
+  - BRCA基因检测: https://medlineplus.gov/lab-tests/brca-test/
+  - 前列腺癌可以早期发现吗？: https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/detection.html
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：直肠指检: https://clinicaltrials.gov/search?cond=%22Digital+Rectal+Examination%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：前列腺特异性抗原: https://clinicaltrials.gov/search?cond=%22Prostate-Specific+Antigen%22&aggFilters=status:not%20rec
+  - 直肠指检: https://medlineplus.gov/ency/article/007069.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 前列腺活检: https://www.mayoclinic.org/tests-procedures/prostate-biopsy/about/pac-20384734?p=1
+  - 前列腺活检: https://medlineplus.gov/ency/article/007665.htm
+  - 前列腺癌筛查: https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq#_13
+  - 前列腺癌筛查: https://medlineplus.gov/ency/patientinstructions/000846.htm
+  - 我应该做前列腺检查吗？: https://www.mayoclinic.org/tests-procedures/psa-test/in-depth/prostate-cancer/art-20048087?p=1
+  - 前列腺癌：梅德林普遗传学: https://medlineplus.gov/genetics/condition/prostate-cancer
+  - 前列腺特异性抗原（PSA）血液检测: https://medlineplus.gov/ency/article/003346.htm
+  - 前列腺特异性抗原（PSA）检测: https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/
+  - 前列腺特异性抗原（PSA）检测: https://www.cancer.gov/types/prostate/psa-fact-sheet
+  - PSA 检测: https://www.mayoclinic.org/tests-procedures/psa-test/about/pac-20384731?p=1
+  - 前列腺癌筛查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Prostate-Specific+Antigen%22%5Bmajr%3Anoexp%5D+OR+%22Digital+Rectal+Examination%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 前列腺癌筛查的风险: https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq#_35
+  - 前列腺癌筛查测试: https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/tests.html
+  - 我应该筛查前列腺癌吗？: https://www.cdc.gov/prostate-cancer/screening/get-screened.html
+  - 尿液检测发现高风险前列腺癌: https://newsinhealth.nih.gov/2024/07/urine-test-detects-high-risk-prostate-cancers
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/prostatecancerscreening.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

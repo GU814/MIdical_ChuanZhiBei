@@ -1,0 +1,54 @@
+生物防御与生物恐怖主义
+===========
+
+分类：中毒、毒理与环境健康；灾害
+概要：了解并为生物恐怖主义做好准备。生物防御包括疫苗和其他防止生物恐怖主义的方法
+
+生物恐怖袭击是指故意释放病毒、细菌或其他病原体以造成疾病或死亡。这些病原体通常存在于自然界中，但有时可以通过增强其致病性、传播能力或抗药性而变得更加有害。
+
+生物制剂可以通过空气、水或食物传播，有些还可以从一个人传给另一个人。它们非常难以检测，不会在几小时或几天内引起疾病。科学家担心炭疽、肉毒杆菌、埃博拉出血热病毒、鼠疫或天花等病原体可能被用作生物恐怖袭击的工具。
+
+生物防御通过医疗措施来保护人们免受生物恐怖袭击的影响，这包括药物和疫苗接种。它还包括针对生物恐怖袭击进行的医学研究和准备工作。
+
+疾病控制与预防中心（CDC）
+
+MeSH：生物恐怖主义；生物战；化学战剂；化学战
+相关主题：
+  - 炭疽 (https://medlineplus.gov/anthrax.html)
+  - 肉毒杆菌中毒 (https://medlineplus.gov/botulism.html)
+  - 化学紧急情况 (https://medlineplus.gov/chemicalemergencies.html)
+  - 应对灾难 (https://medlineplus.gov/copingwithdisasters.html)
+  - 灾难准备与恢复 (https://medlineplus.gov/disasterpreparationandrecovery.html)
+  - 埃博拉 (https://medlineplus.gov/ebola.html)
+  - 出血热 (https://medlineplus.gov/hemorrhagicfevers.html)
+  - 传染病 (https://medlineplus.gov/infectiousdiseases.html)
+  - 鼠疫 (https://medlineplus.gov/plague.html)
+  - 天花 (https://medlineplus.gov/smallpox.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+参见：生物武器；生物恐怖主义；病原体战；人为灾难；恐怖袭击
+
+参考文献：
+  - 生物危害暴露: https://www.ready.gov/biohazard
+  - 生物武器: https://www.who.int/health-topics/biological-weapons#tab=tab_1
+  - 生物恐怖主义和炭疽：威胁: https://www.cdc.gov/anthrax/bioterrorism/index.html
+  - 生物恐怖主义和肉毒杆菌毒素：威胁: https://www.cdc.gov/botulism/bioterrorism/index.html
+  - 生物恐怖主义和鼠疫：准备: https://www.cdc.gov/plague/bioterrorism/index.html
+  - 生物恐怖主义和Q热：威胁: https://www.cdc.gov/q-fever/bioterrorism/index.html
+  - 生物恐怖主义和天花：威胁: https://www.cdc.gov/smallpox/bioterrorism/index.html
+  - 生物恐怖主义疾病: https://www.health.state.mn.us/diseases/bioterrorism/btdiseases.html
+  - 国家战略储备中心: https://www.aspr.gov/about/centers/sns
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 国土安全部: https://www.dhs.gov/
+  - 常见问题：国家生物防御战略: https://www.aspr.gov/readiness-response/medical-countermeasures-biodefense/national-biodefense-strategy/frequently-asked-questions
+  - 生物恐怖袭击事件：保护家庭免受致命疾病的侵害: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Bioterrorism.aspx
+  - 肉毒杆菌病与生物恐怖主义: https://www.cdc.gov/melioidosis/bioterrorism/index.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 生物防御与生物恐怖主义: https://pubmed.ncbi.nlm.nih.gov/?term=%22Biological+Warfare%22%5Bmajr%3Anoexp%5D+OR+%22Bioterrorism%22%5Bmajr%3Anoexp%5D+OR+%22Chemical+Warfare%22%5Bmajr%3Anoexp%5D+OR+%22Chemical+Warfare+Agents%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 生物武器伤害的识别: https://www.merckmanuals.com/home/injuries-and-poisoning/mass-casualty-weapons/biological-weapons?_gl=1*w3kj0g*_up*MQ..*_ga*NjE5Mzc4Mzc3LjE3ODg3OTE2NDg.*_ga_CJ792HFYYC*czE3ODg3OTE2NDckbzEkZzAkdDE3ODg3OTE4NTMkajQ0JGwwJGgw#Recognition_v8975114
+  - 呼吸器事实单：在决定购买逃生头罩、防毒面具或其他呼吸器以备家庭和工作场所之用时您应了解什么: https://www.cdc.gov/niosh/docs/2003-144/
+  - 医疗对策是什么？: https://www.fda.gov/emergency-preparedness-and-response/about-mcms/what-are-medical-countermeasures
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/biodefenseandbioterrorism.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,46 @@
+骨感染
+===
+
+分类：骨骼、关节与肌肉；感染
+概要：骨髓炎是骨骼感染。了解哪些人容易患骨髓炎以及这些骨骼感染的治疗方法和诊断方法
+
+就像身体的其他部位一样，骨头也可能发生感染。感染通常是细菌性的，但也可能是真菌性的。这些感染可能从附近的皮肤或肌肉蔓延而来，或者通过血液传播到骨骼。骨感染的风险人群包括糖尿病患者、血液循环不良者或近期有骨骼损伤的人。如果你正在进行血液透析，也属于高风险群体。
+
+骨感染的症状包括：
+
+• 病变区域疼痛
+
+• 寒战和发热
+
+• 肿胀、发热和发红
+
+血液检查或影像学检查如X线检查可以判断你是否患有骨感染。治疗通常包括使用抗生素，有时还需要手术。
+
+MeSH：感染性骨疾病
+相关主题：
+  - 骨疾病 (https://medlineplus.gov/bonediseases.html)
+参见：骨髓炎
+
+参考文献：
+  - 骨病变活检: https://medlineplus.gov/ency/article/003923.htm
+  - 骨痛或触痛: https://medlineplus.gov/ency/article/003180.htm
+  - 骨扫描: https://www.mayoclinic.org/tests-procedures/bone-scan/about/pac-20393136?p=1
+  - 骨X线摄影: https://medlineplus.gov/ency/article/003808.htm
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - ClinicalTrials.gov: 骨骼疾病、感染性疾病: https://clinicaltrials.gov/search?cond=%22Bone+Diseases,+Infectious%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 骨髓炎: https://clinicaltrials.gov/search?cond=%22Osteomyelitis%22&aggFilters=status:not%20rec
+  - 淋巴播散性肺结核: https://medlineplus.gov/ency/article/000624.htm
+  - 高压氧治疗: https://www.mayoclinic.org/tests-procedures/hyperbaric-oxygen-therapy/about/pac-20394380?p=1
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 骨髓炎: https://www.mayoclinic.org/diseases-conditions/osteomyelitis/symptoms-causes/syc-20375913?p=1
+  - 骨髓炎: https://medlineplus.gov/ency/article/000437.htm
+  - 骨髓炎: https://kidshealth.org/en/parents/osteomyelitis.html
+  - 骨髓炎 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000297.htm
+  - 儿童骨髓炎: https://medlineplus.gov/ency/article/007697.htm
+  - 骨感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bone+Diseases%2C+Infectious%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/boneinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

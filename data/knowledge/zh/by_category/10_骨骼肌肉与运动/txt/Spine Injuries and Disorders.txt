@@ -1,0 +1,97 @@
+脊柱损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉
+概要：脊柱损伤和脊柱疾病，如感染、脊柱侧弯和椎间盘突出，可能导致疼痛和其他问题。了解更多关于脊柱问题的信息
+
+你的脊柱由26块称为椎骨的骨头组成。椎骨保护着脊髓，让你能够站立和弯曲。许多问题可以改变脊柱的结构或损伤椎骨及其周围组织，包括：
+
+• 感染
+
+• 伤害
+
+• 肿瘤
+
+• 如强直性脊柱炎和脊柱侧弯等状况
+
+• 随着年龄变化而出现的骨骼改变，如椎管狭窄和椎间盘突出
+
+脊柱疾病常常会引起疼痛，当骨骼发生变化对脊髓或神经造成压迫时。它们也可能限制活动能力。治疗方法因疾病而异，有时包括使用腰围和手术。
+
+MeSH：脊柱骨折；脊柱损伤；脊柱疾病
+相关主题：
+  - 强直性脊柱炎 (https://medlineplus.gov/ankylosingspondylitis.html)
+  - 背痛 (https://medlineplus.gov/backpain.html)
+  - 椎间盘突出 (https://medlineplus.gov/herniateddisk.html)
+  - 颈部损伤和疾病 (https://medlineplus.gov/neckinjuriesanddisorders.html)
+  - 脊柱侧弯 (https://medlineplus.gov/scoliosis.html)
+  - 椎管狭窄 (https://medlineplus.gov/spinalstenosis.html)
+  - 尾骨疾病 (https://medlineplus.gov/tailbonedisorders.html)
+参见：压缩性骨折；驼背；椎体滑脱
+
+参考文献：
+  - 神经介入概览: https://snisonline.org/about/
+  - 人工椎间盘置换（ADR）: https://www.spine.org/KnowYourBack/Treatments/Surgical-Options/Artificial-Disc-Replacement
+  - 背部手术：何时是个好主意？: https://www.mayoclinic.org/diseases-conditions/back-pain/in-depth/back-surgery/art-20048274?p=1
+  - 脊椎疗法：MedlinePlus 健康主题: https://medlineplus.gov/chiropractic.html
+  - ClinicalTrials.gov: 骨折，压缩性骨折: https://clinicaltrials.gov/search?cond=%22Fractures,+Compression%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 侧凸: https://clinicaltrials.gov/search?cond=%22Kyphosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 脊柱疾病: https://clinicaltrials.gov/search?cond=%22Spinal+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 脊柱骨折: https://clinicaltrials.gov/search?cond=%22Spinal+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 脊柱损伤: https://clinicaltrials.gov/search?cond=%22Spinal+Injuries%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 椎体滑脱症: https://clinicaltrials.gov/search?cond=%22Spondylolisthesis%22&aggFilters=status:not%20rec
+  - 背部压缩性骨折: https://medlineplus.gov/ency/article/000443.htm
+  - 脊柱 CT 扫描: https://www.radiologyinfo.org/en/info/spinect
+  - 定义: https://www.spine.org/KnowYourBack/Resources/Definitions
+  - 脊柱退行性变化：这是关节炎吗？: https://www.mayoclinic.org/diseases-conditions/osteoarthritis/expert-answers/arthritis/faq-20058457?p=1
+  - 抑郁与脊髓损伤和疾病 (SCI/D): https://www.veteranshealthlibrary.va.gov/142,41191_VA
+  - 弥漫性特发性骨肥厚（福尔蒂埃病）: https://www.arthritis.org/diseases/diffuse-idiopathic-skeletal-hyperostosis
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 硬膜外注射: https://www.radiologyinfo.org/en/info/epidural
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 寻找您附近的物理治疗师: https://www.choosept.com/find-a-pt
+  - 椎板切开术: https://medlineplus.gov/ency/article/007390.htm
+  - 胸椎和腰椎骨折: https://www.orthoinfo.org/diseases--conditions/fractures-of-the-thoracic-and-lumbar-spine/
+  - 改善姿势，为健康加分: https://newsinhealth.nih.gov/2017/08/getting-it-straight
+  - Halo固定架: https://medlineplus.gov/ency/patientinstructions/000799.htm
+  - Halo固定架（为家长提供信息）: https://kidshealth.org/en/parents/halo-brace.html
+  - 哈洛-重力牵引（给家长的解释）: https://kidshealth.org/en/parents/halo-gravity-traction.html
+  - 腰椎间盘疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/intervertebral-disc-disease/
+  - 驼背: https://medlineplus.gov/ency/article/001240.htm
+  - 驼背: https://www.mayoclinic.org/diseases-conditions/kyphosis/symptoms-causes/syc-20374205?p=1
+  - 驼背: https://kidshealth.org/en/teens/kyphosis.html
+  - 椎间孔扩大术: https://medlineplus.gov/ency/article/007389.htm
+  - 腹腔镜脊柱手术: https://www.sages.org/wiki/laparoscopic-spine-surgery
+  - 腰椎前凸: https://medlineplus.gov/ency/article/003278.htm
+  - 腰椎（开放式）显微椎间盘切除术: https://www.spine.org/KnowYourBack/Treatments/Surgical-Options/Lumbar-Microscopic-Discectomy
+  - 腰椎和颈椎造影术: https://www.spine.org/KnowYourBack/Treatments/Assessment-Tools/Discography
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 腰椎脊柱手术系列: https://medlineplus.gov/ency/presentations/100119_1.htm
+  - 腰椎 CT 扫描: https://medlineplus.gov/ency/article/007350.htm
+  - 腰骶椎 CT 扫描: https://medlineplus.gov/ency/article/003787.htm
+  - 腰骶椎X线检查: https://medlineplus.gov/ency/article/003807.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 预防：增强体能: https://www.spine.org/KnowYourBack/Prevention/Exercise/Strengthening
+  - 脊柱损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Spinal+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Spinal+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Spinal+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脊髓肿瘤: https://www.mayoclinic.org/diseases-conditions/spinal-cord-tumor/symptoms-causes/syc-20350103?p=1
+  - 脊柱融合: https://medlineplus.gov/ency/article/002968.htm
+  - 脊柱融合 - 系列: https://medlineplus.gov/ency/presentations/100121_1.htm
+  - 脊柱感染: https://www.spine.org/KnowYourBack/Conditions/Infections-Tumors/Spinal-Infections
+  - 脊髓肿瘤: https://medlineplus.gov/ency/article/001403.htm
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 脊柱康复锻炼: https://www.orthoinfo.org/recovery/spine-conditioning-program/spine-conditioning-program-pdf/
+  - 脊柱手术出院指导: https://medlineplus.gov/ency/patientinstructions/000313.htm
+  - 胸椎-肋骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondylocostal-dysostosis
+  - 椎体滑脱: https://medlineplus.gov/ency/article/001260.htm
+  - 椎体滑脱与滑脱症: https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Spondylolysis-and-Spondylolysthesis
+  - 背胸椎发育不良：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/spondylothoracic-dysostosis
+  - 胸椎CT扫描: https://medlineplus.gov/ency/article/007442.htm
+  - 胸椎X线检查: https://medlineplus.gov/ency/article/003806.htm
+  - 脊髓疾病概述: https://www.veteranshealthlibrary.va.gov/Search/3,41207
+  - vertebroplasty - 系列: https://medlineplus.gov/ency/presentations/100204_1.htm
+  - 颈部挥鞭伤: https://www.mayoclinic.org/diseases-conditions/whiplash/symptoms-causes/syc-20378921?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/spineinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,67 @@
+矮小症
+===
+
+又称：矮小症
+分类：骨骼、关节与肌肉；遗传与出生缺陷；内分泌系统
+概要：小儿矮身材是指成人身高低于4' 10"的人。许多条件都会导致侏儒症，但软骨发育不全（Achondroplasia）约占70%
+
+侏儒症患者身高较矮，成年后身高通常低于4尺10英寸。他们的智力通常是正常的。侏儒症大多发生在父母身高平均的家庭中。
+
+超过300种不同的疾病可以导致侏儒症。软骨发育不全是最常见的侏儒症类型。软骨发育不全是影响约每15,000至40,000人中1人的遗传性疾病。它会使你的手臂和腿比头部和躯干短小。你可能还会头大、肌肉无力。其他遗传性疾病、肾脏疾病以及新陈代谢或激素方面的问题也可能导致侏儒症。
+
+导致侏儒症的疾病还可能导致其他健康问题。大多数这些问题都是可以治疗的。一生中定期进行检查非常重要。在适当的医疗护理下，大多数侏儒症患者都能过活跃的生活，并且寿命与其他人的相当。
+
+MeSH：矮小症
+相关主题：
+  - 生长障碍 (https://medlineplus.gov/growthdisorders.html)
+参见：短肢畸形
+
+参考文献：
+  - 3-M 综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/3-m-syndrome
+  - 骨发育不良: https://medlineplus.gov/ency/article/001247.htm
+  - 骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/achondrogenesis
+  - 短肢畸形: https://medlineplus.gov/ency/article/001577.htm
+  - 短骨发育不全（为家长而设）: https://kidshealth.org/en/parents/achondroplasia.html
+  - 短骨发育不全：疾病概要: https://rarediseases.info.nih.gov/diseases/8173/achondroplasia/
+  - 短骨发育不全：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/achondroplasia
+  - 无软骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/anauxetic-dysplasia
+  - 呼吸性胸壁发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/asphyxiating-thoracic-dystrophy
+  - 2型短骨闭合过早症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/atelosteogenesis-type-2
+  - 钩状腿畸形（给家长）: https://kidshealth.org/en/parents/campomelic-dysplasia.html
+  - 卡蒙利发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/campomelic-dysplasia
+  - 软骨-毛发发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cartilage-hair-hypoplasia
+  - ClinicalTrials.gov：短骨发育不全: https://clinicaltrials.gov/search?cond=%22Achondroplasia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：侏儒症: https://clinicaltrials.gov/search?cond=%22Dwarfism%22&aggFilters=status:not%20rec
+  - 肋骨畸形（给家长）: https://kidshealth.org/en/parents/diastrophic-dysplasia.html
+  - 肋骨畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/diastrophic-dysplasia
+  - 矮小症: https://www.mayoclinic.org/diseases-conditions/dwarfism/symptoms-causes/syc-20371969?p=1
+  - 小儿侏儒症（给父母）: https://kidshealth.org/en/parents/dwarfism.html
+  - 埃利斯-范克雷维尔德发育不良（给家长）: https://kidshealth.org/en/parents/ellis-dysplasia.html
+  - 埃利斯-维兰德综合征: https://medlineplus.gov/ency/article/001667.htm
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 成纤维软骨发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/fibrochondrogenesis
+  - 遗传学检测（给父母）: https://kidshealth.org/en/parents/genetics.html
+  - 低软骨生成症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hypochondrogenesis
+  - 短肢畸形侏儒症（给父母）: https://kidshealth.org/en/parents/hypochondroplasia.html
+  - 单纯生长激素缺乏：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/hypochondroplasia
+  - 艾拉森综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/isolated-growth-hormone-deficiency
+  - 基斯特发育不良（给家长）: https://kidshealth.org/en/parents/kniest-dysplasia.html
+  - 基斯特侏儒症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/kniest-dysplasia
+  - 米勒-高尔林综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/laron-syndrome
+  - 代谢性矮小症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/meier-gorlin-syndrome
+  - 背部短骨发育不良：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/metatropic-dysplasia
+  - 骨化性侏儒症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/osteoglophonic-dysplasia
+  - 原发性侏儒症（给父母）: https://kidshealth.org/en/parents/primordial-dwarfism.html
+  - 矮小症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dwarfism%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罗宾奥综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/robinow-syndrome
+  - 苏尔-威尔逊综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/saul-wilson-syndrome
+  - 脊椎骨端发育不良，斯特鲁德威克型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloepiphyseal-dysplasia-with-marked-metaphyseal-changes
+  - 先天性脊柱-多发性骨骺发育不良（SEDc）（供家长阅读）：梅林PLUS遗传学: https://kidshealth.org/en/parents/sedc-dysplasia.html
+  - 先天性脊柱-多发性骨骺发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloepiphyseal-dysplasia-congenita
+  - 背胸椎发育不良：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/spondylothoracic-dysostosis
+  - Thanatophoric 骨发育不全: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/thanatophoric-dysplasia
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dwarfism.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

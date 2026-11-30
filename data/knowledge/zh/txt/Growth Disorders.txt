@@ -1,0 +1,85 @@
+生长障碍
+====
+
+分类：儿童与青少年；内分泌系统
+概要：生长障碍影响儿童发育。垂体腺分泌生长激素。异常生长可能提示腺体问题或疾病
+
+你的孩子似乎比同龄的孩子矮得多，或者高得多吗？这可能是正常的。有些孩子的身高低于同龄人，但仍然在正常发育。有些孩子身高较矮或较高，因为他们的父母也是这样。
+
+但是有些孩子的生长存在障碍。生长障碍是指影响儿童正常身高的问题，包括体重、性成熟或其他特征的发育。
+
+生长速度非常缓慢或非常快有时可能提示腺体问题或疾病。
+
+垂体分泌生长激素，刺激骨骼和其他组织的生长。生长激素不足的孩子可能会非常矮小。使用生长激素治疗可以促进生长。
+
+人们也可能分泌过多的生长激素。通常原因是一个垂体肿瘤，但这种肿瘤不是癌症。过多的生长激素会导致儿童出现巨人症，即他们的骨骼和身体过度生长。在成人中，这可能导致肢端肥大症，使手、脚和脸比正常情况下更大。可能的治疗方法包括手术切除肿瘤、药物治疗以及放射治疗。
+
+MeSH：生长障碍
+相关主题：
+  - 矮小症 (https://medlineplus.gov/dwarfism.html)
+  - 内分泌疾病 (https://medlineplus.gov/endocrinediseases.html)
+  - 激素 (https://medlineplus.gov/hormones.html)
+  - 垂体疾病 (https://medlineplus.gov/pituitarydisorders.html)
+  - 特纳综合征 (https://medlineplus.gov/turnersyndrome.html)
+参见：巨人症；生长迟缓
+
+参考文献：
+  - 巨人症: https://www.niddk.nih.gov/health-information/endocrine-diseases/acromegaly
+  - 巨人症: https://medlineplus.gov/ency/article/000321.htm
+  - 贝克威斯-威德曼综合征: https://medlineplus.gov/ency/article/001186.htm
+  - 贝克威斯-威德曼综合征：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/beckwith-wiedemann-syndrome
+  - 临床试验资料库：肢端肥大症: https://clinicaltrials.gov/search?cond=%22Acromegaly%22&aggFilters=status:not%20rec
+  - 临床试验资料库：发育迟缓: https://clinicaltrials.gov/search?cond=%22Failure+to+Thrive%22&aggFilters=status:not%20rec
+  - 临床试验资料库：生长障碍: https://clinicaltrials.gov/search?cond=%22Growth+Disorders%22&aggFilters=status:not%20rec
+  - 科克韦尔综合征：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/cockayne-syndrome
+  - 生长迟缓: https://medlineplus.gov/ency/article/003021.htm
+  - 青春期发育延迟（针对青少年）: https://kidshealth.org/en/teens/delayed-puberty.html
+  - DNMT3A过度生长综合征：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/dnmt3a-overgrowth-syndrome
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 生长迟缓: https://kidshealth.org/en/parents/failure-thrive.html
+  - 体重下降: https://medlineplus.gov/ency/article/000991.htm
+  - 体测量快统计资料: https://www.cdc.gov/nchs/fastats/body-measurements.htm
+  - 寻找内分泌科医生: https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory
+  - 浮游-哈伯综合症：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/floating-harbor-syndrome
+  - 吉尔菲生理发育不良：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/geleophysic-dysplasia
+  - 巨人症: https://medlineplus.gov/ency/article/001174.htm
+  - 生长曲线: https://medlineplus.gov/ency/article/001910.htm
+  - 生长曲线（For Parents）: https://kidshealth.org/en/parents/growth-charts.html
+  - 慢性肾病患儿生长迟缓: https://www.niddk.nih.gov/health-information/kidney-disease/children/helping-child-adapt-life-chronic-kidney-disease/growth-failure-chronic-kidney-disease
+  - 生长激素缺乏症: https://www.endocrine.org/patient-engagement/endocrine-library/growth-hormone-deficiency
+  - 儿童生长激素缺乏症: https://medlineplus.gov/ency/article/001176.htm
+  - 生长激素刺激试验: https://medlineplus.gov/ency/article/003377.htm
+  - 生长激素抑制试验: https://medlineplus.gov/ency/article/003376.htm
+  - 生长激素测试: https://medlineplus.gov/ency/article/003706.htm
+  - 生长激素检测: https://medlineplus.gov/lab-tests/growth-hormone-tests
+  - 生长问题: https://kidshealth.org/en/teens/growth-hormone.html
+  - 健康警报：生长激素治疗患者可能出现肾上腺危象导致死亡: https://www.niddk.nih.gov/health-information/endocrine-diseases/national-hormone-pituitary-program/health-alert-adrenal-crisis-causes-death-people-treated-hgh
+  - 人绒毛膜促生长激素（HGH）：它能延缓衰老吗？: https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/growth-hormone/art-20045735?p=1
+  - IGF-1（胰岛素样生长因子1）检测: https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/
+  - 人垂体生长激素治疗患者的资料: https://www.niddk.nih.gov/health-information/endocrine-diseases/national-hormone-pituitary-program
+  - 艾拉森综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/isolated-growth-hormone-deficiency
+  - 米勒-高尔林综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/laron-syndrome
+  - 麦考布-阿尔布莱特综合征: https://medlineplus.gov/ency/article/001217.htm
+  - 随体变异三体性综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mosaic-variegated-aneuploidy-syndrome
+  - 纳诺森综合征（为家长）: https://kidshealth.org/en/parents/noonan-syndrome.html
+  - 纳诺森综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/noonan-syndrome
+  - 早熟性青春期: https://www.mayoclinic.org/diseases-conditions/precocious-puberty/symptoms-causes/syc-20351811?p=1
+  - 生长障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Growth+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罗塞尔-施利尔综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/silver-russell-syndrome
+  - 矮小症: https://medlineplus.gov/ency/article/003271.htm
+  - 矮小症、关节过度伸展、疝气、眼球凹陷、里格勒异常及出牙延迟：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/short-stature-hyperextensibility-hernia-ocular-depression-rieger-anomaly-and-teething-delay
+  - 罗塞尔-施利尔综合征: https://medlineplus.gov/ency/article/001209.htm
+  - Sotos 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/sotos-syndrome
+  - 年龄别身高与年龄别体重百分位数：男孩，2至20岁: https://www.cdc.gov/growthcharts/data/set1clinical/cj41c021.pdf
+  - 年龄别身高与年龄别体重百分位数：女孩，2至20岁: https://www.cdc.gov/growthcharts/data/set1clinical/cj41c022.pdf
+  - 华沙断裂综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/warsaw-breakage-syndrome
+  - Weaver 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/weaver-syndrome
+  - 维德曼-劳滕施特鲁赫综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/wiedemann-rautenstrauch-syndrome
+  - X连锁巨肢症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-acrogigantism
+  - X连锁晚发性脊柱-多发性骨骺发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-spondyloepiphyseal-dysplasia-tarda
+  - 骨骼年龄X线检查（给父母的）: https://kidshealth.org/en/parents/xray-bone-age.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/growthdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

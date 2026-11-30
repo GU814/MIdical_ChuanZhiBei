@@ -1,0 +1,58 @@
+饮水
+===
+
+分类：食品与营养；中毒、毒理与环境健康
+概要：你喝足够的水了吗？如何确保饮用水安全？了解饮水知识
+
+我们都需要喝水。你需要喝多少水取决于你的体型、活动量以及你所在地区的天气。
+
+你所饮用的水是由地表水和地下水组成的。地表水包括河流、湖泊和水库。地下水来自地下。美国拥有世界上一些最安全的水资源，但饮用水的质量在不同地区可能会有所不同。这取决于水源状况和处理方式。处理过程可能包括添加氟化物预防蛀牙和氯来消灭细菌。
+
+你的供水商必须每年向你提供水质报告。报告会说明你的水来自哪里以及其中含有哪些污染物。
+
+疾病控制与预防中心（CDC）
+
+MeSH：饮水
+相关主题：
+  - 石棉 (https://medlineplus.gov/asbestos.html)
+  - 隐孢子虫病 (https://medlineplus.gov/cryptosporidiosis.html)
+  - 大肠杆菌感染 (https://medlineplus.gov/ecoliinfections.html)
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+  - 贾第虫感染 (https://medlineplus.gov/giardiainfections.html)
+  - 铅中毒 (https://medlineplus.gov/leadpoisoning.html)
+  - 寄生虫病 (https://medlineplus.gov/parasiticdiseases.html)
+  - 旅行健康 (https://medlineplus.gov/travelershealth.html)
+  - 水污染 (https://medlineplus.gov/waterpollution.html)
+参见：水
+
+参考文献：
+  - 选择家用净水器简介: https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html
+  - 饮用水中的注意事项: https://www.cdc.gov/drinking-water/about/index.html
+  - 关于饮水与更健康饮料: https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html
+  - 砷: https://www.niehs.nih.gov/health/topics/agents/arsenic
+  - 饮用水中铅的基本信息: https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water
+  - 公共供水系统中饮用水安全标准及私人井水的基本信息: https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-your-drinking-water
+  - 普遍存在的瓶装水：保持其安全: https://www.fda.gov/consumers/consumer-updates/bottled-water-everywhere-keeping-it-safe
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 孕期饮用自来水: https://kidshealth.org/en/parents/tap-water-pregnancy.html
+  - 饮用水法规: https://www.epa.gov/dwreginfo/drinking-water-regulations
+  - 灾害饮用水消毒: https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water
+  - 快速事实：饮水消费数据: https://www.cdc.gov/nutrition/php/data-research/fast-facts-water-consumption.html
+  - 含氟饮用水: https://www.cancer.gov/about-cancer/causes-prevention/risk/myths/fluoridated-water-fact-sheet
+  - 可能污染自来水的病原体: https://www.cdc.gov/drinking-water/causes/germs-that-can-contaminate-tap-water.html
+  - 环保署如何监管饮用水污染物: https://www.epa.gov/sdwa/how-epa-regulates-drinking-water-contaminants
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 塑料持久性：微小塑料颗粒是否影响健康？: https://newsinhealth.nih.gov/2024/03/persistence-plastics
+  - 私人饮水井: https://www.epa.gov/privatewells
+  - 饮水: https://pubmed.ncbi.nlm.nih.gov/?term=%22Drinking+Water%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 安全饮水与健康: https://www.niehs.nih.gov/health/topics/agents/water-poll
+  - 旅行者用水消毒: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html
+  - 饮水：每天应喝多少？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256?p=1
+  - 为什么喝水是最好的选择: https://kidshealth.org/en/kids/water.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/drinkingwater.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

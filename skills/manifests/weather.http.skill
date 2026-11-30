@@ -1,0 +1,68 @@
+schema_version: "1.0"
+id: weather.http
+name: 查询当地天气（HTTP 模板）
+version: 1.0.0
+description: 调用外部天气 API 查询指定城市的当前天气；需替换示例域名并配置密钥后才可启用。
+triggers:
+  - 天气
+  - 气温
+  - 下雨
+  - 温度
+permissions:
+  network: true
+  user_data: false
+  side_effect: false
+input_schema:
+  type: object
+  additionalProperties: false
+  properties:
+    location:
+      type: string
+      description: 城市名或地区名
+    unit:
+      type: string
+      enum: [c, f]
+      default: c
+      description: 温度单位，默认摄氏度
+  required: [location]
+output_schema:
+  type: object
+  additionalProperties: false
+  properties:
+    location:
+      type: string
+    condition:
+      type: string
+    temperature_c:
+      type: number
+    humidity:
+      type: integer
+    observed_at:
+      type: string
+      format: date-time
+    source:
+      type: string
+  required: [location, condition, temperature_c, observed_at]
+invoke:
+  kind: http
+  method: GET
+  url: "https://api.example.com/weather?q={{location}}&units=metric"
+  allowed_hosts:
+    - api.example.com
+  headers:
+    Authorization: "Bearer ${WEATHER_API_TOKEN}"
+  timeout_ms: 5000
+  response_map:
+    condition: weather.main
+    temperature_c: main.temp
+    humidity: main.humidity
+    observed_at: dt_txt
+  source_value: "api.example.com"
+render:
+  template: "{{location}}当前{{condition}}，气温 {{temperature_c}}℃。"
+  fallback: 天气服务暂时不可用，请稍后再试。
+enabled: false
+tags: [weather, http, template]
+source:
+  kind: local
+  path: skills/manifests/weather.http.skill

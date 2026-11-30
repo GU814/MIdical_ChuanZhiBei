@@ -1,0 +1,56 @@
+淋巴水肿
+====
+
+又称：淋巴管阻塞
+分类：血液、心脏与循环；免疫系统
+概要：淋巴水肿是一种当淋巴液在身体软组织中积聚时发生的肿胀。发现其原因及治疗选项
+
+淋巴水肿是一种肿胀的名称。当淋巴液积聚在身体的软组织中时就会发生这种情况。淋巴液含有对抗病原体的白细胞。当淋巴系统受损或受阻时，淋巴液可能会积聚。它通常发生在手臂或腿部。
+
+淋巴水肿的原因包括：
+
+• 感染
+
+• 癌症
+
+• 放射治疗或淋巴结手术切除后的瘢痕组织
+
+• 遗传性疾病，其中淋巴结或血管缺失或异常
+
+治疗可以帮助控制症状。包括运动、压缩装置、皮肤护理和按摩。
+
+NIH：美国国家癌症研究所
+
+MeSH：淋巴水肿
+相关主题：
+  - 水肿 (https://medlineplus.gov/edema.html)
+  - 淋巴系统疾病 (https://medlineplus.gov/lymphaticdiseases.html)
+参见：淋巴管阻塞
+
+参考文献：
+  - 淋巴丝虫病简介: https://www.cdc.gov/filarial-worms/about/lymphatic-filariasis.html?
+  - ClinicalTrials.gov：淋巴水肿: https://clinicaltrials.gov/search?cond=%22Lymphedema%22&aggFilters=status:not%20rec
+  - 压力袜: https://medlineplus.gov/ency/patientinstructions/000597.htm
+  - 了解淋巴水肿指南: https://www.lbbc.org/wp-content/uploads/2022/07/Guide-to-Understanding-Lymphedema_Web_2019.pdf
+  - 哈内卡姆综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hennekam-syndrome
+  - 淋巴水肿如何治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema#how-is-lymphedema-treated
+  - 凯西·贝茨如何应对淋巴水肿: https://magazine.medlineplus.gov/article/kathy-bates-is-figuring-out-how-to-live-with-lymphedema
+  - 淋巴管教育与研究网络: https://lymphaticnetwork.org
+  - 淋巴管阻塞: https://medlineplus.gov/ency/article/001117.htm
+  - 淋巴水肿: https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema
+  - 淋巴水肿: https://lymphaticnetwork.org/living-with-lymphedema/lymphedema/
+  - 淋巴水肿: https://www.mayoclinic.org/diseases-conditions/lymphedema/symptoms-causes/syc-20374682?p=1
+  - 淋巴水肿: https://www.cancer.org/cancer/side-effects/swelling/lymphedema.html
+  - 淋巴水肿 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000045.htm
+  - 淋巴管发育异常综合征：梅林Plus基因: https://medlineplus.gov/genetics/condition/lymphedema-distichiasis-syndrome
+  - 淋巴水肿：应对肿胀和僵硬: https://magazine.medlineplus.gov/article/lymphedema-living-with-swelling-and-stiffness
+  - 淋巴显像: https://www.radiologyinfo.org/en/info/lympho
+  - 米杰氏病：梅林Plus基因: https://medlineplus.gov/genetics/condition/meige-disease
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 全国淋巴水肿网络: https://lymphnet.org/
+  - 淋巴水肿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lymphedema%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lymphedema.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

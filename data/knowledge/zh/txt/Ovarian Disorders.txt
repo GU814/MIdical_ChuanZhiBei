@@ -1,0 +1,105 @@
+卵巢疾病
+====
+
+分类：女性；女性生殖系统
+概要：影响女性健康的卵巢疾病包括癌症、囊肿、多囊卵巢综合征和卵巢扭转。了解更多关于卵巢健康的信息
+
+卵巢是什么？
+
+卵巢是女性的生殖腺，负责产生卵子和女性激素。女性的卵巢位于子宫（怀孕时胎儿生长的地方）两侧，每个卵巢大约像一颗杏仁大小。
+
+卵巢在月经、妊娠和绝经中起着重要作用。你的卵巢：
+
+• 产生并储存卵子，在排卵时（即卵子从卵巢释放进入输卵管）释放。如果精子受精了卵子，你可能会怀孕。
+
+• 分泌雌激素和孕激素这两种女性激素。
+
+• 在绝经期间停止分泌这些激素并释放卵子。
+
+一些医学问题可能会影响卵巢。这些问题可能导致各种症状，某些卵巢障碍可能需要及时治疗。
+
+卵巢障碍有哪些类型？
+
+卵巢可能出现的一些问题包括：
+
+• 卵巢癌是指在卵巢组织中形成的恶性肿瘤。
+
+• 卵巢囊肿是卵巢内的充满液体的囊袋。
+
+• 多囊卵巢综合征（PCOS）是一组与激素失衡相关的症状。
+
+• 原发性卵巢功能不全是指在40岁之前卵巢停止工作。
+
+• 卵巢扭转是卵巢扭曲。
+
+• 子宫内膜异位症是指类似于子宫内膜的组织在身体其他部位生长。它可能影响卵巢、输卵管和盆腔的结缔组织。
+
+• 盆腔炎性疾病是子宫、卵巢和其他女性生殖器官的感染和炎症。
+
+• 卵巢肿瘤。
+
+卵巢障碍的原因是什么？
+
+卵巢障碍的发生原因因情况而异，有时病因不明。
+
+卵巢障碍的症状有哪些？
+
+你的症状可能因卵巢问题不同而不同。某些卵巢障碍，如卵巢囊肿，可能几乎没有或甚至没有症状。其他障碍可能导致更严重的症状。症状可能包括：
+
+• 下腹部疼痛，通常在月经期间出现
+
+• 恶心或腹泻
+
+• 月经间期出血、非常严重或持续时间较长的阴道出血
+
+• 阴道分泌物
+
+• 痛经
+
+卵巢障碍如何诊断？
+
+为了检查你是否存在卵巢问题，医护人员会：
+
+• 询问你的病史，包括你的症状
+
+• 询问你的家族健康史
+
+• 进行体格检查，包括盆腔检查
+
+• 可能会安排影像学检查或血液检查
+
+卵巢障碍的治疗方法有哪些？
+
+治疗取决于卵巢障碍的具体类型、你的症状、整体健康状况以及是否计划怀孕。治疗方法可能包括药物（如止痛药或激素避孕药）、生活方式调整以减轻症状，有时也可能需要手术。卵巢癌可能需要手术、化疗或其他靶向疗法。
+
+MeSH：卵巢疾病
+相关主题：
+  - 卵巢癌 (https://medlineplus.gov/ovariancancer.html)
+  - 卵巢囊肿 (https://medlineplus.gov/ovariancysts.html)
+  - 多囊卵巢综合征 (https://medlineplus.gov/polycysticovarysyndrome.html)
+  - 原发性卵巢功能不全 (https://medlineplus.gov/primaryovarianinsufficiency.html)
+参见：卵巢功能不全
+
+参考文献：
+  - 阔韧带扭转: https://www.merckmanuals.com/home/women-s-health-issues/miscellaneous-gynecologic-abnormalities/adnexal-torsion
+  - ClinicalTrials.gov: 卵巢疾病: https://clinicaltrials.gov/search?cond=%22Ovarian+Diseases%22&aggFilters=status:not%20rec
+  - 卫生与人类服务部，妇女健康办公室: https://womenshealth.gov/
+  - DHEA硫酸盐检测: https://medlineplus.gov/lab-tests/dhea-sulfate-test/
+  - 雌激素水平检测: https://medlineplus.gov/lab-tests/estrogen-levels-test/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 卵泡刺激素（FSH）水平检测: https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 卵巢过度刺激综合征: https://medlineplus.gov/ency/article/007294.htm
+  - 卵巢产生过多雄激素: https://medlineplus.gov/ency/article/001165.htm
+  - 盆腔腹腔镜检查: https://medlineplus.gov/ency/article/002916.htm
+  - 盆腔静脉疾病: https://www.sirweb.org/for-patients/conditions-and-treatments/pelvic-venous-disorders/
+  - 肾盂 MRI 检查: https://medlineplus.gov/ency/article/007355.htm
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 柏拉特综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/perrault-syndrome
+  - 卵巢疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ovarian+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ovariandisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

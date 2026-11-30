@@ -1,0 +1,131 @@
+禽流感
+===
+
+又称：鸡流感；鸟类流感；H5N1；H7N9
+分类：感染；肺与呼吸
+概要：鸟流感（又称流感 A 或禽流感）主要感染鸟类，但对人类也可能构成健康风险。了解如何避免这种流感
+
+禽流感是什么？
+
+鸟类和人类一样，也会得流感。另一种称呼是禽流感。引起禽流感的病毒通常只感染鸟类，包括鸡、其他家禽以及鸭等野生鸟类。但有时这些病毒也会感染其他动物，在极少数情况下还会感染人。
+
+其中几种类型的病毒导致了大多数人的感染病例，它们是H5N1、H7N9和H5N6病毒。这些感染主要发生在亚洲、非洲、欧洲、太平洋地区以及中东。虽然极为罕见，但美国也出现过一些感染病例。
+
+你如何会得禽流感？
+
+你最可能通过以下方式感染禽流感：
+
+• 处理受感染的活鸟或死鸟后触摸眼睛、鼻子或嘴巴
+
+• 触摸被禽流感病毒污染的表面或物品，然后触摸眼睛、鼻子或嘴巴
+
+• 吸入含有病毒的飞沫或尘埃
+
+另外，虽然极为罕见，但你也可以通过以下方式感染禽流感：
+
+• 另一种患有禽流感的动物。禽流感还可以感染许多其他动物，包括某些狗、猫、野生和动物园里的动物以及牲畜如牛等。这些动物可以将流感传播给人。
+
+• 另一个人。
+
+• 没有妥善处理和烹饪的家禽、鸡蛋和牛肉。
+
+• 喝生奶。
+
+谁更容易得禽流感？
+
+某些人可能更容易感染禽流感，包括：
+
+• 家禽工人
+
+• 动物管理员
+
+• 野生动物生物学家
+
+• 疾病控制人员
+
+• 研究实验室工作人员
+
+• 兽医
+
+• 去过禽流感存在国家的旅行者
+
+人类感染禽流感的症状有哪些？
+
+有时禽流感不会引起任何症状。但如果你感到不适，你的症状可能从轻微到严重不等。通常，症状类似于季节性流感，如：
+
+• 发热（并非所有人都有发热）
+
+• 咳嗽
+
+• 喉咙痛
+
+• 鼻塞或流鼻涕
+
+• 肌肉或全身疼痛
+
+• 疲劳
+
+• 头痛
+
+• 结膜炎（眼红）
+
+• 呼吸困难
+
+• 腹泻
+
+严重病情的患者可能会出现肺炎，可能需要住院治疗。
+
+如何诊断禽流感？
+
+实验室检测用于诊断禽流感。通常使用鼻咽拭子进行。在疾病初期的几天内采集拭子，检测结果更准确。
+
+对于病情严重的患者，医护人员可能会采集其他样本进行检测，例如通过支气管肺泡灌洗或其他程序获取的液体样本。
+
+禽流感的治疗方法是什么？
+
+禽流感用抗病毒药物治疗。尽早使用这些药物很重要。它们可能使你的病情减轻。
+
+如果你接触过携带病毒的人或动物，也可能给你使用抗病毒药物。这可能有助于预防你生病。
+
+禽流感可以预防吗？
+
+目前公众没有可用的疫苗。政府开发了一种类似于某些H5N1病毒的病毒。如果需要，这种病毒可用于生产疫苗。
+
+采取预防措施以防止禽流感非常重要：
+
+• 如果你的工作或业余活动涉及接触鸟类或其他动物，请确保使用适当的防护设备。
+
+• 否则尽量避免直接接触野生鸟类和其他动物。
+
+• 触摸鸟类或其他动物后，用肥皂和水洗手。
+
+• 由于有可能通过某些食物感染禽流感，请确保安全处理和烹饪食物，并避免饮用生奶。
+
+疾病控制与预防中心（CDC）
+
+MeSH：甲型流感病毒，H5N1亚型；鸟类流感；甲型流感病毒，H7N9亚型
+相关主题：
+  - 动物疾病与健康 (https://medlineplus.gov/animaldiseasesandyourhealth.html)
+  - 流感 (https://medlineplus.gov/flu.html)
+参见：鸟流感
+
+参考文献：
+  - 鸟类流感: https://medlineplus.gov/ency/article/007263.htm
+  - 鸟流感: https://www.osha.gov/avian-flu
+  - 鸟流感（禽流感）: https://www.cdc.gov/bird-flu/
+  - 鸟流感 A 型病毒: https://www.cdc.gov/bird-flu/about/
+  - 禽流感: https://kidshealth.org/en/parents/bird-flu.html
+  - 禽流感（鸟流感）：家庭事实: https://www.healthychildren.org/English/health-issues/conditions/flu/Pages/avian-flu-facts-for-families.aspx
+  - 禽流感：病因与传播方式: https://www.cdc.gov/bird-flu/virus-transmission/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：鸟类流感: https://clinicaltrials.gov/search?cond=%22Influenza+in+Birds%22&aggFilters=status:not%20rec
+  - 流感（鸟类及其他人畜共患病）: https://www.who.int/en/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 人类预防和抗病毒治疗 A 型禽流感病毒: https://www.cdc.gov/bird-flu/prevention/
+  - 禽流感: https://pubmed.ncbi.nlm.nih.gov/?term=%22Influenza+A+Virus%2C+H7N9+Subtype%22%5Bmajr%3Anoexp%5D+OR+%22Influenza+A+Virus%2C+H5N1+Subtype%22%5Bmajr%3Anoexp%5D+OR+%22Influenza+in+Birds%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 世界卫生组织: https://www.who.int/en/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/birdflu.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

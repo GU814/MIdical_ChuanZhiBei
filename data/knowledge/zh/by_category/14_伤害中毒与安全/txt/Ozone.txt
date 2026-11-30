@@ -1,0 +1,31 @@
+臭氧
+===
+
+分类：中毒、毒理与环境健康
+概要：臭氧是一种气体，既可以是有益的，也可以是有害的。有益的臭氧位于地球表面10-30英里之上，而有害的臭氧则在地面附近。更多详情请参阅
+
+臭氧是一种气体。它的好坏取决于所在的位置。“好的”臭氧自然存在于地球表面约10至30英里处，能屏蔽紫外线辐射保护我们。好臭氧层的一部分已经消失，由于人为化学物质的破坏。如果没有足够的好臭氧，人们可能会受到过多的紫外线辐射，这可能增加皮肤癌、白内障和免疫系统问题的风险。
+
+“坏”的臭氧存在于地面附近。它是由汽车、工厂和其他来源排放的污染物与阳光发生化学反应形成的。它是烟雾的主要成分，通常在夏季最为严重。吸入坏臭氧可能有害健康，可能导致咳嗽、咽喉刺激、哮喘加重、慢性支气管炎和肺气肿恶化。如果你经常暴露在这种环境中，可能会导致永久性的肺部损伤。
+
+环境保护署
+
+MeSH：臭氧；平流层臭氧
+
+参考文献：
+  - 臭氧空气质量指南: https://document.airnow.gov/air-quality-guide-for-ozone.pdf
+  - 美国国家空气质量信息系统（AirNow.gov）: https://www.airnow.gov/
+  - 哮喘诱因：空气污染: https://kidshealth.org/en/parents/ozone-asthma.html
+  - ClinicalTrials.gov: 臭氧暴露: https://clinicaltrials.gov/search?term=%22ozone+exposure%22&aggFilters=status:not%20rec
+  - 地面层臭氧污染: https://www.epa.gov/ground-level-ozone-pollution
+  - 臭氧: https://www.niehs.nih.gov/health/kids/topics/chemicals/ozone
+  - 臭氧空气净化器：能改善哮喘症状吗？: https://www.mayoclinic.org/diseases-conditions/asthma/expert-answers/asthma/faq-20058187?p=1
+  - 作为空气净化器出售的臭氧发生器: https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners
+  - 臭氧层保护: https://www.epa.gov/ozone-layer-protection
+  - 臭氧: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ozone%22%5Bmajr%3Anoexp%5D+OR+%22Stratospheric+Ozone%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - SunWise: https://www.neefusa.org/what-we-do/health/sunwise
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ozone.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

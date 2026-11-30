@@ -1,0 +1,65 @@
+非处方药
+====
+
+又称：非处方药；OTC 药物
+分类：药物治疗
+概要：非处方药与处方药不同，但提供相同的益处。了解如何正确使用它们
+
+非处方药（OTC）是你不需要处方就能购买的药物。一些非处方药能缓解疼痛、瘙痒等症状。有些药物可以预防或治疗疾病，比如蛀牙和足癣。还有一些药物帮助管理反复出现的问题，比如偏头痛和过敏。
+
+在美国，食品药品监督管理局会决定某种药物是否安全有效，可以作为非处方药销售。这让你在健康管理中扮演更积极的角色。但你也需要小心避免错误。务必按照药物标签上的说明使用。如果你不明白说明，请向药师或医护人员询问。
+
+还需要注意的是，服用非处方药仍然存在风险：
+
+• 你正在服用的药物可能会与其他药物、补充剂、食物或饮料相互作用
+
+• 某些药物不适合患有特定疾病的人。例如，高血压患者不应使用某些去充血药。
+
+• 某些人对某些药物过敏
+
+• 许多药物在怀孕期间是不安全的。如果你怀孕了，在服用任何药物前应咨询医护人员。
+
+• 给儿童服药时要小心。确保给你的孩子正确的剂量。如果你给孩子服用液体药物，不要使用厨房用勺子。相反，使用带有毫升刻度的量匙或量杯。
+
+如果你一直在服用非处方药但症状没有消失，请联系医护人员。你不应比标签上推荐的时间更长或以更高剂量服用非处方药。
+
+食品和药物管理局
+
+MeSH：非处方药
+相关主题：
+  - 感冒和咳嗽药物 (https://medlineplus.gov/coldandcoughmedicines.html)
+  - 药物反应 (https://medlineplus.gov/drugreactions.html)
+  - 药物安全 (https://medlineplus.gov/drugsafety.html)
+  - 用药差错 (https://medlineplus.gov/medicationerrors.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 药物与儿童 (https://medlineplus.gov/medicinesandchildren.html)
+  - 止痛药 (https://medlineplus.gov/painrelievers.html)
+参见：关于你的药物；药物信息；非处方药；OTC 药物
+
+参考文献：
+  - 对乙酰氨基酚水平: https://medlineplus.gov/lab-tests/acetaminophen-level/
+  - 咳嗽和感冒药物滥用（为家长）: https://kidshealth.org/en/parents/cough-cold-medicine-abuse.html
+  - 镇咳药：了解你的非处方药选择: https://familydoctor.org/cough-medicine-understanding-your-otc-options/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 通用药物：常见问题解答: https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers
+  - 危险的相互作用：酒精与药物混合使用: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/harmful-interactions-mixing-alcohol-with-medicines
+  - 如何及何时处理未使用药物: https://medlineplus.gov/ency/patientinstructions/000943.htm
+  - 家中药品：成人安全使用非处方药信息: https://www.fda.gov/media/78537/download
+  - MedlinePlus: 药物、草药和膳食补充剂: https://medlineplus.gov/druginformation.html
+  - 非处方药（OTC）药品资料: https://nida.nih.gov/publications/drugfacts/over-counter-medicines
+  - 非处方药事实标签: https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label
+  - 非处方药: https://medlineplus.gov/ency/article/002208.htm
+  - 适合您的非处方药是什么？: https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-medicines-whats-right-you
+  - 非处方药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nonprescription+Drugs%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于未经批准的螯合疗法产品的问答: https://www.fda.gov/drugs/medication-health-fraud/questions-and-answers-unapproved-chelation-products
+  - 水杨酸水平: https://medlineplus.gov/lab-tests/salicylates-level/
+  - 药物储存: https://medlineplus.gov/ency/patientinstructions/000534.htm
+  - 服药 - 向提供者提问: https://medlineplus.gov/ency/patientinstructions/000535.htm
+  - 合理使用药物: https://www.fda.gov/consumers/womens-health/use-medicines-wisely
+  - 安全使用非处方药: https://medlineplus.gov/ency/patientinstructions/000882.htm
+  - 什么是药理学？: https://nigms.nih.gov/biobeat/2023/08/what-is-pharmacology
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/overthecountermedicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

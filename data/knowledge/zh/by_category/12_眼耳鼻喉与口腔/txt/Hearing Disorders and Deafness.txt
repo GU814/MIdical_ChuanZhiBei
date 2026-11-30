@@ -1,0 +1,124 @@
+听力障碍和耳聋
+=======
+
+又称：听力损失；老年性听力减退
+分类：老年人；耳鼻喉
+概要：听力损失可能由创伤、疾病、长期暴露于高噪音和其他因素引起。了解两种类型的听力损失
+
+听不清楚声音，无法与朋友或家人愉快交谈，这让人感到沮丧。听力障碍虽然让听变得困难，但并非不可能。它们通常可以得到帮助。完全失聪会让你完全听不到任何声音。
+
+听力下降的原因有哪些？可能包括：
+
+• 遗传
+
+• 耳部感染和脑膜炎等疾病
+
+• 伤害
+
+• 某些药物
+
+• 长期暴露在噪音中
+
+• 年龄增长
+
+听力下降主要有两种类型。一种是内耳或听觉神经受损导致的，这种通常不可逆。另一种是声音无法到达内耳，可能是由于耳垢堆积、液体或鼓膜穿孔引起。这类听力下降可以通过治疗或手术逆转。
+
+未经治疗的听力问题可能会恶化。如果你有听力困难，可以寻求帮助。可能的治疗方法包括助听器、人工耳蜗植入、特殊训练、某些药物和手术。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：听力障碍；耳聋
+相关主题：
+  - 辅助装置 (https://medlineplus.gov/assistivedevices.html)
+  - 气压伤 (https://medlineplus.gov/barotrauma.html)
+  - 耳蜗植入物 (https://medlineplus.gov/cochlearimplants.html)
+  - 助听器 (https://medlineplus.gov/hearingaids.html)
+  - 儿童听力问题 (https://medlineplus.gov/hearingproblemsinchildren.html)
+  - 梅尼埃病 (https://medlineplus.gov/menieresdisease.html)
+  - 噪音 (https://medlineplus.gov/noise.html)
+  - 语言和沟通障碍 (https://medlineplus.gov/speechandcommunicationdisorders.html)
+  - 耳鸣 (https://medlineplus.gov/tinnitus.html)
+参见：耳聋；老年性听力减退
+
+参考文献：
+  - 佩戴口罩时改善沟通的6种方法: https://magazine.medlineplus.gov/article/6-ways-to-communicate-better-while-you-wear-a-mask
+  - 噪声引起的听力损失简介: https://www.cdc.gov/hearing-loss/about/
+  - 声损伤: https://medlineplus.gov/ency/article/001061.htm
+  - 随年龄增长的听力损失: https://www.nidcd.nih.gov/health/age-related-hearing-loss
+  - 年龄相关性听力损失: https://medlineplus.gov/ency/article/001045.htm
+  - 年龄相关性听力损失：梅林PLUS基因: https://medlineplus.gov/genetics/condition/age-related-hearing-loss
+  - 感觉随年龄变化: https://medlineplus.gov/ency/article/004013.htm
+  - 阿尔波特综合征: https://medlineplus.gov/ency/article/000504.htm
+  - 阿尔波特综合征: https://www.kidney.org/kidney-topics/alport-syndrome
+  - 阿尔斯特朗综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/alstrom-syndrome
+  - 美国手语: https://www.nidcd.nih.gov/health/american-sign-language
+  - 辅助设备：梅林PLUS健康主题: https://medlineplus.gov/assistivedevices.html
+  - 听力图检查: https://medlineplus.gov/ency/article/003341.htm
+  - 听觉神经病: https://www.nidcd.nih.gov/health/auditory-neuropathy
+  - BAER - 脑干听觉诱发电位: https://medlineplus.gov/ency/article/003926.htm
+  - 布约斯坦综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/bjornstad-syndrome
+  - 支气管耳肾/支气管耳综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/branchiootorenal-branchiootic-syndrome/
+  - 热刺激试验: https://medlineplus.gov/ency/article/003429.htm
+  - 临床试验网：耳聋: https://clinicaltrials.gov/search?cond=%22Deafness%22&aggFilters=status:not%20rec
+  - 临床试验网：听力障碍: https://clinicaltrials.gov/search?cond=%22Hearing+Disorders%22&aggFilters=status:not%20rec
+  - 临床试验网：老年性听力减退: https://clinicaltrials.gov/search?cond=%22Presbycusis%22&aggFilters=status:not%20rec
+  - 传导性听力损失: https://www.enthealth.org/conditions/conductive-hearing-loss/
+  - 先天性聋哑伴迷路发育不全、小耳畸形和小牙畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-deafness-with-labyrinthine-aplasia-microtia-and-microdontia
+  - 颅面-耳聋-手综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/craniofacial-deafness-hand-syndrome
+  - 耳聋不是负担: https://magazine.medlineplus.gov/article/deafness-is-not-a-burden
+  - 耳聋-肌张力障碍-视神经病变综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/deafness-dystonia-optic-neuronopathy-syndrome/
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 您需要进行听力测试吗？: https://www.nidcd.nih.gov/health/do-you-need-hearing-test
+  - 耳部检查: https://medlineplus.gov/ency/article/003340.htm
+  - 耳塞: https://kidshealth.org/en/teens/earbuds.html
+  - 耳垢堵塞: https://www.mayoclinic.org/diseases-conditions/earwax-blockage/symptoms-causes/syc-20353004?p=1
+  - 寻找耳鼻喉科医生: https://members.audiology.org/cvweb/cgi-bin/memberdll.dll/info?wrp=find-an-audiologist.htm
+  - 术语表: https://www.nidcd.nih.gov/glossary
+  - 听力辅助设备：梅林PLUS健康主题: https://medlineplus.gov/hearingaids.html
+  - 听觉和平衡症状与状况: https://www.audiology.org/consumers-and-patients/hearing-and-balance/
+  - 听觉与耳蜗: https://medlineplus.gov/ency/anatomyvideos/000063.htm
+  - 听力损失: https://medlineplus.gov/ency/article/003044.htm
+  - 听力损失: https://www.mayoclinic.org/diseases-conditions/hearing-loss/symptoms-causes/syc-20373072?p=1
+  - 听力损失（为父母提供）: https://kidshealth.org/en/parents/hearing-loss.html
+  - 听力损失与音乐: https://medlineplus.gov/ency/patientinstructions/000495.htm
+  - 听力损失：老年人的常见问题: https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults
+  - 听力问题: https://familydoctor.org/symptom/hearing-problems/
+  - 成人听力测试: https://medlineplus.gov/lab-tests/hearing-tests-for-adults/
+  - Jervell和Lange-Nielsen综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/jervell-and-lange-nielsen-syndrome
+  - 角膜-鱼鳞病-耳聋综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/keratitis-ichthyosis-deafness-syndrome
+  - 与听力损失共存: https://medlineplus.gov/ency/patientinstructions/000360.htm
+  - 咪咕：你需要了解的听力损失信息: https://magazine.medlineplus.gov/article/loud-and-clear-what-to-know-about-hearing-loss
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 噪音与听力损失: https://www.cdc.gov/niosh/noise/
+  - 噪声性听力损失: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+  - 职业性听力损失: https://medlineplus.gov/ency/article/001048.htm
+  - 职业噪音暴露: https://www.osha.gov/noise
+  - 耳鼻唇骨发育不良1型：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/otopalatodigital-syndrome-type-1
+  - 听神经纤维瘤病: https://www.nidcd.nih.gov/health/otosclerosis
+  - 听神经纤维瘤病: https://medlineplus.gov/ency/article/001036.htm
+  - 耳脊椎骨端发育不良症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/otospondylomegaepiphyseal-dysplasia
+  - 潘德林综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pendred-syndrome
+  - 柏拉特综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/perrault-syndrome
+  - 听力障碍和耳聋: https://pubmed.ncbi.nlm.nih.gov/?term=%22Deafness%22%5Bmajr%3Anoexp%5D+OR+%22Hearing+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 听力、平衡与眩晕快速统计数据: https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing
+  - 感音神经性耳聋: https://medlineplus.gov/ency/article/003291.htm
+  - 感音神经性耳聋与男性不育：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/deafness-infertility-syndrome
+  - 语音转接服务: https://www.fcc.gov/consumers/guides/speech-speech-relay-service
+  - 统计学与流行病学: https://www.nidcd.nih.gov/health/statistics
+  - 斯蒂克勒综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/stickler-syndrome
+  - 突发性耳聋: https://www.nidcd.nih.gov/health/sudden-deafness
+  - 与听力损失者交谈: https://medlineplus.gov/ency/patientinstructions/000361.htm
+  - 电信转接服务（TRS）: https://www.fcc.gov/consumers/guides/telecommunications-relay-service-trs
+  - 城镇-布罗克斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/townes-brocks-syndrome/
+  - 治疗听力损失以促进脑健康: https://newsinhealth.nih.gov/2023/10/treating-hearing-loss-help-brain-health
+  - 耳蜗神经瘤（听神经瘤）和神经纤维瘤病: https://www.nidcd.nih.gov/health/vestibular-schwannoma-acoustic-neuroma-and-neurofibromatosis
+  - 沃夫金综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/vohwinkel-syndrome
+  - 巴伦伯格综合征: https://medlineplus.gov/ency/article/001428.htm
+  - 巴伦伯格综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/waardenburg-syndrome/
+  - 温舍本-齐姆勒综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/weissenbacher-zweymuller-syndrome
+  - 我可以向谁寻求听力损失的帮助？: https://www.nidcd.nih.gov/health/who-can-i-turn-help-my-hearing-loss
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hearingdisordersanddeafness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

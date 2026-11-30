@@ -1,0 +1,163 @@
+白血病
+===
+
+分类：癌症；血液、心脏与循环
+概要：白血病是白细胞的癌症。分为急性白血病和慢性白血病两种类型。了解它们之间的差异及治疗方法
+
+白血病是什么？
+
+白血病是指血液细胞的癌症。白血病起源于骨髓等造血组织，你的骨髓会生成发展成白血球、红血球和血小板的细胞。每种细胞有不同的功能：
+
+• 白血球帮助身体对抗感染
+
+• 红血球将肺部的氧气输送到组织和器官
+
+• 血小板帮助形成止血的凝块
+
+当你患有白血病时，骨髓会产生大量异常细胞。这个问题通常发生在白血球上。这些异常细胞会在骨髓和血液中积累，挤占健康的血细胞的空间，使得细胞和血液难以正常工作。
+
+白血病有哪些类型？
+
+白血病有不同的类型。你患哪种类型的白血病取决于哪一种血细胞发生癌变以及它生长的速度是快还是慢。
+
+可能涉及的血细胞类型有：
+
+• 淋巴细胞，一种白血球
+
+• 粒细胞系细胞，未成熟的细胞，可以发展成白血球、红血球或血小板
+
+不同类型的白血病生长速度不同：
+
+• 急性白血病生长迅速。如果不治疗，它通常会很快恶化。
+
+• 慢性白血病生长缓慢。它通常会在较长一段时间内逐渐恶化。
+
+主要的白血病类型有：
+
+• 急性淋巴细胞白血病（ALL），这是儿童中最常见的癌症之一，也会影响成人。
+
+• 急性髓系白血病（AML），在老年人中更为常见，但也可能影响儿童
+
+• 慢性淋巴细胞白血病（CLL），这是成人中最常见的白血病之一。它通常发生在中年或之后。
+
+• 慢性髓系白血病（CML），通常在中年或之后发生在成人中
+
+白血病的病因是什么？
+
+白血病是由于骨髓细胞中的遗传物质（DNA）发生变化导致的。这些遗传变化的具体原因尚不清楚。
+
+哪些人容易患白血病？
+
+对于特定类型的白血病，存在不同的因素会增加患病风险。总体而言，随着年龄增长，患白血病的风险会上升，60岁以上最为常见。
+
+白血病的症状有哪些？
+
+白血病的一些症状可能包括：
+
+• 感到疲劳
+
+• 发热或夜间盗汗
+
+• 容易淤青或出血
+
+• 体重减轻或食欲不振
+
+• 皮肤下的小红点，称为瘀点。它们是由出血引起的。
+
+不同类型的白血病症状可能有所不同。慢性白血病初期可能不会出现症状。
+
+如何诊断白血病？
+
+你的医护人员可能会使用多种工具来诊断白血病：
+
+• 体格检查
+
+• 病史采集
+
+• 血液检查，如全血细胞计数（CBC）
+
+• 骨髓检查。主要有两种类型——骨髓穿刺和骨髓活检。这两种测试都涉及抽取骨髓样本和骨组织样本，然后送往实验室进行检测。
+
+• 基因检测以寻找基因和染色体变化
+
+一旦医护人员做出诊断，可能还需要进一步的检查来确定癌症是否扩散。这些包括影像学检查和腰椎穿刺，即采集并测试脑脊液（CSF）的过程。
+
+白血病的治疗方法有哪些？
+
+白血病的治疗方法取决于你患的是哪种类型、病情的严重程度、你的年龄、整体健康状况以及其他因素。可能的治疗方法包括：
+
+• 化疗
+
+• 放射治疗
+
+• 伴随干细胞移植的化疗
+
+• 靶向治疗，即使用药物或其他物质攻击特定癌细胞，同时较少伤害正常细胞
+
+NIH：美国国家癌症研究所
+
+MeSH：白血病
+相关主题：
+  - 急性淋巴细胞白血病 (https://medlineplus.gov/acutelymphocyticleukemia.html)
+  - 急性髓系白血病 (https://medlineplus.gov/acutemyeloidleukemia.html)
+  - 儿童白血病 (https://medlineplus.gov/childhoodleukemia.html)
+  - 慢性淋巴细胞性白血病 (https://medlineplus.gov/chroniclymphocyticleukemia.html)
+  - 慢性髓性白血病 (https://medlineplus.gov/chronicmyeloidleukemia.html)
+参见：毛细胞白血病
+
+参考文献：
+  - 成人T细胞白血病/淋巴瘤: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/nhl/atll/
+  - 白血病研究进展: https://www.cancer.gov/types/leukemia/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - B和T细胞筛查: https://medlineplus.gov/ency/article/003329.htm
+  - B细胞白血病/淋巴瘤检测项目: https://medlineplus.gov/ency/article/003518.htm
+  - β2微球蛋白（B2M）肿瘤标志物检测: https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/
+  - 白血病事实与统计数据: https://bloodcancerunited.org/blood-cancer/blood-cancer-facts-and-statistics
+  - 血液癌症联合组织: https://bloodcancerunited.org/es
+  - 血液癌症联合组织: https://bloodcancerunited.org/
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 输血: https://bloodcancerunited.org/blood-cancer-care/adults/types-blood-cancer-treatment/blood-transfusion
+  - 骨髓活检: https://medlineplus.gov/ency/article/003934.htm
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - 白血病统计数据: https://seer.cancer.gov/statfacts/html/leuks.html
+  - 儿童白血病：梅林达lus 健康主题: https://medlineplus.gov/childhoodleukemia.html
+  - 选择血液癌症专科医生或治疗中心: https://bloodcancerunited.org/choosing-blood-cancer-specialist-or-treatment-center
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 慢性髓系增生性肿瘤治疗: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
+  - ClinicalTrials.gov: 白血病: https://clinicaltrials.gov/search?cond=%22Leukemia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 毛细胞白血病: https://clinicaltrials.gov/search?cond=%22Leukemia,+Hairy+Cell%22&aggFilters=status:not%20rec
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - 批准用于治疗白血病的药物: https://www.cancer.gov/about-cancer/treatment/drugs/leukemia
+  - 电磁场与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/electromagnetic-fields-fact-sheet
+  - 纤维肽A血液检测: https://medlineplus.gov/ency/article/003373.htm
+  - 治疗慢性粒单核细胞白血病（CMML）的一般方法: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/treating/general-approach.html
+  - 毛细胞白血病概述: https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq#_1
+  - 毛细胞白血病: https://medlineplus.gov/ency/article/000592.htm
+  - 免疫治疗: https://bloodcancerunited.org/types-treatment/immunotherapy
+  - 整合医学和补充疗法: https://bloodcancerunited.org/blood-cancer-care/adults/integrative-medicine-complementary-therapies
+  - 实验室及影像学检查: https://bloodcancerunited.org/blood-cancer-care/adults/lab-imaging-tests
+  - 白血病: https://www.mayoclinic.org/diseases-conditions/leukemia/symptoms-causes/syc-20374373?p=1
+  - 白血病: https://kidshealth.org/en/parents/cancer-leukemia.html
+  - 白血病: https://medlineplus.gov/ency/article/001299.htm
+  - 白血病: https://bloodcancerunited.org/blood-cancer/leukemia
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 白血病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Leukemia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - 慢性粒单核细胞白血病（CMML）的检测方法: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/detection-diagnosis-staging/how-diagnosed.html
+  - TP53基因检测: https://medlineplus.gov/lab-tests/tp53-genetic-test/
+  - 毛细胞白血病治疗概览: https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq#_34
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 慢性粒单核细胞白血病（CMML）的病因: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/causes-risks-prevention/what-causes.html
+  - 慢性粒单核细胞白血病（CMML）是什么: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/about/what-is-chronic-myelomonocytic.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/leukemia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

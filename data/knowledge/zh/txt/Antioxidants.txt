@@ -1,0 +1,61 @@
+抗氧化剂
+====
+
+分类：食品与营养
+概要：抗氧化剂可以保护细胞免受自由基的损害，而自由基可能导致细胞损伤。但关于抗氧化剂的信息有很多错误。了解事实
+
+抗氧化剂是人工合成或天然存在的物质，可能预防或延缓某些类型的细胞损伤。抗氧化剂存在于许多食物中，包括水果和蔬菜，也可以作为膳食补充剂获得。抗氧化剂的例子包括：
+
+• β-胡萝卜素
+
+• 虾青素
+
+• 番茄红素
+
+• 硒
+
+• 维生素 A
+
+• 维生素 C
+
+• 维生素 E
+
+蔬菜和水果是抗氧化剂的丰富来源。有充分证据表明，多吃蔬菜和水果对健康有益，并能降低某些疾病的风险。但尚不清楚这是由于抗氧化剂的作用，还是食物中的其他成分或其他因素所致。
+
+高剂量的抗氧化剂补充剂可能在某些情况下与健康风险相关。例如，高剂量的β-胡萝卜素可能会增加吸烟者的肺癌风险。高剂量的维生素E可能会增加前列腺癌和一种类型的卒中的风险。抗氧化剂补充剂还可能与某些药物相互作用。为了将风险降至最低，请告知你的医护人员你正在使用哪些抗氧化剂。
+
+NIH：美国国家补充与整合健康中心
+
+MeSH：抗氧化剂
+相关主题：
+  - 维生素A (https://medlineplus.gov/vitamina.html)
+  - 维生素C (https://medlineplus.gov/vitaminc.html)
+  - 维生素E (https://medlineplus.gov/vitamine.html)
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+
+参考文献：
+  - 抗氧化剂补充剂：你需要了解什么: https://www.nccih.nih.gov/health/antioxidant-supplements-what-you-need-to-know
+  - 抗氧化剂: https://www.hsph.harvard.edu/nutritionsource/antioxidants/
+  - 抗氧化剂与癌症预防: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/antioxidants-fact-sheet
+  - 抗氧化剂：保护健康细胞: https://www.eatright.org/health/essential-nutrients/vitamins/antioxidants-protecting-healthy-cells
+  - 临床试验网：抗氧化剂: https://clinicaltrials.gov/search?intr=antioxidants&aggFilters=status:not%20rec
+  - 辅酶Q10: https://www.cancer.gov/about-cancer/treatment/cam/patient/coenzyme-q10-pdq
+  - 蔓越莓: https://www.nccih.nih.gov/health/cranberry
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 葡萄籽提取物: https://www.nccih.nih.gov/health/grape-seed-extract
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 非尼: https://www.nccih.nih.gov/health/noni
+  - 抗氧化剂: https://pubmed.ncbi.nlm.nih.gov/?term=%22Antioxidants%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红酒和白藜芦醇：对心脏有益吗？: https://www.mayoclinic.org/diseases-conditions/heart-disease/in-depth/red-wine/art-20048281?p=1
+  - 硒: https://ods.od.nih.gov/factsheets/Selenium-Consumer/
+  - 喜欢巧克力？关键在于可可粉: https://www.heart.org/en/news/2024/01/10/sweet-on-chocolate-its-whats-inside-cocoa-powder-that-counts
+  - 维生素A与类胡萝卜素: https://ods.od.nih.gov/factsheets/VitaminA-Consumer/
+  - 维生素C: https://ods.od.nih.gov/factsheets/VitaminC-Consumer/
+  - 维生素E: https://ods.od.nih.gov/factsheets/VitaminE-Consumer/
+  - 锌: https://ods.od.nih.gov/factsheets/Zinc-Consumer/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/antioxidants.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

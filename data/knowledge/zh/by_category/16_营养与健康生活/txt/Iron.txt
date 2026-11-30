@@ -1,0 +1,99 @@
+铁
+===
+
+分类：食品与营养
+概要：我们的身体需要适量的铁才能正常运作。了解过量或不足摄入铁会带来什么后果
+
+铁是什么？
+
+铁是一种矿物质，对人体的生长和发育至关重要。你的身体利用铁来制造血红蛋白，这是一种存在于红细胞中的蛋白质。血红蛋白负责将氧气从肺部输送到全身各部位。铁对于健康肌肉、骨髓以及器官功能也非常重要。你的身体还需要铁来制造某些激素。
+
+你如何获得铁？
+
+铁自然存在于许多食物中，并且被添加到一些强化食品产品中。富含铁的食物包括：
+
+• 瘦肉、海鲜和家禽
+
+• 富含铁的早餐谷物和面包
+
+• 白豆、蚕豆、菠菜、黑豆和豌豆
+
+• 坚果以及一些干果，如葡萄干
+
+铁也可以通过补充剂获得，单独或作为多种维生素和矿物质补充剂的一部分。
+
+低铁的原因是什么？
+
+大多数美国人都摄取足够的铁。你每天需要的铁量取决于你的年龄、性别以及是否以植物性食物为主。
+
+有时人们可能难以摄取足够的铁。原因可能包括失血、饮食不良或无法从食物中吸收足够的铁。以下人群更容易出现低铁状况：
+
+• 月经量大
+
+• 怀孕或哺乳
+
+• 婴儿（尤其是早产或低体重出生的婴儿）
+
+• 经常献血的人
+
+• 患有癌症、某些消化系统疾病或心力衰竭的人
+
+• 进行肾脏透析的人
+
+• 由于以下原因难以吸收铁：
+
+• 患有乳糜泻、克罗恩病、溃疡性结肠炎或幽门螺杆菌感染等消化系统疾病
+
+• 进行过减重手术
+
+如果你摄取不足会发生什么？
+
+如果你铁摄入不足，可能会发展为缺铁性贫血。初期可能不会出现症状，但长期来看可能导致疲乏、呼吸急促以及记忆力和注意力下降。低铁和缺铁性贫血的治疗通常使用铁补充剂。
+
+如果你摄取过多铁会发生什么？
+
+过多的铁会损害身体。例如，如果你是健康的但摄入了过多的铁补充剂，可能会出现便秘、恶心和呕吐、腹部疼痛以及腹泻等症状。铁水平过高会导致溃疡。铁水平极高可能导致器官损伤、昏迷甚至死亡。
+
+一种名为血色病的疾病会导致体内积累过多的铁。血色病是遗传的（通过家族传递）。通常通过定期从你的身体中抽取血液（并去除其中的铁）来治疗。
+
+NIH：美国国立卫生研究院膳食补充剂办公室
+
+MeSH：铁
+相关主题：
+  - 贫血 (https://medlineplus.gov/anemia.html)
+  - 血色病 (https://medlineplus.gov/hemochromatosis.html)
+  - 矿物质 (https://medlineplus.gov/minerals.html)
+  - 地中海贫血 (https://medlineplus.gov/thalassemia.html)
+参见：血清铁蛋白
+
+参考文献：
+  - 非洲铁过载：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/african-iron-overload
+  - 贫血: https://familydoctor.org/condition/anemia/
+  - 低铁引起的贫血 - 儿童: https://medlineplus.gov/ency/article/007134.htm
+  - 低铁引起的贫血 - 婴儿和幼儿: https://medlineplus.gov/ency/article/007618.htm
+  - ClinicalTrials.gov：含铁蛋白: https://clinicaltrials.gov/search?cond=%22Ferritins%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：铁: https://clinicaltrials.gov/search?cond=%22Iron%22&aggFilters=status:not%20rec
+  - 快速统计：贫血或铁缺乏: https://www.cdc.gov/nchs/fastats/anemia.htm
+  - 血清铁蛋白检测: https://medlineplus.gov/ency/article/003490.htm
+  - 血清铁蛋白检测: https://medlineplus.gov/lab-tests/ferritin-blood-test/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 高铁蛋白血症-白内障综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperferritinemia-cataract-syndrome/
+  - 铁: https://ods.od.nih.gov/factsheets/Iron-Consumer/
+  - 铁: https://kidshealth.org/en/parents/iron.html
+  - 缺铁性贫血: https://medlineplus.gov/ency/article/000584.htm
+  - 饮食中铁的摄入: https://medlineplus.gov/ency/article/002422.htm
+  - 铁过量: https://medlineplus.gov/ency/article/002659.htm
+  - 铁检测: https://medlineplus.gov/lab-tests/iron-tests/
+  - 缺铁性贫血: https://kidshealth.org/en/parents/ida.html
+  - 缺铁性贫血: https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 铁: https://pubmed.ncbi.nlm.nih.gov/?term=%22Iron%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血清铁检测: https://medlineplus.gov/ency/article/003488.htm
+  - 服用铁补充剂: https://medlineplus.gov/ency/article/007478.htm
+  - 总铁结合力: https://medlineplus.gov/ency/article/003489.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/iron.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

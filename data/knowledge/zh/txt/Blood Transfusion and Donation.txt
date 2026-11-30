@@ -1,0 +1,65 @@
+输血与献血
+=====
+
+分类：血液、心脏与循环；移植与捐献
+概要：了解献血、献血过程以及输血的相关信息
+
+每年，美国有数百万人接受挽救生命的输血。在输血过程中，你可能会收到全血或血液的部分成分：
+
+• 红细胞 - 负责携带氧气到组织和器官
+
+• 血小板 - 形成血栓以控制出血
+
+• 血浆 - 血液的液体部分，有助于凝血。如果你严重烧伤、肝功能衰竭或有严重感染，可能需要它。
+
+大多数输血过程都很顺利。某些传染性病原体，如 HIV，可以在血液中存活并感染接受输血的人。为了确保血液安全，血库会仔细筛查捐赠的血液。从输血感染病毒的风险很低。
+
+有时可以进行自体输血。在手术过程中，你可能因为失血需要输血。如果你的手术可以提前几个月安排，医生可能会询问你是否愿意使用自己的血液而不是捐赠的血液。如果是这样，在手术前你可能需要多次抽血。血库会储存你的血液供你使用。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：输血；采血安全；供血者；输血反应
+相关主题：
+  - 血液疾病 (https://medlineplus.gov/blooddisorders.html)
+  - 器官捐献 (https://medlineplus.gov/organdonation.html)
+  - 干细胞 (https://medlineplus.gov/stemcells.html)
+参见：无偿献血；输血
+
+参考文献：
+  - ABO 不兼容: https://medlineplus.gov/ency/article/001306.htm
+  - 关于献血: https://www.aabb.org/for-donors-patients/about-blood-donation
+  - 美国红十字会: https://www.redcross.org/
+  - 无偿献血: https://www.mayoclinic.org/tests-procedures/blood-donation/about/pac-20385144?p=1
+  - 术前献血: https://medlineplus.gov/ency/patientinstructions/000367.htm
+  - 献血资格要求: https://www.redcrossblood.org/donate-blood/how-to-donate/eligibility-requirements.html
+  - 献血常见问题: https://americasblood.org/for-donors/blood-donation-faqs/
+  - 献血流程: https://www.redcrossblood.org/donate-blood/blood-donation-process/donation-process-overview.html
+  - 输血基本知识: https://www.cdc.gov/blood-safety/about/index.html
+  - 输血: https://www.mayoclinic.org/tests-procedures/blood-transfusion/about/pac-20385168?p=1
+  - 输血: https://www.cancer.org/cancer/supportive-care/blood-transfusions.html
+  - 输血: https://medlineplus.gov/ency/patientinstructions/000431.htm
+  - 输血（针对青少年）: https://kidshealth.org/en/teens/transfusions.html
+  - 血型鉴定: https://medlineplus.gov/ency/article/003345.htm
+  - ClinicalTrials.gov：献血者: https://clinicaltrials.gov/search?cond=%22Blood+Donors%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：输血: https://clinicaltrials.gov/search?intr=blood+transfusion&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：输血反应: https://clinicaltrials.gov/search?cond=%22Transfusion+Reaction%22&aggFilters=status:not%20rec
+  - 血液供应多样性: https://www.redcrossblood.org/donate-blood/blood-types/diversity.html
+  - 交换输血: https://medlineplus.gov/ency/article/002923.htm
+  - 交换输血 - 系列: https://medlineplus.gov/ency/presentations/100018_1.htm
+  - 血液和血型事实: https://www.redcrossblood.org/donate-blood/blood-types.html
+  - 美国血液供应状况事实: https://www.redcrossblood.org/donate-blood/how-to-donate/how-blood-donations-help/blood-needs-blood-supply.html
+  - 您最近献血了吗？: https://www.fda.gov/consumers/consumer-updates/have-you-given-blood-lately
+  - 输血溶血反应: https://medlineplus.gov/ency/article/001303.htm
+  - 青少年献血者信息: https://www.redcrossblood.org/donate-blood/how-to-donate/info-for-student-donors.html
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 血小板捐献: https://www.redcrossblood.org/donate-blood/how-to-donate/types-of-blood-donations/platelet-donation.html
+  - 输血期间的预防措施和不良反应: https://www.merckmanuals.com/home/blood-disorders/blood-transfusion/precautions-and-adverse-reactions-during-blood-transfusion
+  - 输血: https://pubmed.ncbi.nlm.nih.gov/?term=%22Transfusion+Reaction%22%5Bmajr%3Anoexp%5D+OR+%22Blood+Safety%22%5Bmajr%3Anoexp%5D+OR+%22Blood+Donors%22%5Bmajr%3Anoexp%5D+OR+%22Blood+Transfusion%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞抗体筛查: https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/
+  - 检测您的血液: https://www.youtube.com/watch?v=lKLw961H5Pk&t=2s
+  - 如何献血: https://www.aabb.org/for-donors-patients/give-blood
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bloodtransfusionanddonation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

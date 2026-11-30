@@ -1,0 +1,100 @@
+宫颈癌筛查
+=====
+
+分类：癌症；女性；女性生殖系统
+概要：宫颈癌由人乳头瘤病毒（HPV）引起。定期进行筛查和接种 HPV 疫苗可降低患宫颈癌的风险
+
+宫颈癌筛查是什么？
+
+宫颈癌是指在宫颈的细胞中开始发生的癌症。宫颈是女性生殖系统的一部分，是子宫（子宫）的下端，较窄的部分，它开口于阴道（产道）。宫颈癌筛查是拥有宫颈的人进行常规健康检查的重要组成部分。
+
+宫颈癌筛查测试可以在出现症状之前发现癌症。宫颈癌通常会慢慢发展。在细胞变成癌症之前，它们会开始看起来不正常。这些细胞被称为“癌前病变”。如果不加以破坏或移除，它们可能会变成不受控制地生长并扩散到身体其他部位的癌细胞。
+
+筛查可以帮助发现异常细胞，从而进行治疗以预防宫颈癌。这些测试也可以帮助早期发现宫颈癌，通常更容易治疗。
+
+哪些检查可以筛查宫颈癌？
+
+宫颈癌筛查通常是在妇科检查期间作为女性健康检查的一部分进行的。这些测试使用医护人员用棉签采集的宫颈细胞样本：
+
+• 宫颈涂片检查（也称为巴氏涂片或宫颈细胞学检查）用于检测异常细胞，以便在它们变成癌症之前进行治疗。
+
+• HPV（人乳头瘤病毒）检测用于检测可能导致癌症的某些HPV感染。HPV是一组通过性接触传播的病毒。导致癌症的类型被称为“高危型HPV”。
+
+• HPV/宫颈涂片联合检测同时使用HPV和宫颈涂片测试来检查高危型HPV和宫颈细胞变化。
+
+如果筛查结果异常，医护人员可能会进行进一步的测试，如活检。您应该多久进行一次宫颈癌筛查以及需要做哪些检查将取决于您的年龄和健康史。
+
+宫颈癌筛查可能有哪些益处和风险？
+
+宫颈癌筛查可以挽救生命。筛查可以在早期发现宫颈变化，降低患宫颈癌死亡的风险。但是，宫颈癌筛查也存在潜在的风险。
+
+宫颈癌筛查的潜在风险包括：
+
+结果有时可能是错误的。
+
+• 你的检查结果呈假阳性，意味着检查结果显示异常，但实际上并没有癌前或癌变细胞。假阳性可能导致：
+
+• 检查焦虑，因为需要进一步检查以寻找癌症体征。
+
+• 不必要的随访检查或治疗。
+
+• 你的检查结果呈假阴性，意味着检查结果显示正常，但实际上存在癌前或癌变细胞。假阴性可能导致：
+
+• 即使出现症状，也可能延迟就医。
+
+我需要筛查宫颈癌吗？
+
+与医护人员讨论你应多久进行一次宫颈癌筛查以及应该做哪些检查。这取决于你的年龄和健康史。如果你有宫颈，建议你在21岁时首次进行巴氏涂片检查，在25岁时开始进行HPV检测。如果你有以下情况，可能需要更频繁地进行筛查：
+
+• 最近有过异常的HPV检测、巴氏涂片或宫颈活检结果。
+
+• 诊断出患有宫颈癌。
+
+• 免疫系统较弱。
+
+• 在出生前暴露于一种名为DES（己烯雌酚）的药物。1940年至1971年间，有时会开具这种药物以预防流产。
+
+如果你超过65岁且有规律地进行了巴氏涂片检查并结果正常，医护人员可能会告诉你不再需要继续进行筛查。如果你患有HIV，即使超过65岁也可能需要继续进行筛查。
+
+如果你因非癌症原因进行了全子宫切除术（即移除子宫和宫颈），则不需要进行宫颈癌筛查。但如果你的子宫切除术与宫颈癌或癌前病变有关，请咨询医护人员是否需要进行筛查。
+
+NIH：美国国家癌症研究所
+
+MeSH：帕普涂片检查；人乳头瘤病毒DNA检测；阴道涂片
+相关主题：
+  - 宫颈癌 (https://medlineplus.gov/cervicalcancer.html)
+  - HPV（人乳头状瘤病毒） (https://medlineplus.gov/hpv.html)
+  - 女性健康检查 (https://medlineplus.gov/womenshealthcheckup.html)
+
+参考文献：
+  - 美国癌症协会: https://www.cancer.org/
+  - 宫颈癌筛查与预防: https://medlineplus.gov/ency/patientinstructions/000419.htm
+  - 宫颈癌筛查: https://www.cancer.gov/types/cervical/screening
+  - 宫颈癌筛查：常见问题解答: https://www.acog.org/womens-health/faqs/cervical-cancer-screening
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验.gov：人乳头瘤病毒DNA检测: https://clinicaltrials.gov/search?cond=%22Human+Papillomavirus+DNA+Tests%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: Papanicolaou Test 巴氏涂片试验: https://clinicaltrials.gov/search?cond=%22Papanicolaou+Test%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: Vaginal Smears 阴道涂片: https://clinicaltrials.gov/search?intr=%22Vaginal+Smears%22&aggFilters=status:not%20rec
+  - 阴道镜检查: https://medlineplus.gov/lab-tests/colposcopy/
+  - 阴道镜检查-定向活检: https://medlineplus.gov/ency/article/003913.htm
+  - 查找附近的筛查项目: https://www.cdc.gov/breast-cervical-cancer-screening/about/screenings.html
+  - 筛查宫颈癌: https://odphp.health.gov/myhealthfinder/doctor-visits/screening-tests/get-screened-cervical-cancer
+  - 时尚设计师丽兹·兰格如何战胜宫颈癌: https://magazine.medlineplus.gov/article/how-fashion-designer-liz-lange-beat-cervical-cancer
+  - 人乳头瘤病毒筛查结果异常后的下一步: https://www.cancer.gov/types/cervical/screening/abnormal-hpv-pap-test-results
+  - HPV 检测: https://medlineplus.gov/ency/article/007534.htm
+  - 人乳头瘤病毒（HPV）检测: https://medlineplus.gov/lab-tests/human-papillomavirus-hpv-test/
+  - 我已经做了子宫切除手术。我还需要看妇产科医生吗？我还需要做巴氏涂片检查吗？: https://www.acog.org/womens-health/experts-and-stories/ask-acog/i-had-a-hysterectomy-do-i-still-need-to-see-my-ob-gyn-do-i-need-pap-tests
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 巴氏涂片: https://medlineplus.gov/lab-tests/pap-smear/
+  - 巴氏涂片：如果我是处女，我还需要做吗？: https://www.mayoclinic.org/tests-procedures/pap-smear/expert-answers/pap-smear/faq-20057782?p=1
+  - 巴氏涂片: https://medlineplus.gov/ency/article/003911.htm
+  - 巴氏涂片：快速统计信息: https://www.cdc.gov/nchs/fastats/pap-tests.htm
+  - 宫颈癌筛查: https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Papanicolaou+Test%22%5Bmajr%5D+AND+%22Vaginal+Smears%22%5Bmajr%5D%29+OR+%22Human+Papillomavirus+DNA+Tests%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+3+Years%22+%5Bedat%5D
+  - 宫颈癌筛查: https://www.cdc.gov/cervical-cancer/screening/
+  - 了解异常宫颈癌筛查结果: https://familydoctor.org/how-to-interpret-abnormal-pap-smear-results/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cervicalcancerscreening.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,77 @@
+肠癌
+===
+
+又称：十二指肠癌；回肠癌；空肠癌；小肠癌
+分类：癌症；消化系统
+概要：小肠癌有五种类型。了解你的饮食和健康史如何影响你的风险。在这里了解更多关于肠癌的信息
+
+你的小肠是消化系统的一部分，连接胃和大肠，形成一个长管状结构。小肠癌较为罕见，但食用高脂肪饮食或患有克罗恩病、乳糜泻或结肠息肉史会增加患病风险。
+
+小肠癌症的可能体征包括：
+
+• 腹痛
+
+• 无缘无故的体重下降
+
+• 大便带血
+
+• 腹部肿块
+
+影像学检查可以生成小肠及其周围区域的图像，有助于诊断肠癌并显示其是否扩散。
+
+手术是最常见的治疗方法。其他选择包括化疗、放射治疗或它们的组合。
+
+NIH：美国国家癌症研究所
+
+MeSH：回肠肿瘤；空肠肿瘤；十二指肠肿瘤
+相关主题：
+  - 类癌肿瘤 (https://medlineplus.gov/carcinoidtumors.html)
+  - 结直肠癌 (https://medlineplus.gov/colorectalcancer.html)
+  - 软组织肉瘤 (https://medlineplus.gov/softtissuesarcoma.html)
+  - 胃癌 (https://medlineplus.gov/stomachcancer.html)
+参见：胃肠间质瘤；小肠癌
+
+参考文献：
+  - 腹部放疗-出院指导: https://medlineplus.gov/ency/patientinstructions/000054.htm
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 小肠癌治疗后: https://www.cancer.org/cancer/types/small-intestine-cancer/after-treatment.html
+  - 胃肠道间质瘤治疗后: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 小肠癌统计事实: https://seer.cancer.gov/statfacts/html/smint.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 胃肠道间质瘤的原因、风险因素和预防: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/causes-risks-prevention.html
+  - 儿童胃肠道神经内分泌肿瘤: https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/child-gi-neuroendocrine-treatment-pdq
+  - 儿童胃肠道间质瘤: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-gist-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 十二指肠肿瘤: https://clinicaltrials.gov/search?cond=%22Duodenal+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胃肠间质瘤: https://clinicaltrials.gov/search?cond=%22Gastrointestinal+Stromal+Tumors%22&aggFilters=status:not%20rec
+  - 胃肠间质瘤获批药物: https://www.cancer.gov/about-cancer/treatment/drugs/gist
+  - 逆行性肠造影: https://medlineplus.gov/ency/article/003818.htm
+  - 内镜小肠检查: https://medlineplus.gov/ency/article/003889.htm
+  - 胃肠间质瘤（GIST）: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor.html
+  - 胃肠间质瘤的分期及其他预后因素: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/detection-diagnosis-staging/staging.html
+  - 胃肠间质瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gastrointestinal-stromal-tumor/
+  - 小肠癌一般信息: https://www.cancer.gov/types/small-intestine/patient/small-intestine-treatment-pdq#_1
+  - 肠道平滑肌瘤: https://medlineplus.gov/ency/article/000251.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 肠癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Duodenal+Neoplasms%22%5Bmajr%3Anoexp%5D+OR+%22Jejunal+Neoplasms%22%5Bmajr%3Anoexp%5D+OR+%22Ileal+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性肠炎: https://medlineplus.gov/ency/article/000300.htm
+  - 小肠切除术: https://medlineplus.gov/ency/article/002943.htm
+  - 小肠切除术后出院须知: https://medlineplus.gov/ency/patientinstructions/000152.htm
+  - 小肠切除术系列: https://medlineplus.gov/ency/presentations/100039_1.htm
+  - 小肠腺癌分期: https://www.cancer.org/cancer/types/small-intestine-cancer/detection-diagnosis-staging/staging.html
+  - 小肠癌病因、危险因素及预防: https://www.cancer.org/cancer/types/small-intestine-cancer/causes-risks-prevention.html
+  - 小肠癌早期发现、诊断与分期: https://www.cancer.org/cancer/types/small-intestine-cancer/detection-diagnosis-staging.html
+  - 小肠癌治疗: https://www.cancer.gov/types/small-intestine/patient/small-intestine-treatment-pdq
+  - 小肠癌分期: https://www.cancer.gov/types/small-intestine/patient/small-intestine-treatment-pdq#_29
+  - 胃肠间质瘤的检查: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/detection-diagnosis-staging/how-diagnosed.html
+  - 小肠腺癌的治疗: https://www.cancer.org/cancer/types/small-intestine-cancer/treating.html
+  - 小肠癌治疗概览: https://www.cancer.gov/types/small-intestine/patient/small-intestine-treatment-pdq#_53
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/intestinalcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

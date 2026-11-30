@@ -1,0 +1,50 @@
+面部损伤和疾病
+=======
+
+分类：脑与神经；耳鼻喉；损伤与创伤
+概要：面部损伤和疾病可能导致疼痛并影响外观。在严重情况下，它们会影响视力、说话、呼吸和吞咽能力
+
+面部损伤和障碍可能导致疼痛，并影响你的外观。严重情况下，这些损伤可能会影响视力、言语、呼吸以及吞咽能力。鼻骨、颧骨和下颌骨的骨折较为常见。
+
+某些疾病也会导致面部障碍。例如，三叉神经痛或贝尔麻痹等神经疾病有时会引起面部疼痛、抽搐以及眼部或面部运动困难。出生缺陷也可能影响面部。它们可能导致面部特征发育不全或异常突出，或者缺乏面部表情。唇裂和腭裂是常见的面部出生缺陷。
+
+MeSH：颅面异常；面部损伤
+相关主题：
+  - 贝尔麻痹 (https://medlineplus.gov/bellspalsy.html)
+  - 唇裂和腭裂 (https://medlineplus.gov/cleftlipandpalate.html)
+  - 颅面异常 (https://medlineplus.gov/craniofacialabnormalities.html)
+  - 鼻部损伤和疾病 (https://medlineplus.gov/noseinjuriesanddisorders.html)
+  - 整形与美容手术 (https://medlineplus.gov/plasticandcosmeticsurgery.html)
+  - 三叉神经痛 (https://medlineplus.gov/trigeminalneuralgia.html)
+参见：颅面损伤
+
+参考文献：
+  - 颅底骨折: https://aapos.org/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=ab52b814-680f-84d5-9e36-18d112c6b6bb&forceDialog=0
+  - ClinicalTrials.gov：颅面异常临床试验: https://clinicaltrials.gov/search?cond=%22Craniofacial+Abnormalities%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 面部损伤: https://clinicaltrials.gov/search?cond=%22Facial+Injuries%22&aggFilters=status:not%20rec
+  - 科芬-劳里综合征: https://www.ninds.nih.gov/health-information/disorders/coffin-lowry-syndrome
+  - 科芬-劳瑞综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/coffin-lowry-syndrome
+  - 矫正颌面手术: https://myoms.org/what-we-do/corrective-jaw-surgery/
+  - 面痛: https://medlineplus.gov/ency/article/003027.htm
+  - 面部半侧萎缩: https://rarediseases.info.nih.gov/diseases/7338/progressive-hemifacial-atrophy
+  - 因分娩创伤引起的面神经麻痹: https://medlineplus.gov/ency/article/001425.htm
+  - 面瘫: https://medlineplus.gov/ency/article/003028.htm
+  - 面部重建手术: https://www.mayoclinic.org/tests-procedures/facial-reanimation-surgery/about/pac-20556545?p=1
+  - 面部肿胀: https://familydoctor.org/symptom/facial-swelling/
+  - 面部肿胀: https://medlineplus.gov/ency/article/003105.htm
+  - 面部抽搐: https://medlineplus.gov/ency/article/001410.htm
+  - 面部创伤: https://medlineplus.gov/ency/article/001062.htm
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 弗里曼-谢伦登综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/freeman-sheldon-syndrome
+  - 梅尔克森-罗森塔尔综合征: https://rarediseases.info.nih.gov/diseases/7010/melkersson-rosenthal-syndrome
+  - 莫比乌斯综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/moebius-syndrome
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 颌面-肢体发育不全谱系: https://rarediseases.info.nih.gov/diseases/8549/moebius-syndrome
+  - 面部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Facial+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Craniofacial+Abnormalities%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 瘢痕修复：面部瘢痕治疗的理解: https://www.aafprs.org/Consumers/Procedures/FacialRejuvenation/Scar/A/FR11.aspx
+  - 面部损伤的治疗: https://myoms.org/wp-content/uploads/2019/09/Ebook_facial_Injury_R.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/facialinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,84 @@
+健康素养
+====
+
+分类：健康与生活方式；个人健康问题
+概要：健康素养是指个人查找、理解并使用与健康相关的信息和资源以做出决策的能力
+
+健康素养是什么？
+
+健康素养涉及人们获取和理解健康信息及服务的能力，从而做出明智的健康决策。它包括两个方面：
+
+• 个人健康素养是指一个人能否找到并理解所需的健康信息和服务，以及如何利用这些信息和资源做出正确的健康决策。
+
+• 组织健康素养是指组织如何帮助人们找到所需的健康信息和服务，也包括帮助他们利用这些信息做出正确的健康决策。
+
+哪些因素会影响健康素养？
+
+许多不同因素都会影响个人的健康素养，包括：
+
+• 医学词汇的知识
+
+• 对医疗系统运作的理解
+
+• 与医护人员沟通的能力
+
+• 寻找健康信息的能力，这可能需要计算机技能
+
+• 读写和数算能力
+
+• 个人因素，如年龄、收入、教育水平、语言能力和文化背景
+
+• 身体或精神上的限制
+
+许多健康素养较低的人群也面临着健康不平等。健康不平等是指不同人群之间的健康差异，这些群体可能基于年龄、种族、性别或其他因素划分。
+
+为什么健康素养很重要？
+
+健康素养很重要，因为它会影响你：
+
+• 作出正确的健康决策。
+
+• 获得所需的医疗服务。这包括预防性护理，即以预防疾病和保持健康为目标的护理。
+
+• 正确服用药物。
+
+• 管理疾病，尤其是长期慢性疾病。
+
+• 保持健康的生活方式。
+
+你可以做的一件事是确保与医护人员沟通顺畅。如果你不理解医生告诉你的某些内容，可以请他们解释清楚，以便你明白。你也可以请医生写下他们的指示。
+
+MeSH：健康素养
+相关主题：
+  - 评估健康信息 (https://medlineplus.gov/evaluatinghealthinformation.html)
+  - 患者权利 (https://medlineplus.gov/patientrights.html)
+  - 与医生沟通 (https://medlineplus.gov/talkingwithyourdoctor.html)
+  - 医学研究的理解 (https://medlineplus.gov/understandingmedicalresearch.html)
+
+参考文献：
+  - 健康研究与质量署: https://www.ahrq.gov/
+  - 更加积极参与医疗保健: https://www.ahrq.gov/questions/be-engaged/index.html
+  - 中心疾病清晰沟通指数: https://www.cdc.gov/ccindex/
+  - 清晰简洁: https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/clear-communication/clear-simple
+  - ClinicalTrials.gov：健康素养: https://clinicaltrials.gov/search?term=%22health+literacy%22&aggFilters=status:not%20rec
+  - 健康素养: https://www.ahrq.gov/health-literacy/index.html
+  - 健康素养: https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/clear-communication/health-literacy
+  - 在线健康素养: https://odphp.health.gov/healthliteracyonline
+  - 医院作为健康教育者: https://medlineplus.gov/ency/patientinstructions/000862.htm
+  - 儿童医学词汇表: https://kidshealth.org/en/kids/word/
+  - 美国国家医学图书馆: https://www.nlm.nih.gov/
+  - 疾病预防与健康促进办公室: https://health.gov/
+  - 非处方药事实标签: https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label
+  - 简明语言：入门或复习: https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/clear-communication/plain-language-nih/plain-language-getting-started-or-brushing-up
+  - 健康素养: https://pubmed.ncbi.nlm.nih.gov/?term=%22Health+Literacy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问题构建器应用程序: https://www.ahrq.gov/questions/question-builder/index.html
+  - 一些常见缩写: https://medlineplus.gov/appendixb.html
+  - 患者教育材料评估工具（PEMAT）及用户指南: https://www.ahrq.gov/health-literacy/patient-education/pemat.html
+  - 医学词汇理解教程：来自国家医学图书馆: https://medlineplus.gov/medwords/medicalwords.html
+  - 健康素养是什么？: https://www.cdc.gov/health-literacy/php/about/
+  - 词根和它们的含义: https://medlineplus.gov/appendixa.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthliteracy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,50 @@
+DASH 饮食计划
+=========
+
+又称：DASH 饮食；控制高血压的饮食方法
+分类：血液、心脏与循环；食品与营养
+概要：DASH饮食计划有助于降低高血压。建议食用水果、蔬菜和全谷物，并限制盐分、不良脂肪和甜食。了解这种心脏健康的饮食计划
+
+DASH 代表 Dietary Approaches to Stop Hypertension。它是一种基于美国国家心脏、肺脏和血液研究所（NHLBI）资助的研究项目的饮食计划。研究显示，DASH 可以降低高血压并改善胆固醇水平，从而减少你患心脏病的风险。
+
+DASH 饮食计划：
+
+• 侧重于蔬菜、水果和全谷物
+
+• 包括无脂或低脂乳制品、鱼类、禽类、豆类、坚果和植物油
+
+• 限制饱和脂肪含量高的食物。这类食物包括肥肉、全脂乳制品以及椰子油、棕榈核油和棕榈油等热带油脂。
+
+• 限制含糖饮料和甜食
+
+除了 DASH，其他生活方式的改变也有助于降低你的血压。这些改变包括保持健康体重、锻炼和不吸烟。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：用于控制高血压的饮食方法
+参见：DASH 饮食；控制高血压的饮食方法
+
+参考文献：
+  - 全谷物食品能否降低血压？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/whole-grain-foods/faq-20058417?p=1
+  - 临床试验资料库：DASH饮食: https://clinicaltrials.gov/search?intr=DASH+Diet&aggFilters=status:not%20rec
+  - DASH饮食法：高血压患者饮食指南: https://kidshealth.org/en/parents/dash-diet.html
+  - DASH饮食法：降低血压的饮食方案: https://medlineplus.gov/ency/patientinstructions/000770.htm
+  - DASH饮食法：健康饮食降低血压: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/dash-diet/art-20048456?p=1
+  - DASH 饮食计划: https://www.nhlbi.nih.gov/health/dash-eating-plan
+  - DASH饮食计划：通过饮食和生活方式降低血压: https://www.eatright.org/health/health-conditions/cardiovascular-health-heart-disease-hypertension/dash-diet-reducing-hypertension-through-diet-and-lifestyle
+  - DASH饮食计划：保持计划的小贴士: https://www.nhlbi.nih.gov/resources/tips-keep-track
+  - 如何开始DASH饮食: https://www.nhlbi.nih.gov/sites/default/files/publications/GettingStarted.pdf
+  - 健康食谱：低钠: https://medlineplus.gov/recipes/low-sodium/
+  - 健康食谱：低脂: https://medlineplus.gov/recipes/low-fat/
+  - 高血压：梅林戴尔基因: https://medlineplus.gov/genetics/condition/hypertension/
+  - DASH 饮食计划: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dietary+Approaches+To+Stop+Hypertension%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 减少盐分和钠的小贴士: https://www.nhlbi.nih.gov/sites/default/files/publications/TipsToReduceSodium.pdf
+  - 了解DASH饮食: https://medlineplus.gov/ency/patientinstructions/000784.htm
+  - 按DASH饮食计划一周: https://www.nhlbi.nih.gov/resources/week-dash-eating-plan
+  - DASH饮食计划为何有效: https://www.nhlbi.nih.gov/sites/default/files/publications/WhyDASHWorks_UpdateNov20.pdf
+  - 使用DASH饮食降低血压指南: https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dasheatingplan.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

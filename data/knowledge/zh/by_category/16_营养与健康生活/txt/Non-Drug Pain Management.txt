@@ -1,0 +1,101 @@
+非药物止痛管理
+=======
+
+分类：补充与替代疗法
+概要：服用止痛药，尤其是阿片类药物，存在风险。了解不同技术与治疗方法，以帮助你在不服用药物的情况下管理疼痛
+
+疼痛是什么？
+
+疼痛是神经系统发出的信号，表明可能存在问题。它是一种不愉快的感觉，如刺痛、麻木、灼烧或酸痛。即使疼痛的原因相同，每个人感受到的疼痛也不同。疼痛可能是尖锐的也可能是钝痛，可能会时有时无，也可能持续不断。你可能会感到身体某一部位的疼痛，比如背部、腹部、胸部、骨盆，也可能会感到全身疼痛。
+
+疼痛有两种类型：
+
+• 急性疼痛通常突然发作，由于疾病、损伤或炎症（红肿和/或发炎）引起。当病因得到治疗或痊愈时，急性疼痛通常会消失，但有时也会转变为慢性疼痛。
+
+• 慢性疼痛持续时间超过三个月或你应该痊愈的时间。它可能会导致严重问题。
+
+什么是止痛药？
+
+止痛药是能够减轻或缓解疼痛的药物。有许多种止痛药，每种都有其优点和风险。有些是非处方药（OTC），而另一些则需要处方才能获得。最强大的处方止痛药是阿片类药物。它们非常有效，但服用这些药物的人有成瘾和过量的风险。
+
+由于止痛药的副作用和风险，你可能希望首先尝试非药物治疗方法。如果你需要服药，进行一些非药物治疗可能会让你能够减少用药剂量。
+
+有哪些非药物治疗方法可以缓解疼痛？
+
+许多非药物治疗方法都可以帮助缓解疼痛。在尝试任何这些方法之前，请务必咨询你的医护人员：
+
+• 针灸涉及刺激特定的穴位。这些穴位位于身体的不同部位。针灸有不同的方法，最常见的方法是通过皮肤插入细小的针。其他方法包括使用压力、电刺激和热疗。针灸基于一种信念，即气（生命能量）沿着称为经络的路径在体内流动。从业者认为触发这些穴位可以重新平衡气。研究表明，针灸可以帮助管理某些疼痛状况。
+
+• 生物反馈技术使用电子设备来测量诸如呼吸和心率等身体功能。这教你更加意识到自己的身体功能，从而学会控制它们。例如，生物反馈设备可能会显示你的肌肉紧张度的测量值。通过观察这些测量值的变化，你可以更加意识到何时肌肉处于紧张状态，并学会放松它们。生物反馈可能有助于控制疼痛，包括慢性头痛和背部疼痛。
+
+• 电刺激涉及使用装置发送轻微的电流到神经或肌肉中。这可以通过改变或阻断疼痛信号来治疗疼痛。类型包括：
+
+• 皮肤外电刺激（TENS）
+
+• 植入式电神经刺激
+
+• 深部脑刺激或脊髓刺激
+
+• 按摩疗法是一种通过揉捏、摩擦、拍打和轻抚身体软组织的治疗方法。除了其他益处外，它可能帮助人们放松，并缓解压力和疼痛。
+
+• 正念是一种身心练习，其中你专注于某个对象、词语、短语或呼吸。这有助于你减少分心或压力的想法或感受。
+
+• 物理治疗使用诸如热疗、冷疗、运动、按摩和牵引等技术。它可以帮助控制疼痛，锻炼肌肉并恢复力量。
+
+• 心理治疗（谈话疗法）通过讨论、倾听和咨询来治疗精神和行为障碍。它也可以帮助患有疼痛的人，尤其是慢性疼痛患者，通过：
+
+• 教会他们应对技巧以更好地应对疼痛带来的压力
+
+• 应对使疼痛加剧的消极思想和情绪
+
+• 为他们提供支持
+
+• 放松疗法可以帮助减少肌肉紧张和压力，降低血压，并控制疼痛。它可能涉及全身收缩和放松肌肉。它可以与引导想象（集中注意力于积极图像）和正念结合使用。
+
+• 手术有时是治疗严重疼痛的必要手段，尤其是在脊椎问题或严重的肌肉骨骼损伤导致疼痛的情况下。手术总是伴随着风险，并不一定能有效缓解疼痛。与医护人员详细讨论所有风险和益处非常重要。
+
+MeSH：疼痛管理
+相关主题：
+  - 针灸 (https://medlineplus.gov/acupuncture.html)
+  - 脊椎按摩疗法 (https://medlineplus.gov/chiropractic.html)
+  - 慢性疼痛 (https://medlineplus.gov/chronicpain.html)
+  - 补充与整合医学 (https://medlineplus.gov/complementaryandintegrativemedicine.html)
+  - 疼痛 (https://medlineplus.gov/pain.html)
+  - 康复 (https://medlineplus.gov/rehabilitation.html)
+
+参考文献：
+  - 了解慢性疼痛和替代医学疗法的9件事: https://www.nccih.nih.gov/health/tips/things-you-should-know-about-chronic-pain-and-complementary-health-approaches
+  - 针灸：梅林PLUS健康主题: https://medlineplus.gov/acupuncture.html
+  - 替代医学 - 缓解疼痛: https://medlineplus.gov/ency/article/002064.htm
+  - 生物反馈: https://www.mayoclinic.org/tests-procedures/biofeedback/about/pac-20384664?p=1
+  - 背痛的脊椎疗法护理: https://medlineplus.gov/ency/patientinstructions/000416.htm
+  - 理疗师职业: https://www.nccih.nih.gov/health/chiropractic-in-depth
+  - 脊椎疗法：MedlinePlus 健康主题: https://medlineplus.gov/chiropractic.html
+  - 临床试验资料库：疼痛的替代和整合疗法: https://clinicaltrials.gov/search?cond=pain&term=complementary+integrative+therapies&aggFilters=status:not%20rec
+  - 背痛的认知行为疗法: https://medlineplus.gov/ency/patientinstructions/000415.htm
+  - 关于疼痛的消费者信息: https://www.nccih.nih.gov/health/pain/consumer
+  - 替代疗法能否帮助您？: https://magazine.medlineplus.gov/article/could-a-complementary-health-treatment-help-you
+  - 如何找到按摩治疗师: https://www.amtamassage.org/find-massage-therapist/
+  - 寻找从业者目录: https://www.nccaom.org/find-a-practitioner-directory/
+  - 从阿片类药物到正念：慢性疼痛的新方法: https://magazine.medlineplus.gov/article/from-opioids-to-mindfulness-a-new-approach-to-chronic-pain
+  - 磁疗止痛：你需要了解什么: https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know
+  - 管理慢性疼痛：心理学家如何帮助疼痛管理: https://www.apa.org/topics/pain/management?partner=nlm
+  - 按摩疗法：你需要了解什么: https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know
+  - 正念冥想：有效性与安全性: https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety
+  - 美国国家补充与整合健康中心: https://www.nccih.nih.gov/
+  - 非阿片类治疗: https://madeforthismoment.asahq.org/pain-management/non-opioid-treatment/
+  - 非阿片疗法: https://www.cdc.gov/overdose-prevention/manage-treat-pain/nonopioid-therapies.html
+  - 疼痛：考虑替代疗法（电子书）: https://www.nccih.nih.gov/health/pain-considering-complementary-approaches-ebook
+  - 个人故事：塞琳·苏雷兹: https://magazine.medlineplus.gov/article/personal-story-selene-suarez
+  - 非药物止痛管理: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pain+Management%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 养生功：你需要了解什么: https://www.nccih.nih.gov/health/qigong-what-you-need-to-know
+  - 康复：梅林PLUS健康主题: https://medlineplus.gov/rehabilitation.html
+  - 太极：你需要了解什么: https://www.nccih.nih.gov/health/tai-chi-what-you-need-to-know
+  - 补充与整合医学相关术语: https://www.nccih.nih.gov/health/providers/terms-related-to-complementary-and-integrative-health
+  - 健康瑜伽: https://medlineplus.gov/ency/patientinstructions/000876.htm
+  - 瑜伽：有效性与安全性: https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/nondrugpainmanagement.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

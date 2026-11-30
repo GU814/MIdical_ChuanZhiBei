@@ -1,0 +1,95 @@
+婴儿和新生儿常见问题
+==========
+
+分类：儿童与青少年
+概要：宝宝生病时，父母会很担心，但很多问题并不严重。了解如何帮助宝宝，以及更严重问题的预警信号
+
+宝宝生病时你会很担心。婴儿常见的健康问题包括感冒、咳嗽、发热和呕吐。婴儿还经常会出现皮肤问题，比如尿布疹或摇篮疮。
+
+很多这些问题并不严重。了解如何帮助生病的宝宝，并知道更严重问题的预警体征很重要。相信你的直觉——如果你担心宝宝的情况，请立即联系医护人员。
+
+MeSH：新生儿疾病
+相关主题：
+  - 婴儿健康检查 (https://medlineplus.gov/babyhealthcheckup.html)
+  - 头皮屑、摇篮帽及其他头皮状况 (https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html)
+  - 婴儿和新生儿护理 (https://medlineplus.gov/infantandnewborncare.html)
+  - 婴儿和新生儿发育 (https://medlineplus.gov/infantandnewborndevelopment.html)
+  - 婴儿和新生儿营养 (https://medlineplus.gov/infantandnewbornnutrition.html)
+  - 药物与儿童 (https://medlineplus.gov/medicinesandchildren.html)
+  - 婴儿反流 (https://medlineplus.gov/refluxininfants.html)
+  - 不常见婴儿及新生儿问题 (https://medlineplus.gov/uncommoninfantandnewbornproblems.html)
+参见：肠绞痛；尿布疹
+
+参考文献：
+  - 新生儿11种常见状况: https://www.healthychildren.org/English/ages-stages/baby/pages/Common-Conditions-in-Newborns.aspx
+  - 婴儿痤疮: https://www.mayoclinic.org/diseases-conditions/baby-acne/symptoms-causes/syc-20369880?p=1
+  - 为您的新生儿选择儿科医生: https://kidshealth.org/en/parents/find-ped.html
+  - 临床试验信息：尿布疹: https://clinicaltrials.gov/search?cond=%22Diaper+Rash%22&aggFilters=status:not%20rec
+  - 临床试验信息：婴儿、新生儿疾病: https://clinicaltrials.gov/search?cond=%22Infant,+Newborn,+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验信息：婴儿肠绞痛: https://clinicaltrials.gov/search?cond=%22Infantile+Colic%22&aggFilters=status:not%20rec
+  - 肠绞痛: https://kidshealth.org/en/parents/colic.html
+  - 哭闹与肠绞痛 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000753.htm
+  - 婴儿肠绞痛: https://familydoctor.org/condition/colic/
+  - 哭闹症状与原因: https://www.mayoclinic.org/diseases-conditions/colic/symptoms-causes/syc-20371074?p=1
+  - 婴儿普通感冒：症状与原因: https://www.mayoclinic.org/diseases-conditions/common-cold-in-babies/symptoms-causes/syc-20351651?p=1
+  - 先天性色素痣（青灰色斑点）: https://skinsight.com/skin-conditions/blue-gray-spot-mongolian-spot/?Imiw9cApl=1
+  - 咳嗽（供家长参考）: https://kidshealth.org/en/parents/childs-cough.html
+  - 表皮黑色素细胞增多症: https://medlineplus.gov/ency/article/001472.htm
+  - 尿布皮炎: https://skinsight.com/skin-conditions/diaper-dermatitis-candidiasis/?Imiw9cApl=1
+  - 尿布疹: https://medlineplus.gov/ency/article/000964.htm
+  - 尿布疹: https://www.mayoclinic.org/diseases-conditions/diaper-rash/symptoms-causes/syc-20371636?p=1
+  - 尿布疹: https://kidshealth.org/en/parents/diaper-rash.html
+  - 红屁股（刺激性尿布皮炎）: https://skinsight.com/skin-conditions/diaper-irritant-dermatitis/?Imiw9cApl=1
+  - 婴儿腹泻: https://medlineplus.gov/ency/patientinstructions/000691.htm
+  - 腹直肌分离: https://medlineplus.gov/ency/article/001602.htm
+  - 中耳炎: https://familydoctor.org/condition/ear-infection/
+  - 耳赘: https://medlineplus.gov/ency/article/003304.htm
+  - 婴儿和儿童的排泄问题或便秘: https://familydoctor.org/symptom/elimination-problems-or-constipation-in-infants-and-children/
+  - 艾普斯坦珠疹: https://medlineplus.gov/ency/article/001603.htm
+  - 新生儿毒性红斑: https://medlineplus.gov/ency/article/001458.htm
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 婴儿过度哭闹: https://medlineplus.gov/ency/article/003023.htm
+  - 交换输血: https://medlineplus.gov/ency/article/002923.htm
+  - 交换输血 - 系列: https://medlineplus.gov/ency/presentations/100018_1.htm
+  - 婴幼儿喂养问题: https://familydoctor.org/symptom/feeding-problems-in-infants-and-children/
+  - 儿童高热: https://kidshealth.org/en/parents/fever.html
+  - 婴幼儿和儿童发热: https://familydoctor.org/symptom/fever-in-infants-and-children/
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 平头综合征（位置性 plagiocephaly）: https://kidshealth.org/en/parents/positional-plagiocephaly.html
+  - 烦躁或易怒的儿童: https://medlineplus.gov/ency/article/003214.htm
+  - 如何从医生的就诊中获益: https://kidshealth.org/en/parents/talk-doctor.html
+  - 汗疱疹或针刺感（Miliaria rubra）: https://skinsight.com/skin-conditions/miliaria-rubra/infant/?Imiw9cApl=1
+  - 新生儿期激素影响: https://medlineplus.gov/ency/article/001911.htm
+  - 如何给儿童服药: https://familydoctor.org/how-to-give-your-child-medicine/
+  - 如何治疗红屁股: https://www.aad.org/public/everyday-care/itchy-skin/rash/treat-diaper-rash?NoAds
+  - 哺乳期黄疸: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html
+  - 新生儿黄疸: https://kidshealth.org/en/parents/jaundice.html
+  - 儿童健康: https://kidshealth.org/
+  - 米粒疹: https://skinsight.com/skin-conditions/milia/infant/?Imiw9cApl=1
+  - 米粒疹: https://medlineplus.gov/ency/article/001367.htm
+  - 婴幼儿和儿童口腔问题: https://familydoctor.org/symptom/mouth-problems-in-infants-and-children/
+  - 婴幼儿和儿童恶心与呕吐: https://familydoctor.org/symptom/nausea-and-vomiting-in-infants-and-children/
+  - 新生儿黄疸出院指导: https://medlineplus.gov/ency/patientinstructions/000296.htm
+  - 口腔鹅口疮: https://kidshealth.org/en/parents/thrush.html
+  - 平头综合征: https://familydoctor.org/condition/plagiocephaly/
+  - 婴儿和新生儿常见问题: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infant%2C+Newborn%2C+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 2岁以下儿童皮疹: https://medlineplus.gov/ency/article/003259.htm
+  - 给孩子服用咳嗽和感冒药是否合适？: https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds
+  - 婴儿生病？何时寻求医疗帮助: https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/healthy-baby/art-20047793?p=1
+  - 新生儿皮肤表现: https://medlineplus.gov/ency/article/002301.htm
+  - 泪管阻塞手术治疗: https://kidshealth.org/en/parents/tear-duct-obstruct-surgery.html
+  - 出牙: https://medlineplus.gov/ency/article/002045.htm
+  - 治疗呕吐：孩子呕吐时应采取的措施: https://www.healthychildren.org/English/health-issues/conditions/abdominal/pages/Treating-Vomiting.aspx
+  - 给小孩使用止咳药和感冒药需谨慎: https://www.fda.gov/drugs/safe-use-over-counter-otc-medicines-children/use-caution-when-giving-cough-and-cold-products-kids
+  - 呕吐（给家长的指南）: https://kidshealth.org/en/parents/vomit.html
+  - 婴儿健康的基本知识有哪些？: https://www.nichd.nih.gov/health/topics/infantcare/conditioninfo/basics
+  - 治疗泪管阻塞的探针检查是什么？（给家长的指南）: https://kidshealth.org/en/parents/tear_duct_probe_animation.html
+  - 如何进行泪管按摩治疗泪管阻塞？（给家长的指南）: https://kidshealth.org/en/parents/tear_duct_massage_animation.html
+  - 当您的婴儿或幼儿发烧时: https://medlineplus.gov/ency/patientinstructions/000319.htm
+  - 您的宝宝与流感: https://medlineplus.gov/ency/article/007444.htm
+  - 青少年危险行为监测系统: https://kidshealth.org/en/parents/vision.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/commoninfantandnewbornproblems.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

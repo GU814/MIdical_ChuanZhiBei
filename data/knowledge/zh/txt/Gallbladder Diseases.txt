@@ -1,0 +1,56 @@
+胆囊疾病
+====
+
+分类：消化系统
+概要：胆囊疾病始于胆汁通过胆管流动受阻。了解有关胆囊及其相关疾病的更多事实
+
+你的胆囊是一个梨形的器官，位于肝脏下方。它储存由肝脏产生的消化脂肪的液体——胆汁。当你胃和肠消化食物时，胆囊通过一条称为共同胆管的管道释放胆汁到小肠。
+
+如果你的胆汁流动被胆管阻塞，你的胆囊就容易出现问题。这种情况通常是由胆结石引起的。胆结石是胆汁中某些物质结晶形成的。虽然很少见，但你也可能患上胆囊癌。
+
+许多胆囊问题可以通过切除胆囊来解决。幸运的是，没有胆囊你也可以正常生活。胆汁有其他途径到达小肠。
+
+MeSH：胆囊疾病
+相关主题：
+  - 胆管疾病 (https://medlineplus.gov/bileductdiseases.html)
+  - 胆囊癌 (https://medlineplus.gov/gallbladdercancer.html)
+  - 胆石症 (https://medlineplus.gov/gallstones.html)
+参见：胆道疾病；胆囊切除术
+
+参考文献：
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹部超声: https://medlineplus.gov/ency/article/003777.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 急性胆囊炎: https://medlineplus.gov/ency/article/000264.htm
+  - 胆道疾病、胆囊疾病和胆石性胰腺炎: https://gi.org/topics/biliary-tract-disorders-gallbladder-disorders-and-gallstone-pancreatitis/
+  - 尿液中胆红素: https://medlineplus.gov/ency/article/003595.htm
+  - 胆囊切除术后您能推荐什么饮食？: https://www.mayoclinic.org/tests-procedures/cholecystectomy/expert-answers/gallbladder-removal-diet/faq-20057813?p=1
+  - 胆囊切除术: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/cholecystectomy
+  - 胆囊炎: https://www.mayoclinic.org/diseases-conditions/cholecystitis/symptoms-causes/syc-20364867?p=1
+  - 慢性胆囊炎: https://medlineplus.gov/ency/article/000217.htm
+  - 胆囊切除术后慢性腹泻是否值得关注？: https://www.mayoclinic.org/tests-procedures/cholecystectomy/expert-answers/gallbladder-removal/faq-20058481?p=1
+  - ClinicalTrials.gov: 胆囊切除术: https://clinicaltrials.gov/search?cond=%22Cholecystectomy%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胆囊疾病: https://clinicaltrials.gov/search?cond=%22Gallbladder+Diseases%22&aggFilters=status:not%20rec
+  - 诊断性腹腔镜检查: https://medlineplus.gov/ency/article/003918.htm
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 胆囊和胆管系统: https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/biology-of-the-liver-and-gallbladder/gallbladder-and-biliary-tract
+  - 胆囊息肉：它们会癌变吗？: https://www.mayoclinic.org/diseases-conditions/gallbladder-cancer/expert-answers/gallbladder-polyps/faq-20058450?p=1
+  - 胆囊核素扫描: https://medlineplus.gov/ency/article/003826.htm
+  - 胆囊切除术 - 腹腔镜 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000117.htm
+  - 胆囊切除术 - 开放手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000118.htm
+  - 胆囊切除术系列: https://medlineplus.gov/ency/presentations/100021_1.htm
+  - 肝胆核医学: https://www.radiologyinfo.org/en/info/hepatobiliary
+  - 低调的胆囊: https://www.health.harvard.edu/healthy-aging-and-longevity/the-humble-gallbladder
+  - 腹腔镜胆囊切除术: https://medlineplus.gov/ency/article/007371.htm
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 开放胆囊切除术: https://medlineplus.gov/ency/article/002930.htm
+  - 胆囊和胆管疾病概述: https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/overview-of-gallbladder-and-bile-duct-disorders
+  - 胆囊疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gallbladder+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 急诊胆囊手术后恢复: https://www.ahrq.gov/sites/default/files/wysiwyg/hai/tools/booklets/gallbladder-booklet.pdf
+  - 奥迪括约肌功能障碍: https://iffgd.org/gi-disorders/upper-gi-disorders/sphincter-of-oddi-dysfunction/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gallbladderdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

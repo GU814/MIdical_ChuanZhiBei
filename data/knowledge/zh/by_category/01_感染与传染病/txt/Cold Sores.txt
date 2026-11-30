@@ -1,0 +1,38 @@
+唇疱疹
+===
+
+又称：疱疹性发热；口腔单纯疱疹
+分类：感染；口腔与牙齿
+概要：了解单纯疱疹的不同类型。单纯疱疹1型引起口唇疱疹、发热性水疱或口腔疱疹。单纯疱疹2型影响生殖器区域。阅读症状介绍
+
+口唇疱疹是由传染性病毒——单纯疱疹病毒（HSV）引起的。HSV有两种类型，其中1型通常引起口腔疱疹或口唇疱疹。到20多岁时，超过一半的美国人口被1型单纯疱疹病毒感染。2型则主要影响生殖器区域。
+
+有些人感染后没有症状。但另一些人会发展出疼痛且外观不佳的口唇疱疹。口唇疱疹通常发生在口腔外部，即嘴唇周围或唇部。当它们出现在口腔内部时，通常位于牙龈或口腔顶部。它们与非传染性的口疮不同。
+
+目前尚无治愈口唇疱疹的方法。它们通常会在几周内自行消失。抗病毒药物可以帮助加速愈合过程，并且可以预防经常复发的人再次发病。其他药物可以缓解疱疹带来的疼痛和不适，包括能够麻木水疱、软化疱疹结痂或使其干燥的药膏。使用防晒唇膏保护嘴唇免受阳光直射也有帮助。
+
+MeSH：唇疱疹
+相关主题：
+  - 单纯疱疹 (https://medlineplus.gov/herpessimplex.html)
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+参见：疱疹性龈口炎；口腔疱疹
+
+参考文献：
+  - 你能否从冷疮中获得生殖器疱疹？: https://kidshealth.org/en/teens/hsv1-sores.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：口唇疱疹: https://clinicaltrials.gov/search?cond=%22Herpes+Labialis%22&aggFilters=status:not%20rec
+  - 冷疮: https://www.mayoclinic.org/diseases-conditions/cold-sore/symptoms-causes/syc-20371017?p=1
+  - 冷疮（给家长的）: https://kidshealth.org/en/parents/cold-sores.html
+  - 口腔疱疹（口唇疱疹）: https://skinsight.com/skin-conditions/orofacial-herpes-simplex-virus-hsv/?Imiw9cApl=1
+  - 儿童的冷疮：关于单纯疱疹病毒: https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/Herpes-Simplex-Virus-Cold-Sores.aspx
+  - 发热性水疱与口疮: https://www.nidcr.nih.gov/health-info/fever-blisters-canker-sores
+  - 口腔疱疹: https://medlineplus.gov/ency/article/000606.htm
+  - 疱疹性口炎: https://medlineplus.gov/ency/article/001383.htm
+  - 口腔溃疡: https://medlineplus.gov/ency/article/003059.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 唇疱疹: https://pubmed.ncbi.nlm.nih.gov/?term=%22Herpes+Labialis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/coldsores.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

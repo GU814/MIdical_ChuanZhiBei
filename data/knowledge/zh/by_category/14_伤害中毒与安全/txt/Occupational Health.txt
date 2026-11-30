@@ -1,0 +1,72 @@
+职业健康
+====
+
+分类：健康与生活方式；安全问题
+概要：职业健康问题从骨折到视力问题不一而足。采取以下预防措施以确保工作安全
+
+职业健康问题可能在工作中或因工作性质而产生。这些问题包括：
+
+• 切割伤、骨折（骨）和扭伤拉伤
+
+• 四肢缺失
+
+• 重复性运动障碍
+
+• 由噪音暴露引起的听力问题
+
+• 视力问题
+
+• 因吸入、接触或吞咽不安全物质导致的疾病
+
+• 由辐射暴露引起的疾病
+
+• 在医疗环境中接触到病菌
+
+良好的工作安全和预防措施可以降低这些问题的风险。尽量保持健康，减少压力，合理布置工作区域，并正确使用工具和装备。
+
+MeSH：职业事故；职业压力；职业损伤；职业病；职业暴露
+相关主题：
+  - 腕管综合征 (https://medlineplus.gov/carpaltunnelsyndrome.html)
+  - 人体工效学 (https://medlineplus.gov/ergonomics.html)
+  - 医护人员职业健康 (https://medlineplus.gov/occupationalhealthforhealthcareproviders.html)
+参见：员工健康；职业损伤
+
+参考文献：
+  - 年轻工人应了解的8项安全工作事项: https://www.cdc.gov/niosh/young-workers/about/index.html#cdc_health_safety_special_topic_spotlight-8-things-young-workers-should-know-about-working-safely
+  - 关于皮肤接触与效应: https://www.cdc.gov/niosh/skin-exposure/about/
+  - 背痛 - 返回工作: https://medlineplus.gov/ency/patientinstructions/000517.htm
+  - 血源性病原体和针刺预防: https://www.osha.gov/bloodborne-pathogens
+  - ClinicalTrials.gov：工伤: https://clinicaltrials.gov/search?cond=%22Accidents,+Occupational%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：职业性疾病: https://clinicaltrials.gov/search?cond=%22Occupational+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：职业暴露: https://clinicaltrials.gov/search?cond=%22Occupational+Exposure%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：职业压力: https://clinicaltrials.gov/search?cond=%22Occupational+Stress%22&aggFilters=status:not%20rec
+  - 煤工尘肺: https://medlineplus.gov/ency/article/000130.htm
+  - 寒冷与工作：类型、原因及准备: https://www.cdc.gov/niosh/cold-stress/about/
+  - 工人的眼部安全: https://www.cdc.gov/niosh/ppe/eye-safety/index.html
+  - 工作场所的坠跌: https://www.cdc.gov/niosh/falls/about/index.html
+  - 工作场所的高温压力: https://www.cdc.gov/niosh/heat-stress/about/
+  - 职业场所的铅: https://www.cdc.gov/niosh/lead/index.html
+  - 工作场所的机动车辆安全: https://www.cdc.gov/niosh/motor-vehicle/about/index.html
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - NIOSH A-Z索引（工人安全与健康信息）: https://www.cdc.gov/niosh/az/index.html
+  - NIOSH健康危害评估（HHE）项目: https://www.cdc.gov/niosh/hhe/about/
+  - 噪音与听力损失: https://www.cdc.gov/niosh/noise/
+  - 职业性哮喘: https://medlineplus.gov/ency/article/000110.htm
+  - 职业健康：环境的重要性: https://www.niehs.nih.gov/sites/default/files/health/materials/occupational_health_why_the_environment_matters_508.pdf
+  - 职业性听力损失: https://medlineplus.gov/ency/article/001048.htm
+  - 职业噪音暴露: https://www.osha.gov/noise
+  - 职业安全与健康管理局: https://www.osha.gov/
+  - 办公环境与你的安全: https://www.cdc.gov/niosh/office-environment/about/index.html
+  - 户外工作者: https://www.cdc.gov/niosh/outdoor-workers/about/index.html
+  - 职业健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Occupational+Stress%22%5Bmajr%3Anoexp%5D+OR+%22Accidents%2C+Occupational%22%5Bmajr%3Anoexp%5D+OR+%22Occupational+Diseases%22%5Bmajr%3Anoexp%5D+OR+%22Occupational+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Occupational+Exposure%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 生殖健康与工作: https://www.cdc.gov/niosh/reproductive-health/about/index.html
+  - 呼吸道保护: https://www.osha.gov/respiratory-protection
+  - 不健康的室内空气征兆: https://www.lung.org/clean-air/indoor-air/signs-unhealthy-indoor-air
+  - 硅尘与工人健康: https://www.cdc.gov/niosh/silica/about/index.html
+  - 工作场所伤害、疾病和死亡: https://www.bls.gov/iif/home.htm
+  - 工作场所暴力: https://www.osha.gov/sites/default/files/publications/FACTSHEET-WORKPLACE-VIOLENCE.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/occupationalhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

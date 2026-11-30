@@ -1,0 +1,98 @@
+多发性骨髓瘤
+======
+
+又称：浆细胞骨髓瘤
+分类：癌症；免疫系统
+概要：多发性骨髓瘤是一种起源于浆细胞的癌症，一种白细胞类型。发现多发性骨髓瘤的症状、诊断测试和治疗方法
+
+多发性骨髓瘤是一种起源于浆细胞的癌症，浆细胞是一种白血球。这些细胞是免疫系统的一部分，帮助保护身体免受细菌和其他有害物质的侵害。随着时间推移，骨髓瘤细胞会在骨髓和骨骼的固体部分积聚。
+
+目前尚不清楚多发性骨髓瘤的确切病因，但它在老年人和非裔美国人中更为常见，并且可能有家族遗传倾向。常见症状包括：
+
+• 骨痛，常出现在背部或肋骨
+
+• 骨折 (bone)
+
+• 脆弱或疲乏
+
+• 体重减轻
+
+• 经常感染和发热
+
+• 非常口渴
+
+• 经常小便
+
+医生会通过实验室检查、影像学检查和骨髓活检来诊断多发性骨髓瘤。你的治疗方案取决于疾病的进展程度以及是否有症状。如果没有症状，你可能不需要立即接受治疗。如果有症状，你可能会接受化疗、干细胞移植、放射治疗或靶向疗法。靶向疗法使用药物或其他物质攻击特定的癌细胞，同时对正常细胞的损害较小。
+
+NIH：美国国家癌症研究所
+
+MeSH：多发性骨髓瘤
+相关主题：
+  - 骨髓疾病 (https://medlineplus.gov/bonemarrowdiseases.html)
+  - 骨髓移植 (https://medlineplus.gov/bonemarrowtransplantation.html)
+  - 淋巴瘤 (https://medlineplus.gov/lymphoma.html)
+参见：淋巴浆细胞瘤；浆细胞瘤
+
+参考文献：
+  - 24小时尿蛋白: https://medlineplus.gov/ency/article/003622.htm
+  - 多发性骨髓瘤研究进展: https://www.cancer.gov/types/myeloma/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 淀粉样变: https://www.mayoclinic.org/diseases-conditions/amyloidosis/symptoms-causes/syc-20353178?p=1
+  - B和T细胞筛查: https://medlineplus.gov/ency/article/003329.htm
+  - β2微球蛋白（B2M）肿瘤标志物检测: https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - 多发性骨髓瘤能否早期发现？: https://www.cancer.org/cancer/types/multiple-myeloma/detection-diagnosis-staging/detection.html
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：多发性骨髓瘤: https://clinicaltrials.gov/search?cond=%22Multiple+Myeloma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：浆细胞瘤: https://clinicaltrials.gov/search?cond=%22Plasmacytoma%22&aggFilters=status:not%20rec
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - 批准用于多发性骨髓瘤及其他浆细胞肿瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/multiple-myeloma
+  - 游离轻链: https://medlineplus.gov/lab-tests/free-light-chains/
+  - 多发性骨髓瘤及其他浆细胞肿瘤的一般信息: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq#_3
+  - 血液免疫电泳: https://medlineplus.gov/ency/article/003541.htm
+  - 尿液免疫电泳: https://medlineplus.gov/ency/article/003592.htm
+  - 尿液免疫固定电泳: https://medlineplus.gov/ency/article/003593.htm
+  - 免疫固定血清学试验: https://medlineplus.gov/ency/article/003543.htm
+  - 整合医学和补充疗法: https://bloodcancerunited.org/blood-cancer-care/adults/integrative-medicine-complementary-therapies
+  - 多发性骨髓瘤相关统计数据: https://www.cancer.org/cancer/types/multiple-myeloma/about/key-statistics.html
+  - 多发性骨髓瘤幸存者的生活: https://www.cancer.org/cancer/types/multiple-myeloma/after-treatment/follow-up.html
+  - 单克隆丙种球蛋白病: https://www.hopkinsmedicine.org/health/conditions-and-diseases/monoclonal-gammopathies
+  - 多发性骨髓瘤: https://medlineplus.gov/ency/article/000583.htm
+  - 多发性骨髓瘤的症状与病因: https://www.mayoclinic.org/diseases-conditions/multiple-myeloma/symptoms-causes/syc-20353378?p=1
+  - 多发性骨髓瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/multiple-myeloma
+  - 多发性骨髓瘤：患者手册: https://imf-d8-prod.s3.us-west-1.wasabisys.com/resource/patient-handbook.pdf
+  - 骨髓瘤: https://seer.cancer.gov/statfacts/html/mulmy.html
+  - 骨髓瘤: https://bloodcancerunited.org/blood-cancer/myeloma
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 血清蛋白质电泳: https://medlineplus.gov/ency/article/003540.htm
+  - 免疫固定电泳血清蛋白电泳检测: https://medlineplus.gov/lab-tests/immunofixation-ife-blood-test/
+  - 多发性骨髓瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Multiple+Myeloma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 定量Bence-Jones蛋白测定: https://medlineplus.gov/ency/article/003597.htm
+  - 量化散射比浊试验: https://medlineplus.gov/ency/article/003545.htm
+  - 关于多发性骨髓瘤需询问的问题: https://www.cancer.org/cancer/types/multiple-myeloma/detection-diagnosis-staging/talking-with-doctor.html
+  - 多发性骨髓瘤的风险因素: https://www.cancer.org/cancer/types/multiple-myeloma/causes-risks-prevention/risk-factors.html
+  - 血清球蛋白电泳: https://medlineplus.gov/ency/article/003544.htm
+  - 浆细胞肿瘤的分期（包括多发性骨髓瘤）: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq#_59
+  - 血液干细胞移植在癌症治疗中的应用: https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - 用于发现多发性骨髓瘤的检查: https://www.cancer.org/cancer/types/multiple-myeloma/detection-diagnosis-staging/testing.html
+  - 治疗概览: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq#_88
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 理解多发性骨髓瘤: https://themmrf.org/multiple-myeloma/
+  - 理解您的检查结果: https://imf-d8-prod.s3.us-west-1.wasabisys.com/resource/u-testresults_0.pdf
+  - 多发性骨髓瘤的病因是什么？: https://www.cancer.org/cancer/types/multiple-myeloma/causes-risks-prevention/what-causes.html
+  - 什么是多发性骨髓瘤？: https://www.cancer.org/cancer/types/multiple-myeloma/about/what-is-multiple-myeloma.html
+  - 多发性骨髓瘤研究与治疗的新进展: https://www.cancer.org/cancer/types/multiple-myeloma/about/new-research.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/multiplemyeloma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

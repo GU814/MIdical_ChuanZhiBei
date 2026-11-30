@@ -1,0 +1,37 @@
+schema_version: 1
+request_id: 86d12bfb-18d0-42cf-b2a0-5c18f725ad43
+created_at: 2026-11-16T23:04:03+08:00
+updated_at: 2026-11-16T23:08:08+08:00
+entry_type: expand_writing
+stage_chain: [1]
+output_docx_path: C:\Users\lenovo\Desktop\作品集\第九届传智杯-AI小程序赛道-知况演示\output\86d12bfb-18d0-42cf-b2a0-5c18f725ad43\stage3\智况晓医_5分钟演讲稿_PPT逐页对照版.docx
+output_docx_user_specified: false
+current_stage: completed
+writing_mode: organize
+brief_compose: true
+target_word_count: 1100
+stages:
+  stage_0:
+    status: completed
+    completed_at: 2026-11-16T23:04:03+08:00
+    decision: expand_writing
+  stage_1:
+    status: completed
+    completed_at: 2026-11-16T23:04:03+08:00
+    output_path: sources/materials_digest.md
+    route_tag: brief-compose
+  stage_2:
+    status: skipped
+  stage_3:
+    status: skipped
+delivery:
+  route: brief-compose
+  html_path: C:\Users\lenovo\Desktop\作品集\第九届传智杯-AI小程序赛道-知况演示\output\brief-compose\智况晓医_5分钟演讲稿_PPT逐页对照版.html
+  preflight_passed: true
+  verify_passed: true
+  present_files_opened: true
+consistency_check:
+  output_files_exist: pass
+  stage_chain_complete: pass
+  last_checked_at: 2026-11-16T23:08:08+08:00
+  errors: []

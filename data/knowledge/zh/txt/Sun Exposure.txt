@@ -1,0 +1,73 @@
+日光暴露
+====
+
+又称：热伤风
+分类：皮肤、毛发与指甲
+概要：皮肤癌是美国最常见的癌症。通过避光和全年穿着防护衣物、太阳镜和防晒霜来降低风险
+
+紫外线（UV）是一种看不见的辐射。它们可以穿透皮肤并损害皮肤细胞。晒伤是皮肤受损的一种体征。晒黑同样不健康，它们在阳光照射下已经杀死了部分细胞并损伤了其他细胞之后才会出现。紫外线可以在任何季节或任何温度下造成皮肤损伤，还会引起眼部问题、皱纹、色斑和皮肤癌。
+
+保护自己：
+
+• 尽量避免在太阳最强的时候（上午10点至下午2点）外出
+
+• 使用SPF值为15或更高的防晒霜
+
+• 穿防护服
+
+• 佩戴提供100%紫外线保护的环绕式太阳镜
+
+• 避免使用日光灯和晒黑床
+
+定期检查皮肤，留意胎记、痣和斑点的大小、形状、颜色或触感的变化。这些变化是皮肤癌的体征。
+
+食品和药物管理局
+
+MeSH：防晒剂；日光浴；热伤风
+相关主题：
+  - 热相关疾病 (https://medlineplus.gov/heatillness.html)
+  - 黑色素瘤 (https://medlineplus.gov/melanoma.html)
+  - 皮肤癌 (https://medlineplus.gov/skincancer.html)
+  - 晒黑 (https://medlineplus.gov/tanning.html)
+参见：日光性角化病；热伤风；防晒剂；紫外线
+
+参考文献：
+  - 日晒唇炎: https://skinsight.com/skin-conditions/actinic-cheilitis/?Imiw9cApl=1
+  - 日光性角化病: https://medlineplus.gov/ency/article/000827.htm
+  - 日光性角化病（Solar Keratosis）: https://skinsight.com/skin-conditions/actinic-keratosis-solar-keratosis/?Imiw9cApl=1
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 日光性角化病: https://clinicaltrials.gov/search?cond=%22Keratosis,+Actinic%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：防晒剂: https://clinicaltrials.gov/search?cond=%22Sunscreening+Agents%22&aggFilters=status:not%20rec
+  - 皮肤角化瘤: https://skinsight.com/skin-conditions/cutaneous-horn/?Imiw9cApl=1
+  - 环境保护署: https://www.epa.gov/
+  - UV辐射的健康影响: https://www.epa.gov/sunsafety/health-effects-uv-radiation
+  - 如何解读防晒标签: https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels?NoAds
+  - 如何治疗晒伤: https://www.aad.org/public/everyday-care/injured-skin/burns/treat-sunburn?NoAds
+  - 光敏感与皮肤: https://www.skincancer.org/risk-factors/photosensitivity/
+  - 切特皮炎: https://skinsight.com/skin-conditions/poikiloderma-of-civatte/?Imiw9cApl=1
+  - 日光性皮炎: https://medlineplus.gov/ency/article/001477.htm
+  - 日光暴露: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sunbathing%22%5Bmajr%3Anoexp%5D+OR+%22Sunburn%22%5Bmajr%3Anoexp%5D+OR+%22Sunscreening+Agents%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 婴儿需要涂抹防晒霜吗？通常不需要: https://www.fda.gov/consumers/consumer-updates/should-you-put-sunscreen-infants-not-usually
+  - 日光过敏: https://www.mayoclinic.org/diseases-conditions/sun-allergy/symptoms-causes/syc-20378077?p=1
+  - 阳光与你的药物: https://www.fda.gov/drugs/understanding-over-counter-medicines/sun-and-your-medicine
+  - 阳光损伤: https://skinsight.com/disease-groups/sun-damage/?Imiw9cApl
+  - 防晒事实: https://www.cdc.gov/skin-cancer/sun-safety/
+  - 阳光对皮肤的影响: https://medlineplus.gov/ency/anatomyvideos/000125.htm
+  - 阳光、紫外线与眼睛: https://www.aao.org/eye-health/tips-prevention/sun
+  - 防晒衣物: https://www.skincancer.org/skin-cancer-prevention/sun-protection/sun-protective-clothing/
+  - 热伤风: https://www.mayoclinic.org/diseases-conditions/sunburn/symptoms-causes/syc-20355922?p=1
+  - 热伤风: https://skinsight.com/skin-conditions/sunburn/?Imiw9cApl=1
+  - 热伤风: https://medlineplus.gov/ency/article/003227.htm
+  - 烧伤与紫外线防护行为: https://www.cdc.gov/skin-cancer/statistics/index.html#cdc_data_surveillance_section_2-sunburn-and-uv-protective-behaviors
+  - 冬季防晒？: https://magazine.medlineplus.gov/article/sunscreen-in-the-winter
+  - 防晒：如何帮助保护皮肤免受阳光伤害: https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun
+  - 如何在阳光下保持安全：从防晒霜到太阳镜: https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses
+  - UV指数等级: https://www.epa.gov/sunsafety/uv-index-scale-0
+  - UV指数：了解风险: https://www.skincancer.org/blog/the-uv-index-know-your-risk/
+  - 维生素D: https://ods.od.nih.gov/factsheets/VitaminD-Consumer/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sunexposure.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

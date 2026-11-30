@@ -1,0 +1,75 @@
+婴儿和新生儿营养
+========
+
+分类：儿童与青少年；食品与营养
+概要：从母乳喂养到固体食物，婴儿和新生儿营养为婴儿提供成长所需的营养素。了解如何识别过敏反应
+
+食物为婴儿提供所需的能量和营养，有助于健康成长。对于婴儿来说，母乳是最好的选择。母乳含有所有必需的维生素和矿物质。如果母亲无法或不愿意母乳喂养，可以使用婴儿配方奶粉。
+
+婴儿通常在大约6个月大时准备好开始吃固体食物。请咨询医护人员以确定最适合您宝宝开始的时间。每次只引入一种新食物，可以帮助您识别可能导致宝宝过敏的食物。过敏反应可能包括皮疹、腹泻或呕吐。
+
+许多家长担心花生过敏的问题。宝宝何时可以吃含有花生的食物取决于他们患食物过敏的风险：
+
+• 大多数宝宝在大约6个月大时可以开始吃花生制品
+
+• 有轻度到中度湿疹的宝宝患食物过敏的风险较高。通常可以在6个月左右开始吃花生制品。如果您对此有疑虑，请咨询宝宝的医护人员。
+
+• 有严重湿疹或鸡蛋过敏的宝宝患花生过敏的风险较高。如果您的宝宝风险较高，请咨询宝宝的医护人员。宝宝可能需要进行过敏测试。医护人员还可以建议何时以及如何给宝宝提供花生制品。
+
+有些食物您应避免喂给宝宝：
+
+• 不要在宝宝一岁前喂食蜂蜜，因为蜂蜜中可能含有导致婴儿肉毒杆菌中毒的细菌。
+
+• 一岁前不要喂食牛乳，因为它缺乏宝宝所需的全部营养，且宝宝无法消化。
+
+• 未经巴氏杀菌的饮品或食物（如果汁、牛奶、酸奶或奶酪）可能会使孩子感染大肠杆菌。大肠杆菌是一种有害细菌，可引起严重腹泻。
+
+• 一些可能导致窒息的食物，如硬糖、爆米花、整颗坚果和葡萄（除非切碎）。不要在宝宝三岁前喂食这些食物。
+
+• 因为含有大量糖分，一岁前的宝宝不应喝果汁。
+
+MeSH：婴儿营养障碍；婴儿食物；婴儿营养生理性现象；婴儿配方奶
+相关主题：
+  - 母乳喂养 (https://medlineplus.gov/breastfeeding.html)
+  - 儿童营养 (https://medlineplus.gov/childnutrition.html)
+  - 食物过敏 (https://medlineplus.gov/foodallergy.html)
+  - 婴儿和新生儿护理 (https://medlineplus.gov/infantandnewborncare.html)
+  - 幼儿营养 (https://medlineplus.gov/toddlernutrition.html)
+
+参考文献：
+  - 帮助您顺利开始母乳喂养的小贴士: https://medlineplus.gov/ency/patientinstructions/000803.htm
+  - ClinicalTrials.gov：婴儿配方: https://clinicaltrials.gov/search?cond=infant+AND+formula&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：婴儿营养: https://clinicaltrials.gov/search?cond=infant+AND+nutrition&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：婴儿营养障碍: https://clinicaltrials.gov/search?cond=%22nutrition+disorders%22+AND+infant&aggFilters=status:not%20rec
+  - 常见的母乳喂养挑战: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Colostrum-Your-Babys-First-Meal.aspx
+  - 社区供水氟化常见问题: https://www.cdc.gov/fluoridation/faq/
+  - 牛乳 - 婴儿: https://medlineplus.gov/ency/article/002448.htm
+  - 沙门氏菌 Sakazakii: https://www.fda.gov/food/foodborne-pathogens/cronobacter-sakazakii
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - FDA 对婴儿配方奶粉 Cronobacter 感染的调查（2022年2月）: https://www.fda.gov/food/outbreaks-foodborne-illness/fda-investigation-cronobacter-infections-powdered-infant-formula-february-2022
+  - 喂养模式与饮食 - 婴儿和幼儿: https://medlineplus.gov/ency/patientinstructions/000712.htm
+  - 喂养模式与饮食 - 6个月至2岁儿童: https://medlineplus.gov/ency/patientinstructions/000713.htm
+  - 喂养您的新生儿: https://kidshealth.org/en/parents/feednewborn.html
+  - 各州食品与营养服务项目联系信息: https://www.fns.usda.gov/contacts/contact-map
+  - 婴儿配方奶粉常见问题：准备与储存: https://kidshealth.org/en/parents/formulafeed-storing.html
+  - 终身受益的健康习惯：如何实行响应式喂养: https://magazine.medlineplus.gov/article/healthy-habits-that-last-a-lifetime-how-to-practice-responsive-feeding
+  - 如何给婴儿喂奶瓶: https://kidshealth.org/en/parents/bottle-feed-video.html
+  - 如何节省婴儿配方奶粉开支: https://medlineplus.gov/ency/patientinstructions/000805.htm
+  - 婴幼儿营养: https://www.cdc.gov/infant-toddler-nutrition/index.html
+  - 婴儿肉毒杆菌中毒: https://medlineplus.gov/ency/article/001384.htm
+  - 婴儿配方奶粉 - 购买、准备、储存和喂养: https://medlineplus.gov/ency/patientinstructions/000806.htm
+  - 婴儿配方奶粉: https://medlineplus.gov/ency/article/002447.htm
+  - 家制婴儿配方奶粉安全吗？: https://kidshealth.org/en/parents/homemade-formula.html
+  - 儿童健康: https://kidshealth.org/
+  - 婴儿牛奶过敏: https://kidshealth.org/en/parents/milk-allergy.html
+  - 新生儿体重增长与营养: https://medlineplus.gov/ency/article/007302.htm
+  - 宝宝到来之后: https://www.fda.gov/food/people-risk-foodborne-illness/once-baby-arrives-food-safety-moms-be
+  - 婴儿和新生儿营养: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infant+Formula%22%5Bmajr%3Anoexp%5D+OR+%22Infant+Food%22%5Bmajr%3Anoexp%5D+OR+%22Infant+Nutrition+Disorders%22%5Bmajr%3Anoexp%5D+OR+%22Infant+Nutritional+Physiological+Phenomena%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 停止使用奶瓶: https://kidshealth.org/en/parents/no-bottles.html
+  - 父母如何应对婴儿食品中的重金属问题？: https://kidshealth.org/en/parents/heavy-metals.html
+  - 什么最适合您的宝宝喝？: https://kidshealth.org/en/parents/babies-drink.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infantandnewbornnutrition.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

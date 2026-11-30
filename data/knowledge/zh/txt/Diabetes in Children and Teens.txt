@@ -1,0 +1,88 @@
+儿童和青少年糖尿病
+=========
+
+分类：儿童与青少年；内分泌系统；糖尿病
+概要：儿童和青少年可以患1型或2型糖尿病。了解两者之间的区别
+
+直到最近，儿童和青少年中最常见的糖尿病类型是1型糖尿病。它曾被称为少年糖尿病。在1型糖尿病中，胰腺不能产生胰岛素。胰岛素是一种激素，帮助葡萄糖或糖进入细胞以提供能量。没有胰岛素，过多的糖就会留在血液中。
+
+现在，年轻的人也开始患上2型糖尿病。2型糖尿病过去被称为成人发病型糖尿病。但由于肥胖率增加，它在儿童和青少年中的发病率也逐渐上升。在2型糖尿病中，身体不能很好地产生或使用胰岛素。
+
+如果儿童超重或肥胖、有糖尿病家族史或不活跃，他们患2型糖尿病的风险更高。非洲裔美国、西班牙裔、美洲原住民/阿拉斯加原住民、亚裔美国人或太平洋岛民的儿童也面临更高的风险。为了降低儿童2型糖尿病的风险：
+
+• 维持健康的体重
+
+• 确保他们经常进行体育活动
+
+• 吃少量健康食物
+
+• 限制看电视、使用电脑和玩视频游戏的时间
+
+1型糖尿病的儿童和青少年可能需要注射胰岛素。2型糖尿病可以通过饮食和运动来控制。如果不这样做，患者可能需要服用口服降糖药或胰岛素。一种称为A1C的血液检查可以检查你对糖尿病的管理情况。
+
+MeSH：糖尿病
+相关主题：
+  - A1C（糖化血红蛋白） (https://medlineplus.gov/a1c.html)
+  - 血糖 (https://medlineplus.gov/bloodglucose.html)
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+  - 糖尿病并发症 (https://medlineplus.gov/diabetescomplications.html)
+  - 糖尿病药物 (https://medlineplus.gov/diabetesmedicines.html)
+  - 1型糖尿病 (https://medlineplus.gov/diabetestype1.html)
+  - 2型糖尿病 (https://medlineplus.gov/diabetestype2.html)
+  - 糖尿病饮食 (https://medlineplus.gov/diabeticdiet.html)
+  - 糖尿病前期 (https://medlineplus.gov/prediabetes.html)
+参见：儿童糖尿病；青少年糖尿病
+
+参考文献：
+  - A1C 测试: https://medlineplus.gov/ency/article/003640.htm
+  - A1C：MedlinePlus健康主题: https://medlineplus.gov/a1c.html
+  - 美国糖尿病协会: https://diabetes.org/
+  - 你有糖尿病时如何保持活跃: https://kidshealth.org/en/kids/sports-diabetes.html
+  - 血糖测试: https://medlineplus.gov/ency/article/003482.htm
+  - 碳水化合物与糖尿病（为父母而设）: https://kidshealth.org/en/parents/carbs-diabetes.html
+  - 临床试验信息：儿童及青少年糖尿病: https://clinicaltrials.gov/search?cond=diabetes&aggFilters=ages:child,status:not%20rec
+  - 计数碳水化合物: https://medlineplus.gov/ency/patientinstructions/000321.htm
+  - 糖尿病: https://medlineplus.gov/ency/article/001214.htm
+  - 糖尿病 - 保持活跃: https://medlineplus.gov/ency/patientinstructions/000084.htm
+  - 糖尿病 - 患病时: https://medlineplus.gov/ency/patientinstructions/000079.htm
+  - 糖尿病——何时前往急诊室: https://www.emergencyphysicians.org/article/know-when-to-go/diabetes
+  - 糖尿病与运动: https://medlineplus.gov/ency/patientinstructions/000083.htm
+  - 糖尿病检测与诊断: https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis
+  - 2型糖尿病的饮食计划: https://medlineplus.gov/ency/article/007429.htm
+  - 孩子患有糖尿病时的明智饮食: https://kidshealth.org/en/parents/meal-plans-diabetes.html
+  - 注射胰岛素的方法: https://medlineplus.gov/ency/patientinstructions/000660.htm
+  - 非孕期葡萄糖耐量试验: https://medlineplus.gov/ency/article/003466.htm
+  - 葡萄糖指数与糖尿病: https://medlineplus.gov/ency/article/003581.htm
+  - 你有糖尿病时如何上学: https://kidshealth.org/en/kids/school-diabetes.html
+  - 高血糖的自我护理: https://medlineplus.gov/ency/patientinstructions/000332.htm
+  - 如何患有1型糖尿病时保持健康: https://kidshealth.org/en/kids/treating-type1.html
+  - 胰岛素C-肽测试: https://medlineplus.gov/ency/article/003701.htm
+  - 尿酮体检测: https://medlineplus.gov/ency/article/003498.htm
+  - 血液中的酮体: https://medlineplus.gov/lab-tests/ketones-in-blood/
+  - 尿液中的酮体: https://medlineplus.gov/lab-tests/ketones-in-urine/
+  - 尿酮体测试: https://medlineplus.gov/ency/article/003585.htm
+  - 为糖尿病患儿减少指尖采血和注射胰岛素的难度: https://kidshealth.org/en/parents/injections-tests.html
+  - 孩子患有1型糖尿病时的血糖管理: https://kidshealth.org/en/parents/diabetes-control.html
+  - 糖尿病管理: https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes?dkrd=/health-information/diabetes/overview/managing-diabetes/4-steps
+  - 糖尿病药物: https://kidshealth.org/en/kids/medicines-diabetes.html
+  - 微白蛋白尿检测: https://medlineplus.gov/ency/article/003591.htm
+  - 单基因糖尿病（MODY及新生儿糖尿病）: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/monogenic-neonatal-mellitus-mody
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 低血糖性口服降糖药过量: https://medlineplus.gov/ency/article/002588.htm
+  - 预防儿童2型糖尿病: https://www.cdc.gov/diabetes/prevention-type-2/type-2-diabetes-in-kids.html
+  - 儿童和青少年糖尿病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diabetes+Mellitus%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 患有糖尿病时的零食摄入: https://medlineplus.gov/ency/patientinstructions/000322.htm
+  - 甜味剂 - 糖替代品: https://medlineplus.gov/ency/article/007492.htm
+  - 治疗2型糖尿病: https://kidshealth.org/en/parents/treating-type2.html
+  - 1型糖尿病: https://medlineplus.gov/ency/article/000305.htm
+  - 2型糖尿病 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000328.htm
+  - 2型糖尿病 - 向医生提问: https://medlineplus.gov/ency/patientinstructions/000217.htm
+  - 2型糖尿病事实问答: https://medlineplus.gov/ency/quiz/001214_3.htm
+  - 糖尿病概览: https://kidshealth.org/en/parents/understanding-diabetes-video.html
+  - 什么是1型糖尿病？: https://kidshealth.org/en/parents/type1.html
+  - 什么是2型糖尿病？: https://kidshealth.org/en/parents/type2.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/diabetesinchildrenandteens.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

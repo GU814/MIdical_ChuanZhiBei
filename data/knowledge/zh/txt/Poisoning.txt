@@ -1,0 +1,112 @@
+中毒
+===
+
+分类：中毒、毒理与环境健康；安全问题
+概要：任何有害于身体的物质都称为毒物。中毒的影响范围从短期疾病到脑损伤、昏迷甚至死亡
+
+毒物是指任何对身体有害的物质。你可能会吞咽它、吸入它、注射它，或者通过皮肤吸收它。任何物质如果摄入过多都可能有毒。毒物包括：
+
+• 剂量过高的处方药或非处方药
+
+• 非法药物过量
+
+• 燃气设备产生的二氧化碳
+
+• 家用产品，如洗衣粉或家具清洁剂
+
+• 杀虫剂
+
+• 室内或室外植物
+
+• 重金属如铅和汞
+
+中毒的影响范围从短期疾病到脑损伤、昏迷甚至死亡。为了预防中毒，重要的是按照产品标签上的指示使用和储存产品，并将危险品存放在儿童拿不到的地方。中毒的治疗取决于毒物的种类。如果你怀疑有人中毒，请立即拨打当地的中毒控制中心电话 1-800-222-1222。
+
+MeSH：中毒
+相关主题：
+  - 砷 (https://medlineplus.gov/arsenic.html)
+  - 石棉 (https://medlineplus.gov/asbestos.html)
+  - 一氧化碳中毒 (https://medlineplus.gov/carbonmonoxidepoisoning.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+  - 家庭用品 (https://medlineplus.gov/householdproducts.html)
+  - 铅中毒 (https://medlineplus.gov/leadpoisoning.html)
+  - 汞 (https://medlineplus.gov/mercury.html)
+  - 农药 (https://medlineplus.gov/pesticides.html)
+
+参考文献：
+  - 异常血红蛋白检测: https://medlineplus.gov/ency/article/003371.htm
+  - 酒精中毒: https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386?p=1
+  - 氨中毒: https://medlineplus.gov/ency/article/002759.htm
+  - 苯: https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/benzene.html
+  - 黑夜shade中毒: https://medlineplus.gov/ency/article/002887.htm
+  - 蓝夜shade中毒: https://medlineplus.gov/ency/article/002888.htm
+  - 杀虫剂中毒: https://medlineplus.gov/ency/article/002763.htm
+  - 卡拉迪姆植物中毒: https://medlineplus.gov/ency/article/002863.htm
+  - 卡拉花: https://medlineplus.gov/ency/article/002864.htm
+  - 油菜籽油过量: https://medlineplus.gov/ency/article/002768.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 化学品紧急情况准备: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/chemical-emergency.html
+  - ClinicalTrials.gov：中毒: https://clinicaltrials.gov/search?cond=%22Poisoning%22&aggFilters=status:not%20rec
+  - 铜中毒: https://medlineplus.gov/ency/article/002496.htm
+  - 氰化物: https://centerforhealthsecurity.org/sites/default/files/2023-02/cyanide.pdf
+  - 洗衣粉中毒: https://medlineplus.gov/ency/article/002777.htm
+  - 天门冬中毒: https://medlineplus.gov/ency/article/002866.htm
+  - 吞咽泥土: https://medlineplus.gov/ency/article/002840.htm
+  - 下水道清洁剂中毒: https://medlineplus.gov/ency/article/002779.htm
+  - 下水道开启剂中毒: https://medlineplus.gov/ency/article/002780.htm
+  - 象耳芋中毒: https://medlineplus.gov/ency/article/002867.htm
+  - 乙醇中毒: https://medlineplus.gov/ency/article/002644.htm
+  - 乙二醇血液检测: https://medlineplus.gov/ency/article/003564.htm
+  - 乙二醇中毒: https://medlineplus.gov/ency/article/000774.htm
+  - 寻找毒物控制中心: https://poisonhelp.hrsa.gov/poison-centers/find-poison-center
+  - 狗舌草中毒: https://medlineplus.gov/ency/article/002878.htm
+  - 汽油中毒: https://medlineplus.gov/ency/article/002806.htm
+  - 胃吸引术: https://medlineplus.gov/ency/article/003882.htm
+  - 家庭安全：预防中毒（给父母的）: https://kidshealth.org/en/parents/safety-poisoning.html
+  - 烃类肺炎: https://medlineplus.gov/ency/article/001083.htm
+  - 农药紧急情况处理: https://www.epa.gov/rodenticides/case-pesticide-emergency
+  - 碘中毒: https://medlineplus.gov/ency/article/002658.htm
+  - 布朗芋中毒: https://medlineplus.gov/ency/article/002870.htm
+  - 圣婴果中毒: https://medlineplus.gov/ency/article/002871.htm
+  - 金丝桃中毒: https://medlineplus.gov/ency/article/002881.htm
+  - 煤油中毒: https://medlineplus.gov/ency/article/002807.htm
+  - 打火机燃料中毒: https://medlineplus.gov/ency/article/002833.htm
+  - 铃兰中毒: https://medlineplus.gov/ency/article/002882.htm
+  - 马拉硫磷中毒: https://medlineplus.gov/ency/article/002834.htm
+  - 甲醇检测: https://medlineplus.gov/ency/article/003563.htm
+  - 悬钩子中毒: https://medlineplus.gov/ency/article/002883.htm
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 全国中毒数据系统（NPDS）年度报告: https://www.poisoncenters.org/annual-reports
+  - 尼古丁中毒: https://medlineplus.gov/ency/article/002510.htm
+  - 罗望子中毒: https://medlineplus.gov/ency/article/002884.htm
+  - 烤箱清洁剂中毒: https://medlineplus.gov/ency/article/002800.htm
+  - 中毒概述: https://www.merckmanuals.com/home/injuries-and-poisoning/poisoning/overview-of-poisoning
+  - 对二氯苯中毒: https://medlineplus.gov/ency/article/002902.htm
+  - 帕拉奎特中毒: https://medlineplus.gov/ency/article/007834.htm
+  - 菲洛登顿芋中毒: https://medlineplus.gov/ency/article/002872.htm
+  - 一品红植物暴露: https://medlineplus.gov/ency/article/002885.htm
+  - 中毒预防: https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Poison-Prevention.aspx
+  - 逐间房防中毒：杀虫剂中毒预防检查清单: https://www.epa.gov/sites/default/files/2015-10/documents/roombyroom-checklist.pdf
+  - 中毒: https://familydoctor.org/condition/poisoning/
+  - 中毒: https://medlineplus.gov/ency/patientinstructions/000718.htm
+  - 中毒急救: https://medlineplus.gov/ency/article/007579.htm
+  - 中毒急救: https://www.mayoclinic.org/first-aid/first-aid-poisoning/basics/art-20056657?p=1
+  - 中毒：你能做什么: https://poisonhelp.hrsa.gov/what-you-can-do
+  - 马齿苋中毒: https://medlineplus.gov/ency/article/002874.htm
+  - 马铃薯植物中毒 - 绿色块茎和发芽部分: https://medlineplus.gov/ency/article/002875.htm
+  - 预防提示 -- 中毒求助: https://poisonhelp.hrsa.gov/what-you-can-do/prevention-tips
+  - 中毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22Poisoning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 先看标签！保护家庭安全: https://www.epa.gov/sites/default/files/2016-02/documents/household.pdf
+  - 先看标签！保护您的宠物: https://www.epa.gov/sites/default/files/2016-02/documents/pets.pdf
+  - 罗布麻叶中毒: https://medlineplus.gov/ency/article/002876.htm
+  - 斯特克辛: https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/strychnine.html
+  - 四氢唑啉中毒: https://medlineplus.gov/ency/article/002590.htm
+  - 马桶清洁剂和除臭剂中毒: https://medlineplus.gov/ency/article/002743.htm
+  - 毒理学筛查: https://medlineplus.gov/ency/article/003578.htm
+  - 柳叶中毒: https://medlineplus.gov/ency/article/002877.htm
+  - 锌中毒: https://medlineplus.gov/ency/article/002570.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/poisoning.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

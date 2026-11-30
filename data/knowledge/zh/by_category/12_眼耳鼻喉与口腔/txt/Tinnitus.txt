@@ -1,0 +1,63 @@
+耳鸣
+===
+
+分类：耳鼻喉
+概要：耳鸣通常被描述为耳内有响铃声，但也可以表现为轰鸣、嘶嘶或嗡嗡声。了解其多种原因
+
+耳鸣通常被描述为耳朵里有响铃声。也可能听起来像轰鸣、咔嚓、嘶嘶或嗡嗡声。声音可能轻柔或响亮，高音或低音。你可能会在一侧或两侧耳朵听到这种声音。
+
+数百万美国人患有耳鸣。对于严重耳鸣的人来说，他们可能在听觉、工作甚至睡眠方面遇到困难。
+
+耳鸣的原因包括：
+
+• 老年人听力下降
+
+• 长时间暴露于噪音中
+
+• 耳部和鼻窦感染
+
+• 心脏或血管问题
+
+• 梅尼埃病
+
+• 脑肿瘤
+
+• 女性激素变化
+
+• 甲状腺问题
+
+• 某些药物
+
+治疗取决于病因。治疗方法可能包括助听器、声音掩蔽装置、药物以及学习如何应对噪音的方法。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：耳鸣
+相关主题：
+  - 听力障碍和耳聋 (https://medlineplus.gov/hearingdisordersanddeafness.html)
+
+参考文献：
+  - 美国耳鸣协会: https://www.ata.org/
+  - 响亮的音乐会伤害我的耳朵吗？: https://kidshealth.org/en/kids/rock-music.html
+  - ClinicalTrials.gov: 耳鸣: https://clinicaltrials.gov/search?cond=%22Tinnitus%22&aggFilters=status:not%20rec
+  - 寻找耳鼻喉科医生: https://members.audiology.org/cvweb/cgi-bin/memberdll.dll/info?wrp=find-an-audiologist.htm
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 银杏: https://www.nccih.nih.gov/health/ginkgo
+  - 耳鸣的评估: https://www.ata.org/about-tinnitus/why-are-my-ears-ringing/measuring-tinnitus/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 噪音投诉：应对耳鸣: https://newsinhealth.nih.gov/2022/05/noise-complaints
+  - 耳鸣: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tinnitus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 支持小组目录: https://vestibular.org/support-groups/
+  - 耳鸣的治疗和治疗方法: https://www.ata.org/about-tinnitus/therapy-and-treatment-options/
+  - 耳鸣: https://www.enthealth.org/conditions/tinnitus/
+  - 耳鸣: https://medlineplus.gov/ency/article/003043.htm
+  - 耳鸣: https://www.nidcd.nih.gov/health/tinnitus
+  - 耳鸣患者导航: https://ata.org/wp-content/uploads/2019/09/Spring-2018-25.pdf
+  - 视频眼震图（VNG）: https://medlineplus.gov/lab-tests/videonystagmography-vng/
+  - 什么治疗方法能帮助耳鸣？: https://www.nidcd.nih.gov/health/tinnitus#5
+  - 为什么我的耳朵嗡嗡响？: https://www.ata.org/about-tinnitus/why-are-my-ears-ringing/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tinnitus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

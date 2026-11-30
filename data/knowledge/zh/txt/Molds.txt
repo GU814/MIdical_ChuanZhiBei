@@ -1,0 +1,47 @@
+霉菌
+===
+
+又称：真菌
+分类：中毒、毒理与环境健康
+概要：如果你家有潮湿的地方，可能会长霉菌。如黑霉等霉菌可导致健康问题。了解更多
+
+霉菌是真菌的一种，可以在室内和室外找到。它们在温暖、潮湿和湿度较高的环境中生长得最好。如果你的家里有潮湿或湿透的地方，很可能会长霉。
+
+霉菌会引起健康问题。吸入或接触霉菌或霉菌孢子可能会引起敏感人群的过敏反应或哮喘发作。霉菌还会导致真菌性感染。此外，暴露在霉菌下还可能刺激你的眼睛、皮肤、鼻腔、咽喉和肺部。
+
+疾病控制与预防中心（CDC）
+
+MeSH：真菌
+相关主题：
+  - 曲霉病 (https://medlineplus.gov/aspergillosis.html)
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 组织胞浆菌病 (https://medlineplus.gov/histoplasmosis.html)
+  - 谷热病（球孢子菌病） (https://medlineplus.gov/valleyfever.html)
+
+参考文献：
+  - 过敏症、哮喘与霉菌: https://medlineplus.gov/ency/patientinstructions/000488.htm
+  - 美国变态反应、哮喘和免疫学会: https://www.aaaai.org/
+  - 关于霉菌和湿度的简明指南: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 关于Stachybotrys chartarum的事实: https://www.cdc.gov/mold-health/data-research/facts-stats/
+  - 寻找过敏科/免疫科医生: https://allergist.aaaai.org/find/
+  - 隐患清除：家庭中毒素的清理: https://newsinhealth.nih.gov/2022/05/hidden-hazards
+  - 防止和控制霉菌潮湿的建议: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home#tab-6
+  - 霉菌: https://www.niehs.nih.gov/health/topics/agents/mold
+  - 霉菌: https://www.cdc.gov/mold-health/about/
+  - 霉菌过敏: https://www.aaaai.org/conditions-treatments/allergies/mold-allergy
+  - 学校室内空气质量与霉菌: https://www.epa.gov/mold/mold-and-indoor-air-quality-schools
+  - 霉菌与您的家: https://www.epa.gov/mold/mold-and-your-home
+  - 霉菌清理指南与建议: https://www.cdc.gov/mold-health/about/clean-up.html
+  - 霉菌图片库: https://www.epa.gov/mold/mold-image-library
+  - 食物上的霉菌：危险吗？: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous
+  - 发霉奶酪：还能吃吗？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/food-and-nutrition/faq-20058492?p=1
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 霉菌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fungi%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/molds.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

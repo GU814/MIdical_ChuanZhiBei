@@ -1,0 +1,93 @@
+出血性卒中
+=====
+
+又称：Intracerebral Hemorrhage. 脑内出血；Subarachnoid Hemorrhage. 蛛网膜下腔出血
+分类：血液、心脏与循环；脑与神经
+概要：出血性卒中是指血管破裂并在脑内出血。了解出血性卒中的症状及其背后的遗传因素
+
+什么是出血性卒中？
+
+卒中是由于脑部某部分的血液供应中断所引起的。你的脑细胞无法从血液中获取所需的氧气和营养，几分钟内就会开始死亡。这可能导致脑部永久性损伤、长期残疾甚至死亡。
+
+卒中有两种主要类型：缺血性和出血性。出血性卒中较为少见但通常更为严重。它发生在脑部血管破裂时，导致脑内或脑周围出血（出血）。这种出血会增加颅内压力并损害脑组织。几分钟内，脑细胞开始死亡。
+
+出血性卒中的类型有哪些？
+
+出血性卒中根据出血发生的部位分类：
+
+• 脑内出血。出血直接发生在脑组织中。这是最常见的出血性卒中类型。
+
+• 蛛网膜下腔出血。出血发生在脑和覆盖其表面的薄层组织之间的空间。这通常发生在动脉（称为动脉瘤）在脑表面的一个薄弱部位破裂时。
+
+出血性卒中的病因有哪些？
+
+常见原因包括：
+
+• 动脉瘤。动脉壁上的一个薄弱点膨胀或“气球状”，可能破裂。
+
+• 动静脉畸形（AVM）。一组异常血管团在脑内破裂。
+
+• 高血压（高血压）。长期来看，它会削弱血管壁并增加其破裂的风险。
+
+• 头部创伤。脑部受伤可能导致出血。
+
+出血性卒中的症状有哪些？
+
+卒中症状通常突然出现。包括：
+
+• 突然面部、手臂或腿部（尤其是身体一侧）麻木或无力
+
+• 突然言语不清，理解语言困难
+
+• 突然视力模糊或丧失一只或两只眼睛的视力
+
+• 突然行走困难、头晕、失去平衡或协调能力
+
+• 突然剧烈头痛且无明显原因
+
+F.A.S.T.测试可以帮助你记住如果怀疑有人发生卒中时需要留意的症状。想想“FAST”，注意以下几点：
+
+• 微笑时面部一侧下垂。
+
+• 抬起手臂时一侧手臂无力，另一侧手臂下垂。
+
+• 说话含糊不清或奇怪。
+
+• 时间紧迫，立即拨打911。
+
+出血性卒中是如何诊断的？
+
+为了做出诊断，医护人员可能会进行体格检查、询问你的症状和病史，并使用影像学检查来查看脑内是否有出血。
+
+出血性卒中是如何治疗的？
+
+尽快治疗卒中非常重要。对于出血性卒中，第一步是找出脑内出血的原因并加以止血。治疗可能包括药物治疗，而在某些情况下，则需要手术来止血或减轻对脑部的压力。
+
+卒中之后，康复可以帮助人们恢复失去的能力并重新获得独立。
+
+出血性卒中可以预防吗？
+
+预防卒中的最好方法是通过健康的生活方式改变降低风险。如果生活方式的改变不够充分，医护人员可能会开药来帮助管理你的危险因素。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：出血性卒中
+参见：脑出血；Subarachnoid Hemorrhage. 蛛网膜下腔出血
+
+参考文献：
+  - 脑血管淀粉样变: https://medlineplus.gov/ency/article/000719.htm
+  - 临床试验资料库：出血性中风: https://clinicaltrials.gov/search?cond=%22Hemorrhagic+Stroke%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 脑内出血: https://clinicaltrials.gov/search?cond=%22Intracranial+Hemorrhages%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 蛛网膜下腔出血: https://clinicaltrials.gov/search?cond=%22Subarachnoid+Hemorrhage%22&aggFilters=status:not%20rec
+  - COL4A1相关的脑小血管病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/col4a1-related-brain-small-vessel-disease
+  - 家族性脑室发育不全：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-porencephaly
+  - 出血性中风（出血）: https://www.stroke.org/en/about-stroke/types-of-stroke/hemorrhagic-strokes-bleeds
+  - 预防中风: https://medlineplus.gov/ency/patientinstructions/000678.htm
+  - 出血性卒中: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hemorrhagic+Stroke%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 中风-出院指导: https://medlineplus.gov/ency/patientinstructions/000132.htm
+  - 蛛网膜下腔出血: https://medlineplus.gov/ency/article/000701.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hemorrhagicstroke.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

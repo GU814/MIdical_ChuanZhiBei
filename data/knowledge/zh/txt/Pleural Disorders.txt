@@ -1,0 +1,77 @@
+胸膜疾病
+====
+
+分类：肺与呼吸
+概要：胸膜是包裹肺部外层的组织。胸膜障碍包括胸膜炎、胸腔积液和气胸。了解更多
+
+你的胸膜是一层薄而大的组织，包裹在肺的外面，并且覆盖在胸腔内壁上。胸膜分为内外两层之间有一个非常薄的空间。通常情况下，这个空间里会有一些少量的液体。这些液体有助于两层胸膜在你呼吸时能够平滑地滑动。
+
+胸膜障碍包括：
+
+• 胸膜炎 - 胸膜炎症会导致呼吸时出现锐痛
+
+• 胸腔积液 - 胸膜空间内过多的液体
+
+• 气胸 - 胸膜空间内积聚过多空气或气体
+
+• 血胸 - 胸膜空间内积聚过多血液
+
+许多不同的状况都可能导致胸膜问题。病毒感染是胸膜炎最常见的原因。心力衰竭是胸腔积液最常见的原因。肺部疾病，如慢性阻塞性肺疾病（COPD）、结核病和急性肺损伤，会导致气胸。胸部受伤是血胸最常见的原因。治疗的重点在于移除胸膜空间内的液体、空气或血液，缓解症状，并治疗潜在的病因。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：胸膜疾病
+相关主题：
+  - 呼吸问题 (https://medlineplus.gov/breathingproblems.html)
+  - 气胸 (https://medlineplus.gov/collapsedlung.html)
+  - 肺部疾病 (https://medlineplus.gov/lungdiseases.html)
+参见：胸腔积液；胸膜炎；气胸；胸腔穿刺术
+
+参考文献：
+  - 美国肺协会: https://www.lung.org/
+  - 心肺综合征概述: https://www.cancer.gov/about-cancer/treatment/side-effects/cardiopulmonary-pdq#_1
+  - 病因及危险因素: https://www.nhlbi.nih.gov/health/pleural-disorders/causes
+  - 胸部CT: https://medlineplus.gov/ency/article/003788.htm
+  - 胸部MRI: https://medlineplus.gov/ency/article/003794.htm
+  - 胸腔引流管置入: https://medlineplus.gov/ency/article/002947.htm
+  - 胸腔引流管置入 - 系列: https://medlineplus.gov/ency/presentations/100008_1.htm
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - 淋巴胸腔积液: https://kidshealth.org/en/parents/chylothorax.html
+  - 临床试验数据库：胸膜疾病: https://clinicaltrials.gov/search?cond=%22Pleural+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验数据库：胸腔积液: https://clinicaltrials.gov/search?cond=%22Pleural+Effusion%22&aggFilters=status:not%20rec
+  - 临床试验数据库：胸膜炎: https://clinicaltrials.gov/search?cond=%22Pleurisy%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：气胸: https://clinicaltrials.gov/search?cond=%22Pneumothorax%22&aggFilters=status:not%20rec
+  - 临床试验数据库：胸腔穿刺术: https://clinicaltrials.gov/search?cond=%22Thoracentesis%22&aggFilters=status:not%20rec
+  - 肺萎陷（气胸）: https://medlineplus.gov/ency/article/000087.htm
+  - 肺萎陷：梅林PLUS健康主题: https://medlineplus.gov/collapsedlung.html
+  - 胸腔积液细胞学检查: https://medlineplus.gov/ency/article/003866.htm
+  - 脓胸: https://medlineplus.gov/ency/article/000123.htm
+  - 血胸: https://medlineplus.gov/ency/article/000126.htm
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 肺部手术: https://medlineplus.gov/ency/article/002956.htm
+  - 肺部手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000242.htm
+  - 恶性胸腔积液: https://www.cancer.gov/about-cancer/treatment/side-effects/cardiopulmonary-pdq#_210
+  - 播散性胸膜肿瘤: https://medlineplus.gov/ency/article/000117.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 开放性胸膜活检: https://medlineplus.gov/ency/article/003863.htm
+  - 胸腔积液: https://medlineplus.gov/ency/article/000086.htm
+  - 胸腔积液分析: https://medlineplus.gov/ency/article/003624.htm
+  - 胸腔积液分析: https://medlineplus.gov/lab-tests/pleural-fluid-analysis/
+  - 胸腔积液培养: https://medlineplus.gov/ency/article/003725.htm
+  - 胸腔积液革兰染色: https://medlineplus.gov/ency/article/003722.htm
+  - 胸腔积液涂片: https://medlineplus.gov/ency/article/003721.htm
+  - 胸膜针吸活检: https://medlineplus.gov/ency/article/003862.htm
+  - 胸膜炎: https://medlineplus.gov/ency/article/001371.htm
+  - 气胸: https://www.mayoclinic.org/diseases-conditions/pneumothorax/symptoms-causes/syc-20350367?p=1
+  - 婴儿肺萎陷: https://medlineplus.gov/ency/article/007312.htm
+  - 肺萎陷系列: https://medlineplus.gov/ency/presentations/100150_1.htm
+  - 自发性原发性气胸：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/primary-spontaneous-pneumothorax/
+  - 胸膜疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pleural+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 胸腔穿刺术: https://medlineplus.gov/ency/article/003420.htm
+  - 胸膜疾病有哪些？: https://www.nhlbi.nih.gov/health/pleural-disorders
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pleuraldisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

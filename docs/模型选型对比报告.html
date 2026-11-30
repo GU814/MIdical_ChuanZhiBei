@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>开源医疗大模型选型对比 · HuatuoGPT-o1 / Med-ChatGLM / QiZhenGPT / 当前项目模型</title>
+<style>
+:root{--ink:#0f2a4a;--sub:#4a6a8a;--line:#d7e3f0;--soft:#f4f8fd;--acc:#1e5fa8;--warn:#a33a2a;--ok:#1b6b3a}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:14px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:38px 30px 72px}
+h1{font-size:23px;margin:0 0 6px;font-weight:700}
+.sub{color:var(--sub);font-size:13px;margin-bottom:8px}
+h2{font-size:16px;margin:34px 0 12px;font-weight:600;padding-left:10px;border-left:3px solid var(--acc)}
+h3{font-size:14px;margin:20px 0 10px;font-weight:600}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 4px}
+th{background:var(--soft);color:var(--sub);font-weight:600;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+td.c,th.c{text-align:center}
+tr:hover td{background:#fbfdff}
+.tag{display:inline-block;padding:1px 7px;border-radius:10px;font-size:11.5px;font-weight:600;line-height:1.7}
+.t-ok{background:#e8f5ec;color:var(--ok)}
+.t-no{background:#fbeae6;color:var(--warn)}
+.t-mid{background:#eef4fb;color:var(--acc)}
+.t-na{background:#f1f0ec;color:#6b6a66}
+.card{border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:16px 0;background:#fff}
+.card.warn{border-color:#e8c4bb;background:#fdf8f6}
+.card.key{border-color:var(--acc);background:#f7fbff}
+.note{color:var(--sub);font-size:12.5px;margin-top:8px}
+ul{margin:8px 0;padding-left:20px}li{margin:5px 0}
+b{color:var(--acc)}
+.num{font-variant-numeric:tabular-nums}
+.big{font-size:19px;font-weight:700}
+.bad{color:var(--warn);font-weight:700}
+.good{color:var(--ok);font-weight:700}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>开源医疗大模型选型对比</h1>
+<div class="sub">HuatuoGPT-o1-7B · Med-ChatGLM · QiZhenGPT · 当前项目模型（HuatuoGPT-o1-7B / 原基线 Qwen2.5-7B）</div>
+<div class="sub">评估环境：本机 Ollama 0.33.1 · RTX 4060 Laptop 8GB · 2026-10-17 · 数据来源见文末附录</div>
+
+<div class="card warn">
+<h3 style="margin-top:0">⚠️ 两处前提更正（否则整张表会失真）</h3>
+<ul>
+<li><b>「检索精确率 / 召回率」不是大模型的指标。</b>它属于检索层（嵌入模型 + 分块 + 阈值）。Med-ChatGLM、QiZhenGPT、HuatuoGPT-o1 本质都是<strong>纯生成模型，自身没有检索器</strong>。这一维度只有你的项目具备（ChromaDB + 嵌入模型），因此表中该列四个"模型"得分相同——因为它们共用同一条检索链路。</li>
+<li><b>你项目当前用的就是 HuatuoGPT-o1-7B</b>（feat_3 分支，32 小时前已切换）。所以第 4 列取<b>原基线 Qwen2.5-7B-Instruct</b>，否则是"自己比自己"。</li>
+</ul>
+</div>
+
+<h2>一、七维度总表</h2>
+<table>
+<tr><th>维度</th><th>HuatuoGPT-o1-7B</th><th>Med-ChatGLM</th><th>QiZhenGPT</th><th>当前项目（原基线 Qwen2.5-7B）</th></tr>
+
+<tr>
+<td><b>底座与规模</b></td>
+<td>Qwen2.5-7B（7.6B）<br>另有 8B/70B/72B</td>
+<td>ChatGLM-6B（6B）</td>
+<td>Chinese-LLaMA-Plus-7B / CaMA-13B / ChatGLM-6B</td>
+<td>Qwen2.5-7B（7.6B）</td>
+</tr>
+
+<tr>
+<td><b>权重形态</b></td>
+<td><span class="tag t-ok">全量权重 + 官方/社区 GGUF</span><br>HF 可直接拉、可 Ollama 一键跑</td>
+<td><span class="tag t-mid">全量 13.4GB</span><br>仅百度网盘 / GoogleDrive，无 HF 标准仓</td>
+<td><span class="tag t-no">仅 LoRA</span><br>需自行下载 base 再用 merge 脚本合并</td>
+<td><span class="tag t-ok">全量权重 + 大量 GGUF</span></td>
+</tr>
+
+<tr>
+<td><b>许可证</b></td>
+<td><span class="tag t-ok">Apache-2.0 可商用</span></td>
+<td><span class="tag t-no">仅供学术研究，严禁商用</span></td>
+<td><span class="tag t-no">仅供学术研究，严禁商用</span></td>
+<td><span class="tag t-ok">Apache-2.0 可商用</span></td>
+</tr>
+
+<tr>
+<td><b>响应速度</b><br><span class="note">本机实测</span></td>
+<td class="num">整轮 <b>7,285 ms</b><br>TTFT 5,202 ms<br>P95 13,878 ms</td>
+<td><span class="tag t-na">未实测</span><br>老架构 ChatGLM-6B，无官方量化，预计慢于上表</td>
+<td><span class="tag t-na">未实测</span><br>13B 版本显存/耗时显著更高</td>
+<td class="num">整轮 <b>4,761 ms</b><br>TTFT 2,731 ms<br>P95 8,950 ms</td>
+</tr>
+
+<tr>
+<td><b>检索精确率 / 召回率</b><br><span class="note">共用同一检索层</span></td>
+<td colspan="3" class="c" style="background:#fdf8f6">
+<span class="bad">Hit@5 = 45.5% · MRR = 0.289 · P@5 = 9.1%</span><br>
+<span class="note">三者完全相同——检索由嵌入模型决定，与生成模型无关</span>
+</td>
+<td class="c" style="background:#fdf8f6">
+<span class="bad">Hit@5 = 45.5% · MRR = 0.289 · P@5 = 9.1%</span><br>
+<span class="note">同上</span>
+</td>
+</tr>
+
+<tr>
+<td><b>医学适配</b></td>
+<td>医学<b>推理</b>（CoT，验证器 + PPO），中英双语<br>未公开针对中文问诊的医评分数</td>
+<td>cMeKG 知识图谱 + GPT-3.5 生成指令<br><span class="note">README 自述"模型效果有限"</span></td>
+<td>启真知识库<b>约 103.8 万条</b>指令<br>药品适应症：91.5% / 83.0% / 72.3%<br>疾病临床表现：95%<br><span class="tag t-ok">唯一有公开医评数据</span></td>
+<td>通用模型，<b>无医学微调</b><br>医学知识靠 RAG 与提示词补</td>
+</tr>
+
+<tr>
+<td><b>可扩展性 / 集成难度</b></td>
+<td><span class="tag t-ok">最低</span> 标准 chat template<br>改 3 行 .env 即可切换</td>
+<td><span class="tag t-no">高</span> ChatGLM 旧模板，system role 支持弱<br>需 trust_remote_code，依赖版本漂移坑多</td>
+<td><span class="tag t-no">最高</span> base + LoRA + merge 三段式<br>链路最长、最易出错</td>
+<td><span class="tag t-ok">最低</span></td>
+</tr>
+
+<tr>
+<td><b>社区与维护</b></td>
+<td>2024-12 发布，HF 有官方权重与多份社区 GGUF<br>仓库后续更新少，但生态可用</td>
+<td><span class="tag t-no">已停更</span> 2023-05<br>README 自荐改用 ChatGLM 官方微调方案</td>
+<td><span class="tag t-no">模型停更</span> 2023-06<br>2024-08 仅更新商业产品 MedCopilot</td>
+<td><span class="tag t-ok">高度活跃</span>，量化版本齐全</td>
+</tr>
+</table>
+<div class="note">「未实测」项为定性判断，未在本机运行，不参与横向打分；本文不引用未经验证的第三方跑分。</div>
+
+<h2>二、决定性发现：瓶颈不在生成模型，在嵌入模型</h2>
+
+<div class="card key">
+<p style="margin-top:0">我用你项目<b>真实的分块函数 + 真实的 22 条患者式提问</b>测了检索链路，发现当前嵌入模型
+<code>nomic-embed-text</code> 对中文的<b>语义区分能力已基本丧失</b>：</p>
+<table style="margin-top:6px">
+<tr><th>文本对</th><th class="c">nomic-embed-text</th><th class="c">bge-m3</th><th>应有表现</th></tr>
+<tr><td>"哮喘急性发作怎么办" ↔ "吃药吃多了怎么办"</td><td class="c num bad">0.9989</td><td class="c num good">0.5731</td><td>毫不相关，应显著偏低</td></tr>
+<tr><td>"高血压患者要低盐饮食" ↔ "糖尿病饮食控制"</td><td class="c num bad">0.8501</td><td class="c num good">0.5592</td><td>同语言不同主题，应偏低</td></tr>
+<tr><td>"高血压患者要低盐饮食" ↔ 英文同义句</td><td class="c num bad">0.4014</td><td class="c num good">0.7359</td><td>同义跨语言，应偏高</td></tr>
+</table>
+<p class="note">nomic 下"无关中文（0.85）"竟比"同义英文（0.40）"更相似——向量空间已塌缩。加 nomic 官方任务前缀
+<code>search_query:</code> 后仍为 0.9991，无改善。</p>
+</div>
+
+<h3>换用 bge-m3（多语言，1024 维）后，同一批 22 条查询的检索指标</h3>
+<table>
+<tr><th>指标</th><th class="c">nomic-embed-text</th><th class="c">bge-m3</th><th class="c">提升</th></tr>
+<tr><td>Hit@1</td><td class="c num">22.7%</td><td class="c num good">100.0%</td><td class="c num good">+77.3 pp</td></tr>
+<tr><td>Hit@3</td><td class="c num">27.3%</td><td class="c num good">100.0%</td><td class="c num good">+72.7 pp</td></tr>
+<tr><td><b>Hit@5（召回率）</b></td><td class="c num bad">45.5%</td><td class="c num good">100.0%</td><td class="c num good">+54.5 pp</td></tr>
+<tr><td>MRR</td><td class="c num">0.289</td><td class="c num good">1.000</td><td class="c num good">+71.1 pp</td></tr>
+<tr><td>Precision@5</td><td class="c num">9.1%</td><td class="c num good">20.0%</td><td class="c num good">+10.9 pp</td></tr>
+</table>
+<div class="note">每条查询仅标注 1 个正确片段，故 P@5 的理论上限就是 20%（1/5）——bge-m3 已达上限。
+本次测试使用独立临时库，<b>你的正式索引未被改动</b>（仍为 92 片段 / nomic 768 维）。</div>
+
+<div class="card">
+<p style="margin:0"><b>这解释了此前所有"模型表现不佳"的疑点：</b></p>
+<ul>
+<li>引用标注率 0%（模型拿到的片段本身就不对题，无内容可引）</li>
+<li>零命中兜底只有 20%（检索总能返回 5 条"看起来 0.6 分以上"的无关片段，触发不了"零命中"分支）</li>
+<li>"咳嗽有痰吃什么药"召回的是"如何与医生有效沟通"</li>
+<li>不同查询返回几乎相同的 Top-5</li>
+</ul>
+<p class="note" style="margin-bottom:0">这些都不是换生成模型能解决的。换 HuatuoGPT-o1 → QiZhenGPT 也不会改变其中任何一条。</p>
+</div>
+
+<h2>三、选型建议</h2>
+
+<div class="card key">
+<h3 style="margin-top:0">结论：继续用 HuatuoGPT-o1-7B；但<b>下一步的优先级是换嵌入模型，不是换生成模型</b></h3>
+
+<p><b>1. 先修检索层（收益最大、改动最小）</b><br>
+换 <code>bge-m3</code>（1024 维）。按项目既定铁律，需同步：<code>EMBEDDING_MODEL=bge-m3</code>、
+<code>EMBEDDING_DIMENSION=1024</code>、<b>删除 <code>data/chroma_db</code> 重建</b>、并<b>重标定</b>
+<code>RELEVANCE_THRESHOLD</code>（0.6 是距离阈值，换来 bge-m3 后分数分布会变）与 <code>REACT_MIN_SCORE=0.50</code>。
+预期效果：检索召回 45.5% → 100%，且<b>英文文献的跨语言检索同时变可用</b>（0.7359 &gt; 0.5592）。</p>
+
+<p><b>2. 生成模型维持 HuatuoGPT-o1-7B</b><br>
+在四个候选里它是唯一同时满足三条硬约束的：Apache-2.0 可商用、标准 chat template 可零代码接入、
+7B 量化后 4.68GB 能塞进 8GB 显存。它的代价是慢（整轮 7.3s vs Qwen 4.8s），但检索修好后
+"慢而准"比"快而空"更有价值。</p>
+
+<p><b>3. 为什么不选 Med-ChatGLM / QiZhenGPT</b></p>
+<ul>
+<li><b>许可证一票否决</b>：两者均明确写"仅供学术研究之用，严禁用于商业用途"。你的小程序要上线，直接排除。</li>
+<li><b>都已停更</b>：Med-ChatGLM 停在 2023-05 且 README 自认效果有限；QiZhenGPT 模型停在 2023-06。</li>
+<li><b>集成成本高</b>：Med-ChatGLM 无 GGUF、依赖版本漂移严重（README 自己记录了两类版本报错）；
+QiZhenGPT 只发 LoRA，必须自行下 base + merge。</li>
+</ul>
+
+<p><b>4. 什么情况下值得回头看 QiZhenGPT</b><br>
+它的<b>药品/疾病知识问答是四个里唯一有公开医评数据的</b>（药品适应症标准 1 命中 91.5%）。
+如果将来你要做"药品说明书级"的精准问答，可以只借用它的<b>指令数据集</b>（约 103.8 万条，已开源）来做二次微调，
+而不必用它已被停更的权重——数据比权重更有价值。</p>
+
+<p style="margin-bottom:0"><b>5. 如果更看重响应速度</b><br>
+把 <code>.env</code> 三处 <code>*_MODEL_NAME</code> 改回 <code>qwen2.5:7b-instruct</code> 即可秒回退
+（整轮 4.76s，快 34.7%），代码无需回滚。</p>
+</div>
+
+<h2>四、附录：数据来源与可比性说明</h2>
+<ul>
+<li><b>实测数据（本报告唯一采信的性能数字）</b>：HuatuoGPT-o1-7B 与 Qwen2.5-7B 的延迟来自本项目 22 条用例 A/B（2026-10-16）；
+检索 P/R 来自 22 条标注查询（2026-10-17）；bge-m3 对比使用独立临时索引，正式索引未改动。</li>
+<li><b>仓库事实</b>：底座、参数量、权重形态、许可证、更新时间均取自各项目 GitHub README 原文。</li>
+<li><b>医评数字</b>：QiZhenGPT 的 91.5%/83.0%/72.3%、95% 为其 README 自述结果（自建评测集 + 人工评分），
+<b>不可与其它模型直接横比</b>。</li>
+<li><b>未实测项</b>：Med-ChatGLM、QiZhenGPT 的语言延迟本报告未运行，故不给数字，仅作定性说明。
+若需要，可拉取 LoRA/base 后在同机补测。</li>
+<li><b>阈值语义提醒</b>：<code>knowledge_base.RELEVANCE_THRESHOLD=0.6</code> 比较的是 <b>cosine distance</b>
+（<code>distance &gt; 0.6 则丢弃</code>，等价于相似度 ≥ 0.40），<b>不是</b>"相似度必须 ≥ 0.6"。
+<code>react/tools._filter_by_score</code> 的 <code>REACT_MIN_SCORE=0.50</code> 才是比较<b>相似度</b>。
+两者语义不同，调参时勿混淆。</li>
+</ul>
+
+</div>
+</body>
+</html>

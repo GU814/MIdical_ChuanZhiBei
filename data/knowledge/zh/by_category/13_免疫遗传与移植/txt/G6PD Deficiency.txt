@@ -1,0 +1,47 @@
+G6PD缺乏症
+=======
+
+又称：6-磷酸葡萄糖脱氢酶缺乏症
+分类：遗传与出生缺陷
+概要：葡萄糖-6-磷酸脱氢酶缺乏症（G6PD缺乏症）是一种遗传性疾病，男性较为常见。了解其症状、诊断和治疗方法
+
+葡萄糖-6-磷酸脱氢酶（G6PD）缺乏症是一种遗传障碍，主要发生在男性身上。在美国，大约每10名非裔美国男性中就有1人患有此病。G6PD缺乏症主要影响红细胞，这些细胞负责将肺部的氧气输送到身体各组织。它最常见的医疗问题是导致溶血性贫血。这指的是红细胞被破坏的速度比身体能补充它们的速度更快。
+
+如果你有G6PD缺乏症，你可能不会有任何症状。当你的红细胞暴露于某些食物或药物中的化学物质、特定的细菌或病毒感染，或者压力时，可能会出现症状。这些症状可能包括：
+
+• 苍白
+
+• 黄疸
+
+• 深色尿液
+
+• 疲劳
+
+• 呼吸急促
+
+• 脾脏肿大
+
+• 心率加快
+
+血液检查可以确定你是否患有此病。治疗方法包括用于治疗感染的药物、避免可能导致红细胞问题的物质，有时还需要输血。
+
+NIH：美国国家医学图书馆
+
+MeSH：6-磷酸葡萄糖脱氢酶缺乏症
+参见：6-磷酸葡萄糖脱氢酶缺乏症
+
+参考文献：
+  - 由于 G6PD 缺陷引起的非球形红细胞溶血性贫血: https://rarediseases.info.nih.gov/diseases/6520/class-i-glucose-6-phosphate-dehydrogenase-deficiency
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 临床试验.gov：葡萄糖-6-磷酸脱氢酶缺乏症: https://clinicaltrials.gov/search?cond=%22Glucosephosphate+Dehydrogenase+Deficiency%22&aggFilters=status:not%20rec
+  - G6PD 缺陷（供家长阅读）: https://kidshealth.org/en/parents/g6pd.html
+  - G6PD 检测: https://medlineplus.gov/lab-tests/g6pd-test
+  - 葡萄糖-6-磷酸脱氢酶: https://medlineplus.gov/ency/article/003671.htm
+  - 6-磷酸葡萄糖脱氢酶缺乏症: https://medlineplus.gov/ency/article/000528.htm
+  - 葡萄糖-6-磷酸脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/
+  - G6PD缺乏症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Glucosephosphate+Dehydrogenase+Deficiency%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/g6pddeficiency.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

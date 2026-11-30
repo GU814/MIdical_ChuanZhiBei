@@ -1,0 +1,67 @@
+甲状旁腺疾病
+======
+
+分类：内分泌系统
+概要：甲状旁腺激素过多或过少会影响体内钙和磷的平衡，可能导致甲状旁腺功能异常
+
+大多数人的颈部甲状腺上长有四个豌豆大小的腺体，称为甲状旁腺。虽然它们的名字相似，但甲状腺和甲状旁腺完全不同。甲状旁腺产生甲状旁腺激素（PTH），帮助身体维持钙和磷的正确平衡。
+
+如果甲状旁腺分泌过多或过少的激素，就会破坏这种平衡。如果甲状旁腺分泌过多PTH，你就会患上高钙血性甲状旁腺功能亢进，血液中的钙含量会升高。在许多情况下，一个甲状旁腺上的良性肿瘤使其过度活跃，或者额外的激素来自增大的甲状旁腺。极少数情况下，病因是癌症。
+
+如果缺乏足够的PTH，你就会患上低钙血性甲状旁腺功能减退。你的血液中钙含量过低而磷含量过高。病因包括腺体受损、内分泌障碍或遗传条件。治疗的目标是恢复钙和磷的平衡。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：甲状旁腺疾病
+参见：甲状旁腺功能亢进症；甲状旁腺功能减退症；多发内分泌腺瘤病
+
+参考文献：
+  - 低钙血症概述: https://www.nichd.nih.gov/health/topics/hypopara/conditioninfo
+  - 关于velocardiofacial 综合征: https://www.genome.gov/Genetic-Disorders/Velocardiofacial-Syndrome
+  - 游离钙: https://medlineplus.gov/ency/article/003486.htm
+  - 尿钙: https://medlineplus.gov/ency/article/003603.htm
+  - 血钙测定: https://medlineplus.gov/ency/article/003477.htm
+  - 血钙测定: https://medlineplus.gov/lab-tests/calcium-blood-test/
+  - 尿钙检测: https://medlineplus.gov/lab-tests/calcium-in-urine-test/
+  - ClinicalTrials.gov：甲旁亢: https://clinicaltrials.gov/search?cond=%22Hyperparathyroidism%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：低钙血症: https://clinicaltrials.gov/search?cond=%22Hypoparathyroidism%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 多发内分泌腺瘤: https://clinicaltrials.gov/search?cond=%22Multiple+Endocrine+Neoplasia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：甲状旁腺疾病: https://clinicaltrials.gov/search?cond=%22Parathyroid+Diseases%22&aggFilters=status:not%20rec
+  - 内分泌系统: https://kidshealth.org/en/parents/endocrine-system.html
+  - 遗传性孤立性甲旁亢：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-isolated-hyperparathyroidism
+  - 寻找内分泌科医生: https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory
+  - 甲状旁腺癌概述: https://www.cancer.gov/types/parathyroid/patient/parathyroid-treatment-pdq#_1
+  - 医护人员如何诊断低钙血症？: https://www.nichd.nih.gov/health/topics/hypopara/conditioninfo/diagnosed
+  - 低钙血症如何治疗？: https://www.nichd.nih.gov/health/topics/hypopara/conditioninfo/treatment
+  - 高钙血症: https://www.mayoclinic.org/diseases-conditions/hypercalcemia/symptoms-causes/syc-20355523?p=1
+  - 高钙血症: https://medlineplus.gov/ency/article/000365.htm
+  - 高钙血症出院指导: https://medlineplus.gov/ency/patientinstructions/000044.htm
+  - 甲状旁腺功能亢进症: https://medlineplus.gov/ency/article/001215.htm
+  - 高钙血症-颌骨肿瘤综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperparathyroidism-jaw-tumor-syndrome
+  - 甲状旁腺功能减退症: https://medlineplus.gov/ency/article/000385.htm
+  - 慢性肾脏疾病与矿物质及骨病: https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder
+  - 原发性内分泌肿瘤I型: https://www.niddk.nih.gov/health-information/endocrine-diseases/multiple-endocrine-neoplasia-type-1
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 纤维性骨炎: https://medlineplus.gov/ency/article/001252.htm
+  - 甲状旁腺腺瘤: https://medlineplus.gov/ency/article/001188.htm
+  - 甲状旁腺癌: https://medlineplus.gov/ency/article/007264.htm
+  - 甲状旁腺癌：梅林普莱斯基因: https://medlineplus.gov/genetics/condition/parathyroid-cancer
+  - 甲状旁腺切除术: https://medlineplus.gov/ency/article/002931.htm
+  - 甲状旁腺激素（PTH）血液检测: https://medlineplus.gov/ency/article/003690.htm
+  - 甲状旁腺激素 (PTH) 检测: https://medlineplus.gov/lab-tests/parathyroid-hormone-pth-test/
+  - 甲状旁腺激素相关蛋白血液检测: https://medlineplus.gov/ency/article/003691.htm
+  - 甲状旁腺增生: https://medlineplus.gov/ency/article/001189.htm
+  - 甲状旁腺切除术系列: https://medlineplus.gov/ency/presentations/100093_1.htm
+  - 血清磷酸盐: https://medlineplus.gov/lab-tests/phosphate-in-blood/
+  - 血磷检测: https://medlineplus.gov/ency/article/003478.htm
+  - 原发性甲状旁腺功能亢进症: https://www.endocrine.org/patient-engagement/endocrine-library/primary-hyperparathyroidism
+  - 原发性甲状旁腺功能亢进症: https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism
+  - 甲状旁腺疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Parathyroid+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 甲状旁腺癌分期: https://www.cancer.gov/types/parathyroid/patient/parathyroid-treatment-pdq#_21
+  - 甲状旁腺癌治疗概览: https://www.cancer.gov/types/parathyroid/patient/parathyroid-treatment-pdq#_27
+  - 维生素D检测: https://medlineplus.gov/lab-tests/vitamin-d-test/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/parathyroiddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

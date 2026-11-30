@@ -1,0 +1,198 @@
+发育障碍
+====
+
+分类：儿童与青少年；心理健康与行为
+概要：发育障碍可能是身体上的、精神上的或两者兼有。这些问题通常是终身的，但治疗可以帮助。了解更多
+
+什么是发育障碍？
+
+发育障碍是指通常出生时就存在的状况。它们可能会影响孩子的生长和发展。这些状况可能导致学习、语言或行为方面的问题。它们包括：
+
+• 学习障碍。这类状况影响学习能力。
+
+• 孤独症谱系障碍（ASD）。这是一种影响行为、沟通和社会技能的障碍。
+
+• 脑性瘫痪（CP）。这是一种影响运动、协调和平衡的状况。
+
+• 身体障碍。这可能包括失明或耳聋。
+
+• 同时影响身体和精神能力的状况。这可能包括唐氏综合征。
+
+这些状况可能导致终身的学习挑战。完成日常任务可能会很困难。早期治疗可以帮助您的孩子学习重要技能并最大限度地发挥其优势。
+
+发育障碍的病因是什么？
+
+发育障碍通常在出生时就存在，可能由于多种原因引起。这些原因包括：
+
+• 遗传或染色体异常。这会导致唐氏综合征、脆性X综合征和雷特综合征等状况。
+
+• 妊娠期间使用某些物质。例如，怀孕期间饮酒可能导致胎儿酒精谱系障碍。
+
+• 妊娠期间的某些感染。
+
+• 早产或低出生体重。
+
+如何诊断发育障碍？
+
+诊断发育障碍的方式取决于具体的状况。可能需要进行筛查测试或体格检查来检查是否存在医疗问题。其他测试和问卷调查可以帮助确定孩子是否有发育障碍。这些可能包括：
+
+• 在妊娠期间或新生儿期进行的筛查测试
+
+• 用于检查孩子是否按计划发展的发育和行为筛查测试或问卷调查
+
+• 观察孩子的行为及其与其他人的互动
+
+• 测试孩子的智力和学业表现
+
+• 询问家族病史
+
+发育障碍的治疗方法是什么？
+
+如果你的孩子患有发育障碍，这些通常是终身性疾病。通常没有根治的方法，但治疗可以帮助缓解症状。治疗方法包括：
+
+• 物理疗法、言语疗法和职业疗法
+
+• 特殊教学方法
+
+• 心理咨询
+
+• 跟踪记录孩子随时间的成长与变化
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：发育障碍
+相关主题：
+  - 孤独症谱系障碍（自闭症） (https://medlineplus.gov/autismspectrumdisorder.html)
+  - 残疾 (https://medlineplus.gov/disabilities.html)
+  - 唐氏综合征（21-三体综合征） (https://medlineplus.gov/downsyndrome.html)
+  - 胎儿酒精谱系障碍 (https://medlineplus.gov/fetalalcoholspectrumdisorders.html)
+  - 学习障碍 (https://medlineplus.gov/learningdisabilities.html)
+参见：智力发育迟缓
+
+参考文献：
+  - 15q13.3 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/15q133-microdeletion/
+  - 16p11.2缺失综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/16p112-deletion-syndrome
+  - 16p11.2 易位：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/16p112-duplication
+  - 16p12.2 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/16p122-microdeletion
+  - 17q12 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/17q12-deletion-syndrome/
+  - 17q12 易位：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/17q12-duplication
+  - 19p13.13 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/19p1313-deletion-syndrome
+  - 1p36 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/1p36-deletion-syndrome
+  - 1q21.1 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/1q211-microdeletion
+  - 1q21.1 微重复：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/1q211-microduplication
+  - 3p 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/3p-deletion-syndrome
+  - 3q29 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/3q29-microdeletion-syndrome
+  - 3q29 微重复综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/3q29-microduplication-syndrome
+  - 5q31.3 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/5q313-microdeletion-syndrome
+  - 7q11.23 易位综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/7q1123-duplication-syndrome
+  - 9q22.3 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/9q223-microdeletion/
+  - 关于猫叫综合征: https://www.genome.gov/Genetic-Disorders/Cri-du-Chat
+  - 鞍鼻畸形综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/acrocallosal-syndrome/
+  - ADNP综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/adnp-syndrome
+  - 阿兰-赫尔南多-杜德利综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/allan-herndon-dudley-syndrome
+  - α地中海贫血伴智力障碍综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/alpha-thalassemia-x-linked-intellectual-disability-syndrome/
+  - 氨基酰胺酶1缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/aminoacylase-1-deficiency/
+  - 安格尔曼综合征: https://www.ninds.nih.gov/health-information/disorders/angelman-syndrome
+  - 安格尔曼综合征: https://medlineplus.gov/ency/article/007616.htm
+  - 安格尔曼综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/angelman-syndrome
+  - 酪氨酸葡萄糖苷酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/aspartylglucosaminuria/
+  - Bannayan-Riley-Ruvalcaba综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bannayan-riley-ruvalcaba-syndrome
+  - CASK相关智能障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cask-related-intellectual-disability
+  - CDKL5缺陷障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cdkl5-deficiency-disorder
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 脑-面-胸发育畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cerebro-facio-thoracic-dysplasia
+  - CHOPS综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/chops-syndrome
+  - 克里斯塔森综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/christianson-syndrome
+  - ClinicalTrials.gov：发育性残疾: https://clinicaltrials.gov/search?cond=%22Developmental+Disabilities%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：智能障碍: https://clinicaltrials.gov/search?cond=%22Intellectual+Disability%22&aggFilters=status:not%20rec
+  - 科芬-劳瑞综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/coffin-lowry-syndrome
+  - 科芬-西里斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/coffin-siris-syndrome
+  - 科恩综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cohen-syndrome
+  - 您是否担心孩子的发育问题？: https://www.cdc.gov/act-early/families/concerned.html
+  - 德朗格兰综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cornelia-de-lange-syndrome
+  - 库尔佐综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/costello-syndrome
+  - 猫叫综合征: https://medlineplus.gov/ency/article/001593.htm
+  - 猫叫综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cri-du-chat-syndrome
+  - 发育与行为筛查测试: https://medlineplus.gov/lab-tests/developmental-and-behavioral-screening-tests/
+  - 发育性和癫痫性脑病1型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/developmental-and-epileptic-encephalopathy-1/
+  - 发育协调障碍: https://medlineplus.gov/ency/article/001533.htm
+  - 发育性残疾与口腔健康: https://www.nidcr.nih.gov/health-info/developmental-disabilities
+  - 发育性残疾基础知识: https://www.cdc.gov/child-development/about/developmental-disability-basics.html
+  - 发育监测与筛查: https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html
+  - 远端18q缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/distal-18q-deletion-syndrome
+  - 东纳-巴罗综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/donnai-barrow-syndrome
+  - 埃曼纽尔综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/emanuel-syndrome
+  - FG综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fg-syndrome
+  - FOXG1 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/foxg1-syndrome
+  - 弛缓型 FXE 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/fragile-xe-syndrome
+  - 生殖骨综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/genitopatellar-syndrome
+  - HIVEP2 相关性智力障碍: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hivep2-related-intellectual-disability
+  - 健康提供者如何诊断智力和发育障碍 (IDDs)?: https://www.nichd.nih.gov/health/topics/idds/conditioninfo/diagnosed
+  - HSD10 疾病: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hsd10-disease
+  - 个别化教育计划（IEPs）: https://kidshealth.org/en/parents/iep.html
+  - 智力和发育障碍: https://www.nichd.nih.gov/health/topics/idds
+  - 智力障碍: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-with-an-Intellectual-Disability-023.aspx
+  - 智力障碍: https://medlineplus.gov/ency/article/001523.htm
+  - 智力残疾: https://www.parentcenterhub.org/intellectual/
+  - 杰克逊综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/jacobsen-syndrome
+  - 加布基综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kabuki-syndrome
+  - 卡夫曼眼脑面综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kaufman-oculocerebrofacial-syndrome
+  - KBG 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kbg-syndrome
+  - KCNK9 印迹基因综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kcnk9-imprinting-syndrome
+  - 克莱弗斯特综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kleefstra-syndrome
+  - 科伦-德·弗里斯综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/koolen-de-vries-syndrome
+  - 洛韦综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lowe-syndrome/
+  - 刘安综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lujan-syndrome
+  - 马布里综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mabry-syndrome
+  - MBD5相关神经发育障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mbd5-associated-neurodevelopmental-disorder
+  - MECP2 复制综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mecp2-duplication-syndrome
+  - MED13L 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/med13l-syndrome/
+  - 小头畸形-毛细血管畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/microcephaly-capillary-malformation-syndrome
+  - 单胺氧化酶 A 缺陷: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/monoamine-oxidase-a-deficiency
+  - 莫瓦特-威尔森综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mowat-wilson-syndrome
+  - 糖脂病型Ⅳ: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mucolipidosis-type-iv/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 伴有或不伴有脑、眼或心异常的神经发育障碍: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/neurodevelopmental-disorder-with-or-without-anomalies-of-the-brain-eye-or-heart/
+  - Ohdo 综合征, Maat-Kievit-Brunner 类型: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ohdo-syndrome-maat-kievit-brunner-type
+  - Ohdo 综合征, Say-Barber-Biesecker-Young-Simpson 变异型: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ohdo-syndrome-say-barber-biesecker-young-simpson-variant
+  - 早期干预概述: https://www.parentcenterhub.org/ei-overview/
+  - 柯利斯特-基利安嵌合综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pallister-killian-mosaic-syndrome
+  - 部尔丁综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/partington-syndrome
+  - 物理治疗（For Parents）: https://kidshealth.org/en/parents/phys-therapy.html
+  - 菲特-霍普金斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pitt-hopkins-syndrome
+  - 波托斯基-卢普西综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/potocki-lupski-syndrome
+  - PPM-X综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ppm-x-syndrome
+  - PPP2R5D相关智力障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ppp2r5d-related-intellectual-disability
+  - 发育障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Developmental+Disabilities%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - PURA综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pura-syndrome
+  - RAB18缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/rab18-deficiency
+  - 伦彭宁综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/renpenning-syndrome
+  - 第14号染色体环状综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ring-chromosome-14-syndrome
+  - 罗宾森-泰比综合征: https://medlineplus.gov/ency/article/001249.htm
+  - 罗宾森-泰比综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/rubinstein-taybi-syndrome
+  - SATB2相关综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/satb2-associated-syndrome/
+  - 史密斯-莱利-奥普茨综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/smith-lemli-opitz-syndrome
+  - 史密斯-麦吉尼斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/smith-magenis-syndrome
+  - 森德罗-罗宾逊综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/snyder-robinson-syndrome
+  - 语言治疗（给家长的）: https://kidshealth.org/en/parents/speech-therapy.html
+  - SYNGAP1相关智力障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/syngap1-related-intellectual-disability
+  - 带孩子去看治疗师: https://kidshealth.org/en/parents/finding-therapist.html
+  - 18p四体综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/tetrasomy-18p
+  - VACTERL关联综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/vacterl-association
+  - 什么是智力和发育障碍（IDDs）？: https://www.nichd.nih.gov/health/topics/idds/conditioninfo
+  - 发育行为儿科医生是什么: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/pages/What-is-a-Developmental-Behavioral-Pediatrician.aspx
+  - 如果我认为我的孩子有IDDs，我应该怎么做？: https://www.nichd.nih.gov/health/topics/idds/conditioninfo/cure
+  - 白-斯敦综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/white-sutton-syndrome
+  - 如果担心发育问题，为何要早期行动？: https://www.cdc.gov/act-early/families/why-act-early.html
+  - 威廉斯综合征: https://medlineplus.gov/ency/article/001116.htm
+  - 威廉斯综合征: https://rarediseases.info.nih.gov/diseases/7891/williams-syndrome
+  - 威廉斯综合症：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/williams-syndrome
+  - 狼-希尔舍综合症：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/wolf-hirschhorn-syndrome
+  - X连锁智力障碍，西德里斯类型：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/x-linked-intellectual-disability-siderius-type
+  - 西亚-吉布斯综合症：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/xia-gibbs-syndrome
+  - 元-哈雷尔-吕斯比综合症：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/yuan-harel-lupski-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/developmentaldisabilities.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

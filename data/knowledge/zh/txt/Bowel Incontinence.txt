@@ -1,0 +1,54 @@
+大便失禁
+====
+
+又称：粪便失禁；大便失禁；粪便污染
+分类：消化系统
+概要：了解盆腔失禁的原因、治疗方法和控制措施。此状况也称为粪便失禁
+
+排便失禁是指无法控制排便的情况。当你有排便的冲动时，可能无法等到到达厕所才去排便。数百万美国人存在这一问题。它影响所有年龄段的人——儿童和成人。女性和老年人更为常见。这并不是衰老的正常部分。
+
+病因包括：
+
+• 便秘
+
+• 肛门和直肠肌肉或神经损伤
+
+• 腹泻
+
+• 盆底障碍
+
+治疗方法包括饮食调整、药物治疗、排便训练或手术。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：粪便失禁
+相关主题：
+  - 肛门疾病 (https://medlineplus.gov/analdisorders.html)
+  - 排便 (https://medlineplus.gov/bowelmovement.html)
+参见：粪便失禁
+
+参考文献：
+  - 无意间的大便失禁: https://www.acog.org/womens-health/faqs/accidental-bowel-leakage
+  - 肛门直肠测压: https://medlineplus.gov/ency/article/007846.htm
+  - 大便控制问题（粪便失禁）: https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence
+  - 大便失禁: https://medlineplus.gov/ency/article/003135.htm
+  - 大便重训练: https://medlineplus.gov/ency/article/003971.htm
+  - 大便重训练：建立大便控制的策略: https://aboutconstipation.org/treatment/bowel-retraining/
+  - 儿童结肠造口术: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/cecostomy-for-children
+  - ClinicalTrials.gov：遗粪症: https://clinicaltrials.gov/search?cond=%22Encopresis%22&aggFilters=status:not%20rec
+  - 粪便失禁: https://medlineplus.gov/ency/article/001570.htm
+  - 大便失禁: https://www.healthinaging.org/a-z-topic/fecal-incontinence
+  - 大便失禁: https://familydoctor.org/condition/fecal-incontinence/
+  - 大便失禁的治疗方法：生物反馈: https://aboutincontinence.org/treatment/biofeedback/
+  - 大便失禁的治疗方法：饮食建议: https://aboutincontinence.org/treatment/dietary-tips/
+  - 大便失禁的治疗方法：药物: https://aboutincontinence.org/treatment/medication/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 大便失禁: https://pubmed.ncbi.nlm.nih.gov/?term=%22Encopresis%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 污便（便秘性粪便失禁）: https://kidshealth.org/en/parents/encopresis.html
+  - 大便日记: https://www.niddk.nih.gov/-/media/Files/Weight-Management/Stool_Diary_508.pdf
+  - 大便失禁的症状: https://aboutincontinence.org/signs-and-symptoms/symptoms-of-incontinence/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bowelincontinence.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

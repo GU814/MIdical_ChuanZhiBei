@@ -1,0 +1,78 @@
+间皮瘤
+===
+
+又称：恶性间皮瘤
+分类：癌症；肺与呼吸
+概要：纤维瘤是一种发生在衬里肺和其他器官的组织上的肿瘤。大多数患者吸入了石棉。阅读症状
+
+覆盖你肺部、胃部、心脏及其他器官的组织称为间皮。间皮瘤，也称为恶性间皮瘤，是这种组织发生的癌症。它通常起源于肺部，但也可能起源于腹部或其他器官。
+
+恶性间皮瘤较为罕见但病情严重。大多数患者在工作或居住过含有石棉颗粒的地方，吸入或吞咽了石棉颗粒后才患病。从接触石棉到疾病形成通常需要很长时间。
+
+症状包括：
+
+• 呼吸困难
+
+• 咳嗽
+
+• 肋骨下方疼痛
+
+• 腹部疼痛、肿胀或包块
+
+不明原因的体重减轻
+
+• 血栓
+
+• 便秘
+
+• 疲劳
+
+有时很难区分恶性间皮瘤和肺癌。为了确定你是否患有间皮瘤，医护人员可能会使用体格检查、影像学检查和活检。
+
+恶性间皮瘤往往在病情较为严重时才被发现，这使得治疗更加困难。治疗选项可能包括：
+
+• 手术
+
+• 放射治疗
+
+• 化疗
+
+• 免疫疗法
+
+• 靶向治疗，即使用药物或其他物质攻击特定癌细胞，同时较少伤害正常细胞
+
+NIH：美国国家癌症研究所
+
+MeSH：间皮瘤
+相关主题：
+  - 石棉 (https://medlineplus.gov/asbestos.html)
+
+参考文献：
+  - 腹部放疗-出院指导: https://medlineplus.gov/ency/patientinstructions/000054.htm
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 美国肺协会: https://www.lung.org/
+  - 石棉暴露与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/asbestos/asbestos-fact-sheet
+  - 肺癌的病因、危险因素及预防: https://www.cancer.org/cancer/types/malignant-mesothelioma/causes-risks-prevention.html
+  - 胸部放射治疗 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000057.htm
+  - 儿童肺癌: https://www.cancer.gov/types/mesothelioma/childhood
+  - ClinicalTrials.gov: 石棉癌: https://clinicaltrials.gov/search?cond=%22Mesothelioma%22&aggFilters=status:not%20rec
+  - 获准用于恶性石棉癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/mesothelioma
+  - 恶性石棉癌的早期检测、诊断与分期: https://www.cancer.org/cancer/types/malignant-mesothelioma/detection-diagnosis-staging.html
+  - 恶性石棉癌的关键统计数据: https://www.cancer.org/cancer/types/malignant-mesothelioma/key-statistics.html
+  - 了解间皮瘤: https://www.lung.org/lung-health-diseases/lung-disease-lookup/mesothelioma/learn-about-mesothelioma
+  - 恶性间皮瘤: https://medlineplus.gov/ency/article/000115.htm
+  - 间皮瘤: https://www.mayoclinic.org/diseases-conditions/mesothelioma/symptoms-causes/syc-20375022?p=1
+  - 间皮瘤: https://www.cancer.org/cancer/types/malignant-mesothelioma.html
+  - 恶性石棉癌的分期: https://www.cancer.gov/types/mesothelioma/stages
+  - 恶性石棉癌的治疗: https://www.cancer.gov/types/mesothelioma/treatment
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 间皮瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mesothelioma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性肠炎: https://medlineplus.gov/ency/article/000300.htm
+  - 单纯纤维瘤病: https://medlineplus.gov/ency/article/000116.htm
+  - 什么是恶性石棉癌？: https://www.cancer.gov/types/mesothelioma/what-is-mesothelioma
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mesothelioma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

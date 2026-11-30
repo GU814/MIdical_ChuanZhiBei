@@ -1,0 +1,65 @@
+头痛
+===
+
+分类：脑与神经；症状
+概要：几乎每个人都经历过头痛，这是最常见的疼痛形式。了解不同类型的头痛、不同的症状以及何时就医
+
+几乎每个人都有过头痛。头痛是最常见的疼痛形式，也是人们因病缺勤或就医的主要原因。
+
+最常见的头痛类型是紧张型头痛。紧张型头痛是由肩部、颈部、头皮和下颌的肌肉紧绷引起的。它们通常与压力、抑郁或焦虑有关。如果你工作过度、睡眠不足、不吃正餐或饮酒，更容易出现紧张型头痛。
+
+其他常见的头痛类型包括偏头痛、丛集性头痛和鼻窦头痛。通过改变生活方式、学习放松的方法并服用止痛药，大多数人都能感觉好多了。
+
+并非所有头痛都需要医生的关注。但有时头痛会预示更严重的疾病。如果你突然出现剧烈头痛，请告知医护人员。如果你在头部受到撞击后出现头痛，或伴有颈部僵硬、发热、意识模糊、失去意识、眼部或耳部疼痛，请立即就医。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：头痛；头痛障碍
+相关主题：
+  - 偏头痛 (https://medlineplus.gov/migraine.html)
+参见：群集性头痛；紧张性头痛；血管性头痛
+
+参考文献：
+  - 慢性每日头痛: https://www.mayoclinic.org/diseases-conditions/chronic-daily-headaches/symptoms-causes/syc-20370891?p=1
+  - ClinicalTrials.gov：丛集性头痛: https://clinicaltrials.gov/search?cond=%22Cluster+Headache%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：头痛: https://clinicaltrials.gov/search?cond=%22Headache%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：头痛疾病: https://clinicaltrials.gov/search?cond=%22Headache+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：紧张型头痛: https://clinicaltrials.gov/search?cond=%22Tension+Headache%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：紧张型头痛: https://clinicaltrials.gov/search?cond=%22Tension-Type+Headache%22&aggFilters=status:not%20rec
+  - 群集性头痛: https://www.mayoclinic.org/diseases-conditions/cluster-headache/symptoms-causes/syc-20352080?p=1
+  - 丛集性头痛: https://medlineplus.gov/ency/article/000786.htm
+  - 咳嗽头痛: https://www.mayoclinic.org/diseases-conditions/primary-cough-headaches/symptoms-causes/syc-20371200?p=1
+  - 运动性头痛: https://www.mayoclinic.org/diseases-conditions/exercise-headaches/symptoms-causes/syc-20372276?p=1
+  - 寻找治疗偏头痛和头痛专家: https://americanmigrainefoundation.org/find-a-doctor/
+  - 头痛: https://www.mayoclinic.org/symptoms/headache/basics/definition/SYM-20050800?p=1
+  - 头痛: https://medlineplus.gov/ency/article/003024.htm
+  - 头痛: https://www.ninds.nih.gov/health-information/disorders/headache
+  - 头痛：向医生询问的问题: https://medlineplus.gov/ency/patientinstructions/000303.htm
+  - 头痛: https://familydoctor.org/symptom/headaches/
+  - 头痛: https://kidshealth.org/en/teens/headaches.html
+  - 头痛（给父母的）: https://kidshealth.org/en/parents/headache.html
+  - 头痛：危险信号: https://medlineplus.gov/ency/patientinstructions/000424.htm
+  - 头痛与激素：有何联系？: https://www.mayoclinic.org/diseases-conditions/chronic-daily-headaches/in-depth/headaches/art-20046729?p=1
+  - 孕妇头痛：最佳治疗方法是什么？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/headaches-during-pregnancy/faq-20058265?p=1
+  - 儿童头痛: https://www.aapos.org/glossary/headaches-in-children
+  - 儿童头痛: https://www.mayoclinic.org/diseases-conditions/headaches-in-children/symptoms-causes/syc-20352099?p=1
+  - 头痛：减轻压力以预防疼痛: https://www.mayoclinic.org/diseases-conditions/tension-headache/in-depth/headaches/art-20046707?p=1
+  - 头痛：治疗取决于诊断和症状: https://www.mayoclinic.org/diseases-conditions/chronic-daily-headaches/in-depth/headaches/art-20047375?p=1
+  - 头痛：你需要了解的内容: https://www.nccih.nih.gov/health/headaches-what-you-need-to-know
+  - 低酪胺饮食：适用于头痛或偏头痛的个体: https://headaches.org/resources/low-tyramine-diet-for-individuals-with-headache-or-migraine/
+  - 如何在家管理紧张性头痛: https://medlineplus.gov/ency/patientinstructions/000421.htm
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 夜间头痛：如何获得缓解？: https://www.mayoclinic.org/diseases-conditions/chronic-daily-headaches/expert-answers/nighttime-headaches/faq-20057919?p=1
+  - 头痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Headache%22%5Bmajr%3Anoexp%5D+OR+%22Headache+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 性交头痛: https://www.mayoclinic.org/diseases-conditions/sex-headaches/symptoms-causes/syc-20377477?p=1
+  - 鼻窦头痛: https://www.mayoclinic.org/diseases-conditions/sinus-headaches/symptoms-causes/syc-20377580?p=1
+  - 脊头痛: https://www.mayoclinic.org/diseases-conditions/spinal-headaches/symptoms-causes/syc-20377913?p=1
+  - 紧张性头痛: https://medlineplus.gov/ency/article/000797.htm
+  - 紧张性头痛: https://www.mayoclinic.org/diseases-conditions/tension-headache/symptoms-causes/syc-20353977?p=1
+  - 紧张型头痛：自我护理措施以获得缓解: https://www.mayoclinic.org/diseases-conditions/tension-headache/in-depth/headaches/art-20047631?p=1
+  - 突发性头痛: https://www.mayoclinic.org/diseases-conditions/thunderclap-headaches/symptoms-causes/syc-20378361?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/headache.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

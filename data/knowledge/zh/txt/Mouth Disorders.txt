@@ -1,0 +1,109 @@
+口腔疾病
+====
+
+分类：耳鼻喉；口腔与牙齿
+概要：常见的口腔问题包括口疮、复发性阿弗他溃疡、鹅口疮、口干和口臭。了解所有这些常见疾病的更多信息
+
+你的口腔是身体中非常重要的一部分，它有很多不同的功能。它可以：
+
+• 吃食物和喝饮料
+
+• 呼吸空气
+
+• 开始消化过程，牙齿咀嚼你吃的食物，唾液腺释放唾液帮助分解食物
+
+• 说话和唱歌
+
+• 表达情绪，通过微笑或嘟嘴
+
+任何影响口腔的问题都可能让你难以进食、喝水甚至微笑。一些常见的口腔问题包括：
+
+• 疱疹 - 唇部和口腔周围疼痛的水泡，由病毒引起
+
+• 口疮 - 口腔内的疼痛水泡，由细菌或病毒引起
+
+• 鹅口疮 - 一种由酵母菌引起的感染，在口腔内形成白色斑块
+
+• 白色念珠菌病 - 在脸颊、牙龈或舌头上形成的白色过度生长斑块，常见于吸烟者
+
+• 口干 - 唾液不足，由某些药物和某些疾病引起
+
+• 牙龈或牙齿问题
+
+• 口臭
+
+口腔障碍的治疗方法因问题而异。如果口腔问题是由其他疾病引起的，治疗该疾病可能有所帮助。保持口腔清洁和健康也很重要，包括刷牙、使用牙线以及不使用烟草。
+
+MeSH：口腔疾病
+相关主题：
+  - 口腔溃疡 (https://medlineplus.gov/cankersores.html)
+  - 唇疱疹 (https://medlineplus.gov/coldsores.html)
+  - 口腔健康 (https://medlineplus.gov/dentalhealth.html)
+  - 口干 (https://medlineplus.gov/drymouth.html)
+  - 牙周病 (https://medlineplus.gov/gumdisease.html)
+  - 头颈部癌 (https://medlineplus.gov/headandneckcancer.html)
+  - 口腔癌 (https://medlineplus.gov/oralcancer.html)
+  - 唾液腺疾病 (https://medlineplus.gov/salivaryglanddisorders.html)
+  - 语言和沟通障碍 (https://medlineplus.gov/speechandcommunicationdisorders.html)
+  - 吞咽障碍 (https://medlineplus.gov/swallowingdisorders.html)
+  - 咽喉疾病 (https://medlineplus.gov/throatdisorders.html)
+  - 舌头疾病 (https://medlineplus.gov/tonguedisorders.html)
+
+参考文献：
+  - 日晒唇炎: https://skinsight.com/skin-conditions/actinic-cheilitis/?Imiw9cApl=1
+  - 角唇炎（皮列奇）: https://skinsight.com/skin-conditions/angular-cheilitis-perleche/?Imiw9cApl=1
+  - 口腔灼烧感综合征: https://www.nidcr.nih.gov/health-info/burning-mouth
+  - 干裂嘴唇（唇炎）: https://skinsight.com/skin-conditions/cheilitis/?Imiw9cApl=1
+  - ClinicalTrials.gov：口腔疾病: https://clinicaltrials.gov/search?cond=%22Mouth+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 口炎，口疮性溃疡: https://clinicaltrials.gov/search?cond=%22Stomatitis,+Aphthous%22&aggFilters=status:not%20rec
+  - 常见口腔病变: https://www.aafp.org/afp/2022/0400/p369.pdf
+  - 流涎: https://medlineplus.gov/ency/article/003048.htm
+  - 面部半侧萎缩: https://rarediseases.info.nih.gov/diseases/7338/progressive-hemifacial-atrophy
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 福尔迪斯斑点: https://skinsight.com/skin-conditions/fordyce-spots/?Imiw9cApl=1
+  - 牙龈活检: https://medlineplus.gov/ency/article/003852.htm
+  - 赫普阿宁: https://medlineplus.gov/ency/article/000969.htm
+  - 艾滋病/AIDS与口腔健康: https://www.nidcr.nih.gov/health-info/hiv-aids
+  - 白色念珠病: https://medlineplus.gov/ency/article/001046.htm
+  - 荨麻疹性扁平苔藓: https://medlineplus.gov/ency/article/000867.htm
+  - 梅尔克森-罗森塔尔综合征: https://rarediseases.info.nih.gov/diseases/7010/melkersson-rosenthal-syndrome
+  - 口腔和牙齿（针对家长）: https://kidshealth.org/en/parents/mouth-teeth.html
+  - 口腔和咽喉问题：癌症治疗的副作用: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat
+  - 口腔干燥或浓稠唾液: https://www.cancer.org/cancer/side-effects/eating-problems/dry-mouth.html
+  - 口腔肿物: https://www.merckmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/mouth-growths
+  - 口腔问题: https://familydoctor.org/symptom/mouth-problems/
+  - 婴幼儿和儿童口腔问题: https://familydoctor.org/symptom/mouth-problems-in-infants-and-children/
+  - 非创伤性口腔问题: https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.mouth-problems-noninjury.mouth
+  - 口腔溃疡: https://medlineplus.gov/ency/article/003059.htm
+  - 治疗引起的口腔溃疡：如何应对: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/mouth-sores/art-20045486?p=1
+  - 口腔溃疡常见问题: https://www.enthealth.org/be_ent_smart/mouth-sores-faqs/
+  - 口腔溃疡: https://medlineplus.gov/ency/article/001448.htm
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 口腔超敏反应: https://www.aaom.com/index.php?option=com_content&amp;view=article&amp;id=125:oral-hypersensitivity-reactions&amp;catid=22:patient-condition-information&amp;Itemid=120
+  - 口腔扁平苔藓: https://www.mayoclinic.org/diseases-conditions/oral-lichen-planus/symptoms-causes/syc-20350869?p=1
+  - 口腔黑斑: https://skinsight.com/skin-conditions/oral-melanotic-macule/?Imiw9cApl=1
+  - 口腔黏液囊肿: https://skinsight.com/skin-conditions/oral-mucocele/?Imiw9cApl=1
+  - 口腔黏膜炎 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000047.htm
+  - 口腔黏液囊肿: https://medlineplus.gov/ency/article/001639.htm
+  - 口腔鹅口疮: https://kidshealth.org/en/parents/thrush.html
+  - 口腔鹅口疮: https://www.mayoclinic.org/diseases-conditions/oral-thrush/symptoms-causes/syc-20353533?p=1
+  - 口下颌肌张力障碍（口咽肌和面部肌肉的肌张力障碍）: https://dystonia-foundation.org/types-of-dystonia/oromandibular-dystonia/
+  - 口咽病变活检: https://medlineplus.gov/ency/article/003850.htm
+  - 腭肌阵挛: https://medlineplus.gov/ency/article/001637.htm
+  - 坏死性天疱疮: https://skinsight.com/skin-conditions/pemphigus-vulgaris/?Imiw9cApl=1
+  - 口周皮炎: https://medlineplus.gov/ency/article/001455.htm
+  - 口周皮炎: https://skinsight.com/skin-conditions/periorificial-dermatitis/?Imiw9cApl=1
+  - 口腔疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mouth+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 唾液及唾液腺疾病: https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders
+  - 唾液的重要性：令人惊讶的事实: https://newsinhealth.nih.gov/2024/01/spit-happens
+  - 念珠菌病（口腔念珠菌感染）: https://skinsight.com/skin-conditions/oral-candidiasis-thrush/child/?Imiw9cApl=1
+  - 成人念珠菌病（口腔念珠菌感染）: https://skinsight.com/skin-conditions/oral-candidiasis-thrush/?Imiw9cApl=1
+  - 念珠菌病（口腔念珠菌感染）- 儿童和成人: https://medlineplus.gov/ency/article/000626.htm
+  - 白海绵状痣：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/white-sponge-nevus
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mouthdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

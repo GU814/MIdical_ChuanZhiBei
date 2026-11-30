@@ -1,0 +1,31 @@
+火山
+===
+
+分类：灾害
+概要：火山是地壳中的喷口。火山气体和灰烬可以损害婴儿、老年人以及患有呼吸系统疾病的人员的肺部
+
+火山是地球地壳中的一个喷口。当火山爆发时，炽热的岩石、蒸汽、有毒气体和火山灰会到达地表。火山爆发还可能引发地震、泥流和山洪暴发、岩石滚落和滑坡、酸雨、火灾，甚至海啸。
+
+火山气体和火山灰可能会损害小婴儿、老年人以及患有严重呼吸系统疾病的患者的肺部。火山灰的影响范围可能达到数百英里之外。
+
+虽然在火山爆发期间无法保证安全，但你可以采取措施保护自己。你应该制定一个灾难计划。做好准备可以帮助减少恐惧、焦虑和损失。如果你确实经历了灾难，感到压力是正常的。你可能需要帮助来找到应对的方法。
+
+美国联邦紧急事务管理局
+
+MeSH：火山爆发
+参见：自然灾害
+
+参考文献：
+  - 美国国家空气质量信息系统（AirNow.gov）: https://www.airnow.gov/
+  - DisasterAssistance.gov: https://www.disasterassistance.gov/
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 肺部问题与火山烟雾: https://medlineplus.gov/ency/article/007468.htm
+  - 火山: https://pubmed.ncbi.nlm.nih.gov/?term=%22Volcanic+Eruptions%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 火山气体可能对健康、植被和基础设施造成危害: https://www.usgs.gov/programs/VHP/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure
+  - 火山: https://www.ready.gov/volcanoes
+  - 火山与您的安全: https://www.cdc.gov/volcanoes/about/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/volcanoes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

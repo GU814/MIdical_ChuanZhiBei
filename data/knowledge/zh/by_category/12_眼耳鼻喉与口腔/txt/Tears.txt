@@ -1,0 +1,52 @@
+泪液
+===
+
+又称：泪液分泌
+分类：眼与视觉
+概要：眼泪可以清洁眼睛并保持湿润。了解眼泪及其可能出现的问题，如泪液过多、过少或泪管问题
+
+你可能只把眼泪当作哭泣时从眼中流出的咸水滴。实际上，每次眨眼时，眼泪都会清洁你的眼睛。眼泪还能保持眼睛湿润，这对视力很重要。
+
+泪腺产生眼泪，泪管将眼泪从泪腺输送到眼球表面。泪液系统的问题可能包括泪液过多、过少或泪管问题。治疗方案取决于具体原因。
+
+MeSH：泪液；泪器疾病
+相关主题：
+  - 干燥综合征 (https://medlineplus.gov/sjogrenssyndrome.html)
+参见：干眼症
+
+参考文献：
+  - 视力全书：术语表: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/glossary
+  - 泪道阻塞: https://medlineplus.gov/ency/article/001016.htm
+  - 泪道阻塞: https://www.mayoclinic.org/diseases-conditions/blocked-tear-duct/symptoms-causes/syc-20351369?p=1
+  - 睑管炎: https://www.merckmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/canaliculitis
+  - ClinicalTrials.gov: 干眼综合征: https://clinicaltrials.gov/search?cond=%22Dry+Eye+Syndromes%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 泪器疾病: https://clinicaltrials.gov/search?cond=%22Lacrimal+Apparatus+Diseases%22&aggFilters=status:not%20rec
+  - 泪囊炎: https://www.merckmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/dacryocystitis
+  - 医生视角：与干眼共处: https://magazine.medlineplus.gov/article/a-doctors-perspective-living-with-dry-eye
+  - 干眼症: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye
+  - 干眼综合征: https://medlineplus.gov/ency/article/000426.htm
+  - 眼部症状：症状检查流程图: https://familydoctor.org/symptom/eye-problems/
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 寻找眼科医师: https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor
+  - 泪液如何工作: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work
+  - 如何正确使用眼药水: https://www.safemedication.com/-/media/SafeMed/Flyers/Eye-Drops-Flyer.pdf
+  - 泪腺肿瘤: https://medlineplus.gov/ency/article/001611.htm
+  - 泪耳齿指综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lacrimo-auriculo-dento-digital-syndrome
+  - 泪鼻管阻塞: https://www.aapos.org/glossary/nasolacrimal-duct-obstruction
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 睑缘和泪液概览: https://www.merckmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/overview-of-the-eyelids-and-tears
+  - 泪液: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tears%22%5Bmajr%3Anoexp%5D+OR+%22Lacrimal+Apparatus+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 泪点塞栓: https://www.aao.org/eye-health/treatments/punctal-plugs
+  - Schirmer试验: https://medlineplus.gov/ency/article/003501.htm
+  - 泪管阻塞手术治疗: https://kidshealth.org/en/parents/tear-duct-obstruct-surgery.html
+  - 眼睛疲劳酸痛？缓解眼部不适的方法: https://newsinhealth.nih.gov/2024/09/tired-achy-eyes
+  - 三A综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/triple-a-syndrome
+  - 流泪过多: https://medlineplus.gov/ency/article/003036.htm
+  - 干眼是什么？: https://www.aao.org/eye-health/diseases/what-is-dry-eye
+  - 治疗泪管阻塞的探针检查是什么？（给家长的指南）: https://kidshealth.org/en/parents/tear_duct_probe_animation.html
+  - 如何进行泪管按摩治疗泪管阻塞？（给家长的指南）: https://kidshealth.org/en/parents/tear_duct_massage_animation.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tears.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

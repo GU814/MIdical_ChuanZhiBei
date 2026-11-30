@@ -1,0 +1,91 @@
+降压药
+===
+
+又称：抗高血压药物
+分类：血液、心脏与循环；药物治疗
+概要：如果生活方式的改变无法控制或降低高血压（hypertension），你的医疗保健提供者可能会开降压药
+
+什么是高血压？
+
+高血压，又称高血压，是指血液对动脉血管壁的压力过大。几乎有一半的美国成年人患有高血压，通常没有症状。但高血压可能导致严重的健康问题，如卒中、心力衰竭、心肌梗死和肾脏疾病。
+
+哪些生活方式改变有助于降低高血压？
+
+健康的生活方式改变可以帮助降低高血压：
+
+• 减重
+
+• 保持身体活动
+
+• 管理压力
+
+• 减少饮食中的盐分
+
+• 避免饮酒、吸烟和非法药物
+
+• 保证充足的睡眠
+
+如果仅靠生活方式改变无法降低血压怎么办？
+
+有时，仅靠生活方式改变无法控制或降低高血压。在这种情况下，医护人员可能会开具降压药。
+
+降压药是如何起作用的？
+
+最常用的降压药通过不同方式降低血压：
+
+• 血管紧张素转换酶（ACE）抑制剂和血管紧张素II受体拮抗剂（ARBs）阻止血管收缩，使血液在其中流动时的压力减小。
+
+• β阻滞剂帮助心脏跳动得更慢、力量更弱。这意味着心脏泵出的血量减少，从而通过血管流动时的压力降低。β阻滞剂通常仅作为备用选项或与其他特定条件共用时使用。
+
+• 钙通道阻滞剂阻止钙进入心脏和血管中的肌肉细胞。这使血管得以放松。
+
+• 利尿剂从体内去除多余的水分和钠（盐）。这减少了血液中的液体量。利尿剂通常与其他降压药联合使用，有时在一个复合药片中。
+
+通常，两种或多种药物比单一药物效果更好。如果这些药物不能将你的血压降低到足够水平，提供者可能会建议你服用另一种类型的降压药。
+
+在服用药物的同时，仍然要保持健康的生活方式改变。两者结合有助于将血压维持在低于单独生活方式改变或药物的效果。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：抗高血压药
+相关主题：
+  - 高血压 (https://medlineplus.gov/highbloodpressure.html)
+参见：抗高血压药物；高血压药物
+
+参考文献：
+  - 血管紧张素转换酶抑制剂（ACE抑制剂）: https://medlineplus.gov/ency/patientinstructions/000087.htm
+  - α阻滞剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/alpha-blockers/art-20044214?p=1
+  - 美国心脏协会: https://www.heart.org/en/
+  - 血管紧张素II受体拮抗剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/angiotensin-ii-receptor-blockers/art-20045009?p=1
+  - 血管紧张素转换酶（ACE）抑制剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/ace-inhibitors/art-20047480?p=1
+  - β阻滞剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/beta-blockers/art-20044522?p=1
+  - β阻滞剂是否会导致体重增加？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/beta-blockers/faq-20058385?p=1
+  - β阻滞剂过量: https://medlineplus.gov/ency/article/002578.htm
+  - 降压药物：我减肥后还需要继续服用吗？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/blood-pressure-medication/faq-20058056?p=1
+  - 降压药物：它们会升高我的甘油三酯水平吗？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/blood-pressure-medications/faq-20057975?p=1
+  - 钙通道阻滞剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/calcium-channel-blockers/art-20047605?p=1
+  - 钙补充剂：它们会影响降压药的效果吗？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/calcium-supplements/faq-20058266?p=1
+  - 钙通道阻滞剂过量: https://medlineplus.gov/ency/article/002580.htm
+  - 中枢作用剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/high-blood-pressure-medication/art-20044451?p=1
+  - 选择降压药物: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/high-blood-pressure-medication/art-20046280?p=1
+  - ClinicalTrials.gov：抗高血压药物: https://clinicaltrials.gov/search?intr=%22Antihypertensive+Agents%22&aggFilters=status:not%20rec
+  - 利尿剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/diuretics/art-20048129?p=1
+  - 利尿剂与痛风：有何联系？: https://www.mayoclinic.org/diseases-conditions/gout/expert-answers/diuretics-and-gout/faq-20058146?p=1
+  - 利尿剂：会导致低钾血症吗？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/blood-pressure/faq-20058432?p=1
+  - 草药补充剂和心脏药物可能不相容: https://www.mayoclinic.org/healthy-lifestyle/consumer-health/in-depth/herbal-supplements/art-20046488?p=1
+  - 高血压: https://www.fda.gov/consumers/womens-health-topics/high-blood-pressure
+  - 高血压药物: https://medlineplus.gov/ency/article/007484.htm
+  - β阻滞剂类药物对运动的影响: https://www.heart.org/en/health-topics/consumer-healthcare/medication-information/how-do-beta-blocker-drugs-affect-exercise
+  - 高血压：梅林戴尔基因: https://medlineplus.gov/genetics/condition/hypertension/
+  - 高血压药物管理: https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-high-blood-pressure-medications
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 降压药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Antihypertensive+Agents%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 噻嗪过量: https://medlineplus.gov/ency/article/002577.htm
+  - 血压药物类型: https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/types-of-blood-pressure-medications
+  - 扩血管药: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/high-blood-pressure-medication/art-20048154?p=1
+  - 什么是高血压药物？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-is-hbp-medicine.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bloodpressuremedicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

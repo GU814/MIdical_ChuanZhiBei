@@ -1,0 +1,81 @@
+血细胞计数检查
+=======
+
+又称：CBC；完整血液计数；血液学检查
+分类：血液、心脏与循环
+概要：血液计数测试帮助医生检测某些疾病和状况。了解血液计数测试，如全血细胞计数（CBC）
+
+你的血液中含有红细胞（RBC）、白细胞（WBC）和血小板。血细胞计数检查测量你血液中细胞的数量和类型，帮助医生检查你的整体健康状况。这些检查还能帮助诊断贫血、感染、凝血障碍、血液癌症以及免疫系统障碍等疾病。
+
+具体包括以下几种检查：
+
+• 红细胞（RBC）——血液中红细胞的数量、大小和类型
+
+• 白细胞（WBC）——血液中白细胞的数量和类型
+
+• 血小板——血小板的数量和大小
+
+• 血红蛋白（Hb）——红细胞中的一种富含铁的蛋白质，负责携带氧气
+
+• 血细胞比容（Hct）——红细胞在血液中所占的空间比例
+
+• 幼红细胞计数（Ret）——血液中年轻红细胞的数量
+
+• 平均红细胞体积（MCV）——你红细胞的平均大小
+
+全血细胞计数（CBC）包括这些检查中的大多数或全部。全血细胞计数是常见的血液检查之一。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：血细胞计数
+相关主题：
+  - 出血性疾病 (https://medlineplus.gov/bleedingdisorders.html)
+  - 血液 (https://medlineplus.gov/blood.html)
+  - 实验室检查 (https://medlineplus.gov/laboratorytests.html)
+参见：血细胞；血液检查
+
+参考文献：
+  - 异常血红蛋白检测: https://medlineplus.gov/ency/article/003371.htm
+  - 血液分类: https://medlineplus.gov/lab-tests/blood-differential/
+  - 血液分类检测: https://medlineplus.gov/ency/article/003657.htm
+  - 血涂片检查: https://medlineplus.gov/ency/article/003665.htm
+  - 血液涂片检查: https://medlineplus.gov/lab-tests/blood-smear/
+  - 血液检测与尿液分析: https://bloodcancerunited.org/blood-cancer-care/adults/lab-imaging-tests/blood-tests-urinalysis
+  - 血常规检测: https://medlineplus.gov/ency/article/003642.htm
+  - ClinicalTrials.gov: 血细胞: https://clinicaltrials.gov/search?cond=%22Blood+Cells%22&aggFilters=status:not%20rec
+  - 临床试验资料库：血液学检测: https://clinicaltrials.gov/search?cond=%22Hematologic+Tests%22&aggFilters=status:not%20rec
+  - 完整血液计数（CBC）: https://medlineplus.gov/lab-tests/complete-blood-count-cbc/
+  - 完全血细胞计数（给父母的）: https://kidshealth.org/en/parents/labtest4.html
+  - 完全血细胞计数系列: https://medlineplus.gov/ency/presentations/100152_1.htm
+  - 血细胞比容: https://medlineplus.gov/ency/article/003646.htm
+  - 血细胞比容检测: https://medlineplus.gov/lab-tests/hematocrit-test/
+  - 血红蛋白: https://medlineplus.gov/ency/article/003645.htm
+  - 红细胞电泳: https://medlineplus.gov/ency/article/003639.htm
+  - 红细胞电泳: https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/
+  - 血红蛋白检测: https://medlineplus.gov/lab-tests/hemoglobin-test/
+  - 红细胞计数升高: https://www.mayoclinic.org/symptoms/high-red-blood-cell-count/basics/definition/SYM-20050858?p=1
+  - 白细胞计数低: https://www.mayoclinic.org/symptoms/low-white-blood-cell-count/basics/definition/SYM-20050615?p=1
+  - 白细胞计数低与癌症: https://medlineplus.gov/ency/patientinstructions/000675.htm
+  - MCV（平均红细胞体积）: https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/
+  - MPV 血液检测: https://medlineplus.gov/lab-tests/mpv-blood-test/
+  - 白细胞疾病概述: https://www.merckmanuals.com/home/blood-disorders/white-blood-cell-disorders/overview-of-white-blood-cell-disorders
+  - 血小板计数: https://medlineplus.gov/ency/article/003647.htm
+  - 血小板疾病：梅林PLUS健康专题: https://medlineplus.gov/plateletdisorders.html
+  - 血小板检测: https://medlineplus.gov/lab-tests/platelet-tests/
+  - 血细胞计数检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Blood+Cell+Count%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 红细胞计数: https://medlineplus.gov/ency/article/003644.htm
+  - 红细胞指数: https://medlineplus.gov/ency/article/003648.htm
+  - RDW 红细胞分布宽度: https://medlineplus.gov/lab-tests/rdw-red-cell-distribution-width/
+  - 红细胞（RBC）计数: https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/
+  - 红细胞指数: https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/
+  - 嗜碱性点红细胞计数: https://medlineplus.gov/lab-tests/reticulocyte-count/
+  - 嗜多色红细胞计数: https://medlineplus.gov/ency/article/003637.htm
+  - 血清游离血红蛋白检测: https://medlineplus.gov/ency/article/003677.htm
+  - 白细胞计数: https://medlineplus.gov/ency/article/003643.htm
+  - 你需要了解的血液检测事项: https://medlineplus.gov/lab-tests/what-you-need-to-know-about-blood-testing/
+  - 白细胞计数（WBC）: https://medlineplus.gov/lab-tests/white-blood-count-wbc/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bloodcounttests.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

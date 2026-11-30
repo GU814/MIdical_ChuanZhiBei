@@ -1,0 +1,60 @@
+肌张力障碍
+=====
+
+分类：脑与神经
+概要：痉挛是一种运动障碍。它会导致肌肉不自主、通常伴有疼痛的收缩。了解其原因、症状及治疗方法
+
+肌张力障碍是一种运动障碍，会导致肌肉不自主收缩。这些收缩会引起扭曲和重复动作。有时还会伴有疼痛。
+
+肌张力障碍可能影响单个肌肉、一组肌肉或所有肌肉。症状包括震颤、声音问题或拖步。症状通常在儿童时期开始。也有可能在青少年晚期或成年早期出现。有些病例会逐渐恶化，而有些则较轻微。
+
+有些人因遗传而患肌张力障碍，其他人则是由于其他疾病所致。研究人员认为，肌张力障碍可能与大脑处理肌肉收缩信息的部分出现问题有关。目前尚无根治方法。医生会使用药物、肉毒毒素注射、手术、物理治疗及其他疗法来减轻或消除肌肉痉挛和疼痛。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：肌张力障碍
+相关主题：
+  - 运动障碍 (https://medlineplus.gov/movementdisorders.html)
+参见：扭颈肌阵挛；扭颈
+
+参考文献：
+  - 肺嗜神经毒素注射: https://medlineplus.gov/ency/article/007637.htm
+  - 颈部肌张力障碍（痉挛性斜颈）: https://dystonia-foundation.org/types-of-dystonia/cervical-dystonia/
+  - 临床试验网：肌张力障碍: https://clinicaltrials.gov/search?cond=%22Dystonia%22&aggFilters=status:not%20rec
+  - 临床试验网：斜颈: https://clinicaltrials.gov/search?cond=%22Torticollis%22&aggFilters=status:not%20rec
+  - 耳聋-肌张力障碍-视神经病变综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/deafness-dystonia-optic-neuronopathy-syndrome/
+  - 深部脑刺激（DBS）: https://www.cdtorticollis.org/deep-brain-stimulation-dbs/
+  - 多巴胺转运体缺乏症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/dopamine-transporter-deficiency-syndrome/
+  - 肌张力障碍: https://www.ninds.nih.gov/health-information/disorders/dystonia
+  - 肌张力障碍: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#dystonia
+  - 肌张力障碍16：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/dystonia-16/
+  - 肌张力障碍6：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/dystonia-6/
+  - 肌张力障碍医学研究基金会: https://dystonia-foundation.org
+  - 肌张力障碍治疗: https://dystonia-foundation.org/dystonia-treatment/
+  - 原发性肌张力障碍早期发病：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/early-onset-primary-dystonia/
+  - 情绪与心理健康: https://dystonia-foundation.org/emotional-mental-health/
+  - 帕金森病性肌张力障碍员工: https://askjan.org/disabilities/Dystonia.cfm?
+  - 高锰血症伴肌张力障碍：梅林PLUS基因: https://medlineplus.gov/genetics/condition/hypermanganesemia-with-dystonia/
+  - 喉肌张力障碍（痉挛性失声）: https://dystonia-foundation.org/types-of-dystonia/laryngeal-dystonia/
+  - 肌阵挛-肌张力障碍：梅林PLUS基因: https://medlineplus.gov/genetics/condition/myoclonus-dystonia/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 非药物疗法: https://dystonia-foundation.org/non-drug-therapies/
+  - 口下颌肌张力障碍（口咽肌和面部肌肉的肌张力障碍）: https://dystonia-foundation.org/types-of-dystonia/oromandibular-dystonia/
+  - 肌张力障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dystonia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 急发性肌张力障碍帕金森病：梅林PLUS基因: https://medlineplus.gov/genetics/condition/rapid-onset-dystonia-parkinsonism/
+  - 选择性去神经手术: https://www.cdtorticollis.org/selective-denervation-surgery/
+  - 自我护理与生活方式建议: https://dystonia-foundation.org/self-care-lifestyle-tips/
+  - 苯丙氨酸还原酶缺乏症：梅林PLUS基因: https://medlineplus.gov/genetics/condition/sepiapterin-reductase-deficiency
+  - 痉挛性失声: https://medlineplus.gov/ency/article/000753.htm
+  - 任务特异性局灶性肌张力障碍：梅林PLUS基因: https://medlineplus.gov/genetics/condition/task-specific-focal-dystonia/
+  - 扭颈: https://medlineplus.gov/ency/article/000749.htm
+  - 创伤性损伤: https://dystonia-foundation.org/types-of-dystonia/traumatic-injury/
+  - 躯干肌张力障碍（轴性肌张力障碍）：胸部、背部和腹部的肌张力障碍: https://dystonia-foundation.org/wp-content/uploads/2024/12/DMRF_TruncalDystoniaBrochFNL.pdf
+  - 肌张力障碍类型: https://dystonia-foundation.org/types-of-dystonia/
+  - 酪氨酸羟化酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tyrosine-hydroxylase-deficiency
+  - X连锁肌张力障碍-帕金森病：梅林PLUS基因: https://medlineplus.gov/genetics/condition/x-linked-dystonia-parkinsonism/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dystonia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

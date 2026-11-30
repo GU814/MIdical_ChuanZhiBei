@@ -1,0 +1,70 @@
+女性健康检查
+======
+
+分类：女性；健康与生活方式
+概要：女性健康检查可能包括盆腔检查、巴氏涂片、乳腺X线摄影、临床乳腺检查以及HPV检测
+
+定期看医生与因病或受伤的就诊不同。你的检查，又称妇科检查，包括身体检查和预防性护理。它们可以帮助早期发现健康问题，从而更容易治疗。
+
+你的检查通常由专门培训过照顾女性的医护人员进行。它将包括慢性疾病的筛查。作为女性，你可能还会接受一些特殊的检查和筛查，例如：
+
+• 妇科检查，用于检查生殖器官的健康状况。医生会检查你的外阴、阴道和宫颈。他们还会进行内部检查，触摸并评估子宫和卵巢等内脏器官的大小和形状。
+
+• 宫颈癌筛查，使用巴氏涂片、HPV检测或两者结合。这些测试可以帮助预防宫颈癌。巴氏涂片检查宫颈癌及异常细胞，这些细胞可能会发展成癌症。HPV检测寻找可能导致宫颈癌的HPV类型。这两种测试中，医生会从你的宫颈表面采集细胞样本，并将样本送到实验室，在显微镜下进行检查。
+
+• 临床乳房检查，用于检查乳腺癌。医生会触摸并观察你的乳房和腋窝区域是否有肿块或其他变化。他们还可能会建议进行乳腺X线摄影（俗称钼靶），这是一种乳房的X光片。
+
+你接受哪些测试以及多久做一次取决于你的年龄、整体健康状况和家族病史。在某些情况下，医生还可能推荐其他测试。例如，如果你有某些癌症的家族史，医生可能会建议进行基因检测。
+
+在你的检查中，你和医生还可能讨论其他问题，例如：
+
+• 避孕或计划生育
+
+• 绝经
+
+• 月经问题
+
+• 性传播感染（STIs）
+
+• 疫苗
+
+• 你的整体身体健康和心理健康，包括如何拥有健康生活方式的建议
+
+为了让你下次检查更有成效，请准备一份你有任何疑问或担忧的问题清单，以便与医生讨论。
+
+MeSH：女性健康；体格检查
+相关主题：
+  - 健康检查 (https://medlineplus.gov/healthcheckup.html)
+  - 女性健康 (https://medlineplus.gov/womenshealth.html)
+参见：妇科检查
+
+参考文献：
+  - 10条妇科远程医疗就诊建议: https://www.acog.org/womens-health/infographics/10-telehealth-tips-for-an-ob-gyn-visit
+  - 65岁以上女性的补做 HPV 检测可能有助于预防宫颈癌: https://www.cancer.gov/news-events/cancer-currents-blog/2023/catch-up-hpv-testing-older-women
+  - 宫颈癌筛查与预防: https://medlineplus.gov/ency/patientinstructions/000419.htm
+  - 宫颈癌筛查: https://www.cancer.gov/types/cervical/screening
+  - 临床试验资料库：女性健康: https://clinicaltrials.gov/search?cond=%22Women%27s%20Health%22&aggFilters=status:not%20rec
+  - 卫生与人类服务部，妇女健康办公室: https://womenshealth.gov/
+  - 每年进行一次妇科检查: https://odphp.health.gov/myhealthfinder/healthy-living/sexual-health/get-your-well-woman-visit-every-year
+  - 妇科检查: https://kidshealth.org/en/teens/obgyn.html
+  - 65岁及以上女性的健康筛查: https://medlineplus.gov/ency/article/007463.htm
+  - 18至39岁女性的健康筛查: https://medlineplus.gov/ency/article/007462.htm
+  - 40至64岁女性的健康筛查: https://medlineplus.gov/ency/article/007467.htm
+  - 按年龄健康生活: https://womenshealth.gov/healthy-living-age
+  - 如何充分利用您的医疗就诊: https://www.acog.org/womens-health/faqs/making-the-most-of-your-health-care-visit
+  - 乳腺X线摄影: https://womenshealth.gov/a-z-topics/mammograms
+  - 宫颈涂片和 HPV 检测: https://womenshealth.gov/a-z-topics/pap-hpv-tests
+  - 妇科检查: https://www.mayoclinic.org/tests-procedures/pelvic-exam/about/pac-20385135?p=1
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 女性健康检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Physical+Examination%22%5Bmajr%5D+AND+female+%5Bmh%5D+AND+%22Women%27s+Health%22%5Bmajr%5D+AND+female+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 今年看妇科医生的理由: https://www.acog.org/womens-health/infographics/reasons-to-see-your-ob-gyn-this-year
+  - 问诊：女性健康: https://www.healthinaging.org/tools-and-tips/what-ask-womens-health
+  - 女性健康: https://medlineplus.gov/ency/article/007458.htm
+  - 女性预防保健时间表: https://www.hopkinsmedicine.org/health/wellness-and-prevention/womens-preventive-care-infographic
+  - 女儿首次妇科检查: https://kidshealth.org/en/parents/first-gyn.html
+  - 你的第一次盆腔检查: https://youngwomenshealth.org/guides/pelvic-exam/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/womenshealthcheckup.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

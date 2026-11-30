@@ -1,0 +1,43 @@
+电击伤
+===
+
+又称：触电；电烧伤
+分类：损伤与创伤
+概要：电击伤是由接触电流引起的。它们包括烧伤以及对器官、骨骼、肌肉和神经的损害。了解更多急救措施
+
+当你直接接触电流时，电流可能会通过你的身体造成损伤。这些电击伤害可以是外部的或内部的。你可能只有一种类型，也可能两种都有。外部伤害表现为皮肤烧伤。内部伤害则包括器官、骨、肌肉和神经的损伤。你还可能出现心律失常和突发性心脏骤停（SCA）。
+
+你的伤害程度取决于电流的强度、电流的类型、电流通过你身体的方式以及你接触电流的时间长短。其他因素还包括你的健康状况以及你接受治疗的速度。
+
+电击伤害的原因包括：
+
+• 雷击
+
+• 电器故障
+
+• 工作场所暴露
+
+• 接触家用电线或电力线
+
+• 小儿事故，如咬或吮吸电线、将物体插入插座
+
+如果你遭受电击伤害，应立即就医。你可能有内部损伤而没有意识到。
+
+MeSH：电烧伤；电击伤
+参见：雷击
+
+参考文献：
+  - 儿童电击伤: https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Electric-Shock.aspx
+  - 2023年儿童火灾和烧伤伤害: https://www.mayoclinic.org/first-aid/first-aid-electrical-burns/basics/art-20056687?p=1
+  - 电击伤: https://medlineplus.gov/ency/article/000053.htm
+  - 电击伤：急救措施: https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695?p=1
+  - 雷击与安全: https://www.cdc.gov/lightning/about/
+  - 雷击伤害: https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries
+  - 雷击安全提示和资源: https://www.weather.gov/safety/lightning
+  - 电击伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Burns%2C+Electric%22%5Bmajr%3Anoexp%5D+OR+%22Electric+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 如何保护自己免受电气危害: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/electricalinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

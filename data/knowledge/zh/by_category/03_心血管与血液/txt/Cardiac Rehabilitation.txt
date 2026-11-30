@@ -1,0 +1,61 @@
+心脏康复
+====
+
+分类：血液、心脏与循环；外科与康复
+概要：心脏康复（rehab）是帮助你在心脏病或心脏手术后恢复的项目。了解其包含的内容及如何帮助你
+
+心脏康复（rehab）是一种在医生监督下的程序，帮助经历过以下情况的人：
+
+• 心肌梗死
+
+• 冠状动脉成形术或冠状动脉旁路移植术以治疗冠心病
+
+• 心脏瓣膜修复或替换
+
+• 心脏移植或肺移植
+
+• 心绞痛
+
+• 心力衰竭
+
+目标是帮助你重新过上活跃的生活，并降低再次发生心脏问题的风险。一个由专家组成的团队将为你制定一个计划，包括运动训练、心脏健康生活的教育以及减少压力的咨询。你会学习如何降低危险因素，比如高血压、高胆固醇、抑郁和糖尿病。超重、肥胖、吸烟和缺乏运动也是其他危险因素。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：心脏康复
+相关主题：
+  - 心肌梗死 (https://medlineplus.gov/heartattack.html)
+  - 心脏疾病 (https://medlineplus.gov/heartdiseases.html)
+  - 如何预防心脏病 (https://medlineplus.gov/howtopreventheartdisease.html)
+参见：心脏病康复
+
+参考文献：
+  - 心率全解: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse
+  - 美国心脏协会: https://www.heart.org/en/
+  - 心脏康复: https://www.mayoclinic.org/tests-procedures/cardiac-rehabilitation/about/pac-20385192?p=1
+  - 心脏康复: https://medlineplus.gov/ency/patientinstructions/000791.htm
+  - ClinicalTrials.gov: 心脏康复: https://clinicaltrials.gov/search?cond=%22Cardiac+Rehabilitation%22&aggFilters=status:not%20rec
+  - 常见问题及解决办法以保持身体活动: https://www.heart.org/en/health-topics/cardiac-rehab/getting-physically-active/common-problems-and-solutions-for-being-physically-active
+  - 合理饮食与减肥: https://www.heart.org/en/health-topics/cardiac-rehab/taking-care-of-yourself/eating-well-and-losing-weight
+  - 心电图: https://medlineplus.gov/ency/article/003868.htm
+  - 心脏解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/heart-anatomy/
+  - 心肌梗死或手术后的恢复步骤: https://womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-attack-or-surgery-recovery-steps
+  - 心脏病信息中心: https://www.texasheart.org/heart-health/heart-information-center/
+  - 心脏治疗: https://www.nhlbi.nih.gov/health/heart-treatments-procedures
+  - 高血压：MedlinePlus 健康主题: https://medlineplus.gov/highbloodpressure.html
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 如何测量脉搏: https://medlineplus.gov/ency/patientimages/000309.htm
+  - 管理您的药物: https://www.heart.org/en/health-topics/cardiac-rehab/managing-your-medicines
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 术后里程碑：管理情绪、预期和目标: https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/recovery-and-healthy-living-goals-for-heart-valve-patients/post-surgery-milestones-managing-your-mood-expectations-and-goals
+  - 心脏康复: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cardiac+Rehabilitation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脉搏: https://medlineplus.gov/ency/article/003399.htm
+  - 自我护理: https://www.heart.org/en/health-topics/cardiac-rehab/taking-care-of-yourself
+  - 体重控制：梅林戴尔健康主题: https://medlineplus.gov/weightcontrol.html
+  - 什么是心脏康复？: https://www.heart.org/en/health-topics/cardiac-rehab/what-is-cardiac-rehabilitation
+  - 尽管有明确益处，女性仍面临心脏康复障碍: https://www.health.harvard.edu/womens-health/women-face-barriers-to-cardiac-rehab-despite-proven-benefits
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cardiacrehabilitation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

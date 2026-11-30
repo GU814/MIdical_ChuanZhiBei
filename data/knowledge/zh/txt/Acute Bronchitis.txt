@@ -1,0 +1,60 @@
+急性支气管炎
+======
+
+又称：普通感冒
+分类：感染；肺与呼吸
+概要：支气管炎是气管炎症，这些气管将空气输送到肺部。了解急性支气管炎的症状、原因及治疗方法
+
+支气管炎是支气管管腔的炎症，支气管是将空气输送到肺部的管道。它会引起咳嗽，通常伴有黏液咳出。还会引起呼吸急促、喘息、低热和胸部紧绷感。支气管炎主要有两种类型：急性支气管炎和慢性支气管炎。
+
+大多数急性支气管炎病例在几天内会好转。但即使感染消失后，咳嗽也可能持续几周。
+
+引起感冒和流感的病毒通常也会导致急性支气管炎。这些病毒通过人们咳嗽时在空气中传播，或通过物理接触（例如，未洗手的手）传播。暴露于烟草烟雾、空气污染、灰尘、蒸汽和烟雾也可能导致急性支气管炎。较少情况下，细菌也可能引起急性支气管炎。
+
+医护人员会根据你的症状询问并听诊你的呼吸来诊断急性支气管炎。你可能还需要进行其他检查。
+
+治疗包括休息、补充液体以及成人使用阿司匹林或对乙酰氨基酚退热。使用加湿器或蒸汽也有帮助。如果你喘息，可能需要吸入性药物来打开气道。如果病因是病毒，抗生素不会起作用；但如果病因是细菌，则可能需要使用抗生素。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：支气管炎
+相关主题：
+  - 慢性支气管炎 (https://medlineplus.gov/chronicbronchitis.html)
+  - 普通感冒 (https://medlineplus.gov/commoncold.html)
+  - 呼吸道合胞病毒感染 (https://medlineplus.gov/respiratorysyncytialvirusinfections.html)
+参见：支气管炎；胸部感冒
+
+参考文献：
+  - 急性支气管炎: https://medlineplus.gov/ency/article/001087.htm
+  - 急性支气管炎: https://familydoctor.org/condition/acute-bronchitis/
+  - 急性支气管炎是否具有传染性？: https://www.mayoclinic.org/diseases-conditions/bronchitis/expert-answers/acute-bronchitis/faq-20057839?p=1
+  - 美国肺协会: https://www.lung.org/
+  - 动脉血气（ABG）检查: https://medlineplus.gov/lab-tests/blood-oxygen-level/
+  - 血气: https://medlineplus.gov/ency/article/003855.htm
+  - 支气管、支气管树与肺: https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html
+  - 支气管炎: https://medlineplus.gov/ency/article/000975.htm
+  - 支气管炎: https://www.nhlbi.nih.gov/health/bronchitis
+  - 急性支气管炎: https://www.lung.org/lung-health-diseases/lung-disease-lookup/bronchitis
+  - 急性支气管炎（给家长）: https://kidshealth.org/en/parents/bronchitis.html
+  - 支气管炎症状、诊断与治疗: https://www.lung.org/lung-health-diseases/lung-disease-lookup/bronchitis/symptoms-diagnosis-treatment
+  - 胸部感冒（急性支气管炎）基础知识: https://www.cdc.gov/acute-bronchitis/about/
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - ClinicalTrials.gov：毛细支气管炎: https://clinicaltrials.gov/search?cond=%22Bronchiolitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：支气管炎: https://clinicaltrials.gov/search?cond=%22Bronchitis%22&aggFilters=status:not%20rec
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 加湿器与健康: https://medlineplus.gov/ency/article/002104.htm
+  - 加湿器：缓解皮肤和呼吸症状: https://www.mayoclinic.org/diseases-conditions/common-cold/in-depth/humidifiers/art-20048021?p=1
+  - 工业性支气管炎: https://medlineplus.gov/ency/article/000072.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 氧气安全: https://medlineplus.gov/ency/patientinstructions/000049.htm
+  - 塑料支气管炎（给家长的资料）: https://kidshealth.org/en/parents/plastic-bronchitis.html
+  - 体位引流: https://medlineplus.gov/ency/patientinstructions/000051.htm
+  - 预防和治疗支气管炎: https://www.cdc.gov/acute-bronchitis/media/pdfs/Bronchitis-508.pdf
+  - 急性支气管炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bronchitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 痰液培养: https://medlineplus.gov/ency/article/003723.htm
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/acutebronchitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

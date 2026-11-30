@@ -1,0 +1,60 @@
+二手烟
+===
+
+又称：环境烟草烟雾；二手烟；吸烟污染
+分类：中毒、毒理与环境健康
+概要：二手烟是指香烟、雪茄或水 pipe 燃烧端产生的烟雾，以及吸烟者呼出的烟雾对他人造成的影响
+
+二手烟是由燃烧的香烟、雪茄或烟斗末端产生的烟雾以及吸烟者呼出的烟雾混合而成。它含有超过7000种化学物质。其中数百种是有毒的，约有70种可导致癌症。
+
+二手烟对健康的危害包括：
+
+• 儿童耳部感染
+
+• 儿童哮喘发作更频繁且更严重
+
+• 从未吸烟的成年人患心脏病和肺癌
+
+没有安全的二手烟暴露量。即使二手烟的浓度较低也可能有害。唯一能全面保护非吸烟者免受二手烟危害的方法是在室内禁止吸烟。
+
+疾病控制与预防中心（CDC）
+
+MeSH：吸烟污染
+相关主题：
+  - 无烟烟草 (https://medlineplus.gov/smokelesstobacco.html)
+  - 吸烟 (https://medlineplus.gov/smoking.html)
+参见：被动吸烟
+
+参考文献：
+  - 二手烟简介: https://www.cdc.gov/tobacco/secondhand-smoke/
+  - 美国癌症协会: https://www.cancer.org/
+  - 美国肺协会: https://www.lung.org/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 吸烟污染: https://clinicaltrials.gov/search?term=%22secondhand+smoke%22&aggFilters=status:not%20rec
+  - 二手烟的危害: https://cdn.tobaccofreekids.org/resourceFiles/Fact-Sheets/US/0103.pdf
+  - 二手烟引起的健康问题: https://www.cdc.gov/tobacco/secondhand-smoke/health.html
+  - 二手烟的健康风险: https://www.cancer.org/cancer/risk-prevention/tobacco/secondhand-smoke.html
+  - 二手烟/气室内有害成分滞留多久？: https://www.epa.gov/indoor-air-quality-iaq/how-long-do-harmful-elements-secondhand-smokeaerosol-linger-indoors
+  - 吸烟对孩子的影响: https://smokefree.gov/quit-smoking/why-you-should-quit/how-smoking-harms-your-child
+  - 室外暴露于二手烟/气与室内是否相当？: https://www.epa.gov/indoor-air-quality-iaq/outdoor-exposure-secondhand-smokeaerosol-comparable-indoors
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 在家中预防二手烟暴露: https://www.cdc.gov/tobacco/secondhand-smoke/home.html
+  - 二手烟: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tobacco+Smoke+Pollution%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 吸烟的危害: https://medlineplus.gov/ency/article/002032.htm
+  - 二手烟: https://smokefree.gov/quit-smoking/why-you-should-quit/secondhand-smoke
+  - 二手烟: https://kidshealth.org/en/teens/secondhand-smoke.html
+  - 二手烟与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/second-hand-smoke-fact-sheet
+  - 二手烟和电子烟气溶胶: https://www.epa.gov/indoor-air-quality-iaq/secondhand-smoke-and-electronic-cigarette-aerosols
+  - 二手烟暴露: https://progressreport.cancer.gov/prevention/tobacco/smoke_exposure
+  - 二手烟草烟雾 (环境烟草烟雾): https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/secondhand-smoke
+  - 吸烟与哮喘: https://medlineplus.gov/ency/patientinstructions/000504.htm
+  - 吸烟与慢性阻塞性肺疾病（COPD）: https://medlineplus.gov/ency/patientinstructions/000696.htm
+  - 烟草烟雾、吸电子烟与哮喘: https://aafa.org/asthma/asthma-triggers-causes/secondhand-smoke-environmental-tobacco-asthma/
+  - 二手烟趋势和差异: https://www.cdc.gov/tobacco/secondhand-smoke/disparities.html
+  - 我该如何应对来自邻居公寓的二手烟/气暴露？: https://www.epa.gov/indoor-air-quality-iaq/what-can-i-do-about-secondhand-smokeaerosol-exposure-coming-my-neighbors
+  - 什么是三手烟及其为何值得关注？: https://www.mayoclinic.org/diseases-conditions/nicotine-dependence/expert-answers/third-hand-smoke/faq-20057791?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/secondhandsmoke.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

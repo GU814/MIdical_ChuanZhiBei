@@ -1,0 +1,111 @@
+退行性神经疾病
+=======
+
+又称：神经退行性疾病
+分类：脑与神经
+概要：神经退行性疾病（神经退化疾病）是一类破坏运动神经元的疾病。帕金森病是其中一种。查看所有此类疾病的列表
+
+退行性神经疾病会影响你身体的许多活动，比如平衡、运动、说话、呼吸和心脏功能。很多这类疾病是遗传性的。有时病因可能是酒精中毒、肿瘤或卒中等医学状况。其他可能的病因包括毒素、化学物质和病毒。有时病因不明。
+
+退行性神经疾病包括：
+
+• 阿尔茨海默病
+
+• 肌萎缩侧索硬化症
+
+• 弗里德赖希共济失调
+
+• 亨廷顿病
+
+• 路易体病
+
+• 帕金森病
+
+• 脊髓性肌萎缩症
+
+退行性神经疾病可能很严重甚至威胁生命。这取决于具体类型。大多数这类疾病目前没有治愈方法。治疗可以帮助改善症状、缓解疼痛并增加活动能力。
+
+MeSH：神经退行性疾病
+相关主题：
+  - 阿尔茨海默病 (https://medlineplus.gov/alzheimersdisease.html)
+  - 肌萎缩侧索硬化 (https://medlineplus.gov/amyotrophiclateralsclerosis.html)
+  - 脑部疾病 (https://medlineplus.gov/braindiseases.html)
+  - 小脑疾病 (https://medlineplus.gov/cerebellardisorders.html)
+  - 克雅氏病（CJD） (https://medlineplus.gov/creutzfeldtjakobdisease.html)
+  - 弗里德赖希共济失调 (https://medlineplus.gov/friedreichataxia.html)
+  - 遗传性脑部疾病 (https://medlineplus.gov/geneticbraindisorders.html)
+  - 多发性硬化 (https://medlineplus.gov/multiplesclerosis.html)
+  - 帕金森病 (https://medlineplus.gov/parkinsonsdisease.html)
+  - 周围神经疾病 (https://medlineplus.gov/peripheralnervedisorders.html)
+  - 脊髓灰质炎及后脊髓灰质炎综合征 (https://medlineplus.gov/polioandpostpoliosyndrome.html)
+  - 雷特综合征 (https://medlineplus.gov/rettsyndrome.html)
+参见：前庭失调；神经退行性疾病；病毒感染性脑脊髓病
+
+参考文献：
+  - 脑外的四大发现: https://magazine.medlineplus.gov/article/4-discoveries-beyond-the-brain
+  - Alpers-Huttenlocher 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpers-huttenlocher-syndrome/
+  - 甲基丁酰基辅酶A racemase 缺陷：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpha-methylacyl-coa-racemase-deficiency/
+  - 安德拉曼综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/andermann-syndrome
+  - 前庭小脑共济失调谱系：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ataxia-neuropathy-spectrum/
+  - 小脑共济失调、耳聋和嗜睡症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-cerebellar-ataxia-deafness-and-narcolepsy
+  - 班特病（神经元类脂质沉积病）: https://www.ninds.nih.gov/health-information/disorders/batten-disease-neuronal-ceroid-lipofuscinosis
+  - 脑-眼-皮肤综合征: https://www.ninds.nih.gov/health-information/disorders/cerebro-oculo-facio-skeletal-cofs-syndrome
+  - ClinicalTrials.gov: 神经退行性疾病: https://clinicaltrials.gov/search?cond=%22Neurodegenerative+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 疯牛病: https://clinicaltrials.gov/search?cond=%22Prion+Diseases%22&aggFilters=status:not%20rec
+  - CLN1 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln1-disease
+  - CLN10 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln10-disease
+  - CLN2 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln2-disease
+  - CLN3 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln3-disease
+  - CLN5 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln5-disease
+  - CLN6 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln6-disease
+  - CLN7 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln7-disease
+  - CLN8 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln8-disease
+  - 先天性无痛与无汗症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-insensitivity-to-pain-with-anhidrosis
+  - 皮质基底节变性: https://www.ninds.nih.gov/health-information/disorders/corticobasal-degeneration
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 肌电图（EMG）（给父母）: https://kidshealth.org/en/parents/emg.html
+  - 家族性自主神经功能障碍: https://medlineplus.gov/ency/article/001387.htm
+  - 家族性脑病伴神经丝蛋白包涵体：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/familial-encephalopathy-with-neuroserpin-inclusion-bodies
+  - 饱和脂肪酸羟化酶相关神经退行性变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fatty-acid-hydroxylase-associated-neurodegeneration
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - GM2 激活剂缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gm2-activator-deficiency/
+  - Ⅰ型遗传性感觉和自主神经病变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-ie
+  - Ⅱ型遗传性感觉和自主神经病变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-ii
+  - Ⅴ型遗传性感觉和自主神经病变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hereditary-sensory-and-autonomic-neuropathy-type-v
+  - 婴儿神经轴突变性: https://www.ninds.nih.gov/health-information/disorders/infantile-neuroaxonal-dystrophy
+  - 婴儿起病上升性遗传性痉挛性截瘫：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/infantile-onset-ascending-hereditary-spastic-paralysis
+  - 青少年主要侧索硬化：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/juvenile-primary-lateral-sclerosis/
+  - 库鲁病: https://medlineplus.gov/ency/article/001379.htm
+  - 马尔森-斯约格伦综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/marinesco-sjogren-syndrome
+  - 线粒体疾病: https://www.ninds.nih.gov/health-information/disorders/mitochondrial-disorders
+  - 线粒体膜蛋白相关神经退行性变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-membrane-protein-associated-neurodegeneration
+  - 单侧萎缩性肌萎缩症: https://www.ninds.nih.gov/health-information/disorders/monomelic-amyotrophy
+  - 运动神经元疾病: https://www.ninds.nih.gov/health-information/disorders/motor-neuron-diseases
+  - 多系统萎缩: https://www.ninds.nih.gov/health-information/disorders/multiple-system-atrophy
+  - 多系统萎缩症 - 帕金森型: https://medlineplus.gov/ency/article/000757.htm
+  - 多系统萎缩症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/multiple-system-atrophy
+  - 阵挛: https://www.ninds.nih.gov/health-information/disorders/myoclonus
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 神经传导: https://medlineplus.gov/ency/anatomyvideos/000089.htm
+  - 铁沉积伴神经退行性变: https://www.ninds.nih.gov/health-information/disorders/neurodegeneration-brain-iron-accumulation
+  - 视神经脊髓炎：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/neuromyelitis-optica/
+  - 神经元类脂质沉积病（NCL）: https://medlineplus.gov/ency/article/001613.htm
+  - 泊谷酸激酶相关神经退行性变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pantothenate-kinase-associated-neurodegeneration
+  - 多囊脂膜骨发育不良伴髓鞘少子脑病：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/polycystic-lipomembranous-osteodysplasia-with-sclerosing-leukoencephalopathy
+  - 病毒感染性脑脊髓病: https://www.niaid.nih.gov/diseases-conditions/prion-diseases
+  - 渐进性外展肌麻痹：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/progressive-external-ophthalmoplegia
+  - 渐进性多灶性白质脑病: https://www.ninds.nih.gov/health-information/disorders/progressive-multifocal-leukoencephalopathy
+  - 渐进性多灶性白质脑病: https://medlineplus.gov/ency/article/000674.htm
+  - 退行性神经疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neurodegenerative+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 核黄素转运体缺乏症神经病变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/riboflavin-transporter-deficiency-neuronopathy
+  - 沙芬霍夫病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/sandhoff-disease/
+  - 继发性帕金森病: https://medlineplus.gov/ency/article/000759.htm
+  - 脑性瘫痪类型49：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spastic-paraplegia-type-49
+  - 专项神经测试：EMG、NCV和SSEP: https://www.spine.org/KnowYourBack/Treatments/Assessment-Tools/Specialized-Nerve-Tests
+  - 可传播海绵状脑病: https://www.ninds.nih.gov/health-information/disorders/transmissible-spongiform-encephalopathies
+  - 什么是班腾病？: https://bdsrafoundation.org/what-is-batten-disease/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/degenerativenervediseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

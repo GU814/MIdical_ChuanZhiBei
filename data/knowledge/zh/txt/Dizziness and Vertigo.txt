@@ -1,0 +1,112 @@
+头晕与眩晕
+=====
+
+分类：脑与神经；耳鼻喉；症状
+概要：了解头晕的症状、原因及治疗方法。知道头晕与眩晕的区别，眩晕是指感觉房间在旋转
+
+头晕和眩晕是什么？
+
+头晕和眩晕不是一回事，但人们常常会混淆它们。
+
+• 头晕会让你感到头重脚轻、晕乎乎或站立不稳。
+
+• 眩晕则是感觉自身或房间在旋转，即使周围没有移动。
+
+这些感觉在行走、站立或头部移动时可能会加重，导致你失去平衡。你还可能伴有恶心、呕吐、出汗、行走困难或耳鸣等症状。
+
+头晕和眩晕的病因是什么？
+
+头晕和眩晕可以发生在任何人身上，但随着年龄增长更为常见。随着年龄的增长，人们可能会有更多健康问题并服用更多药物，这增加了头晕的风险。
+
+头晕和眩晕的常见病因包括：
+
+• 血压骤降
+
+• 脱水
+
+• 迅速起身
+
+• 某些药物
+
+• 内耳问题，如梅尼埃病或良性阵发性位置性眩晕（BPPV），这是眩晕最常见的原因
+
+• 晕动症
+
+• 偏头痛
+
+• 头部受伤或耳部手术
+
+有时头晕或眩晕可能是其他疾病的症状。
+
+头晕和眩晕的病因如何诊断？
+
+医生会询问你的用药情况和症状，并可能进行体格检查。他们可能会检查你的听力、平衡以及行走情况。
+
+如果医生怀疑你可能有过卒中或头部受伤，你可能需要做影像学检查。
+
+头晕和眩晕的治疗方法是什么？
+
+头晕通常会自行好转，但如果反复发作，医生可以帮助你找出病因并找到合适的治疗方法。治疗取决于病因，可能包括平衡训练和药物。
+
+如果你出现突然或严重的头晕或眩晕，并伴有视力问题、说话含糊不清或无力，请立即寻求急诊帮助。这些可能是更严重疾病的体征。
+
+NIH：美国国立卫生研究院（NIH）
+
+MeSH：眩晕；头晕；前庭阵发性位置性眩晕
+相关主题：
+  - 平衡障碍 (https://medlineplus.gov/balanceproblems.html)
+  - 梅尼埃病 (https://medlineplus.gov/menieresdisease.html)
+  - 晕动病 (https://medlineplus.gov/motionsickness.html)
+参见：眩晕；前庭疾病
+
+参考文献：
+  - 自身免疫性内耳病: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/autoimmune-inner-ear-disease/
+  - 平衡测试: https://medlineplus.gov/lab-tests/balance-tests/
+  - 前庭性良性阵发性位置性眩晕 (BPPV): https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/benign-paroxysmal-positional-vertigo-bppv/
+  - 前庭良性阵发性位置性眩晕: https://medlineplus.gov/ency/article/001420.htm
+  - 前庭良性阵发性位置性眩晕-康复: https://medlineplus.gov/ency/patientinstructions/000745.htm
+  - 热刺激试验: https://medlineplus.gov/ency/article/003429.htm
+  - 半规管重定位术: https://www.mayoclinic.org/tests-procedures/canalith-repositioning-procedure/about/pac-20393315?p=1
+  - 眩晕的原因: https://vestibular.org/article/what-is-vestibular/causes-of-dizziness/
+  - 颈源性眩晕: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/cervicogenic-dizziness/
+  - 胆脂瘤: https://www.enthealth.org/conditions/cholesteatoma/
+  - 临床试验资料：眩晕: https://clinicaltrials.gov/search?cond=%22Dizziness%22&aggFilters=status:not%20rec
+  - 临床试验资料：眩晕: https://clinicaltrials.gov/search?cond=%22Vertigo%22&aggFilters=status:not%20rec
+  - 临床试验资料：前庭疾病: https://clinicaltrials.gov/search?cond=%22Vestibular+Diseases%22&aggFilters=status:not%20rec
+  - 面对头晕：平衡障碍的求助方法: https://newsinhealth.nih.gov/2021/11/dealing-dizziness
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 头晕: https://www.mayoclinic.org/diseases-conditions/dizziness/symptoms-causes/syc-20371787?p=1
+  - 头晕: https://medlineplus.gov/ency/article/003093.htm
+  - 眩晕和眩晕-康复: https://medlineplus.gov/ency/patientinstructions/000692.htm
+  - 电眼震图检查: https://medlineplus.gov/ency/article/003448.htm
+  - 扩大的前庭导水管 (EVA): https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/enlarged-vestibular-aqueduct-eva/
+  - 埃佩利手法: https://medlineplus.gov/ency/article/007662.htm
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 术语表: https://www.nidcd.nih.gov/glossary
+  - 家庭锻炼: https://vestibular.org/article/diagnosis-treatment/treatments/home-based-exercise/
+  - 人体平衡系统: https://vestibular.org/article/what-is-vestibular/the-human-balance-system/the-human-balance-system-how-do-we-maintain-our-balance/
+  - 脑膜炎性迷路炎: https://medlineplus.gov/ency/article/001054.htm
+  - 脑膜炎性迷路炎-康复: https://medlineplus.gov/ency/patientinstructions/000716.htm
+  - 脑膜炎性迷路炎和前庭神经炎: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/labyrinthitis-and-vestibular-neuritis/
+  - 携带前庭障碍生活: https://vestibular.org/article/coping-support/living-with-a-vestibular-disorder/
+  - 去船感综合征 (MdDS): https://www.americanbrainfoundation.org/diseases/mal-de-debarquement-syndrome/
+  - 眩晕和眩晕的药物治疗: https://vestibular.org/article/diagnosis-treatment/treatments/medication/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 听神经纤维瘤病: https://www.nidcd.nih.gov/health/otosclerosis
+  - 耳毒性: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/ototoxicity/
+  - 耳毒性（耳中毒）（给家长的信息）: https://kidshealth.org/en/parents/ototoxicity.html
+  - 内淋巴瘘: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/perilymph-fistula/
+  - 头晕与眩晕: https://pubmed.ncbi.nlm.nih.gov/?term=%22Benign+Paroxysmal+Positional+Vertigo%22%5Bmajr%3Anoexp%5D+OR+%22Vertigo%22%5Bmajr%3Anoexp%5D+OR+%22Dizziness%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 支持小组目录: https://vestibular.org/support-groups/
+  - 前庭功能障碍外科手术: https://vestibular.org/article/diagnosis-treatment/treatments/surgical-procedures-for-vestibular-dysfunction/
+  - 症状检查器: https://vestibular.org/article/coping-support/resources/symptom-checker/
+  - 前庭障碍类型: https://vestibular.org/article/diagnosis-treatment/types-of-vestibular-disorders/
+  - 与眩晕相关的疾病: https://medlineplus.gov/ency/article/001432.htm
+  - 前庭型偏头痛: https://www.hopkinsmedicine.org/health/conditions-and-diseases/vestibular-migraine
+  - 前庭症状: https://vestibular.org/article/what-is-vestibular/vestibular-symptoms/
+  - 视频眼震图（VNG）: https://medlineplus.gov/lab-tests/videonystagmography-vng/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dizzinessandvertigo.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

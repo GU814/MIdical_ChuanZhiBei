@@ -1,0 +1,86 @@
+补充与整合医学
+=======
+
+又称：替代医学
+分类：健康与生活方式；补充与替代疗法
+概要：集成补充医学，也称为替代医学，包括主流医学之外的治疗方法。了解更多
+
+许多美国人使用非主流医学治疗。当你使用这些治疗方法时，可能会被称为补充与整合医学或替代医学。
+
+补充医学与主流医学一起使用。例如，使用针灸来缓解癌症治疗的副作用。当医护人员和设施提供这两种类型的护理时，称为补充与整合医学。替代医学则是用来代替主流医学。
+
+非主流医疗从业者所作的承诺听起来很有吸引力。然而，研究人员并不知道许多这些治疗方法的安全性或有效性如何。正在进行研究以确定许多这些实践的安全性和有用性。
+
+为了最小化非主流治疗的健康风险：
+
+• 与医生讨论。它可能会有副作用，或者与其他药物相互作用。
+
+• 了解关于它的研究结果
+
+• 仔细选择从业者
+
+• 告诉所有医生和从业者你使用的所有不同类型的治疗方法
+
+NIH：美国国家补充与整合健康中心
+
+MeSH：补充疗法
+相关主题：
+  - 针灸 (https://medlineplus.gov/acupuncture.html)
+  - 癌症替代疗法 (https://medlineplus.gov/canceralternativetherapies.html)
+  - 脊椎按摩疗法 (https://medlineplus.gov/chiropractic.html)
+  - 中草药 (https://medlineplus.gov/herbalmedicine.html)
+参见：替代医学；同源疗法；整合医学
+
+参考文献：
+  - 关于更年期症状及替代疗法的4点了解: https://www.nccih.nih.gov/health/tips/things-to-know-about-menopausal-symptoms-and-complementary-health-practices
+  - 4条建议：与医疗保健提供者讨论替代疗法: https://www.nccih.nih.gov/health/tips/tips-start-talking-with-your-health-care-providers-about-complementary-health-approaches
+  - 关于瑜伽的5个要点: https://www.nccih.nih.gov/health/tips/things-you-should-know-about-yoga
+  - 替代疗法中常见的6个误解词汇: https://www.nccih.nih.gov/health/know-science/quiz
+  - 关于保健目的的按摩疗法，你需要知道的6件事: https://www.nccih.nih.gov/health/tips/things-to-know-about-massage-therapy-for-health-purposes
+  - 选择替代医学从业者需了解的6件事: https://www.nccih.nih.gov/health/tips/things-to-know-when-selecting-a-complementary-health-practitioner
+  - 儿童和青少年身心实践7件事要知道: https://www.nccih.nih.gov/health/tips/things-to-know-about-mind-and-body-practices-for-children-and-teens
+  - 您正在考虑替代疗法吗？: https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach
+  - 印度传统医学（阿育吠陀）：深入探讨: https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth
+  - 一位女性如何通过骑行、普拉提和瑜伽保持活跃: https://magazine.medlineplus.gov/article/biking-pilates-and-yoga-how-one-woman-stays-active
+  - 生物反馈: https://www.mayoclinic.org/tests-procedures/biofeedback/about/pac-20384664?p=1
+  - 儿童使用补充健康方法: https://www.nccih.nih.gov/health/children-and-the-use-of-complementary-health-approaches
+  - ClinicalTrials.gov：替代疗法: https://clinicaltrials.gov/search?term=complementary+and+alternative+medicine&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：顺势疗法: https://clinicaltrials.gov/search?intr=homeopathy&aggFilters=status:not%20rec
+  - 替代和补充医学（给家长的指南）: https://kidshealth.org/en/parents/comp-alt-medicine.html
+  - 替代疗法对美国军人、退伍军人及其家属的意义: https://www.nccih.nih.gov/health/complementary-health-practices-for-us-military-veterans-and-families
+  - 替代疗法: https://www.healthinaging.org/medications-older-adults/complementary-remedies
+  - 替代、替代或整合医学：名称背后的意义: https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name
+  - 替代疗法能否帮助您？: https://magazine.medlineplus.gov/article/could-a-complementary-health-treatment-help-you
+  - 执业认证、许可与教育: https://www.nccih.nih.gov/health/credentialing-licensing-and-education
+  - 如何找到按摩治疗师: https://www.amtamassage.org/find-massage-therapist/
+  - 寻找从业者目录: https://www.nccaom.org/find-a-practitioner-directory/
+  - 从阿片类药物到正念：慢性疼痛的新方法: https://magazine.medlineplus.gov/article/from-opioids-to-mindfulness-a-new-approach-to-chronic-pain
+  - 中草药概览: https://www.nccih.nih.gov/health/herbsataglance
+  - 顺势疗法：您需要了解的内容: https://www.nccih.nih.gov/health/homeopathy
+  - 健康催眠：恍惚状态能起作用吗？: https://newsinhealth.nih.gov/2019/07/hypnosis-health
+  - 整合医学: https://www.mayoclinic.org/tests-procedures/complementary-alternative-medicine/about/pac-20393581?p=1
+  - 了解科学：健康新闻报道的事实: https://www.nccih.nih.gov/health/know-science/facts-health-news-stories/complementary-health-approaches-in-the-news
+  - 磁疗止痛：你需要了解什么: https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know
+  - 按摩疗法：你需要了解什么: https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know
+  - 正念冥想：有效性与安全性: https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety
+  - MedlinePlus：草药和补充剂: https://medlineplus.gov/druginfo/herb_All.html
+  - 音乐与健康: https://magazine.medlineplus.gov/article/music-and-health
+  - 美国国家补充与整合健康中心: https://www.nccih.nih.gov/
+  - 自然疗法: https://www.nccih.nih.gov/health/naturopathy
+  - 个人故事：塞琳·苏雷兹: https://magazine.medlineplus.gov/article/personal-story-selene-suarez
+  - 补充与整合医学: https://pubmed.ncbi.nlm.nih.gov/?term=%22Complementary+Therapies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 养生功：你需要了解什么: https://www.nccih.nih.gov/health/qigong-what-you-need-to-know
+  - 放松技巧：你需要了解什么: https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know
+  - 补充与替代医疗产品的安全使用: https://www.nccih.nih.gov/health/safety
+  - 声音健康：音乐让你动起来更多: https://newsinhealth.nih.gov/2018/01/sound-health
+  - 太极与健康：现代视角下的古老实践: https://newsinhealth.nih.gov/2016/12/tai-chi-your-health
+  - 太极：你需要了解什么: https://www.nccih.nih.gov/health/tai-chi-what-you-need-to-know
+  - 补充与整合医学相关术语: https://www.nccih.nih.gov/health/providers/terms-related-to-complementary-and-integrative-health
+  - 妇女健康与替代方法: https://www.nccih.nih.gov/health/womens-health-and-complementary-approaches
+  - 健康瑜伽：调整你的身体和心灵: https://newsinhealth.nih.gov/2019/11/yoga-health
+  - 瑜伽：有效性与安全性: https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/complementaryandintegrativemedicine.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

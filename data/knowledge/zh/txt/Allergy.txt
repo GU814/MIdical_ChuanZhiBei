@@ -1,0 +1,120 @@
+过敏
+===
+
+又称：过敏反应
+分类：耳鼻喉；免疫系统
+概要：过敏是免疫系统对某些物质的反应。引发过敏反应的物质包括花粉和食物。了解完整的过敏类型及症状列表
+
+过敏是你的免疫系统对某些不会困扰大多数人的物质的反应。过敏者通常对多种物质敏感。常见的引起过敏反应的物质有：
+
+• 花粉
+
+• 尘螨
+
+• 霉菌孢子
+
+• 宠物皮屑
+
+• 食物
+
+• 昆虫叮咬
+
+• 药物
+
+通常，你的免疫系统会对抗病原体。它是身体的防御系统。然而，在大多数过敏反应中，它却在对假警报作出反应。基因和环境可能都起着作用。
+
+过敏可以引起多种症状，如流鼻涕、打喷嚏、瘙痒、皮疹、肿胀或哮喘。过敏可以从轻微到严重不等。严重的过敏反应（如过敏性休克）可能会危及生命。医生会通过皮肤检查和血液检查来诊断过敏。治疗方法包括药物治疗、免疫疗法以及避免引起反应的物质。
+
+MeSH：过敏反应
+相关主题：
+  - 过敏性休克 (https://medlineplus.gov/anaphylaxis.html)
+  - 哮喘 (https://medlineplus.gov/asthma.html)
+  - 药物反应 (https://medlineplus.gov/drugreactions.html)
+  - 食物过敏 (https://medlineplus.gov/foodallergy.html)
+  - 花粉过敏 (https://medlineplus.gov/hayfever.html)
+  - 荨麻疹 (https://medlineplus.gov/hives.html)
+  - 室内空气污染 (https://medlineplus.gov/indoorairpollution.html)
+  - 橡胶过敏 (https://medlineplus.gov/latexallergy.html)
+  - 鼻窦炎 (https://medlineplus.gov/sinusitis.html)
+参见：过敏性鼻炎；过敏反应
+
+参考文献：
+  - 关于季节性过敏缓解的补充健康方法需知6点: https://www.nccih.nih.gov/health/tips/things-to-know-about-complementary-health-approaches-for-seasonal-allergy-relief
+  - 过敏检测简介: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/all-about-allergy-testing
+  - 致敏原与刺激物: https://www.niehs.nih.gov/health/topics/agents/allergens
+  - 过敏性哮喘：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/allergic-asthma
+  - 过敏性支气管肺部曲霉病（ABPA）: https://www.aaaai.org/conditions-treatments/related-conditions/allergic-bronchopulmonary-aspergillosis
+  - 过敏性结膜炎: https://medlineplus.gov/ency/article/001031.htm
+  - 过敏反应: https://medlineplus.gov/ency/article/000005.htm
+  - 过敏反应: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/allergic-reactions
+  - 过敏性鼻炎-自我护理: https://medlineplus.gov/ency/patientinstructions/000547.htm
+  - 成人过敏性鼻炎-问医生: https://medlineplus.gov/ency/patientinstructions/000247.htm
+  - 儿童过敏性鼻炎-问医生: https://medlineplus.gov/ency/patientinstructions/000248.htm
+  - 过敏性皮肤病: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/allergic-skin-conditions
+  - 过敏症: https://www.mayoclinic.org/diseases-conditions/allergies/symptoms-causes/syc-20351497?p=1
+  - 过敏症: https://medlineplus.gov/ency/article/000812.htm
+  - 过敏症: https://medlineplus.gov/ency/anatomyvideos/000002.htm
+  - 过敏症与哮喘：常并发: https://www.mayoclinic.org/diseases-conditions/asthma/in-depth/allergies-and-asthma/art-20047458?p=1
+  - 过敏症、哮喘与灰尘: https://medlineplus.gov/ency/patientinstructions/000487.htm
+  - 过敏症、哮喘与霉菌: https://medlineplus.gov/ency/patientinstructions/000488.htm
+  - 过敏症、哮喘与花粉: https://medlineplus.gov/ency/patientinstructions/000489.htm
+  - 过敏性血清学检测: https://medlineplus.gov/lab-tests/allergy-blood-test/
+  - 儿童过敏原因及家长可采取的措施: https://www.healthychildren.org/english/health-issues/conditions/allergies-asthma/pages/allergy-causes.aspx
+  - 抗过敏药物：了解您的选择: https://www.mayoclinic.org/diseases-conditions/allergies/in-depth/allergy-medications/art-20047403?p=1
+  - 儿童过敏缓解: https://www.fda.gov/consumers/consumer-updates/allergy-relief-your-child
+  - 过敏疫苗治疗: https://medlineplus.gov/ency/patientinstructions/000405.htm
+  - 过敏皮肤测试: https://medlineplus.gov/lab-tests/allergy-skin-test/
+  - 皮肤过敏测试: https://medlineplus.gov/ency/article/003519.htm
+  - 让您的家远离过敏原: https://www.mayoclinic.org/diseases-conditions/allergies/in-depth/allergy/art-20049365?p=1
+  - 美国变态反应、哮喘和免疫学会: https://www.aaaai.org/
+  - 血管性水肿: https://medlineplus.gov/ency/article/000846.htm
+  - 抗组胺药用于过敏: https://medlineplus.gov/ency/patientinstructions/000549.htm
+  - 芦荟: https://www.nccih.nih.gov/health/butterbur
+  - 临床试验资料库：超敏反应: https://clinicaltrials.gov/search?cond=%22Hypersensitivity%22&aggFilters=status:not%20rec
+  - 临床试验资料库：常年过敏性鼻炎: https://clinicaltrials.gov/search?cond=%22Rhinitis,+Allergic,+Perennial%22&aggFilters=status:not%20rec
+  - 蟑螂过敏: https://aafa.org/allergies/types-of-allergies/insect-allergy/cockroach-allergy/
+  - 普通感冒、过敏与鼻窦炎如何区分: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/colds-allergies-sinusitis
+  - 缩窄剂：非处方药缓解充血: https://familydoctor.org/decongestants-otc-relief-for-congestion/
+  - 过敏是否引起哮喘？: https://kidshealth.org/en/kids/allergies-asthma.html
+  - 过敏是否引起哮喘？（针对青少年）: https://kidshealth.org/en/teens/allergies-asthma.html
+  - 尘螨过敏: https://www.mayoclinic.org/diseases-conditions/dust-mites/symptoms-causes/syc-20352173?p=1
+  - 腺源性食道炎：MEDLINEPLUS 健康主题: https://medlineplus.gov/eosinophilicesophagitis.html
+  - 多形红斑: https://medlineplus.gov/ency/article/000851.htm
+  - 快速统计：过敏与花粉症: https://www.cdc.gov/nchs/fastats/allergies.htm
+  - 感受更好 生活更佳 看过敏科/免疫科医生: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/feel-better-live-better-see-an-allergist-immunolog
+  - 寻找过敏科/免疫科医生: https://allergist.aaaai.org/find/
+  - 组胺：过敏的成分: https://medlineplus.gov/medlineplus-videos/histamine-the-stuff-allergies-are-made-of/
+  - 过敏性血管炎: https://medlineplus.gov/ency/article/000874.htm
+  - 是流感、COVID-19、过敏还是普通感冒？: https://newsinhealth.nih.gov/2022/01/it-flu-covid-19-allergies-or-cold
+  - 儿童和过敏（给家长的）: https://kidshealth.org/en/parents/allergy.html
+  - 粘液和痰液的奇迹：保持你健康的黏液: https://newsinhealth.nih.gov/2020/08/marvels-mucus-phlegm
+  - 霉菌过敏: https://aafa.org/allergies/types-of-allergies/mold-allergy/
+  - 鼻用皮质类固醇喷雾剂: https://medlineplus.gov/ency/patientinstructions/000404.htm
+  - 鼻腔冲洗治疗: https://www.nationaljewish.org/conditions/medications/asthma-medications/alternative/nasal-wash-treatment?modal=1
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 尼克尔过敏: https://www.mayoclinic.org/diseases-conditions/nickel-allergy/symptoms-causes/syc-20351529?p=1
+  - 口腔过敏综合征（OAS）: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/oral-allergy-syndrome-(oas)
+  - 口腔超敏反应: https://www.aaom.com/index.php?option=com_content&amp;view=article&amp;id=125:oral-hypersensitivity-reactions&amp;catid=22:patient-condition-information&amp;Itemid=120
+  - 免疫系统概述: https://www.niaid.nih.gov/research/immune-system-overview
+  - 宠物过敏: https://www.mayoclinic.org/diseases-conditions/pet-allergy/symptoms-causes/syc-20352192?p=1
+  - 宠物过敏小测验: https://www.aaaai.org/conditions-treatments/allergies/pet-allergy/pet-allergy-quiz
+  - 物理性过敏: https://www.merckmanuals.com/home/immune-disorders/allergic-reactions-and-other-hypersensitivity-disorders/physical-allergy
+  - 儿童过敏和哮喘的预防: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/prevention-of-allergies-and-asthma-in-children
+  - 红肉过敏: https://kidshealth.org/en/parents/red-meat-allergy.html
+  - 生理盐水鼻腔冲洗: https://medlineplus.gov/ency/patientinstructions/000801.htm
+  - 季节性过敏小测验: https://medlineplus.gov/ency/quiz/000812_18.htm
+  - 打喷嚏: https://medlineplus.gov/ency/article/003060.htm
+  - 蜇伤过敏: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/stinging-insect-allergy
+  - 成人鼻塞或流涕: https://medlineplus.gov/ency/article/003049.htm
+  - 儿童鼻塞或流涕: https://medlineplus.gov/ency/article/003051.htm
+  - 药物自杀警告: https://aapp.org/faq/471018/suicide-warnings-medications
+  - 日光过敏: https://www.mayoclinic.org/diseases-conditions/sun-allergy/symptoms-causes/syc-20378077?p=1
+  - 振动性荨麻疹：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/vibratory-urticaria/
+  - 虚拟过敏专家: https://allergist.aaaai.org/virtual-allergist/
+  - 儿科过敏与免疫学家是什么: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Allergist-Immunologist.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/allergy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,56 @@
+居家护理服务
+======
+
+又称：家庭护理
+分类：老年人；卫生体系
+概要：家庭护理是指允许有特殊需求的人留在家中接受照顾。了解相关问题和具体细节
+
+居家护理是指有特殊需求的人可以在家中接受的照顾。这可能适用于正在变老的人（aging in place）、慢性病患者、手术后恢复期患者或有残疾的人。居家护理服务包括：
+
+• 个人护理，如帮助洗澡、洗头或穿衣
+
+• 家务劳动，如清洁、园艺和洗衣
+
+• 在家为你烹饪或送餐上门
+
+• 财务管理，如填写表格和确保按时支付账单
+
+• 健康护理，如请家庭健康助手上门服务或通过远程医疗从提供者那里接受护理
+
+你可以在家中获得几乎所有类型的帮助。其中许多需要付费。但有些类型的护理和服务是免费或捐赠的。有时政府项目或你的医疗保险可能会帮助支付某些居家护理服务的费用。
+
+NIH：美国国家老龄化研究所
+
+MeSH：居家护理服务
+相关主题：
+  - 辅助生活（养老机构） (https://medlineplus.gov/assistedliving.html)
+  - 照顾者 (https://medlineplus.gov/caregivers.html)
+  - 远程医疗 (https://medlineplus.gov/telehealth.html)
+参见：托儿服务；家庭护理
+
+参考文献：
+  - 日间照顾: https://acl.gov/sites/default/files/news%202017-03/Adult_Day_Care_1.pdf
+  - 成人日间服务: https://www.nadsa.org/wp-content/uploads/2011/05/Adult-Day-Services-At-a-Glance-nadsa.pdf
+  - 家庭护理医疗设备手册：检查清单: https://www.fda.gov/medical-devices/home-health-and-consumer-devices/brochure-home-healthcare-medical-devices-checklist
+  - ClinicalTrials.gov：家庭护理服务: https://clinicaltrials.gov/search?intr=%22Home+Care+Services%22&aggFilters=status:not%20rec
+  - 老年痴呆症家庭护理: https://medlineplus.gov/ency/article/007428.htm
+  - 快速统计：日间照料中心: https://www.cdc.gov/nchs/fastats/adsc.htm
+  - 快速统计：家庭护理: https://www.cdc.gov/nchs/fastats/home-health-care.htm
+  - 查找家庭护理服务: https://www.medicare.gov/care-compare/?providerType=HomeHealth
+  - 查找附近的服务和膳食: https://www.mealsonwheelsamerica.org/find-meals-and-services/
+  - 家庭护理: https://acl.gov/sites/default/files/news%202017-03/Home_Health_Care.pdf
+  - 家庭护理: https://www.healthinaging.org/age-friendly-healthcare-you/care-settings/home-health-care
+  - 家庭护理: https://medlineplus.gov/ency/patientinstructions/000434.htm
+  - 家庭改造: https://acl.gov/sites/default/files/news%202017-03/Home_Modification.pdf
+  - 临终关怀：生命尽头的舒适护理: https://newsnetwork.mayoclinic.org/discussion/hospice-care-comforting-the-terminally-ill/
+  - 输液泵：家用输液泵的使用提示: https://www.fda.gov/medical-devices/infusion-pumps/infusion-pumps-tips-using-your-pump-home
+  - 长期护理: https://www.medicare.gov/coverage/long-term-care
+  - 医疗保险：查找和比较附近的医疗服务提供者: https://www.medicare.gov/care-compare/
+  - 全国急性与长期护理研究: https://www.cdc.gov/nchs/npals/
+  - 居家护理服务: https://pubmed.ncbi.nlm.nih.gov/?term=%22Home+Care+Services%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 远程医疗：MedlinePlus 健康主题: https://medlineplus.gov/telehealth.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/homecareservices.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

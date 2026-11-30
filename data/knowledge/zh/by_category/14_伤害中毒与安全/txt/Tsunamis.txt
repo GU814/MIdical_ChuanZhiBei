@@ -1,0 +1,31 @@
+海啸
+===
+
+分类：灾害
+概要：虽然海啸期间的安全没有保证，但你可以采取措施保护自己。了解你可以做什么
+
+海啸是由水下扰动引起的巨大海浪系列。病因包括地震、滑坡、火山爆发或陨石——来自太空撞击地球表面的岩石碎片。海啸在开阔海域可以以每小时数百英里的速度移动，一旦冲上陆地，可能会造成高达百米以上的巨浪，并引发毁灭性的洪水。溺水是与海啸相关的最常见的死因。
+
+虽然海啸期间无法保证安全，但你可以采取措施保护自己。你应该制定一个灾难计划。做好准备可以帮助减少恐惧、焦虑和损失。如果你确实经历了灾难，感到压力重重是很正常的。你可能需要帮助找到应对的方法。
+
+美国联邦紧急事务管理局
+
+MeSH：海啸
+参见：自然灾害
+
+参考文献：
+  - 美国发生大规模海啸的可能性有多大？: https://www.usgs.gov/faqs/could-a-large-tsunami-happen-united-states
+  - DisasterAssistance.gov: https://www.disasterassistance.gov/
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 是否有系统可以预警即将发生的海啸？: https://www.usgs.gov/faqs/there-a-system-warn-populations-imminent-occurrence-a-tsunami
+  - 海啸: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tsunamis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 海啸准备: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/tsunami.html
+  - 海啸: https://www.ready.gov/tsunamis
+  - 海啸与您的安全: https://www.cdc.gov/tsunamis/about/
+  - 地震为什么会引发海啸: https://www.usgs.gov/faqs/what-it-about-earthquake-causes-a-tsunami
+  - 海啸和潮汐波有什么区别？: https://www.usgs.gov/faqs/what-difference-between-a-tsunami-and-a-tidal-wave
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tsunamis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

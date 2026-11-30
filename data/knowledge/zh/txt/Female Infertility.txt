@@ -1,0 +1,79 @@
+女性不孕
+====
+
+分类：女性；妊娠与生殖；女性生殖系统
+概要：不孕是指女性在一年内未能怀孕或反复流产。了解女性不孕的原因及治疗方法
+
+不孕是指在尝试怀孕至少一年后（或女性年龄超过35岁后六个月）未能怀孕。如果女性反复发生流产，这也被称为不孕。女性不孕可能是由于年龄、身体问题、激素问题或生活方式或环境因素导致的。
+
+大多数女性不孕的原因是排卵问题。在原发性卵巢功能不全中，卵巢会在自然绝经前停止工作。在多囊卵巢综合征（PCOS）中，卵巢可能无法定期释放卵子，或者无法释放健康的卵子。
+
+大约三分之一的情况下，不孕是由女性的问题引起的。三分之一的情况下，是由男性的问题引起的。有时找不到原因。
+
+如果你怀疑自己可能不孕，应去看医生。有一些检查可以判断是否有生育问题。如果能找到原因，治疗可能包括药物、手术或辅助生殖技术。幸运的是，许多接受不孕治疗的夫妇能够成功怀孕。
+
+美国卫生与人类服务部妇女健康办公室
+
+MeSH：女性不孕
+相关主题：
+  - 辅助生殖技术 (https://medlineplus.gov/assistedreproductivetechnology.html)
+  - 不孕症 (https://medlineplus.gov/infertility.html)
+  - 男性不育 (https://medlineplus.gov/maleinfertility.html)
+参见：女性不孕
+
+参考文献：
+  - 抑制素B检测: https://medlineplus.gov/lab-tests/anti-mullerian-hormone-test/
+  - 辅助生殖技术：MedlinePlus 健康主题: https://medlineplus.gov/assistedreproductivetechnology.html
+  - ClinicalTrials.gov：女性不孕: https://clinicaltrials.gov/search?cond=%22Infertility,+Female%22&aggFilters=status:not%20rec
+  - 吸宫术: https://medlineplus.gov/ency/article/002914.htm
+  - 吸宫术 - 系列: https://medlineplus.gov/ency/presentations/100013_1.htm
+  - 卫生与人类服务部，妇女健康办公室: https://womenshealth.gov/
+  - 氯地孕酮暴露与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/des-fact-sheet
+  - 子宫内膜异位症与不孕：手术能帮助吗？: https://www.reproductivefacts.org/globalassets/_rf/news-and-publications/bookletsfact-sheets/english-pdf/endometriosis_and_infertility_can_surgery_help-factsheet.pdf
+  - 雌二醇血液检测: https://medlineplus.gov/ency/article/003711.htm
+  - 雌激素水平检测: https://medlineplus.gov/lab-tests/estrogen-levels-test/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 输卵管：一侧输卵管是否可能怀孕？: https://www.mayoclinic.org/diseases-conditions/female-infertility/expert-answers/pregnancy/faq-20058418?p=1
+  - 女性生殖系统: https://training.seer.cancer.gov/anatomy/reproductive/female/
+  - 癌症患者女性的生育问题: https://www.cancer.gov/about-cancer/treatment/side-effects/fertility-women
+  - 女性生育治疗: https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/treatments/treatments-women
+  - 卵泡刺激素（FSH）水平检测: https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 子宫输卵管造影（HSG）: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/hysterosalpingogram-hsg/
+  - 子宫输卵管造影: https://medlineplus.gov/ency/article/003404.htm
+  - 子宫输卵管造影（子宫输卵管碘油造影）: https://www.radiologyinfo.org/en/info/hysterosalp
+  - 宫腔镜检查: https://medlineplus.gov/ency/article/007571.htm
+  - 宫腔镜检查: https://medlineplus.gov/lab-tests/hysteroscopy/
+  - 不孕症: https://womenshealth.gov/a-z-topics/infertility
+  - 卵胞浆内单精子注射: https://medlineplus.gov/ency/anatomyvideos/000074.htm
+  - 宫腔内人工授精（IUI）: https://www.mayoclinic.org/tests-procedures/intrauterine-insemination/about/pac-20384722?p=1
+  - 核型基因检测: https://medlineplus.gov/lab-tests/karyotype-genetic-test/
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 黄体生成激素（LH）血液检测: https://medlineplus.gov/ency/article/003708.htm
+  - 黄体生成激素（LH）水平检测: https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/
+  - 诱导排卵的药物: https://www.reproductivefacts.org/news-and-publications/patient-fact-sheets-and-booklets/documents/fact-sheets-and-info-booklets/medications-for-inducing-ovulation-booklet/
+  - 不孕症卵巢穿刺术: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/ovarian-drilling-for-infertility/
+  - 排卵: https://medlineplus.gov/ency/anatomyvideos/000094.htm
+  - 家用排卵测试: https://medlineplus.gov/ency/article/007062.htm
+  - 盆腔腹腔镜检查: https://medlineplus.gov/ency/article/002916.htm
+  - 盆腔腹腔镜检查系列: https://medlineplus.gov/ency/presentations/100131_1.htm
+  - 孕酮试验: https://medlineplus.gov/lab-tests/progesterone-test/
+  - 催乳素血液检测: https://medlineplus.gov/ency/article/003718.htm
+  - 催乳素水平: https://medlineplus.gov/lab-tests/prolactin-levels/
+  - 女性不孕: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infertility%2C+Female%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 反复葡萄胎：梅林达Plus遗传学: https://medlineplus.gov/genetics/condition/recurrent-hydatidiform-mole
+  - 生殖不孕: https://www.endocrine.org/patient-engagement/endocrine-library/infertility
+  - 血清孕酮: https://medlineplus.gov/ency/article/003714.htm
+  - 注射型生育药物的副作用: https://www.reproductivefacts.org/news-and-publications/patient-fact-sheets-and-booklets/documents/fact-sheets-and-info-booklets/side-effects-of-injectable-fertility-drugs-gonadotropins/
+  - 宫腔声学造影: https://www.radiologyinfo.org/en/info/hysterosono
+  - 导致不孕疾病的治疗: https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/treatments/diseases
+  - 多囊卵巢综合征（PCOS）引起的不孕治疗: https://www.nichd.nih.gov/health/topics/pcos/conditioninfo/treatments/infertility
+  - 尝试怀孕: https://womenshealth.gov/pregnancy/you-get-pregnant/trying-conceive
+  - 体重与生育: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/weight-and-fertility/
+  - 与女性和男性不孕相关的年龄因素有哪些？: https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/causes/age
+  - 不孕的一些原因是什么？: https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/causes
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/femaleinfertility.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,52 @@
+汉坦病毒感染
+======
+
+又称：HPS；希塔病毒
+分类：感染
+概要：汉坦病毒肺综合征（HPS）是一种罕见但致命的病毒感染。它是由老鼠传播的。了解症状和预防措施
+
+汉塔病毒肺综合征（HPS）是由几种汉塔病毒引起的罕见病毒感染。它通过老鼠和rats传播。这些啮齿动物会通过尿液、粪便和唾液排出病毒。含有病毒的微小液滴可以进入空气。如果你吸入了受感染的空气，或者接触了啮齿动物或它们的尿液或排泄物，就可能患病。
+
+通常情况下，你不会从其他人那里感染这种病毒。但是，在南美洲发现的一种病毒株——安第斯病毒，可以通过与携带该病毒的人密切接触传播。
+
+汉塔病毒肺综合征早期症状包括：
+
+• 疲劳
+
+• 发热
+
+• 肌肉疼痛，尤其是大腿、臀部和背部
+
+• 头痛
+
+• 寒战
+
+• 头晕
+
+• 恶心、呕吐、腹泻或腹痛
+
+后期症状包括咳嗽和呼吸困难。
+
+在家中及周围控制啮齿动物是预防感染的最佳方法。如果你曾接触过啮齿动物，并出现发热、深部肌肉疼痛和严重呼吸困难等症状，应立即就医。早期治疗非常重要。
+
+目前尚无针对汉塔病毒肺综合征的特定治疗方法、治愈方法或疫苗。
+
+疾病控制与预防中心（CDC）
+
+MeSH：汉坦病毒感染
+
+参考文献：
+  - 关于汉坦病毒: https://www.cdc.gov/hantavirus/about/
+  - 汉坦病毒感染临床概览: https://www.cdc.gov/hantavirus/hcp/clinical-overview/
+  - ClinicalTrials.gov: 汉坦病毒感染: https://clinicaltrials.gov/search?cond=%22Hantavirus+Infections%22&aggFilters=status:not%20rec
+  - 临床简讯：肾综合征出血热: https://www.cdc.gov/hantavirus/hcp/clinical-overview/hfrs.html
+  - 汉坦病毒: https://medlineplus.gov/ency/article/001382.htm
+  - 汉坦病毒感染: https://www.merckmanuals.com/home/infections/arboviruses-arenaviruses-filoviruses/hantavirus-infection
+  - 汉坦病毒预防: https://www.cdc.gov/hantavirus/prevention/
+  - 汉坦病毒肺综合征: https://www.mayoclinic.org/diseases-conditions/hantavirus-pulmonary-syndrome/symptoms-causes/syc-20351838?p=1
+  - 汉坦病毒感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hantavirus+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hantavirusinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

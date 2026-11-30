@@ -1,0 +1,87 @@
+早产儿
+===
+
+又称：早产儿
+分类：儿童与青少年；妊娠与生殖
+概要：早产是指宝宝在妊娠37周之前出生。早产儿可能会有健康问题并需要特别护理
+
+几乎每10个在美国出生的婴儿中就有1个是早产儿。早产是指婴儿在妊娠未满37周时出生。足月妊娠为40周。
+
+在整个妊娠期间，婴儿都会经历重要的生长和发育——尤其是在最后几个月和几周。由于过早出生，早产儿的体重远低于足月婴儿。他们的器官可能因为没有足够的时间发育而出现健康问题。过早出生的婴儿可能出现的问题包括：
+
+• 呼吸问题
+
+• 吃奶困难
+
+• 脑性瘫痪
+
+• 发育迟缓
+
+• 视力问题
+
+• 听力问题
+
+早产儿需要在新生儿重症监护病房（NICU）接受特殊的医疗护理，直到他们的器官系统能够独立运作。
+
+疾病控制与预防中心（CDC）
+
+MeSH：早产儿，疾病；早产儿
+相关主题：
+  - 出生体重 (https://medlineplus.gov/birthweight.html)
+  - 早产临产 (https://medlineplus.gov/pretermlabor.html)
+参见：早产儿
+
+参考文献：
+  - 早产儿呼吸暂停: https://medlineplus.gov/ency/article/007227.htm
+  - 早产儿呼吸暂停（给父母的）: https://kidshealth.org/en/parents/aop.html
+  - 支气管肺发育不良: https://medlineplus.gov/ency/article/001088.htm
+  - 支气管肺发育不良（BPD）: https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia
+  - 家中护理早产儿: https://kidshealth.org/en/parents/preemie-care.html
+  - ClinicalTrials.gov: 早产儿: https://clinicaltrials.gov/search?cond=%22Infant,+Premature%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 早产儿疾病: https://clinicaltrials.gov/search?cond=%22Infant,+Premature,+Diseases%22&aggFilters=status:not%20rec
+  - 家长在新生儿重症监护室中的常见反应: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Common-Parent-Reactions-to-the-NICU.aspx
+  - 早产儿的矫正年龄: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Corrected-Age-For-Preemies.aspx
+  - 颅部超声检查: https://www.radiologyinfo.org/en/info/ultrasound-cranial
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 家庭在新生儿重症监护室中的作用: https://www.marchofdimes.org/find-support/topics/neonatal-intensive-care-unit-nicu/familys-role-nicu
+  - 婴儿生长数据概览: https://www.cdc.gov/nchs/fastats/birthweight.htm
+  - 新生儿重症监护室中喂养您的宝宝: https://www.marchofdimes.org/find-support/topics/neonatal-intensive-care-unit-nicu/feeding-your-baby-nicu
+  - 早产儿的健康问题: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Health-Issues-of-Premature-Babies.aspx
+  - 早产儿的免疫接种: https://www.healthychildren.org/English/safety-prevention/immunizations/pages/Immunizations-For-Preterm-Babies.aspx
+  - 新生儿脑室内出血: https://medlineplus.gov/ency/article/007301.htm
+  - 儿童健康: https://kidshealth.org/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 腐败性坏死性肠炎: https://medlineplus.gov/ency/article/001148.htm
+  - 腐败性坏死性肠炎: https://kidshealth.org/en/parents/nec.html
+  - 腐败性坏死性肠炎（NEC）: https://www.nichd.nih.gov/health/topics/nec
+  - 新生儿重症监护病房(NICU): https://www.marchofdimes.org/find-support/topics/nicu
+  - 新生儿呼吸窘迫综合征: https://medlineplus.gov/ency/article/001563.htm
+  - 新生儿体重增长与营养: https://medlineplus.gov/ency/article/007302.htm
+  - 早产儿骨质疏松 - 轻度: https://medlineplus.gov/ency/article/007231.htm
+  - 早期干预概述: https://www.parentcenterhub.org/ei-overview/
+  - 婴儿氧疗: https://medlineplus.gov/ency/article/007242.htm
+  - PeriStats（围产期统计）: https://www.marchofdimes.org/peristats/
+  - 侧脑室周围白质软化症: https://medlineplus.gov/ency/article/007232.htm
+  - 侧脑室周围白质软化症: https://www.ninds.nih.gov/health-information/disorders/periventricular-leukomalacia
+  - 早产儿: https://medlineplus.gov/ency/article/001562.htm
+  - 早产婴儿: https://www.marchofdimes.org/find-support/topics/birth/preterm-babies
+  - 早产临产: https://medlineplus.gov/ency/patientinstructions/000486.htm
+  - 早产临产与分娩: https://www.nichd.nih.gov/health/topics/preterm
+  - 早产儿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infant%2C+Premature%22%5Bmajr%3Anoexp%5D+AND+infant+%5Bmh%5D+OR+%22Infant%2C+Premature%2C+Diseases%22%5Bmajr%3Anoexp%5D+AND+infant+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 早产儿视网膜病变: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinopathy-prematurity
+  - 早产儿视网膜病变: https://medlineplus.gov/ency/article/001618.htm
+  - 皮肤接触：袋鼠护理如何益于您的宝宝: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/About-Skin-to-Skin-Care.aspx
+  - 新生儿暂时性呼吸困难: https://medlineplus.gov/ency/article/007233.htm
+  - 新生儿暂时性呼吸急促 (TTN): https://kidshealth.org/en/parents/ttn.html
+  - 新生儿从NICU转回家的过渡: https://www.ahrq.gov/patient-safety/settings/hospital/resource/nicu/index.html
+  - 在NICU探望您的宝宝: https://medlineplus.gov/ency/patientinstructions/000590.htm
+  - 密切观察并发症: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Watching-for-Complications.aspx
+  - 坏死性小肠结肠炎(NEC)的常见治疗方法是什么？: https://www.nichd.nih.gov/health/topics/nec/conditioninfo/treatments
+  - 早产儿出生时的情况: https://kidshealth.org/en/parents/preemies.html
+  - 当你的宝宝在新生儿重症监护病房时: https://kidshealth.org/en/parents/nicu-caring.html
+  - 早产儿的生长与发育里程碑: https://www.healthychildren.org/English/ages-stages/baby/preemie/pages/Preemie-Milestones.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/prematurebabies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

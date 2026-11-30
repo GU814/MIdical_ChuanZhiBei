@@ -1,0 +1,81 @@
+结缔组织疾病
+======
+
+分类：骨骼、关节与肌肉
+概要：影响结缔组织的疾病超过200种，包括蜂窝组织炎、疤痕和成骨不全症等。了解更多
+
+你的结缔组织支持身体的许多部分，比如皮肤、眼睛和心脏。它就像一种“细胞胶水”，赋予身体各部分形状，并帮助它们保持坚固。它还能帮助一些组织完成工作。结缔组织由多种蛋白质构成。软骨和脂肪就是结缔组织的一种。
+
+超过200种影响结缔组织的障碍。这些障碍分为不同的类型：
+
+• 遗传障碍，如埃勒斯-当洛综合征、马凡综合征和成骨不全
+
+• 自身免疫障碍，如系统性红斑狼疮和硬皮病
+
+• 癌症，如某些类型的软组织肉瘤
+
+每种障碍都有自己的症状，并需要不同的治疗。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：结缔组织疾病
+相关主题：
+  - 软骨疾病 (https://medlineplus.gov/cartilagedisorders.html)
+  - 埃勒斯-当洛综合征 (https://medlineplus.gov/ehlersdanlossyndrome.html)
+  - 系统性红斑狼疮 (https://medlineplus.gov/lupus.html)
+  - 马凡综合征 (https://medlineplus.gov/marfansyndrome.html)
+  - 成骨不全 (https://medlineplus.gov/osteogenesisimperfecta.html)
+  - 硬皮病 (https://medlineplus.gov/scleroderma.html)
+  - 软组织肉瘤 (https://medlineplus.gov/softtissuesarcoma.html)
+参见：混合结缔组织病；PXE
+
+参考文献：
+  - 骨发育不良: https://medlineplus.gov/ency/article/001247.htm
+  - 骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/achondrogenesis
+  - ANA（抗核抗体）检测: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/
+  - 动脉迂曲综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/arterial-tortuosity-syndrome
+  - 自身抗体检测: https://medlineplus.gov/lab-tests/autoantibody-testing/
+  - 巴斯克-奥伦多夫综合征：MedlinePlus 遗学: https://medlineplus.gov/genetics/condition/buschke-ollendorff-syndrome
+  - 软骨毛发发育不良（给家长）: https://kidshealth.org/en/parents/cartilage-hair-hypoplasia.html
+  - 临床试验资料库：结缔组织疾病: https://clinicaltrials.gov/search?cond=%22Connective+Tissue+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验资料库：混合结缔组织病: https://clinicaltrials.gov/search?cond=%22Mixed+Connective+Tissue+Disease%22&aggFilters=status:not%20rec
+  - 临床试验资料库：弹性假黄瘤: https://clinicaltrials.gov/search?cond=%22Pseudoxanthoma+Elasticum%22&aggFilters=status:not%20rec
+  - 先天性关节挛缩蜘蛛指（趾）畸形：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/congenital-contractural-arachnodactyly
+  - 结缔组织障碍：识别和治疗结构缺陷: https://newsinhealth.nih.gov/2024/09/connective-tissue-disorders
+  - 松弛皮肤症: https://www.merckmanuals.com/home/children-s-health-issues/connective-tissue-disorders-in-children/cutis-laxa
+  - 松弛皮肤症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cutis-laxa
+  - 波西尼亚侏儒症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloepiphyseal-dysplasia-with-metatarsal-shortening
+  - 肋骨畸形（给家长）: https://kidshealth.org/en/parents/diastrophic-dysplasia.html
+  - 杜普伊特伦挛缩: https://medlineplus.gov/ency/article/001233.htm
+  - 埃利斯-范克雷维尔德发育不良（给家长）: https://kidshealth.org/en/parents/ellis-dysplasia.html
+  - 腱鞘囊肿: https://www.foothealthfacts.org/conditions/ganglion-cyst
+  - 胶原样纤维瘤病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hyaline-fibromatosis-syndrome
+  - 低软骨生成症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hypochondrogenesis
+  - 基斯特发育不良（给家长）: https://kidshealth.org/en/parents/kniest-dysplasia.html
+  - 基斯特侏儒症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/kniest-dysplasia
+  - 横突脊柱软骨发育不良综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/lateral-meningocele-syndrome
+  - 脂肪瘤: https://www.mayoclinic.org/diseases-conditions/lipoma/symptoms-causes/syc-20374470?p=1
+  - 洛伊-迪茨综合征: https://marfan.org/conditions/loeys-dietz/
+  - Loeys-Dietz 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/loeys-dietz-syndrome/
+  - 多发性骨骺发育不良（给家长）: https://kidshealth.org/en/parents/multiple-epiphyseal-dysplasia.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 耳脊椎骨端发育不良症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/otospondylomegaepiphyseal-dysplasia
+  - 托兰斯型扁椎性致命性骨发育不良：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/platyspondylic-dysplasia-torrance-type
+  - 弹性假黄瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pseudoxanthoma-elasticum
+  - 结缔组织障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Connective+Tissue+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 施普林廷-戈尔德伯格综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/shprintzen-goldberg-syndrome
+  - 脊椎骨端发育不良，斯特鲁德威克型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloepiphyseal-dysplasia-with-marked-metaphyseal-changes
+  - 先天性脊柱-多发性骨骺发育不良（SEDc）（供家长阅读）：梅林PLUS遗传学: https://kidshealth.org/en/parents/sedc-dysplasia.html
+  - 先天性脊柱-多发性骨骺发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloepiphyseal-dysplasia-congenita
+  - 脊柱和周围骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondyloperipheral-dysplasia
+  - 斯蒂克勒综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/stickler-syndrome
+  - 同源软骨瘤: https://www.orthoinfo.org/diseases--conditions/synovial-chondromatosis
+  - 系统性硬皮病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/systemic-scleroderma/
+  - 未分化结缔组织病（UCTD）: https://www.nationaljewish.org/conditions/uctd-undifferentiated-connective-tissue-disease?modal=1
+  - 维尔-马尔切萨尼综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/weill-marchesani-syndrome
+  - 温舍本-齐姆勒综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/weissenbacher-zweymuller-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/connectivetissuedisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

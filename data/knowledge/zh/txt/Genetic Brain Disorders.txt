@@ -1,0 +1,145 @@
+遗传性脑部疾病
+=======
+
+又称：先天性遗传脑部疾病
+分类：脑与神经；遗传与出生缺陷；代谢问题
+概要：遗传性脑部疾病影响大脑的发育和功能。有些是遗传的，有些是由暴露引起的，还有一些是两者兼有
+
+一种由基因变异或突变引起的脑障碍是由基因的不同形式或基因的变化导致的。这类遗传性脑障碍会影响大脑的发育和功能。
+
+某些遗传性脑障碍是由随机基因突变或环境因素引起的，如烟草烟雾。其他障碍则是遗传性的，这意味着变异基因或一组基因会通过家族遗传给后代。这些障碍也可能由基因变化和其他外部因素共同引起。
+
+一些遗传性脑障碍包括：
+
+• 白质营养不良
+
+• 苯丙酮尿症
+
+• Tay-Sachs 病
+
+• 肝豆状核变性
+
+许多遗传性脑障碍患者无法产生足够的某些蛋白质，这些蛋白质会影响大脑的发育和功能。这类脑障碍可能导致影响神经系统的问题。有些可以进行治疗来控制症状，有些则可能危及生命。
+
+MeSH：先天性代谢脑病
+相关主题：
+  - 氨基酸代谢障碍 (https://medlineplus.gov/aminoacidmetabolismdisorders.html)
+  - 碳水化合物代谢障碍 (https://medlineplus.gov/carbohydratemetabolismdisorders.html)
+  - 小脑疾病 (https://medlineplus.gov/cerebellardisorders.html)
+  - 遗传性疾病 (https://medlineplus.gov/geneticdisorders.html)
+  - 基因检测 (https://medlineplus.gov/genetictesting.html)
+  - 白质脑病 (https://medlineplus.gov/leukodystrophies.html)
+  - 脂质代谢障碍 (https://medlineplus.gov/lipidmetabolismdisorders.html)
+  - 代谢障碍 (https://medlineplus.gov/metabolicdisorders.html)
+  - 线粒体疾病 (https://medlineplus.gov/mitochondrialdiseases.html)
+  - 苯丙酮尿症 (https://medlineplus.gov/phenylketonuria.html)
+  - Tay-Sachs 病 (https://medlineplus.gov/taysachsdisease.html)
+  - 肝豆状核变性 (https://medlineplus.gov/wilsondisease.html)
+参见：先天性遗传脑部疾病；糖尿病酮尿症；尼曼-皮克病
+
+参考文献：
+  - 2-羟基戊酸尿症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/2-hydroxyglutaric-aciduria/
+  - 3-羟基-3-甲基戊二酰辅酶A裂解酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-hydroxy-3-methylglutaryl-coa-lyase-deficiency/
+  - 3-甲基crotonyl辅酶A羧化酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-methylcrotonyl-coa-carboxylase-deficiency/
+  - 3-甲基戊二酸辅酶A水合酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-methylglutaconyl-coa-hydratase-deficiency/
+  - 腺苷琥珀酸裂解酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/adenylosuccinate-lyase-deficiency/
+  - α-麦芽糖苷酶缺乏症（施廷克病）：梅奥医疗国际遗传学: https://medlineplus.gov/genetics/condition/alpha-mannosidosis/
+  - 甲基丁酰基辅酶A racemase 缺陷：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpha-methylacyl-coa-racemase-deficiency/
+  - N-乙酰半乳糖胺酶缺乏症（施廷克病）：梅奥医疗国际遗传学: https://medlineplus.gov/genetics/condition/alpha-n-acetylgalactosaminidase-deficiency/
+  - 氨基酰胺酶1缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/aminoacylase-1-deficiency/
+  - 精氨酸缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/arginase-deficiency/
+  - 谷氨酰胺：甘氨酸氨基转移酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/arginineglycine-amidinotransferase-deficiency/
+  - 精脒琥珀酸尿症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/argininosuccinic-aciduria/
+  - 色氨酸羟化酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/aromatic-l-amino-acid-decarboxylase-deficiency/
+  - 酪氨酸葡萄糖苷酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/aspartylglucosaminuria/
+  - 班特病（神经元类脂质沉积病）: https://www.ninds.nih.gov/health-information/disorders/batten-disease-neuronal-ceroid-lipofuscinosis
+  - β-羟基丁二酰辅酶A裂解酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/beta-ketothiolase-deficiency/
+  - β-麦芽糖苷酶缺乏症：梅奥医疗国际遗传学: https://medlineplus.gov/genetics/condition/beta-mannosidosis/
+  - 生物素酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/biotinidase-deficiency/
+  - 脑和脊髓的出生缺陷: https://www.ninds.nih.gov/health-information/disorders/birth-disorders-brain-and-spinal-cord
+  - 儿童肌脑肝病谱系：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/childhood-myocerebrohepatopathy-spectrum/
+  - 瓜氨酸血症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/citrullinemia/
+  - 临床试验.gov：脑部疾病、代谢性疾病、先天性代谢性疾病: https://clinicaltrials.gov/search?cond=%22Brain+Diseases,+Metabolic,+Inborn%22&aggFilters=status:not%20rec
+  - 临床试验.gov：尼曼-皮克病: https://clinicaltrials.gov/search?cond=%22Niemann-Pick+Diseases%22&aggFilters=status:not%20rec
+  - Coats plus综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/coats-plus-syndrome/
+  - 马龙酸和甲基马龙酸尿症合并症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/combined-malonic-and-methylmalonic-aciduria/
+  - 尾状核-苍白球-路易体萎缩症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/dentatorubral-pallidoluysian-atrophy/
+  - 脱氧鸟苷激酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/deoxyguanosine-kinase-deficiency/
+  - 二氢乳清酸脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dihydrolipoamide-dehydrogenase-deficiency/
+  - 胞嘧啶核苷二磷酸脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/dihydropyrimidine-dehydrogenase-deficiency/
+  - 乙基甲基丙二酸尿症脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ethylmalonic-encephalopathy/
+  - 法布里病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fabry-disease/
+  - Fahr综合征: https://www.ninds.nih.gov/health-information/disorders/fahrs-syndrome
+  - 弗ragile X相关震颤/共济失调综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fragile-x-associated-tremor-ataxia-syndrome/
+  - 游离唾液酸贮积障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/free-sialic-acid-storage-disorder/
+  - 酸性半乳糖苷酶缺乏症（法布里病）：梅奥医疗国际遗传学: https://medlineplus.gov/genetics/condition/fucosidosis/
+  - 脱羧酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fumarase-deficiency/
+  - γ-氨基丁酸转氨酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gaba-transaminase-deficiency/
+  - 乳糖不耐受症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/galactosemia/
+  - 遗传与罕见疾病信息中心: https://rarediseases.info.nih.gov/
+  - GLUT1缺陷综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glut1-deficiency-syndrome/
+  - 谷氨酸形式iminotransferase缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glutamate-formiminotransferase-deficiency/
+  - 谷氨酸尿症I型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glutaric-acidemia-type-i/
+  - 谷胱甘肽合成酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glutathione-synthetase-deficiency/
+  - GM1神经节苷脂病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gm1-gangliosidosis/
+  - GRIN2B相关神经发育障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/grin2b-related-neurodevelopmental-disorder/
+  - 胍基乙酸甲基转移酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/guanidinoacetate-methyltransferase-deficiency/
+  - 甲硫氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypermethioninemia/
+  - 精氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperprolinemia/
+  - 异戊酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isovaleric-acidemia/
+  - L1综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/l1-syndrome/
+  - 列加综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/leigh-syndrome/
+  - 列加综合征: https://medlineplus.gov/ency/article/001655.htm
+  - 列加综合征: https://rarediseases.info.nih.gov/diseases/7226/lesch-nyhan-syndrome
+  - 脑干和脊髓受累伴有乳酸升高型白质脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/leukoencephalopathy-with-brainstem-and-spinal-cord-involvement-and-lactate-elevation/
+  - 脂质沉积病: https://www.ninds.nih.gov/health-information/disorders/lipid-storage-diseases
+  - 酰基-CoA脱羧酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/malonyl-coa-decarboxylase-deficiency/
+  - 糖尿病酮尿症样尿病：梅林PLUS遗传学: https://medlineplus.gov/ency/article/000373.htm
+  - 糖尿病酮尿症 (供家长阅读): https://kidshealth.org/en/parents/msud.html
+  - MECP2相关严重新生儿脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mecp2-related-severe-neonatal-encephalopathy/
+  - MEGDEL综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/megdel-syndrome/
+  - 门克斯病: https://www.ninds.nih.gov/health-information/disorders/menkes-disease
+  - 门克斯病: https://medlineplus.gov/ency/article/001160.htm
+  - 门克斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/menkes-syndrome/
+  - 线粒体复合体III缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-complex-iii-deficiency/
+  - 线粒体疾病: https://www.ninds.nih.gov/health-information/disorders/mitochondrial-disorders
+  - 线粒体脑肌病、乳酸酸中毒和类似中风的发作：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-encephalomyopathy-lactic-acidosis-and-stroke-like-episodes/
+  - 线粒体神经胃肠脑病疾病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-neurogastrointestinal-encephalopathy-disease/
+  - 钼辅因子缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/molybdenum-cofactor-deficiency/
+  - 摇摇病: https://www.ninds.nih.gov/health-information/disorders/moyamoya-disease
+  - 摇摇病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/moyamoya-disease/
+  - 糖脂病型Ⅳ: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mucolipidosis-type-iv/
+  - 粘多糖贮积症I型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mucopolysaccharidosis-type-i/
+  - 粘多糖贮积症II型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mucopolysaccharidosis-type-ii/
+  - 粘多糖贮积症III型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mucopolysaccharidosis-type-iii/
+  - 多硫脂酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/multiple-sulfatase-deficiency/
+  - 肌阵挛性癫痫伴红纤维：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/myoclonic-epilepsy-with-ragged-red-fibers/
+  - N-乙酰谷氨酸合成酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/n-acetylglutamate-synthase-deficiency/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 伴有或不伴有脑、眼或心异常的神经发育障碍: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/neurodevelopmental-disorder-with-or-without-anomalies-of-the-brain-eye-or-heart/
+  - 神经元类脂质沉积病（NCL）: https://medlineplus.gov/ency/article/001613.htm
+  - 新生儿筛查: MedlinePlus 健康主题: https://medlineplus.gov/newbornscreening.html
+  - 尼曼-皮克病: https://medlineplus.gov/ency/article/001207.htm
+  - 尼曼-皮克病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/niemann-pick-disease/
+  - 非酮症高甘氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/nonketotic-hyperglycinemia/
+  - 精氨琥珀酸转氨酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ornithine-transcarbamylase-deficiency/
+  - 氨基酸代谢障碍概述: https://nucdf.org/about-ucd/what-is-a-ucd/
+  - 磷酸甘油醛脱氢酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/phosphoglycerate-dehydrogenase-deficiency/
+  - 磷酸甘油酸激酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/phosphoglycerate-kinase-deficiency/
+  - 核糖核苷酸焦磷酸合成酶超活性：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/phosphoribosylpyrophosphate-synthetase-superactivity/
+  - PMM2-共济失调性糖基化障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pmm2-congenital-disorder-of-glycosylation/
+  - 疯牛病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/prion-disease/
+  - 蛋白酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/prolidase-deficiency/
+  - 遗传性脑部疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Brain+Diseases%2C+Metabolic%2C+Inborn%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 丙酮酸脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pyruvate-dehydrogenase-deficiency/
+  - 短链/支链酰基辅酶A脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/short-branched-chain-acyl-coa-dehydrogenase-deficiency/
+  - 草酰琥珀酸脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/succinic-semialdehyde-dehydrogenase-deficiency/
+  - 什么是儿科遗传学家？: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Geneticist.aspx
+  - 什么是班腾病？: https://bdsrafoundation.org/what-is-batten-disease/
+  - 什么是遗传学？: https://nigms.nih.gov/biobeat/2024/04/what-is-genetics
+  - X连锁肌酸缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-creatine-deficiency/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/geneticbraindisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

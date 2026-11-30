@@ -1,0 +1,83 @@
+消化道出血
+=====
+
+又称：消化道出血
+分类：消化系统；症状
+概要：胃肠道出血可能是严重疾病的信号。了解胃肠道症状、检查方法及相关状况
+
+你的消化或胃肠（GI）道包括食管、胃、小肠、大肠或结肠、直肠和肛门。出血可能来自这些部位中的任何一个。出血量可能非常小，只有通过实验室检查才能发现。
+
+消化道出血的体征取决于出血的位置以及出血量的多少。
+
+上消化道出血的体征包括：
+
+• 呕吐物中鲜红色血液
+
+• 呕吐物呈咖啡渣样
+
+• 黑色或柏油样大便
+
+• 大便中混有暗色血液
+
+下消化道出血的体征包括：
+
+• 黑色或柏油样大便
+
+• 大便中混有暗色血液
+
+• 大便中混有鲜红色血液
+
+消化道出血不是一种疾病，而是某种疾病的症状。导致消化道出血的可能病因包括痔疮、消化性溃疡、食管撕裂或炎症、憩室病和憩室炎、克罗恩病和溃疡性结肠炎、结肠息肉或食管、胃或结肠的癌症。
+
+最常用的寻找消化道出血原因的检查称为内镜检查。它通过口腔或直肠插入一根柔软的仪器来观察消化道内部。一种称为结肠镜检查的内镜检查专门用于观察大肠。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：消化道出血
+相关主题：
+  - 痔疮 (https://medlineplus.gov/hemorrhoids.html)
+  - 消化性溃疡 (https://medlineplus.gov/pepticulcer.html)
+参见：消化道出血；便血
+
+参考文献：
+  - 腹痛（胃痛），长期: https://familydoctor.org/symptom/abdominal-pain-stomach-pain-long-term/
+  - 腹痛（胃痛），短期: https://familydoctor.org/symptom/abdominal-pain-stomach-pain-short-term/
+  - 美国胃肠病学院: https://gi.org
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 黑色或柏油样大便: https://medlineplus.gov/ency/article/003130.htm
+  - 食管静脉曲张出血: https://medlineplus.gov/ency/article/000268.htm
+  - 胶囊内镜检查: https://www.mayoclinic.org/tests-procedures/capsule-endoscopy/about/pac-20393366?p=1
+  - ClinicalTrials.gov: 消化道出血: https://clinicaltrials.gov/search?cond=%22Gastrointestinal+Hemorrhage%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 结肠镜检查：梅林戴尔健康主题: https://medlineplus.gov/colonoscopy.html
+  - 内镜小肠检查: https://medlineplus.gov/ency/article/003889.htm
+  - 食管静脉曲张: https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538?p=1
+  - 粪便隐血试验（FOBT）: https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/
+  - 血清铁蛋白检测: https://medlineplus.gov/ency/article/003490.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 消化道出血: https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding
+  - 消化道出血: https://medlineplus.gov/ency/article/003133.htm
+  - 胃肠穿孔: https://medlineplus.gov/ency/article/000235.htm
+  - 消化道出血系列: https://medlineplus.gov/ency/presentations/100162_1.htm
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 马洛里-魏斯撕裂: https://medlineplus.gov/ency/article/000269.htm
+  - 门静脉肠系膜血管造影: https://medlineplus.gov/ency/article/003819.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 直肠炎: https://www.mayoclinic.org/diseases-conditions/proctitis/symptoms-causes/syc-20376933?p=1
+  - 直肠炎: https://www.niddk.nih.gov/health-information/digestive-diseases/proctitis
+  - 消化道出血: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gastrointestinal+Hemorrhage%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞核素扫描: https://medlineplus.gov/ency/article/003835.htm
+  - 小肠出血: https://gi.org/topics/small-bowel-bleeding/
+  - 粪便颜色：何时担忧: https://www.mayoclinic.org/diseases-conditions/diarrhea/expert-answers/stool-color/faq-20058080?p=1
+  - 慢性亚急性联合变性: https://medlineplus.gov/ency/article/003393.htm
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+  - 儿童上消化道出血: https://gikids.org/wp-content/uploads/2021/02/BleedingUpperGI-English-FINAL.pdf
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 呕血: https://www.mayoclinic.org/symptoms/vomiting-blood/basics/definition/SYM-20050732?p=1
+  - 呕血: https://medlineplus.gov/ency/article/003118.htm
+  - 你的消化系统及其工作原理: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gastrointestinalbleeding.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

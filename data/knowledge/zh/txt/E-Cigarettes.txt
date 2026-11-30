@@ -1,0 +1,41 @@
+电子烟
+===
+
+又称：电子烟；电子香烟；个人雾化器
+分类：物质使用与相关障碍；肺与呼吸
+概要：电子烟吸烟或雾化可能不像你想象的那么安全。电子烟含有尼古丁，对健康有害。了解更多
+
+电子烟是电池驱动的吸烟装置。它们通常外观像香烟，但工作方式不同。使用电子烟被称为“雾化”。用户吸吮装有烟弹的口嘴，这会激活加热器，将烟弹内的液体加热。液体中含有尼古丁、调味剂和其他化学物质。加热后的液体变成可吸入的蒸汽。
+
+有些人认为电子烟比香烟更安全，并且可以用来帮助戒烟。但关于使用电子烟对健康的潜在风险以及它们是否真的有助于戒烟，我们了解得并不多。不过我们知道电子烟的一些危险：
+
+• 含有尼古丁，具有成瘾性
+
+• 含有其他可能有害的化学物质
+
+• 电子烟的使用与青少年吸烟之间存在关联
+
+• 电子烟中的液体如果被人喝下、吸入或接触，可能导致尼古丁中毒
+
+NIH：美国国家药物滥用研究所
+
+MeSH：电子尼古丁递送系统
+参见：抽烟
+
+参考文献：
+  - 临床试验.gov：电子尼古丁递送系统: https://clinicaltrials.gov/search?cond=%22Electronic+Nicotine+Delivery+Systems%22&aggFilters=status:not%20rec
+  - 电子烟和电子水烟: https://medlineplus.gov/ency/patientinstructions/000761.htm
+  - 电子烟与妊娠: https://www.cdc.gov/maternal-infant-health/pregnancy-substance-abuse/e-cigarettes.html
+  - 如何正确储存电子液体并防止儿童意外接触电子液体: https://www.fda.gov/consumers/consumer-updates/how-properly-store-e-liquids-and-prevent-accidental-exposure-e-liquids-children
+  - 电子烟: https://pubmed.ncbi.nlm.nih.gov/?term=%22Electronic+Nicotine+Delivery+Systems%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 戒掉吸电子烟: https://smokefree.gov/quit-vaping-resources
+  - 吸电子烟的风险：安全性概览: https://newsinhealth.nih.gov/2020/05/risks-vaping
+  - 二手烟和电子烟气溶胶: https://www.epa.gov/indoor-air-quality-iaq/secondhand-smoke-and-electronic-cigarette-aerosols
+  - 烟草烟雾、吸电子烟与哮喘: https://aafa.org/asthma/asthma-triggers-causes/secondhand-smoke-environmental-tobacco-asthma/
+  - 电子烟装置（雾化器）药物事实: https://nida.nih.gov/publications/drugfacts/vaping-devices-electronic-cigarettes
+  - 雾化：父母应了解的内容: https://kidshealth.org/en/parents/e-cigarettes.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ecigarettes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

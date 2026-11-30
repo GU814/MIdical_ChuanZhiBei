@@ -1,0 +1,108 @@
+腺样体
+===
+
+分类：儿童与青少年；耳鼻喉
+概要：你的腺样体位于喉咙上方。它们会捕捉从口腔和鼻腔进入的病菌。了解腺样体肥大的问题，这是儿童中常见的问题
+
+腺样体是什么？
+
+腺样体是一块位于咽喉上方、鼻后部的组织。它们和扁桃体一起属于淋巴系统。淋巴系统清除感染并保持体液平衡。腺样体和扁桃体通过捕捉经口鼻进入的病原体来发挥作用。
+
+大约五岁以后，腺样体通常开始萎缩。到十几岁时，腺样体几乎完全消失。那时，身体有了其他对抗病原体的方式。
+
+什么是腺样体肥大？
+
+腺样体肥大是指腺样体肿胀。这是儿童中常见的问题。
+
+腺样体肥大的原因是什么？
+
+孩子的腺样体可能会因为不同的原因而肿大或发炎。可能是孩子出生时就存在腺样体肥大的情况。腺样体也可能在试图对抗感染时肿大，即使感染已经消失，腺样体仍可能保持肿大的状态。
+
+腺样体肥大会引起什么问题？
+
+腺样体肥大会使鼻腔呼吸变得困难。孩子可能会只能通过嘴巴呼吸。这可能导致以下问题：
+
+• 口干，也可能导致口臭
+
+• 嘴唇开裂
+
+• 鼻子流涕
+
+腺样体肥大还可能引起其他问题，包括：
+
+• 呼吸声大
+
+• 打呼噜
+
+• 睡眠不安稳
+
+• 睡眠呼吸暂停，这是一种在睡眠中反复停止呼吸的障碍
+
+• 耳部感染
+
+如何诊断腺样体肥大？
+
+为了确定孩子是否患有腺样体肥大，医护人员会：
+
+• 询问孩子的病史，包括症状
+
+• 检查孩子的耳朵、咽喉和口腔
+
+• 感觉孩子的颈部
+
+由于腺样体位于咽喉上方，医护人员仅通过观察孩子的口腔是看不到的。为了检查孩子腺样体的大小，医护人员可能会使用：
+
+• 特殊的口腔镜
+
+• 一个带有光源的长而灵活的管子（内窥镜）
+
+• X 线检查
+
+腺样体肥大的治疗方法有哪些？
+
+治疗取决于病因。如果症状不严重，你的孩子可能不需要治疗。如果需要治疗，医生可能会开鼻腔喷雾剂来减轻肿胀，或者如果医生认为有细菌感染，则会开具抗生素。
+
+在某些情况下，你的孩子可能需要进行腺样体切除手术。
+
+什么是腺样体切除术，为什么我的孩子可能需要做这个手术？
+
+腺样体切除术是移除腺样体的手术。如果以下情况之一发生，医生可能会建议进行此手术：
+
+• 你的孩子反复出现腺样体感染。有时这些感染还会导致耳部感染和中耳积液。
+
+• 抗生素不能消除腺样体的细菌感染。
+
+• 腺样体肿大阻塞了气道。
+
+如果同时伴有扁桃体问题，你的孩子在移除腺样体的同时可能还会进行扁桃体切除术（即移除扁桃体）。
+
+手术后，你的孩子通常当天就可以回家。孩子可能会有咽喉疼痛、口臭和流鼻涕的症状。感觉完全恢复可能需要几天时间。
+
+MeSH：扁桃体切除术；腺样体
+相关主题：
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+  - 扁桃体炎 (https://medlineplus.gov/tonsillitis.html)
+参见：扁桃体切除术
+
+参考文献：
+  - 扁桃体切除术: https://medlineplus.gov/ency/article/003011.htm
+  - 扁桃体切除术系列: https://medlineplus.gov/ency/presentations/100076_1.htm
+  - 美国耳鼻喉头颈外科学会: https://www.entnet.org/
+  - ClinicalTrials.gov: 扁桃体切除术: https://clinicaltrials.gov/search?intr=%22Adenoidectomy%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 扁桃体: https://clinicaltrials.gov/search?cond=%22Adenoids%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 扁桃体肿大: https://clinicaltrials.gov/search?cond=%22Adenoid+Hypertrophy%22&aggFilters=status:not%20rec
+  - 扁桃体肿大: https://familydoctor.org/condition/enlarged-adenoids/
+  - 扁桃体肿大: https://medlineplus.gov/ency/article/001649.htm
+  - 扁桃体肿大与扁桃体切除术（供家长参考）: https://kidshealth.org/en/parents/adenoids.html
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 阻塞性睡眠呼吸暂停: https://www.mayoclinic.org/diseases-conditions/obstructive-sleep-apnea/symptoms-causes/syc-20352090?p=1
+  - 腺样体: https://pubmed.ncbi.nlm.nih.gov/?term=%22Adenoids%22%5Bmajr%3Anoexp%5D+OR+%22Adenoidectomy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 扁桃体和腺样体切除术后出院指导: https://medlineplus.gov/ency/patientinstructions/000155.htm
+  - 扁桃体炎：梅林多健康主题: https://medlineplus.gov/tonsillitis.html
+  - 扁桃体和腺样体: https://www.enthealth.org/conditions/tonsils-and-adenoids/
+  - 颈部X线检查（供家长参考）: https://kidshealth.org/en/parents/xray-neck.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/adenoids.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

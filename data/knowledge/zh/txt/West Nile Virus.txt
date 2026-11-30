@@ -1,0 +1,119 @@
+西尼罗河病毒
+======
+
+又称：WNV
+分类：感染；脑与神经
+概要：西尼罗河病毒（WNV）是一种通过蚊子叮咬传播的病毒。大多数人症状轻微或无症状。但有些人会出现严重症状。了解预防和治疗方法
+
+西尼罗病毒是什么？
+
+西尼罗病毒（WNV）是一种传染病，通常通过受感染蚊子的叮咬传播。大多数人没有症状，有些人可能会出现轻微的症状。但有时如果病毒进入你的脑部，可能会导致严重的症状。
+
+西尼罗病毒是如何传播的？
+
+WNV 通常通过受感染蚊子的叮咬传播给人类。但在极少数情况下，它也可能通过器官移植或输血传播。如果你怀孕，可以将 WNV 传给胎儿，在怀孕或分娩期间。分娩后，病毒还可以通过母乳喂养传播给婴儿。
+
+哪些人更容易患上西尼罗病毒？
+
+任何人都可能被受感染蚊子叮咬而感染 WNV。但某些人因感染 WNV 而患严重疾病的风险更高。这些人包括：
+
+• 年龄超过 60 岁
+
+• 患有某些医疗条件，如癌症、糖尿病、高血压或肾病
+
+• 进行过器官移植
+
+西尼罗病毒的症状是什么？
+
+症状可以从轻微到严重不等。但大多数人的症状都很轻微或根本没有症状。
+
+WNV 的轻微症状可能包括：
+
+• 发热
+
+• 头痛
+
+• 肌肉疼痛
+
+• 呕吐
+
+• 腹泻
+
+• 皮疹
+
+这些症状通常会在几天到几周内自行消失。但有些人可能会出现持续数周或数月的无力或疲劳。
+
+虽然罕见，但如果 WNV 进入脑部，可能会危及生命。它可能导致脑炎（脑部炎症）或脑膜炎（包裹大脑和脊髓的组织炎症）。
+
+西尼罗病毒的严重症状可能包括：
+
+• 高热
+
+• 头痛
+
+• 颈部僵硬
+
+• 感觉异常
+
+• 昏迷
+
+• 肌肉无力
+
+视力丧失
+
+西尼罗病毒如何诊断？
+
+为了确定你是否感染了 WNV，医护人员会：
+
+• 进行体格检查
+
+• 询问你的病史，包括症状
+
+• 可能会进行血液检测
+
+西尼罗病毒的治疗方法是什么？
+
+目前没有针对人类 WNV 疾病的具体疫苗或治疗方法。但休息、补充体液和非处方止痛药可能有助于缓解一些症状。如果你出现严重症状，可能需要住院治疗。
+
+西尼罗病毒可以预防吗？
+
+目前没有针对西尼罗病毒的疫苗或药物。避免感染的最佳方法是防止蚊虫叮咬：
+
+• 使用含有DEET或其他美国环保署（EPA）注册的驱蚊剂的驱蚊产品。请务必按照说明书使用。
+
+• 如果在户外，穿长袖衣物和长裤。
+
+• 清除积水以消除蚊虫滋生地，如花盆、水桶或水桶中的积水。
+
+• 日落后和日出前待在室内，因为这时蚊虫最为活跃。
+
+• 使用纱窗防止蚊虫进入。
+
+疾病控制与预防中心（CDC）
+
+MeSH：西尼罗热
+相关主题：
+  - 脑炎 (https://medlineplus.gov/encephalitis.html)
+  - 蚊虫叮咬 (https://medlineplus.gov/mosquitobites.html)
+参见：WNV
+
+参考文献：
+  - 西尼罗热简介: https://www.cdc.gov/west-nile-virus/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 西尼罗热发热: https://clinicaltrials.gov/search?cond=%22West+Nile+Fever%22&aggFilters=status:not%20rec
+  - 西尼罗热数据与地图: https://www.cdc.gov/west-nile-virus/data-maps/
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防西尼罗热: https://www.cdc.gov/west-nile-virus/prevention/
+  - 西尼罗河病毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22West+Nile+Fever%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 西尼罗热症状: https://www.cdc.gov/west-nile-virus/signs-symptoms/
+  - 预防蚊虫叮咬的小贴士: https://www.epa.gov/insect-repellents/tips-prevent-mosquito-bites
+  - 西尼罗热与死鸟: https://www.cdc.gov/west-nile-virus/causes/west-nile-virus-dead-birds.html
+  - 西尼罗热与妊娠: https://www.cdc.gov/west-nile-virus/causes/pregnancy.html
+  - 喘嗽（百日咳）感染: https://medlineplus.gov/ency/article/007186.htm
+  - 西尼罗热：病因及传播方式: https://www.cdc.gov/west-nile-virus/causes/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/westnilevirus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

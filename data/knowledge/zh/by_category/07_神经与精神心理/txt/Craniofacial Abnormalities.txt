@@ -1,0 +1,106 @@
+颅面异常
+====
+
+分类：骨骼、关节与肌肉；脑与神经；遗传与出生缺陷
+概要：颅面异常（或颅面部畸形）是面部或头部的出生缺陷。一个常见例子是唇裂和腭裂。了解更多
+
+颅面是指头骨和面部的骨骼。颅面异常是面部或头部的出生缺陷。有些异常，如唇裂和腭裂，是最常见的出生缺陷之一。其他一些则非常罕见。大多数颅面异常会影响一个人的脸部或头部的外观。这些状况也可能影响身体的其他部分。
+
+治疗取决于问题的类型。整形和重建手术可能有助于改善人的外观。
+
+MeSH：颅面异常
+相关主题：
+  - 脑畸形 (https://medlineplus.gov/brainmalformations.html)
+  - 唇裂和腭裂 (https://medlineplus.gov/cleftlipandpalate.html)
+参见：颅缝早闭；位置性 plagiocephaly；特雷彻-科利斯综合征
+
+参考文献：
+  - 3MC综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/3mc-syndrome/
+  - Aarskog-Scott综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/aarskog-scott-syndrome/
+  - 关于护理团队: https://acpacares.org/about-care-teams/
+  - 全前脑畸形简介: https://www.genome.gov/Genetic-Disorders/Holoprosencephaly
+  - 鞍鼻畸形综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/acrocallosal-syndrome/
+  - 美国面部整形与重建外科学会: https://www.aafprs.org/
+  - Apert综合征: https://medlineplus.gov/ency/article/001581.htm
+  - Apert综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/apert-syndrome
+  - 宝宝头部形状：需要担心吗？: https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/healthy-baby/art-20045964?p=1
+  - Baller-Gerold 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/baller-gerold-syndrome
+  - Beare-Stevenson 皮褶综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/beare-stevenson-cutis-gyrata-syndrome
+  - 脑和脊髓的出生缺陷: https://www.ninds.nih.gov/health-information/disorders/birth-disorders-brain-and-spinal-cord
+  - 跖唇面畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/blepharocheilodontic-syndrome
+  - Bohring-Opitz 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bohring-opitz-syndrome
+  - Bosma 无鼻小眼畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bosma-arhinia-microphthalmia-syndrome
+  - Bowen-Conradi 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bowen-conradi-syndrome
+  - 支气管-眼-面畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/branchio-oculo-facial-syndrome
+  - Burn-McKeown 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/burn-mckeown-syndrome
+  - 卡拉佛西库坦综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cardiofaciocutaneous-syndrome
+  - 卡尔朋综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carpenter-syndrome
+  - CCA 新闻简报: https://ccakids.org/newsletters.html
+  - 脑-面-胸发育畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cerebro-facio-thoracic-dysplasia
+  - 柯瑞伯氏病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cherubism
+  - 肋锁颅骨发育不全: https://medlineplus.gov/ency/article/001589.htm
+  - 肋锁颅骨发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cleidocranial-dysplasia
+  - ClinicalTrials.gov：颅面异常临床试验: https://clinicaltrials.gov/search?cond=%22Craniofacial+Abnormalities%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：颅缝早闭临床试验: https://clinicaltrials.gov/search?cond=%22Craniosynostoses%22&aggFilters=status:not%20rec
+  - 科芬-劳里综合征: https://www.ninds.nih.gov/health-information/disorders/coffin-lowry-syndrome
+  - 颅面微小畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/craniofacial-microsomia
+  - 颅面部重建系列: https://medlineplus.gov/ency/presentations/100058_1.htm
+  - 额鼻发育不良综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/craniofrontonasal-syndrome
+  - 颅骨和干骺端发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/craniometaphyseal-dysplasia
+  - 颅缝早闭: https://medlineplus.gov/ency/article/001590.htm
+  - 颅缝早闭: https://www.mayoclinic.org/diseases-conditions/craniosynostosis/symptoms-causes/syc-20354513?p=1
+  - 颅缝早闭修复: https://medlineplus.gov/ency/article/007364.htm
+  - 颅缝早闭修复 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000067.htm
+  - Crouzon 综合征伴黑棘皮病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/crouzon-syndrome-with-acanthosis-nigricans/
+  - Crouzon 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/crouzon-syndrome
+  - 脑室扩大：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/enlarged-parietal-foramina
+  - 面部假体: https://www.maxillofacialprosthetics.org/resources/patient_education/facial_prostheses/
+  - 平头综合征（位置性 plagiocephaly）: https://kidshealth.org/en/parents/positional-plagiocephaly.html
+  - 前额鼻部发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/frontonasal-dysplasia
+  - 金汉综合征（给父母的指南）: https://kidshealth.org/en/parents/goldenhar-syndrome.html
+  - 金汉综合征/半侧颜面小颌畸形: https://ccakids.org/goldenhar-hemifacial.html
+  - 戈尔林-查杜里-莫斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gorlin-chaudhry-moss-syndrome
+  - 格雷格头颅多发性并指综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/greig-cephalopolysyndactyly-syndrome
+  - 理解阿佩尔综合征指南: https://ccakids.org/wp-content/uploads/2023/04/Final-Apert-Syndrome-Booklet-6.pdf
+  - 理解皮弗综合征指南: https://ccakids.org/wp-content/uploads/2022/01/pfeiffer-guide_2018.pdf
+  - Hartsfield 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hartsfield-syndrome
+  - 头面部重建: https://medlineplus.gov/ency/article/002980.htm
+  - 帮助孩子建立健康的体像: https://ccakids.org/wp-content/uploads/2019/04/Body-Image_one-sheet-Copy.pdf
+  - 半侧颜面小颌畸形: https://www.nidcr.nih.gov/health-info/hemifacial-microsomia
+  - 头围增大: https://medlineplus.gov/ency/article/003305.htm
+  - 隔离的皮埃尔罗宾序列：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/isolated-pierre-robin-sequence
+  - 杰克逊-魏斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/jackson-weiss-syndrome
+  - 下颌面发育不良伴小头畸形：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mandibulofacial-dysostosis-with-microcephaly
+  - 中矢状隆突: https://medlineplus.gov/ency/article/003312.htm
+  - 小下颌: https://medlineplus.gov/ency/article/003306.htm
+  - 米勒综合征：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/miller-syndrome
+  - 穆恩克综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/muenke-syndrome
+  - 纳杰尔综合征：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/nager-syndrome
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 午那综合征: https://medlineplus.gov/ency/article/001656.htm
+  - 午那综合征: https://www.mayoclinic.org/diseases-conditions/noonan-syndrome/symptoms-causes/syc-20354422?p=1
+  - 口面数字综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/oral-facial-digital-syndrome
+  - 皮弗综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pfeiffer-syndrome
+  - 皮埃尔罗宾序列: https://medlineplus.gov/ency/article/001607.htm
+  - 前突: https://medlineplus.gov/ency/article/003026.htm
+  - 颅面异常: https://pubmed.ncbi.nlm.nih.gov/?term=%22Craniofacial+Abnormalities%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罗宾奥综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/robinow-syndrome
+  - Saethre-Chotzen 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/saethre-chotzen-syndrome
+  - 短人中嵴: https://medlineplus.gov/ency/article/003302.htm
+  - 施普林廷-戈尔德伯格综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/shprintzen-goldberg-syndrome
+  - 颅骨X线检查: https://medlineplus.gov/ency/article/003802.htm
+  - Sotos 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/sotos-syndrome
+  - 皱缝颅缝: https://medlineplus.gov/ency/article/003308.htm
+  - 综合征 (颅面综合征描述): https://ccakids.org/syndromes.html
+  - Thanatophoric 骨发育不全: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/thanatophoric-dysplasia
+  - 从儿科到成人牙科护理的过渡：为什么、何时和如何？: https://ccakids.org/wp-content/uploads/2020/10/Pediatric2Adult-Dental-Care_Overview.pdf
+  - Treacher Collins 综合征: https://medlineplus.gov/ency/article/001659.htm
+  - Treacher Collins 综合征 (下颌面发育不全): https://acpacares.org/resource/treacher-collins-syndrome/
+  - Treacher Collins 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/treacher-collins-syndrome
+  - Weaver 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/weaver-syndrome
+  - 兄弟姐妹希望父母和服务提供者了解什么: https://ccakids.org/wp-content/uploads/2021/08/What-Siblings-Want-You-To-Know.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/craniofacialabnormalities.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,68 @@
+消化性溃疡
+=====
+
+又称：十二指肠溃疡；胃溃疡；溃疡
+分类：消化系统
+概要：模糊和灼热的胃痛是胃溃疡的常见症状。了解有助于检测胃溃疡的检查以及缓解胃部不适的方法
+
+消化性溃疡是指胃或十二指肠黏膜上的溃疡。最常见的症状是胃部烧灼痛。疼痛：
+
+• 餐后或夜间开始
+
+• 吃东西或服用抗酸药后会暂时缓解
+
+• 持续几分钟到几小时
+
+• 几天或几周内反复出现
+
+消化性溃疡是由于帮助消化食物的胃酸损害了胃或十二指肠的壁。最常见的原因是幽门螺杆菌（Helicobacter pylori）感染。另一种原因是长期使用非甾体抗炎药（如阿司匹林和布洛芬）。压力和辛辣食物不会引起溃疡，但可能会使其恶化。
+
+医生可以通过检测你的血液、呼气或粪便来判断是否感染了幽门螺杆菌。医生还可能通过内镜检查或X线检查来观察你的胃和十二指肠内部情况。
+
+如果不治疗，消化性溃疡会变得更严重。治疗方法可能包括减少胃酸的药物或抗生素来杀死幽门螺杆菌。抗酸药和牛奶无法治愈消化性溃疡。戒烟和避免饮酒有助于病情。如果溃疡不愈合，你可能需要手术。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：消化性溃疡
+相关主题：
+  - 幽门螺杆菌感染 (https://medlineplus.gov/helicobacterpyloriinfections.html)
+  - 胃部疾病 (https://medlineplus.gov/stomachdisorders.html)
+参见：十二指肠溃疡；胃溃疡；溃疡
+
+参考文献：
+  - 美国胃肠病学院: https://gi.org
+  - 硫酸钡吞咽检查: https://medlineplus.gov/lab-tests/barium-swallow/
+  - 黑色或柏油样大便: https://medlineplus.gov/ency/article/003130.htm
+  - ClinicalTrials.gov：十二指肠溃疡: https://clinicaltrials.gov/search?cond=%22Duodenal+Ulcer%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：消化性溃疡: https://clinicaltrials.gov/search?cond=%22Peptic+Ulcer%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：胃溃疡: https://clinicaltrials.gov/search?cond=%22Stomach+Ulcer%22&aggFilters=status:not%20rec
+  - 十二指肠组织培养: https://medlineplus.gov/ency/article/003730.htm
+  - 胃溃疡（胃或十二指肠溃疡）的定义与事实: https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts
+  - 消化性溃疡的诊断（胃或十二指肠溃疡）: https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/diagnosis
+  - 粪便隐血试验（FOBT）: https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 胃组织活检和培养: https://medlineplus.gov/ency/article/003728.htm
+  - 胃泌素检测: https://medlineplus.gov/ency/article/003697.htm
+  - 消化道出血：梅林达Plus健康主题: https://medlineplus.gov/gastrointestinalbleeding.html
+  - 溶组织阿米巴（H. pylori）与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet
+  - 溶组织阿米巴（H. pylori）检测: https://medlineplus.gov/lab-tests/helicobacter-pylori-h-pylori-tests/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 消化性溃疡: https://medlineplus.gov/ency/article/000206.htm
+  - 消化性溃疡病: https://gi.org/topics/peptic-ulcer-disease/
+  - 消化性溃疡病: https://familydoctor.org/condition/peptic-ulcer-disease/
+  - 消化性溃疡: https://pubmed.ncbi.nlm.nih.gov/?term=%22Peptic+Ulcer%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胃溃疡: https://medlineplus.gov/ency/anatomyvideos/000133.htm
+  - 消化性溃疡病的症状与病因: https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes
+  - H pylori 检测: https://medlineplus.gov/ency/article/007501.htm
+  - 胃溃疡的治疗: https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/treatment
+  - 溃疡: https://kidshealth.org/en/teens/ulcers.html
+  - 溃疡: https://familydoctor.org/condition/ulcers/
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+  - 哲洛宁-埃利森综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/zollinger-ellison-syndrome
+  - 哲洛宁-埃利森综合征: https://medlineplus.gov/ency/article/000325.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pepticulcer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

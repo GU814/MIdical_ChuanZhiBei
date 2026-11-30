@@ -1,0 +1,87 @@
+脑膜炎
+===
+
+又称：脑膜炎
+分类：感染；脑与神经
+概要：脑膜炎或脊髓膜炎是脑膜或脊髓周围组织炎症的炎症。了解不同类型脑膜炎的区别
+
+脑膜炎是脑和脊髓周围一层薄的组织——硬脑膜和软脑膜——发炎的结果。脑膜炎有几种类型。最常见的类型是病毒性脑膜炎。当你通过鼻腔或口腔摄入病毒，病毒会传播到大脑时，就会患上这种病。细菌性脑膜炎较为罕见但可能致命。它通常始于引起类似感冒的细菌感染。它可以导致卒中、听力障碍和脑损伤，也可能损害其他器官。肺炎链球菌感染和脑膜炎奈瑟菌感染是细菌性脑膜炎最常见的病因。
+
+任何人都可能患脑膜炎，但免疫系统较弱的人更容易患病。脑膜炎可能会迅速变得严重。如果你出现以下症状，应立即寻求医疗帮助：
+
+• 突然高烧
+
+• 严重头痛
+
+• 颈部僵硬
+
+• 恶心或呕吐
+
+早期治疗可以帮助预防严重的并发症，包括死亡。诊断脑膜炎的检查包括血液检查、影像学检查以及腰椎穿刺以检测脑脊液。抗生素可以治疗细菌性脑膜炎。抗病毒药物可能有助于某些类型的病毒性脑膜炎。其他药物可以用来缓解症状。
+
+有疫苗可以预防一些导致脑膜炎的细菌感染。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：脑膜炎
+相关主题：
+  - 脑炎 (https://medlineplus.gov/encephalitis.html)
+  - 流感嗜血杆菌感染 (https://medlineplus.gov/haemophilusinfections.html)
+  - 脑膜炎球菌病 (https://medlineplus.gov/meningococcaldisease.html)
+  - 肺炎链球菌感染 (https://medlineplus.gov/pneumococcalinfections.html)
+参见：硬膜炎；无菌性脑膜炎
+
+参考文献：
+  - 细菌性脑膜炎简介: https://www.cdc.gov/meningitis/about/bacterial-meningitis.html
+  - 关于真菌性脑膜炎: https://www.cdc.gov/meningitis/about/fungal-meningitis.html
+  - 原生动物性脑膜炎简介: https://www.cdc.gov/meningitis/about/parasitic-meningitis.html
+  - 病毒性脑膜炎简介: https://www.cdc.gov/meningitis/about/viral-meningitis.html
+  - 硬膜炎: https://www.ninds.nih.gov/health-information/disorders/arachnoiditis
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 脑脊液（CSF）采集: https://medlineplus.gov/ency/article/003428.htm
+  - 脑脊液（CSF）分析: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/
+  - 脑脊液培养: https://medlineplus.gov/ency/article/003769.htm
+  - ClinicalTrials.gov：脑膜炎: https://clinicaltrials.gov/search?cond=%22Meningitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：无菌性脑膜炎: https://clinicaltrials.gov/search?cond=%22Meningitis,+Aseptic%22&aggFilters=status:not%20rec
+  - 脑脊液分析: https://medlineplus.gov/ency/article/003369.htm
+  - 脑脊液细胞计数: https://medlineplus.gov/ency/article/003625.htm
+  - 脑脊液涂片检查: https://medlineplus.gov/ency/article/003768.htm
+  - 脑炎: https://www.ninds.nih.gov/health-information/disorders/encephalitis
+  - 革兰阴性脑膜炎: https://medlineplus.gov/ency/article/000610.htm
+  - 嗜血杆菌脑膜炎: https://medlineplus.gov/ency/article/000612.htm
+  - 嗜血杆菌B型（Hib）疫苗：你需要了解的: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/hib.pdf
+  - 炎症大脑：识别脑炎和脑膜炎: https://newsinhealth.nih.gov/2019/04/inflamed-brain
+  - 脑膜炎: https://www.who.int/news-room/fact-sheets/detail/meningitis
+  - 脑膜炎: https://medlineplus.gov/ency/article/000680.htm
+  - 脑膜炎: https://www.ninds.nih.gov/health-information/disorders/meningitis
+  - 隐球菌性脑膜炎: https://medlineplus.gov/ency/article/000642.htm
+  - 结核性脑膜炎: https://medlineplus.gov/ency/article/000650.htm
+  - 儿童脑膜炎: https://kidshealth.org/en/parents/meningitis.html
+  - 脑膜炎奈瑟菌 ACWY 疫苗：您需要了解的内容: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mening.pdf
+  - 脑膜炎球菌病检测: https://medlineplus.gov/lab-tests/meningococcal-disease-tests/
+  - 脑膜炎奈瑟菌性脑膜炎: https://medlineplus.gov/ency/article/000608.htm
+  - 流脑疫苗与妊娠: https://mothertobaby.org/fact-sheets/meningococcal-disease-bacterial-meningitis-vaccine-pregnancy/
+  - 鼻咽拭子: https://medlineplus.gov/lab-tests/nasal-swab/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 肺炎链球菌结合疫苗：您需要了解的内容: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/pcv.pdf
+  - 肺炎链球菌性脑膜炎: https://medlineplus.gov/ency/article/000607.htm
+  - 肺炎链球菌多糖疫苗（PPSV23）：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/ppv.pdf
+  - 降钙素原检测: https://medlineplus.gov/lab-tests/procalcitonin-test/
+  - 脑膜炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Meningitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 鼻窦X线检查: https://medlineplus.gov/ency/article/003803.htm
+  - 腰穿（腰椎穿刺）: https://kidshealth.org/en/parents/emmi-lumbar-puncture.html
+  - 金黄色葡萄球菌脑膜炎: https://medlineplus.gov/ency/article/000613.htm
+  - 急性期和慢性脑膜炎: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/meningitis/subacute-and-chronic-meningitis
+  - 硬脑膜下积液: https://medlineplus.gov/ency/article/001422.htm
+  - 梅毒无菌性脑膜炎: https://medlineplus.gov/ency/article/000724.htm
+  - 旅行者健康：脑膜炎奈瑟菌病: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html
+  - 头部超声检查（供家长参考）: https://kidshealth.org/en/parents/ultrasound-head.html
+  - 预防接种与鼓室植入物（为家长）: https://kidshealth.org/en/parents/cochlear-immunizations.html
+  - 鼓室植入物患者的预防接种: https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html
+  - 水手-弗里德里希森综合征: https://medlineplus.gov/ency/article/000609.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/meningitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

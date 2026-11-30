@@ -1,0 +1,78 @@
+灾难准备与恢复
+=======
+
+分类：灾害
+概要：预防灾难可以减少灾难带来的恐惧、焦虑和损失。了解如何做好准备
+
+准备应对灾害可以减少灾害带来的恐惧、焦虑和损失。灾害可能是自然灾害，比如飓风、龙卷风、洪水或地震；也可能是人为造成的，比如生物恐怖袭击或化学泄漏。你应该了解不同类型灾害的风险和危险体征。还应该制定一个灾害应对计划。随时准备好撤离家园，并知道如何处理基本的医疗问题。确保你有需要的保险，包括特殊类型的保险，如洪水保险。
+
+无论你经历的是哪种类型的灾害，都会造成情绪上的困扰。灾害之后，恢复需要时间。在这一时期，保持与家人和朋友的联系。
+
+美国联邦紧急事务管理局
+
+MeSH：救援工作；灾害；灾害预案；灾害受害者；救助工作
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+  - 化学紧急情况 (https://medlineplus.gov/chemicalemergencies.html)
+  - 应对灾难 (https://medlineplus.gov/copingwithdisasters.html)
+  - 地震 (https://medlineplus.gov/earthquakes.html)
+  - 急救 (https://medlineplus.gov/firstaid.html)
+  - 洪水 (https://medlineplus.gov/floods.html)
+  - 热相关疾病 (https://medlineplus.gov/heatillness.html)
+  - 飓风 (https://medlineplus.gov/hurricanes.html)
+  - 创伤后应激障碍 (https://medlineplus.gov/posttraumaticstressdisorder.html)
+  - 放射紧急情况 (https://medlineplus.gov/radiationemergencies.html)
+  - 龙卷风 (https://medlineplus.gov/tornadoes.html)
+  - 海啸 (https://medlineplus.gov/tsunamis.html)
+  - 火山 (https://medlineplus.gov/volcanoes.html)
+  - 山火 (https://medlineplus.gov/wildfires.html)
+  - 寒冷天气紧急情况 (https://medlineplus.gov/winterweatheremergencies.html)
+参见：应急准备
+
+参考文献：
+  - 美国红十字会: https://www.redcross.org/
+  - 灾难后您或您的家人需要食物吗？: https://www.fna.usda.gov/disaster/individuals
+  - 准备好：紧急情况下的宠物安全: https://www.cdc.gov/healthy-pets/emergency-preparedness/
+  - 准备应急包: https://www.ready.gov/kit
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 儿童与特定灾害或紧急情况: https://www.cdc.gov/children-and-school-preparedness/about/specific-emergencies.html
+  - ClinicalTrials.gov：灾害相关临床试验: https://clinicaltrials.gov/search?cond=%22Disasters%22&aggFilters=status:not%20rec
+  - 国土安全部: https://www.dhs.gov/
+  - 老年人的灾害准备与恢复指南: https://www.nia.nih.gov/health/safety/disaster-preparedness-and-recovery-older-adults
+  - DisasterAssistance.gov: https://www.disasterassistance.gov/
+  - 紧急情况下的沟通提示: https://www.fcc.gov/emergency
+  - 灾害饮用水消毒: https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water
+  - 撤离: https://www.ready.gov/evacuation
+  - FDA关于医疗设备和自然灾害的提示: https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 洪水准备与应对: https://www.osha.gov/flood/response
+  - 游戏：测试您在各种紧急情况下的知识: https://www.ready.gov/kids/games
+  - 在灾难或紧急情况发生前做好准备（财务计划）: https://www.consumerfinance.gov/consumer-tools/disasters-and-emergencies/get-prepared-before-disaster-emergency-strikes/
+  - 灾害后安全清洁指南: https://www.cdc.gov/natural-disasters/safety/
+  - 灾难避难所中保持安全的指南: https://www.cdc.gov/natural-disasters/safety/staying-safe-at-a-disaster-shelter.html
+  - 如何在紧急情况下确保水质安全: https://www.cdc.gov/water-emergency/about/index.html
+  - 灾难后确保食物安全: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
+  - 制定计划: https://www.ready.gov/plan
+  - 自然灾害后慢性疾病的管理: https://www.cdc.gov/natural-disasters/media/pdfs/2024/managing-chronic-conditions-after-natural-disaster-508.pdf
+  - 残疾人士（灾害准备）: https://www.ready.gov/people-disabilities
+  - 玩灾难游戏（灾难思维）: https://www.fema.gov/about/regions/region-8/disaster-mind-game
+  - 停电: https://www.ready.gov/power-outages
+  - 保护儿童健康：自然灾害与紧急情况: https://www.epa.gov/children/protect-childrens-health-natural-disasters-and-emergencies
+  - 灾害预案: https://pubmed.ncbi.nlm.nih.gov/?term=%22Disaster+Victims%22%5Bmajr%3Anoexp%5D+OR+%22Rescue+Work%22%5Bmajr%3Anoexp%5D+OR+%22Relief+Work%22%5Bmajr%3Anoexp%5D+OR+%22Disasters%22%5Bmajr%3Anoexp%5D+OR+%22Disaster+Planning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 自然灾害后的恢复: https://www.usa.gov/disaster
+  - 红十字会移动应用程序: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html
+  - 美国及其领土内受灾家庭的团聚（救灾援助）: https://www.redcross.org/get-help/disaster-relief-and-recovery-services/contact-and-locate-loved-ones.html
+  - 自然灾害和恶劣天气期间孕妇、产后及哺乳期妇女的安全信息: https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html
+  - 庇护所: https://www.ready.gov/shelter
+  - 青少年活动手册: https://www.cdc.gov/natural-disasters/communication-resources/teen-activity.html
+  - 青少年应急包清单: https://www.cdc.gov/natural-disasters/communication-resources/teen-emergency-kit.html
+  - 青少年庇护所安全须知: https://www.cdc.gov/natural-disasters/communication-resources/teen-shelter-safety.html
+  - 灾后安全回家的小贴士: https://www.fema.gov/fact-sheet/tips-returning-home-safely-after-disaster-0
+  - 电力中断期间保护自己的措施: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
+  - 应该为哪些自然灾害做好准备？: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/common-natural-disasters-across-us.html
+  - 无线紧急警报（WEA）: https://www.fcc.gov/consumers/guides/wireless-emergency-alerts
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/disasterpreparationandrecovery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

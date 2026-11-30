@@ -1,0 +1,106 @@
+@use '@/styles/variables.scss' as *;
+
+// ============================================================
+// Markdown 排版（唯一调色/字号入口）
+// ============================================================
+// 这里有一条硬约束：**不写死任何颜色**，全部 color: inherit。
+// 原因：同一份 Markdown 会被放进三种底色完全不同的容器——
+//   1) 医生气泡（纯白底）
+//   2) 用户气泡（浅雾蓝底）
+//   3) 报告卡片（白底 / 分享页白底）
+// 上一版在每个 Text 上内联写死了 color: '#1d2129'，一旦容器换成深色或蓝底，
+// 内联色会盖掉容器的 color，形成"深底深字"，文字直接读不出来。
+// 交给容器决定颜色，任何底色下都自动保持最大对比度。
+
+.root {
+  display: block;
+  color: inherit;
+}
+
+// 段落：字号与行高都跟随容器（气泡统一给 $font-size-chat / $line-height-reader），
+// 这样"对话正文放大一档"只需要改容器一处，不会被内部写死的 28rpx 顶回去。
+.p {
+  display: block;
+  margin: $spacing-xs 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  word-break: break-word;
+}
+
+// 标题用 em 相对单位：在对话气泡里随 30rpx 放大，在报告卡片里仍跟随各自容器，
+// 不需要为每种容器各写一套字号。
+.h1 {
+  display: block;
+  margin: $spacing-md 0 $spacing-sm;
+  color: inherit;
+  font-size: 1.3em;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  letter-spacing: $tracking-tight;
+}
+
+.h2 {
+  display: block;
+  margin: $spacing-md 0 $spacing-xs;
+  color: inherit;
+  font-size: 1.16em;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  letter-spacing: $tracking-tight;
+}
+
+.h3 {
+  display: block;
+  margin: $spacing-sm 0 $spacing-xs;
+  color: inherit;
+  font-size: 1.06em;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-normal;
+}
+
+// 分隔线：跟随文字色 + 低透明度，深浅底上都不会突然出现一条刺眼的白/黑线
+.hr {
+  height: 1rpx;
+  margin: $spacing-md 0;
+  background: currentColor;
+  opacity: 0.16;
+}
+
+.list {
+  display: block;
+}
+
+// 列表项：marker 用 flex 固定宽度，多行文字才能整齐左对齐（不会绕着圆点折行）
+.li {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin: $spacing-xs 0;
+}
+
+.marker {
+  flex-shrink: 0;
+  min-width: 34rpx;
+  margin-right: $spacing-xs;
+  color: inherit;
+  // 圆点/序号压低一点存在感，避免和正文抢注意力；但仍随文字色走，保证可见
+  opacity: 0.62;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: $font-weight-medium;
+}
+
+.liText {
+  flex: 1;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  word-break: break-word;
+}
+
+// 加粗：中文字重只到 600（Android 部分机型 700 会糊成一块），靠字重而非变色做强调
+.strong {
+  font-weight: $font-weight-semibold;
+  color: inherit;
+}

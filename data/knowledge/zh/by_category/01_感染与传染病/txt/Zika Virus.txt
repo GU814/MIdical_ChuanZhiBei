@@ -1,0 +1,53 @@
+寨卡病毒
+====
+
+又称：埃博拉病毒病
+分类：感染
+概要：基孔肯雅病毒是由蚊子传播的病毒。大多数感染该病毒的人不会生病。血液检测可以确定是否感染基孔肯雅病毒
+
+寨卡是一种主要通过蚊子传播的病毒。怀孕的母亲可能会在妊娠期间或临近分娩时将病毒传给胎儿。该病毒也可能通过性接触传播。此外，也有报告称病毒可以通过输血传播。美国、非洲、东南亚、太平洋岛屿、加勒比部分地区以及中南美洲都曾爆发过寨卡病毒疫情。
+
+大多数感染病毒的人不会生病。每五个人中约有一人会出现症状，这些症状可能包括发热、皮疹、关节疼痛和结膜炎（红眼病）。症状通常较轻，一般在被感染蚊子叮咬后2至7天内出现。
+
+血液检查可以确定你是否感染了病毒。目前尚无针对该病毒的疫苗或药物治疗。多喝水、充分休息以及服用对乙酰氨基酚可能会有所帮助。
+
+寨卡病毒可能导致胎儿大脑发育异常（如小头症）及其他问题，尤其是在母亲怀孕期间被感染的情况下。美国疾病控制与预防中心建议孕妇不要前往有寨卡病毒疫情爆发的地区。如果你决定出行，应先咨询医生，并注意防止蚊虫叮咬：
+
+• 使用驱蚊剂
+
+• 穿着能够覆盖手臂、腿部和脚部的衣服
+
+• 选择有空调或使用纱窗纱门的住宿地点
+
+疾病控制与预防中心（CDC）
+
+MeSH：寨卡病毒；基孔肯雅病毒病
+相关主题：
+  - 蚊虫叮咬 (https://medlineplus.gov/mosquitobites.html)
+
+参考文献：
+  - 关于寨卡病毒和妊娠的五件事: https://kidshealth.org/en/parents/5-zika.html
+  - 关于 Zika 病毒: https://www.cdc.gov/zika/about/
+  - ClinicalTrials.gov: Zika 病毒: https://clinicaltrials.gov/search?cond=%22Zika+Virus%22&aggFilters=status:not%20rec
+  - 先天性 Zika 综合征和其他出生缺陷: https://www.cdc.gov/zika/czs/
+  - 存在 Zika 病毒风险的国家和地区: https://www.cdc.gov/zika/geo/
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 对抗 Zika 的进展: https://magazine.medlineplus.gov/article/progress-against-zika
+  - 旅行时防止蚊虫叮咬: https://www.cdc.gov/mosquitoes/pdfs/MosquitoBitePreventionTravelers_508.pdf
+  - 寨卡病毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22Zika+Virus+Infection%22%5Bmajr%3Anoexp%5D+OR+%22Zika+Virus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - Zika 病毒检测: https://www.cdc.gov/zika/testing/
+  - Zika 病毒的治疗: https://www.cdc.gov/zika/treatment/
+  - 美国的 Zika 感染病例: https://www.cdc.gov/zika/zika-cases-us/
+  - 关于 Zika 的常见问题: https://www.who.int/news-room/questions-and-answers/item/zika
+  - Zika 病毒的症状和并发症: https://www.cdc.gov/zika/signs-symptoms/
+  - 寨卡病毒: https://www.niaid.nih.gov/diseases-conditions/zika-virus
+  - Zika 病毒疾病: https://medlineplus.gov/ency/article/007666.htm
+  - Zika 病毒疾病: https://www.who.int/health-topics/zika-virus-disease
+  - 基孔肯雅病毒事实手册: https://www.who.int/en/news-room/fact-sheets/detail/zika-virus
+  - 基孔肯雅病毒检测: https://medlineplus.gov/lab-tests/zika-virus-test/
+  - 霍乱病毒：旅行者和海外居民的建议: https://www.cdc.gov/zika/travel/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/zikavirus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

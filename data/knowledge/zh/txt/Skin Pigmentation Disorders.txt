@@ -1,0 +1,85 @@
+皮肤色素沉着障碍
+========
+
+又称：皮肤色素沉着过度；皮肤色素减退
+分类：皮肤、毛发与指甲
+概要：了解色素沉着障碍，这会影响皮肤颜色，可能是过浅或过深，在某些部位或全身
+
+色素沉着是指皮肤着色。皮肤色素障碍会影响你皮肤的颜色。你的皮肤颜色是由一种叫做黑色素的色素决定的。皮肤中有特殊的细胞会生成黑色素。当这些细胞受到损伤或变得不健康时，会影响黑色素的生成。有些色素障碍只影响皮肤的一部分区域，而有些则会影响全身。
+
+如果你的身体生成过多的黑色素，你的皮肤会变深。妊娠、阿狄森病和日晒都可能导致皮肤变暗。如果你的身体生成过少的黑色素，你的皮肤会变浅。白癜风是一种导致皮肤出现白斑的疾病。白化病是一种遗传性疾病，会影响一个人的皮肤。患有白化病的人可能完全没有色素、肤色比正常人浅或有斑片状的无色区域。感染、水疱和烧伤也可能导致皮肤变浅。
+
+MeSH：皮肤色素障碍
+相关主题：
+  - 胎记 (https://medlineplus.gov/birthmarks.html)
+  - 色素痣 (https://medlineplus.gov/moles.html)
+  - 白癜风 (https://medlineplus.gov/vitiligo.html)
+参见：皮肤色素沉着过度；皮肤色素减退
+
+参考文献：
+  - 皮肤异常深色或浅色: https://medlineplus.gov/ency/article/003242.htm
+  - 黑棘皮病: https://www.mayoclinic.org/diseases-conditions/acanthosis-nigricans/symptoms-causes/syc-20368983?p=1
+  - 黑棘皮病: https://skinsight.com/skin-conditions/acanthosis-nigricans/?Imiw9cApl=1
+  - 色素沉着过度角化病: https://medlineplus.gov/ency/article/000852.htm
+  - 色素沉着过度角化病（AN）（给父母）: https://kidshealth.org/en/parents/acanthosis.html
+  - 色素沉着斑: https://www.asds.net/skin-experts/skin-conditions/age-spots
+  - 白化病: https://www.mayoclinic.org/diseases-conditions/albinism/symptoms-causes/syc-20369184?p=1
+  - 白化病: https://medlineplus.gov/ency/article/001479.htm
+  - 白化病（给父母）: https://kidshealth.org/en/parents/albinism.html
+  - 咖啡牛奶斑: https://skinsight.com/skin-conditions/cafeau-lait-spot/?Imiw9cApl
+  - 化学剥脱: https://www.asds.net/skin-experts/skin-treatments/chemical-peels
+  - ClinicalTrials.gov: 皮肤色素沉着增多: https://clinicaltrials.gov/search?cond=%22Hyperpigmentation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 皮肤色素减退: https://clinicaltrials.gov/search?cond=%22Hypopigmentation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 色素障碍: https://clinicaltrials.gov/search?cond=%22Pigmentation+Disorders%22&aggFilters=status:not%20rec
+  - Crouzon 综合征伴黑棘皮病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/crouzon-syndrome-with-acanthosis-nigricans/
+  - 磨皮术: https://www.asds.net/skin-experts/skin-treatments/dermabrasion
+  - Dowling-Degos 病：妙佑医疗国际遗传信息: https://medlineplus.gov/genetics/condition/dowling-degos-disease/
+  - 寻找皮肤外科医生: https://www.asds.net/find-a-dermatologic-surgeon/advanced/true
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 格里塞利综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/griscelli-syndrome/
+  - 厄曼斯克-普杜拉克综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hermansky-pudlak-syndrome/
+  - 组织细胞增生-淋巴结病综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/histiocytosis-lymphadenopathy-plus-syndrome/
+  - 皮肤色素沉着过度: https://www.aocd.org/page/Hyperpigmentation?
+  - Ito 皮肤白化病: https://medlineplus.gov/ency/article/001461.htm
+  - 色素失调症: https://medlineplus.gov/ency/article/001583.htm
+  - 色素失调综合征: https://rarediseases.info.nih.gov/diseases/6778/incontinentia-pigmenti-syndrome
+  - 皮质色素沉着症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/incontinentia-pigmenti/
+  - 激光磨皮: https://www.asds.net/skin-experts/skin-treatments/laser-resurfacing
+  - Legius 综合征：妙佑医疗国际遗传信息: https://medlineplus.gov/genetics/condition/legius-syndrome/
+  - 老年斑: https://www.aocd.org/page/Lentigines?
+  - 简单性雀斑痣: https://skinsight.com/skin-conditions/lentigo-simplex/?Imiw9cApl=1
+  - 色素沉着斑: https://medlineplus.gov/ency/article/001141.htm
+  - 麦考布-阿尔布莱特综合征: https://medlineplus.gov/ency/article/001217.htm
+  - 色斑: https://skinsight.com/skin-conditions/melasma/?Imiw9cApl=1
+  - 色斑: https://medlineplus.gov/ency/article/000836.htm
+  - 黑变病：诊断与治疗: https://www.aad.org/public/diseases/a-z/melasma-treatment?NoAds
+  - 黑变病：概述: https://www.aad.org/public/diseases/a-z/melasma-overview?NoAds
+  - 黑变病：自我护理: https://www.aad.org/public/diseases/a-z/melasma-self-care?NoAds
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - Noonan 综合征伴多发性雀斑痣：妙佑医疗国际遗传信息: https://medlineplus.gov/genetics/condition/noonan-syndrome-with-multiple-lentigines/
+  - 皮肤黏膜色素失调症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/oculocutaneous-albinism/
+  - 口腔黑斑: https://skinsight.com/skin-conditions/oral-melanotic-macule/?Imiw9cApl=1
+  - 皮肤色素概述: https://www.merckmanuals.com/home/skin-disorders/pigment-disorders/overview-of-skin-pigment
+  - 苍白: https://medlineplus.gov/ency/article/003244.htm
+  - 斑驳的肤色: https://medlineplus.gov/ency/article/003224.htm
+  - 部分白化病：妙佑医疗国际遗传信息: https://medlineplus.gov/genetics/condition/piebaldism/
+  - 脂溢性糠疹: https://skinsight.com/skin-conditions/pityriasis-alba/child/?Imiw9cApl=1
+  - 脂溢性糠疹: https://medlineplus.gov/ency/article/001463.htm
+  - 脂溢性糠疹: https://www.aocd.org/page/PityriasisAlba?
+  - 炎后色素沉着: https://skinsight.com/skin-conditions/postinflammatory-hyperpigmentation/?Imiw9cApl=1
+  - 炎后色素减退: https://skinsight.com/skin-conditions/post-inflammatory-hypopigmentation/?Imiw9cApl=1
+  - 进行性色素紫癜: https://www.aocd.org/page/ProgressivePigmenta?
+  - 皮肤色素沉着障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pigmentation+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 提茨综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tietz-syndrome/
+  - 胆汁色素性荨麻疹: https://medlineplus.gov/ency/article/001466.htm
+  - Vici 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/vici-syndrome/
+  - 巴伦伯格综合征: https://medlineplus.gov/ency/article/001428.htm
+  - 巴伦伯格综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/waardenburg-syndrome/
+  - 椎状痣是什么？: https://kidshealth.org/en/kids/freckles.html
+  - 伍德灯检查: https://skinsight.com/skin-conditions/woods-lamp-examination/?Imiw9cApl=1
+  - 色素性干皮病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/skinpigmentationdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

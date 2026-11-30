@@ -1,0 +1,174 @@
+@use '@/styles/variables.scss' as *;
+
+.wrapper {
+  display: flex;
+  width: 100%;
+  margin-bottom: $spacing-md;
+  flex-direction: column;
+}
+
+.userWrapper {
+  align-items: flex-end;
+}
+
+.botWrapper {
+  align-items: flex-start;
+}
+
+.bubble {
+  max-width: 580rpx;
+  padding: $spacing-md $spacing-lg;
+  border-radius: $radius-lg;
+  // 面向老年用户：正文比通用正文（28rpx）放大一档到 30rpx，
+  // 行高从 1.85 提到 1.9，长段医疗回答换行时不"串行"。
+  font-size: $font-size-chat;
+  line-height: $line-height-reader;
+  letter-spacing: 0.3rpx;
+  word-break: break-word;
+  box-sizing: border-box;
+  // 兜底：气泡内所有文字继承这里的颜色，任何子节点（含 Markdown）都不会
+  // 因为自身写死颜色而在底色上失去对比度。
+  color: $color-text-primary;
+}
+
+// 用户气泡：浅雾蓝底 + 深墨字（对比 9.9:1），不再用主色实底。
+// 深底白字在户外强光下会整块发闷，且一旦内部出现深色文字就彻底不可读；
+// 浅底深字把最坏情况也锁在 9:1 以上，说话人身份改用底色微差 + 描边 + 右对齐表达。
+.userBubble {
+  background: $color-user-bubble;
+  color: $color-text-on-user-bubble;
+  border: 1rpx solid $color-user-bubble-border;
+  // 气泡的"尖角"只收一个小圆角，指向说话人；这是对话界面的通用语法
+  border-bottom-right-radius: $radius-xs;
+  box-shadow: $shadow-card;
+}
+
+// 医生气泡：白底 + 细描边，而不是浅灰/暖白底。
+// 暖白在暖色页面上会"融"进背景、显得发暗；纯白卡片反而更像病历纸，字口更清。
+.botBubble {
+  background: $color-doctor-bubble;
+  color: $color-text-primary;
+  border: 1rpx solid $color-border;
+  border-bottom-left-radius: $radius-xs;
+  box-shadow: $shadow-card;
+}
+
+.reportBubble {
+  max-width: 100%;
+  width: 100%;
+  background: $color-doctor-bubble;
+  color: $color-text-primary;
+  border: 1rpx solid rgba($color-primary, 0.18);
+  border-left: 4rpx solid $color-primary;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+}
+
+.reportHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+  padding-bottom: $spacing-sm;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.reportTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.streamingTag {
+  font-size: $font-size-xs;
+  // 白底上的小字必须压深：#b5714a 只有 3.87:1，未达小字号 AA 的 4.5:1
+  color: $color-accent-clay-deep;
+}
+
+// 多模态:用户气泡内的图片缩略图
+.bubbleImage {
+  width: 320rpx;
+  max-height: 320rpx;
+  border-radius: $radius-md;
+  margin-bottom: $spacing-sm;
+  background: rgba(43, 39, 35, 0.05);
+}
+
+// 语音/图片识别角标
+// 原用 $color-text-tertiary（#8a8279），在白底只有 3.78:1、在用户浅蓝气泡上仅 3.25:1，
+// 小字号下老年用户基本看不清，统一提到次级文字色（≥7:1）。
+.multimodalTag {
+  display: inline-block;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-xs;
+}
+
+// ==================== 推理过程缺失说明 ====================
+.missingReason {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: $spacing-sm;
+  padding: $spacing-xs $spacing-md;
+  background: rgba($color-warning, 0.06);
+  border-left: 4rpx solid rgba($color-warning, 0.45);
+  border-radius: $radius-sm;
+}
+
+.missingReasonIcon {
+  font-size: $font-size-sm;
+  margin-right: $spacing-xs;
+}
+
+.missingReasonText {
+  flex: 1;
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+  color: $color-text-secondary;
+  word-break: break-word;
+}
+
+// ==================== 思考过程(思维链) ====================
+.thinkingBlock {
+  margin-bottom: $spacing-sm;
+  padding: $spacing-xs $spacing-md;
+  background: rgba($color-primary, 0.05);
+  border-left: 4rpx solid rgba($color-primary, 0.35);
+  border-radius: $radius-sm;
+}
+
+.thinkingHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.thinkingIcon {
+  font-size: $font-size-sm;
+  margin-right: $spacing-xs;
+}
+
+.thinkingTitle {
+  flex: 1;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+}
+
+.thinkingToggle {
+  font-size: $font-size-sm;
+  color: $color-primary;
+}
+
+.thinkingContent {
+  display: block;
+  margin-top: $spacing-xs;
+  // 思考过程也是要"读"的正文，24rpx 在老年用户眼里偏小，与气泡正文同级
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  color: $color-text-secondary;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

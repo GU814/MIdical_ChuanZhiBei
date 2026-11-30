@@ -1,0 +1,37 @@
+脱位
+===
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：脱位是使骨骼移位的关节损伤。脱位是一种医疗紧急情况。了解治疗方法和康复过程
+
+脱位是关节受伤，导致骨头末端位置错乱。通常是由跌倒或受到撞击造成的，有时是在参与接触性运动时发生的。你可能会脱位踝关节、膝关节、肩关节、髋关节、肘关节和下颌关节。手指和脚趾的关节也可能脱位。脱位的关节通常会肿胀、非常疼痛，并且看起来位置错乱。你可能无法移动它。
+
+脱位的关节是急诊情况。如果你遇到这种情况，应寻求医疗帮助。治疗取决于脱位的是哪个关节以及受伤的程度，可能包括将骨头重新定位的手法、药物、夹板或吊带，以及康复治疗。当关节正确复位后，通常几周内就能恢复正常功能和活动。一旦你曾经脱位过肩关节或髌骨，再次脱位的风险会增加。在运动时佩戴防护装备可能有助于预防脱位。
+
+MeSH：关节脱位
+相关主题：
+  - 肩关节脱位 (https://medlineplus.gov/dislocatedshoulder.html)
+  - 运动损伤 (https://medlineplus.gov/sportsinjuries.html)
+  - 扭伤和拉伤 (https://medlineplus.gov/sprainsandstrains.html)
+
+参考文献：
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 下颌骨骨折或脱位: https://medlineplus.gov/ency/article/000019.htm
+  - ClinicalTrials.gov: 脱位: https://clinicaltrials.gov/search?cond=%22Dislocations%22&aggFilters=status:not%20rec
+  - 制作吊带 - 系列: https://medlineplus.gov/ency/presentations/100137_1.htm
+  - 髋关节发育不良（DDH）: https://www.orthoinfo.org/diseases--conditions/developmental-dislocation-dysplasia-of-the-hip-ddh/
+  - 肩关节脱位后的护理: https://medlineplus.gov/ency/patientinstructions/000524.htm
+  - 脱位: https://medlineplus.gov/ency/article/000014.htm
+  - 脱位：急救: https://www.mayoclinic.org/first-aid/first-aid-dislocation/basics/art-20056693?p=1
+  - 如何制作吊带: https://medlineplus.gov/ency/article/000017.htm
+  - 下颌脱位: https://www.merckmanuals.com/home/mouth-and-dental-disorders/urgent-dental-problems/jaw-dislocation
+  - 髌骨脱位: https://medlineplus.gov/ency/article/001070.htm
+  - 髌骨脱位 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000585.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 拉伤肘关节: https://medlineplus.gov/ency/article/000983.htm
+  - 脱位: https://pubmed.ncbi.nlm.nih.gov/?term=%22Joint+Dislocations%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dislocations.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

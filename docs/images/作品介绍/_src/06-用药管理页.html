@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-font-smoothing:antialiased; }
+  body { width:375px; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#f8f5f0; }
+  .phone { width:375px; min-height:812px; background:#f8f5f0; position:relative; padding-bottom:70px; }
+
+  .statusbar { height:24px; background:#f8f5f0; display:flex; justify-content:space-between; align-items:center; padding:0 14px; font-size:11px; color:#2b2723; }
+  .navbar { height:44px; display:flex; align-items:center; justify-content:center; position:relative; }
+  .nav-title { font-size:16px; font-weight:600; color:#2b2723; }
+  .capsule { position:absolute; right:10px; top:8px; width:84px; height:30px; border-radius:15px; border:0.5px solid rgba(0,0,0,0.12); background:rgba(255,255,255,0.7); display:flex; align-items:center; justify-content:space-around; }
+  .capsule .dot { width:4px; height:4px; border-radius:50%; background:#2b2723; }
+  .capsule .split { width:1px; height:16px; background:rgba(0,0,0,0.12); }
+  .capsule .circle { width:14px; height:14px; border-radius:50%; border:1.5px solid #2b2723; }
+
+  .container { padding:0 12px; }
+
+  /* 今日进度卡 */
+  .todayCard { background:#fff; border-radius:12px; padding:14px 16px; border:1px solid #f3eee6; }
+  .todayTop { display:flex; justify-content:space-between; align-items:flex-start; }
+  .todayDate { font-size:15px; font-weight:600; color:#2b2723; }
+  .todaySub { font-size:12px; color:#575049; margin-top:3px; }
+  .todayPercent { font-size:22px; font-weight:700; color:#2a5d7c; }
+  .progressTrack { height:8px; background:#f3eee6; border-radius:4px; margin-top:10px; overflow:hidden; }
+  .progressFill { width:67%; height:100%; border-radius:4px; background:linear-gradient(90deg,#2a5d7c,#4e8c8a); }
+  .todayHint { display:block; font-size:11px; color:#8a7f74; margin-top:8px; line-height:1.5; }
+
+  .sectionHead { display:flex; align-items:center; margin:16px 2px 10px; }
+  .sectionTitle { font-size:15px; font-weight:600; color:#2b2723; }
+  .sectionRule { flex:1; height:1px; background:#e5ddcf; margin-left:10px; }
+  .sectionAction { font-size:13px; color:#2a5d7c; font-weight:600; margin-left:10px; }
+
+  /* 待办行 */
+  .todoList { display:flex; flex-direction:column; gap:8px; }
+  .todoRow { background:#fff; border-radius:10px; border:1px solid #f3eee6; padding:12px 14px; display:flex; align-items:center; gap:12px; }
+  .todoRow.done { opacity:0.72; }
+  .timeBox { width:52px; text-align:center; flex-shrink:0; }
+  .todoTime { display:block; font-size:15px; font-weight:600; color:#2b2723; }
+  .todoTimeLate { color:#a8473f; }
+  .todoStatus { display:block; font-size:10px; color:#9a928a; margin-top:2px; }
+  .todoStatusLate { color:#a8473f; }
+  .todoMain { flex:1; }
+  .todoDrug { display:block; font-size:15px; font-weight:600; color:#2b2723; }
+  .todoDrugDone { text-decoration:line-through; color:#9a928a; }
+  .todoMeta { display:block; font-size:11.5px; color:#575049; margin-top:3px; }
+  .todoNote { display:block; font-size:10.5px; color:#8a7f74; margin-top:2px; }
+  .todoActions { display:flex; gap:8px; flex-shrink:0; }
+  .btnTake { padding:6px 14px; border-radius:15px; background:linear-gradient(135deg,#2a5d7c,#1c4560); color:#fff; font-size:12.5px; }
+  .btnSkip { padding:6px 14px; border-radius:15px; background:#f3eee6; color:#8a4f2d; font-size:12.5px; border:1px solid rgba(138,79,45,0.25); }
+  .doneTag { font-size:12px; color:#5f8768; font-weight:600; flex-shrink:0; }
+
+  /* 筛选 chips */
+  .filters { display:flex; gap:8px; margin-bottom:10px; }
+  .chip { padding:5px 14px; border-radius:15px; font-size:12px; color:#575049; background:#f3eee6; }
+  .chipOn { background:#2a5d7c; color:#fff; font-weight:600; }
+
+  /* 方案卡 */
+  .planList { display:flex; flex-direction:column; gap:8px; }
+  .planCard { background:#fff; border-radius:10px; border:1px solid #f3eee6; padding:12px 14px; }
+  .planHeader { display:flex; justify-content:space-between; align-items:center; }
+  .planName { font-size:15px; font-weight:600; color:#2b2723; }
+  .badge { font-size:10px; padding:2px 8px; border-radius:9px; }
+  .badgeActive { background:rgba(42,93,124,0.12); color:#2a5d7c; }
+  .badgePaused { background:#f3eee6; color:#8a7f74; }
+  .planFreq { display:block; font-size:11.5px; color:#575049; margin-top:4px; }
+  .planFooter { display:flex; justify-content:space-between; margin-top:8px; padding-top:8px; border-top:1px dashed #efe9df; }
+  .planDose { font-size:11.5px; color:#575049; }
+  .planNext { font-size:11.5px; color:#2a5d7c; font-weight:600; }
+
+  .disclaimer { display:block; font-size:10.5px; color:#9a928a; line-height:1.6; margin:14px 4px 10px; }
+
+  .tabbar { position:fixed; left:0; bottom:0; width:375px; height:49px; background:#fff; border-top:1px solid #efe9df; display:flex; }
+  .tab { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font-size:10px; color:#9a928a; }
+  .tab .ico { font-size:20px; line-height:1; }
+  .tab.on { color:#2a5d7c; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>17:21</span><span>5G&nbsp;&nbsp;▮▮▯&nbsp;&nbsp;84%</span></div>
+  <div class="navbar"><span class="nav-title">用药管理</span>
+    <div class="capsule"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="split"></span><span class="circle"></span></div>
+  </div>
+
+  <div class="container">
+    <div class="todayCard" style="margin-top:8px;">
+      <div class="todayTop">
+        <div>
+          <div class="todayDate">今天 · 11 月 16 日</div>
+          <div class="todaySub">已完成 2/3 次</div>
+        </div>
+        <div class="todayPercent">67%</div>
+      </div>
+      <div class="progressTrack"><div class="progressFill"></div></div>
+      <span class="todayHint">当前为小程序内提醒：打开本页即可看到待办（未接入微信推送）</span>
+    </div>
+
+    <div class="sectionHead"><span class="sectionTitle">今日待办</span><span class="sectionRule"></span></div>
+
+    <div class="todoList">
+      <div class="todoRow done">
+        <div class="timeBox"><span class="todoTime">08:00</span><span class="todoStatus">已服</span></div>
+        <div class="todoMain">
+          <span class="todoDrug todoDrugDone">阿莫西林胶囊</span>
+          <span class="todoMeta">0.5g · 早饭后</span>
+        </div>
+        <span class="doneTag">✓ 已服</span>
+      </div>
+
+      <div class="todoRow">
+        <div class="timeBox"><span class="todoTime">14:00</span><span class="todoStatus">待服</span></div>
+        <div class="todoMain">
+          <span class="todoDrug">阿莫西林胶囊</span>
+          <span class="todoMeta">0.5g · 午饭后</span>
+        </div>
+        <div class="todoActions"><span class="btnTake">已服</span><span class="btnSkip">跳过</span></div>
+      </div>
+
+      <div class="todoRow done">
+        <div class="timeBox"><span class="todoTime">12:30</span><span class="todoStatus">已跳过</span></div>
+        <div class="todoMain">
+          <span class="todoDrug">布洛芬缓释胶囊</span>
+          <span class="todoMeta">0.3g · 随餐</span>
+          <span class="todoNote">体温未再超过 38℃，暂不服退烧药</span>
+        </div>
+        <span class="doneTag">已跳过</span>
+      </div>
+    </div>
+
+    <div class="sectionHead"><span class="sectionTitle">我的用药方案</span><span class="sectionRule"></span><span class="sectionAction">+ 添加</span></div>
+
+    <div class="filters">
+      <span class="chip chipOn">进行中</span><span class="chip">已暂停</span><span class="chip">已结束</span><span class="chip">全部</span>
+    </div>
+
+    <div class="planList">
+      <div class="planCard">
+        <div class="planHeader"><span class="planName">阿莫西林胶囊</span><span class="badge badgeActive">进行中</span></div>
+        <span class="planFreq">每天 3 次（08:00 / 14:00 / 20:00） · 周期 7 天</span>
+        <div class="planFooter"><span class="planDose">0.5g · 饭后</span><span class="planNext">下次 11-16 20:00</span></div>
+      </div>
+      <div class="planCard">
+        <div class="planHeader"><span class="planName">布洛芬缓释胶囊</span><span class="badge badgeActive">进行中</span></div>
+        <span class="planFreq">按需（发热 ≥ 38.5℃ 时服用） · 单日不超过 2 次</span>
+        <div class="planFooter"><span class="planDose">0.3g · 随餐</span><span class="planNext">暂无下次</span></div>
+      </div>
+      <div class="planCard">
+        <div class="planHeader"><span class="planName">氯雷他定片</span><span class="badge badgePaused">已暂停</span></div>
+        <span class="planFreq">每天 1 次（09:00） · 周期 14 天</span>
+        <div class="planFooter"><span class="planDose">10mg · 不限</span><span class="planNext">—</span></div>
+      </div>
+    </div>
+
+    <span class="disclaimer">本功能仅用于记录与提醒，不提供用药建议。药物剂量与用法请遵医嘱或药品说明书。</span>
+  </div>
+
+  <div class="tabbar">
+    <div class="tab"><span class="ico">🏠</span>首页</div>
+    <div class="tab"><span class="ico">💬</span>咨询</div>
+    <div class="tab on"><span class="ico">💊</span>用药</div>
+    <div class="tab"><span class="ico">👤</span>我的</div>
+  </div>
+</div>
+</body>
+</html>

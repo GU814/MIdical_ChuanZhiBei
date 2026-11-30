@@ -1,0 +1,178 @@
+儿童白血病
+=====
+
+分类：癌症；儿童与青少年；血液、心脏与循环；免疫系统
+概要：白血病是白细胞的癌症，是儿童中最常见的癌症类型。了解其症状和治疗选项
+
+白血病是什么？
+
+白血病是指血液细胞的癌症。白血病起源于骨髓等造血组织，你的骨髓会生成发展成白血球、红血球和血小板的细胞。每种细胞有不同的功能：
+
+• 白血球帮助身体对抗感染
+
+• 红血球将肺部的氧气输送到组织和器官
+
+• 血小板帮助形成止血的凝块
+
+当你患有白血病时，骨髓会产生大量异常细胞。这个问题通常发生在白血球上。这些异常细胞会在骨髓和血液中积累，挤占健康的血细胞的空间，使得细胞和血液难以正常工作。
+
+儿童患有哪些类型的白血病？
+
+白血病有不同的类型。有些是急性（快速生长）的，如果不治疗，病情会迅速恶化。大多数儿童白血病都是急性：
+
+• 急性淋巴细胞性白血病（ALL），这是儿童中最常见的白血病和儿童最常见的癌症。在ALL中，骨髓产生过多的淋巴细胞，这是一种类型的白血球。
+
+• 急性髓性白血病（AML），当骨髓产生异常的髓系祖细胞（一种类型的白血球）、红血球或血小板时发生。
+
+其他类型的白血病是慢性（缓慢生长）的，病情通常会逐渐恶化。在儿童中较为罕见：
+
+• 慢性淋巴细胞性白血病（CLL），骨髓产生异常的淋巴细胞（一种类型的白血球）。它在青少年中比儿童中更为常见。
+
+• 慢性髓性白血病（CML），骨髓产生异常的粒细胞（一种类型的白血球）。在儿童中极为罕见。
+
+儿童中还有一些其他较为罕见的白血病类型，包括少年髓单核细胞性白血病（JMML）。
+
+儿童为什么会患白血病？
+
+白血病是由于骨髓细胞中的遗传物质（DNA）发生变化导致的。这些遗传变化的原因尚不清楚。然而，某些因素会增加儿童患白血病的风险。
+
+哪些儿童容易患白血病？
+
+儿童白血病的风险因素包括：
+
+• 有一个患白血病的兄弟姐妹，尤其是双胞胎兄弟姐妹
+
+• 过去接受过化疗
+
+• 接受放射线照射，包括放射治疗
+
+• 拥有某些遗传条件，如唐氏综合征（Down syndrome）。
+
+• 共济失调毛细血管扩张症
+
+• 唐氏综合征
+
+• 范可尼贫血
+
+• 李-佛美尼综合征
+
+• 神经纤维瘤病1型
+
+其他因素可能会增加儿童白血病特定类型之一的患病风险。
+
+儿童白血病的症状有哪些？
+
+白血病的一些症状可能包括：
+
+• 感到疲劳
+
+• 发热或夜间盗汗
+
+• 容易淤青或出血
+
+• 体重减轻或食欲不振
+
+• 皮肤下的小红点，称为瘀点。它们是由出血引起的。
+
+其他类型的白血病症状可能各不相同。慢性白血病初期可能不会引起症状。
+
+儿童白血病是如何诊断的？
+
+你的医护人员可能会使用多种工具来诊断白血病：
+
+• 体格检查
+
+• 病史采集
+
+• 血液检查，如全血细胞计数（CBC）
+
+• 骨髓检查。主要有两种类型——骨髓穿刺和骨髓活检。这两种测试都涉及抽取骨髓样本和骨组织样本，然后送往实验室进行检测。
+
+• 基因检测以寻找基因和染色体变化
+
+一旦确诊为白血病，可能还需要进行其他检查以确定癌症是否已经扩散。这些检查包括影像学检查和腰椎穿刺，后者是一种采集并检测脑脊液（CSF）的程序。
+
+儿童白血病的治疗方法有哪些？
+
+白血病的治疗方法取决于白血病的类型、病情严重程度、儿童年龄及其他因素。可能的治疗方法包括：
+
+• 化疗
+
+放射治疗
+
+• 伴随干细胞移植的化疗
+
+• 靶向治疗，即使用药物或其他物质攻击特定癌细胞，同时较少伤害正常细胞
+
+治疗儿童白血病通常很成功，但治疗可能会立即或在日后引起并发症。患有白血病的儿童治愈后，需要终身接受随访护理，以监测和治疗可能出现的任何并发症。
+
+NIH：美国国家癌症研究所
+
+MeSH：白血病
+相关主题：
+  - 急性淋巴细胞白血病 (https://medlineplus.gov/acutelymphocyticleukemia.html)
+  - 急性髓系白血病 (https://medlineplus.gov/acutemyeloidleukemia.html)
+  - 慢性淋巴细胞性白血病 (https://medlineplus.gov/chroniclymphocyticleukemia.html)
+  - 慢性髓性白血病 (https://medlineplus.gov/chronicmyeloidleukemia.html)
+  - 白血病 (https://medlineplus.gov/leukemia.html)
+参见：儿童白血病
+
+参考文献：
+  - 急性淋巴细胞白血病（ALL）: https://kidshealth.org/en/parents/all.html
+  - 急性淋巴细胞性白血病（ALL）: https://medlineplus.gov/ency/article/000541.htm
+  - 急性髓系白血病（AML）— 儿童: https://medlineplus.gov/ency/article/007656.htm
+  - 白血病研究进展: https://www.cancer.gov/types/leukemia/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - B和T细胞筛查: https://medlineplus.gov/ency/article/003329.htm
+  - BCR-ABL基因检测: https://medlineplus.gov/lab-tests/bcr-abl-genetic-test/
+  - 血液癌症联合组织: https://bloodcancerunited.org/
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 输血: https://bloodcancerunited.org/blood-cancer-care/adults/types-blood-cancer-treatment/blood-transfusion
+  - 骨髓活检: https://medlineplus.gov/ency/article/003934.htm
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - 儿童和青少年癌症: https://www.cancer.gov/types/childhood-cancers/child-adolescent-cancers-fact-sheet
+  - 儿童白血病的原因、风险因素及预防: https://www.cancer.org/cancer/types/leukemia-in-children/causes-risks-prevention.html
+  - 儿童白血病: https://www.cancer.org/cancer/types/leukemia-in-children.html
+  - 患有癌症的儿童：父母指南: https://www.cancer.gov/publications/patient-education/guide-for-parents
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 慢性粒细胞白血病（CML）: https://medlineplus.gov/ency/article/000570.htm
+  - 慢性粒细胞白血病（CML）（供家长参考）: https://kidshealth.org/en/parents/cml.html
+  - ClinicalTrials.gov：儿童白血病: https://clinicaltrials.gov/search?cond=leukemia&aggFilters=ages:child,status:not%20rec
+  - 应对儿童血液癌症诊断: https://bloodcancerunited.org/blood-cancer-care/children-teens/coping-childhood-blood-cancer-diagnosis
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - 儿童白血病的早期检测、诊断及预后: https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging.html
+  - 生病时增加热量摄入 - 儿童: https://medlineplus.gov/ency/patientinstructions/000034.htm
+  - 电磁场与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/electromagnetic-fields-fact-sheet
+  - 纤维肽A血液检测: https://medlineplus.gov/ency/article/003373.htm
+  - 儿童急性淋巴细胞白血病概要: https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq
+  - 儿童急性髓系白血病及其他髓系恶性肿瘤概要: https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq#_1
+  - 治疗期间及治疗后上学: https://www.cancer.org/cancer/childhood-cancer/going-to-school-during-and-after-cancer-treatment.html
+  - 免疫治疗治疗儿童癌症（给家长）: https://kidshealth.org/en/parents/immunotherapy.html
+  - 整合医学和补充疗法: https://bloodcancerunited.org/blood-cancer-care/adults/integrative-medicine-complementary-therapies
+  - 儿童白血病的关键统计数据: https://www.cancer.org/cancer/types/leukemia-in-children/key-statistics.html
+  - 儿童癌症治疗的长期效应: https://www.cancer.gov/types/childhood-cancers/late-effects-pdq
+  - 白血病: https://medlineplus.gov/ency/article/001299.htm
+  - 白血病: https://kidshealth.org/en/parents/cancer-leukemia.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 药物基因检测: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+  - 儿童白血病的预后因素及生存率: https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/survival-rates.html
+  - 儿童白血病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Leukemia%22%5Bmajr%3Anoexp%5D+AND+adolescence+%5Bmh%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 儿童急性淋巴细胞白血病的风险分组: https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq#_26
+  - 儿童白血病的症状: https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/signs-and-symptoms.html
+  - 儿童急性髓系白血病及其他髓系恶性肿瘤分期: https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq#_30
+  - 家庭支持：孩子患癌症时: https://www.cancer.gov/about-cancer/coping/caregiver-support/parents
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - 儿童白血病的检查测试: https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/how-diagnosed.html
+  - 儿童急性淋巴细胞白血病治疗概览: https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq#_32
+  - 儿童急性髓系白血病/其他髓系恶性肿瘤治疗概览: https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq#_36
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childhoodleukemia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

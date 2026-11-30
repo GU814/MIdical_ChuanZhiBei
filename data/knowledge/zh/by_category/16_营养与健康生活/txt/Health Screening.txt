@@ -1,0 +1,81 @@
+健康筛查
+====
+
+又称：筛查测试
+分类：健康与生活方式
+概要：筛查是检测疾病在出现症状之前进行的测试。了解常见健康筛查测试涉及的状况
+
+筛查是用于在你出现症状之前发现疾病的检查。筛查检查可以在疾病早期发现它们，这时治疗起来更容易。你可以在医生办公室进行一些筛查。其他筛查可能需要特殊设备，因此你可能需要去不同的办公室或诊所。
+
+医生常筛查的一些情况包括：
+
+• 女性的乳腺癌和宫颈癌
+
+• 结肠癌
+
+• 糖尿病
+
+• 血压升高
+
+• 高胆固醇
+
+• 骨质疏松症
+
+• 超重和肥胖
+
+• 男性的前列腺癌
+
+你需要哪些检查取决于你的年龄、性别、家族史以及你是否具有某些疾病的危险因素。筛查检查之后，询问何时能得到结果以及应与谁讨论这些结果。
+
+健康研究与质量署
+
+MeSH：常规诊断检查
+相关主题：
+  - 宫颈癌筛查 (https://medlineplus.gov/cervicalcancerscreening.html)
+  - 健康检查 (https://medlineplus.gov/healthcheckup.html)
+  - 健康生活 (https://medlineplus.gov/healthyliving.html)
+  - 实验室检查 (https://medlineplus.gov/laboratorytests.html)
+  - 前列腺癌筛查 (https://medlineplus.gov/prostatecancerscreening.html)
+参见：筛查试验
+
+参考文献：
+  - 成人体重指数计算器: https://www.cdc.gov/bmi/adult-calculator/index.html
+  - 健康研究与质量署: https://www.ahrq.gov/
+  - 基本代谢面板（BMP）: https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/
+  - 血糖测试: https://medlineplus.gov/lab-tests/blood-glucose-test/
+  - 计算您的BMI: https://www.nhlbi.nih.gov/calculate-your-bmi
+  - 癌症筛查概览: https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq
+  - 儿童和青少年BMI计算器: https://www.cdc.gov/bmi/child-teen-calculator/index.html
+  - 肝炎C临床筛查和诊断: https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/
+  - 完整血液计数（CBC）: https://medlineplus.gov/lab-tests/complete-blood-count-cbc/
+  - 全面代谢面板 (CMP): https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/
+  - 抑郁症筛查: https://medlineplus.gov/lab-tests/depression-screening/
+  - 遗传检测：梅德琳普尔健康专题: https://medlineplus.gov/genetictesting.html
+  - 进行筛查: https://odphp.health.gov/myhealthfinder/doctor-visits/screening-tests/get-screened
+  - 获取专业眼科护理: https://preventblindness.org/getting-professional-eye-care/
+  - 健康筛查测试（供父母参考）: https://kidshealth.org/en/parents/health-screens.html
+  - 按年龄健康生活: https://womenshealth.gov/healthy-living-age
+  - 家用测试: https://www.fda.gov/medical-devices/in-vitro-diagnostics/home-use-tests
+  - 如何应对医疗检查焦虑: https://medlineplus.gov/lab-tests/how-to-cope-with-medical-test-anxiety/
+  - 如何理解你的化验结果: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/
+  - 血铅检测（供父母参考）: https://kidshealth.org/en/parents/test-lead.html
+  - 肺癌筛查: https://www.mayoclinic.org/tests-procedures/lung-cancer-screening/about/pac-20385024?p=1
+  - 乳腺X线摄影: https://www.cancer.gov/types/breast/screening/mammograms
+  - 医疗保险预防性和筛查服务: https://www.medicare.gov/coverage/preventive-screening-services
+  - 心理健康筛查中心: https://www.dbsalliance.org/mental-health-education/mental-health-screening-center/
+  - 新生儿筛查: MedlinePlus 健康主题: https://medlineplus.gov/newbornscreening.html
+  - 巴氏涂片: https://medlineplus.gov/lab-tests/pap-smear/
+  - 健康筛查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diagnostic+Tests%2C+Routine%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问题构建器应用程序: https://www.ahrq.gov/questions/question-builder/index.html
+  - 皮肤癌筛查: https://medlineplus.gov/lab-tests/skin-cancer-screening/
+  - 皮肤癌筛查: https://www.cancer.gov/types/skin/patient/skin-screening-pdq
+  - 性传播疾病检测：适合你的选择: https://www.mayoclinic.org/diseases-conditions/sexually-transmitted-diseases-stds/in-depth/std-testing/art-20046019?p=1
+  - 筛查还是不筛查？筛查测试的利弊: https://newsinhealth.nih.gov/2017/03/screen-or-not-screen
+  - 肺结核筛查: https://medlineplus.gov/lab-tests/tuberculosis-screening/
+  - 视力筛查: https://medlineplus.gov/lab-tests/vision-screening/
+  - 青少年危险行为监测系统: https://kidshealth.org/en/parents/vision.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthscreening.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

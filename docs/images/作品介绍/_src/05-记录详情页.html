@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-font-smoothing:antialiased; }
+  body { width:375px; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#f8f5f0; }
+  .phone { width:375px; min-height:812px; background:#f8f5f0; position:relative; padding-bottom:70px; }
+
+  /* 状态栏 + 导航 */
+  .statusbar { height:24px; background:#ffffff; display:flex; justify-content:space-between; align-items:center; padding:0 14px; font-size:11px; color:#2b2723; }
+  .navbar { height:44px; background:#ffffff; display:flex; align-items:center; justify-content:center; position:relative; border-bottom:1px solid #efe9df; }
+  .nav-title { font-size:16px; font-weight:600; color:#2b2723; }
+  .capsule { position:absolute; right:10px; top:8px; width:84px; height:30px; border-radius:15px; border:0.5px solid rgba(0,0,0,0.12); background:rgba(255,255,255,0.9); display:flex; align-items:center; justify-content:space-around; }
+  .capsule .dot { width:4px; height:4px; border-radius:50%; background:#2b2723; }
+  .capsule .split { width:1px; height:16px; background:rgba(0,0,0,0.12); }
+  .capsule .circle { width:14px; height:14px; border-radius:50%; border:1.5px solid #2b2723; }
+
+  .container { padding:12px 12px 0; }
+
+  /* 头部 */
+  .header { background:#fff; border-radius:10px; padding:14px 16px; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border:1px solid #f3eee6; }
+  .header .date { font-size:17px; font-weight:600; color:#2b2723; }
+  .header .sub { font-size:12px; color:#575049; margin-top:2px; }
+
+  /* 患者卡 */
+  .patient { background:#fff; border-radius:10px; padding:14px 16px; margin-bottom:10px; border:1px solid #f3eee6; display:flex; align-items:center; }
+  .avatar { width:42px; height:42px; border-radius:10px; background:linear-gradient(135deg,#2a5d7c,#1c4560); color:#fff; font-size:18px; font-weight:600; display:flex; align-items:center; justify-content:center; margin-right:12px; }
+  .pname { font-size:16px; font-weight:600; color:#2b2723; }
+  .pmeta { font-size:12px; color:#575049; margin-top:3px; }
+
+  .section { background:#fff; border-radius:10px; padding:12px 16px; margin-bottom:10px; border:1px solid #f3eee6; }
+  .section .title { font-size:14px; font-weight:600; color:#2a5d7c; margin-bottom:6px; }
+  .section .text { font-size:14px; color:#2b2723; line-height:1.65; }
+
+  .diagnosis { background:#f3eee6; border-radius:8px; padding:10px 12px; font-size:14px; color:#2b2723; line-height:1.65; border-left:3px solid #4e8c8a; }
+
+  .report .body { font-size:13px; color:#2b2723; line-height:1.7; }
+  .report .h4 { font-weight:600; color:#2a5d7c; margin:8px 0 3px; font-size:13.5px; }
+  .report p { margin-bottom:4px; }
+
+  /* 底部操作栏 */
+  .actionbar { position:fixed; left:0; bottom:49px; width:375px; background:#fff; border-top:1px solid #efe9df; padding:8px 12px; display:flex; gap:10px; }
+  .btn { flex:1; height:40px; border-radius:20px; font-size:15px; display:flex; align-items:center; justify-content:center; }
+  .btn.sec { background:#f3eee6; color:#2a5d7c; border:1px solid rgba(42,93,124,0.25); }
+  .btn.pri { background:linear-gradient(135deg,#2a5d7c,#1c4560); color:#fff; }
+
+  /* tabbar */
+  .tabbar { position:fixed; left:0; bottom:0; width:375px; height:49px; background:#fff; border-top:1px solid #efe9df; display:flex; }
+  .tab { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font-size:10px; color:#9a928a; }
+  .tab .ico { font-size:20px; line-height:1; }
+  .tab.on { color:#2a5d7c; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar"><span>17:21</span><span>5G&nbsp;&nbsp;▮▮▯&nbsp;&nbsp;84%</span></div>
+  <div class="navbar"><span class="nav-title">就诊记录详情</span>
+    <div class="capsule"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="split"></span><span class="circle"></span></div>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <div><div class="date">2026-11-15 20:36</div><div class="sub">来源：智能问诊会话</div></div>
+      <div class="sub">第 3 次就诊</div>
+    </div>
+
+    <div class="patient">
+      <div class="avatar">王</div>
+      <div><div class="pname">王刚</div><div class="pmeta">男 · 34 岁</div></div>
+    </div>
+
+    <div class="section">
+      <div class="title">主诉</div>
+      <div class="text">发热、咽痛 3 天，伴轻度咳嗽。</div>
+    </div>
+
+    <div class="section">
+      <div class="title">现病史</div>
+      <div class="text">3 天前受凉后出现发热，体温最高 38.6℃，午后为主，自服布洛芬后可暂退；咽痛明显，吞咽时加重，伴干咳，无痰。无胸闷、气促，无恶心呕吐、腹泻。未系统就诊。</div>
+    </div>
+
+    <div class="section">
+      <div class="title">既往史</div>
+      <div class="text">既往体健，无慢性病史；对青霉素过敏（皮疹）；无手术外伤史。</div>
+    </div>
+
+    <div class="section">
+      <div class="title">系统回顾</div>
+      <div class="text">神志清，精神稍差，纳差，睡眠一般，二便正常。体重无明显变化。</div>
+    </div>
+
+    <div class="section">
+      <div class="title">诊断意见</div>
+      <div class="diagnosis">急性上呼吸道感染（咽炎类型可能大）；建议关注体温变化，若持续高热超过 3 天或出现呼吸困难，请及时线下就医。</div>
+    </div>
+
+    <div class="section report">
+      <div class="title" style="margin-bottom:8px;">完整问诊报告</div>
+      <div class="body">
+        <div class="h4">一、病史摘要</div>
+        <p>34 岁男性，受凉后发热咽痛 3 天，最高体温 38.6℃，伴干咳，青霉素过敏史。</p>
+        <div class="h4">二、初步分析</div>
+        <p>病程 3 天、以咽痛与中低度发热为主，符合急性上呼吸道感染常见表现。</p>
+        <div class="h4">三、生活建议</div>
+        <p>多饮水、注意休息与保暖；进食温凉流质减轻咽部刺激。</p>
+        <div class="h4">四、就医提示</div>
+        <p>本报告由 AI 依据问诊内容生成，仅供参考，不构成诊断意见。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="actionbar">
+    <div class="btn sec">生成分享链接</div>
+    <div class="btn pri">导出 PDF</div>
+  </div>
+
+  <div class="tabbar">
+    <div class="tab"><span class="ico">🏠</span>首页</div>
+    <div class="tab"><span class="ico">💬</span>咨询</div>
+    <div class="tab on"><span class="ico">📋</span>记录</div>
+    <div class="tab"><span class="ico">👤</span>我的</div>
+  </div>
+</div>
+</body>
+</html>

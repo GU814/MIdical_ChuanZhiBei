@@ -1,0 +1,68 @@
+肺纤维化
+====
+
+又称：IPF；特发性肺纤维化
+分类：肺与呼吸
+概要：特发性肺纤维化（特发性肺纤维化或IPF）是一种肺部深层组织随时间逐渐瘢痕化的状况。了解症状
+
+肺纤维化是一种肺部深层组织随时间逐渐瘢痕化的状况。这种组织变厚变硬，导致你呼吸困难，血液中的氧气含量也可能不足。
+
+肺纤维化的病因包括环境污染物、某些药物、某些结缔组织疾病以及间质性肺病。间质性肺病是指一类炎症或瘢痕化影响肺部的疾病名称。大多数情况下，病因无法找到，这种情况称为特发性肺纤维化。
+
+症状包括：
+
+• 呼吸急促
+
+• 干咳且持续不愈
+
+• 疲劳
+
+不明原因的体重减轻
+
+• 关节和肌肉疼痛
+
+• 杵状指（趾），即手指或脚趾末端变宽、变圆
+
+医生可能会通过你的病史、影像学检查、活检以及肺功能检查来诊断肺纤维化。目前尚无根治方法，但治疗方法可以帮助缓解症状并提高生活质量。这些治疗包括药物、氧疗、肺康复或肺移植。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：肺纤维化
+相关主题：
+  - 间质性肺疾病 (https://medlineplus.gov/interstitiallungdiseases.html)
+  - 肺康复 (https://medlineplus.gov/pulmonaryrehabilitation.html)
+
+参考文献：
+  - 美国肺协会: https://www.lung.org/
+  - 动脉血气（ABG）检查: https://medlineplus.gov/lab-tests/blood-oxygen-level/
+  - 血气: https://medlineplus.gov/ency/article/003855.htm
+  - 支气管镜检查: https://medlineplus.gov/ency/article/003857.htm
+  - 支气管镜检查和支气管肺泡灌洗（BAL）: https://medlineplus.gov/lab-tests/bronchoscopy-and-bronchoalveolar-lavage-bal/
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - ClinicalTrials.gov：肺纤维化: https://clinicaltrials.gov/search?cond=%22Pulmonary+Fibrosis%22&aggFilters=status:not%20rec
+  - 家族性肺纤维化: https://www.nationaljewish.org/conditions/interstitial-lung-disease-ild-center/what-is-ild/what-is-fpf
+  - 厄曼斯克-普杜拉克综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hermansky-pudlak-syndrome/
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 特发性肺纤维化: https://medlineplus.gov/ency/article/000069.htm
+  - 原发性肺纤维化: https://www.pulmonaryfibrosis.org/understanding-pff/types-of-pulmonary-fibrosis/idiopathic-pulmonary-fibrosis
+  - 原发性肺纤维化：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/idiopathic-pulmonary-fibrosis
+  - 肺纤维化简介: https://www.lung.org/lung-health-diseases/lung-disease-lookup/pulmonary-fibrosis/introduction
+  - 与肺纤维化共存的生活: https://www.lung.org/lung-health-diseases/lung-disease-lookup/pulmonary-fibrosis/patients/living-well-with-pulmonary-fibrosis
+  - 肺纤维化常见问题解答: https://www.lung.org/lung-health-diseases/lung-disease-lookup/pulmonary-fibrosis/patients/living-well-with-pulmonary-fibrosis/faq
+  - 肺弥散功能测试: https://medlineplus.gov/ency/article/003854.htm
+  - 肺功能测试: https://medlineplus.gov/lab-tests/lung-function-tests/
+  - 维护健康: https://www.pulmonaryfibrosis.org/patients-caregivers/education-resources/maintain-your-health
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 肺纤维化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pulmonary+Fibrosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺纤维化基金会: https://www.pulmonaryfibrosis.org/
+  - 肺功能测试: https://medlineplus.gov/ency/article/003853.htm
+  - 肺康复：梅林德普健康专题: https://medlineplus.gov/pulmonaryrehabilitation.html
+  - 用力呼气流量测定: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/spirometry
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 什么是原发性肺纤维化？: https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis
+  - 什么是肺纤维化？: https://www.pulmonaryfibrosis.org/understanding-pff/about-pulmonary-fibrosis/what-is-pulmonary-fibrosis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pulmonaryfibrosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

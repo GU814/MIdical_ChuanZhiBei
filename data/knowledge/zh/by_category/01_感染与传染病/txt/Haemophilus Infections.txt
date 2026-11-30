@@ -1,0 +1,44 @@
+流感嗜血杆菌感染
+========
+
+分类：感染
+概要：流感嗜血杆菌是一组可以引起严重疾病的细菌，如Hib。有一种疫苗可以预防Hib。了解更多
+
+嗜血杆菌是一组细菌的名称。嗜血杆菌有几种类型，可以引起涉及呼吸、骨骼和关节以及神经系统等不同类型的疾病。
+
+其中一种常见类型是hib（嗜血杆菌流感嗜血杆菌b型），可导致严重疾病。它通常会袭击5岁以下的儿童。你的孩子可能会通过接触其他可能携带这种细菌但自己并不知道的儿童或成人而感染hib疾病。这些细菌会从一个人传到另一个人。如果细菌停留在孩子的鼻腔和咽喉中，孩子可能不会生病。但是有时细菌会进入肺部或血液，从而导致脑膜炎和肺炎等严重问题。
+
+治疗使用抗生素。有一种疫苗可以预防hib疾病。所有5岁以下的儿童都应接种hib疫苗。
+
+疾病控制与预防中心（CDC）
+
+MeSH：流感嗜血杆菌感染
+相关主题：
+  - 细菌感染 (https://medlineplus.gov/bacterialinfections.html)
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 脑膜炎 (https://medlineplus.gov/meningitis.html)
+  - 肺炎 (https://medlineplus.gov/pneumonia.html)
+参见：Hib
+
+参考文献：
+  - 关于嗜血杆菌疾病: https://www.cdc.gov/hi-disease/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：嗜血杆菌感染: https://clinicaltrials.gov/search?cond=%22Haemophilus+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：嗜血杆菌B型: https://clinicaltrials.gov/search?cond=%22Haemophilus+influenzae+type+b%22&aggFilters=status:not%20rec
+  - 喉炎: https://www.mayoclinic.org/diseases-conditions/epiglottitis/symptoms-causes/syc-20372227?p=1
+  - 喉炎: https://medlineplus.gov/ency/article/000605.htm
+  - 嗜血杆菌脑膜炎: https://medlineplus.gov/ency/article/000612.htm
+  - 嗜血杆菌疾病的症状与并发症: https://www.cdc.gov/hi-disease/symptoms/
+  - 嗜血杆菌B型: https://www.healthychildren.org/English/health-issues/vaccine-preventable-diseases/Pages/Haemophilus-Influenzae-type-b.aspx
+  - 嗜血杆菌B型（Hib）疫苗：你需要了解的: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/hib.pdf
+  - 嗜血杆菌B型（Hib）：常见问题解答: https://www.immunize.org/wp-content/uploads/catg.d/p4206.pdf
+  - Hib（嗜血杆菌B型）图片: https://www.vaccineinformation.org/photos/hib/
+  - Hib疫苗接种: https://www.cdc.gov/hi-disease/vaccines/
+  - 流感嗜血杆菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Haemophilus+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 嗜血杆菌疾病的危险因素: https://www.cdc.gov/hi-disease/risk-factors/
+  - 你的孩子的疫苗：Hib疫苗: https://kidshealth.org/en/parents/hib-vaccine.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/haemophilusinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

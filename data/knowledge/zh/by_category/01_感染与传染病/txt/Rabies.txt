@@ -1,0 +1,49 @@
+狂犬病
+===
+
+又称：狂犬病恐水症
+分类：感染
+概要：狂犬病是由病毒引起的致命动物疾病。人们会因被感染动物咬伤而患病。了解治疗方法
+
+狂犬病是由病毒引起的一种致命动物疾病。它可能发生在野生动物中，包括浣熊、臭鼬、蝙蝠和狐狸，也可能发生在狗、猫或家畜身上。人们可能会通过被感染动物的咬伤而患病。
+
+在人体内，狂犬病的症状包括发热、头痛和疲乏，随后出现混乱、幻觉和瘫痪。一旦症状开始出现，该疾病通常会致命。暴露于病毒的人需要立即接种一系列疫苗来预防狂犬病。如果被动物咬伤，应先清洗伤口；然后寻求医疗帮助。
+
+为了帮助预防狂犬病：
+
+• 给宠物接种疫苗。狗、猫和家畜都有可用的狂犬病疫苗
+
+• 不要让宠物随意走动
+
+• 不要接近流浪动物。患有狂犬病的动物可能会表现出攻击性和凶猛的行为，或者显得疲惫无力
+
+疾病控制与预防中心（CDC）
+
+MeSH：狂犬病
+相关主题：
+  - 动物咬伤 (https://medlineplus.gov/animalbites.html)
+参见：狂犬病恐水症
+
+参考文献：
+  - 关于狂犬病: https://www.cdc.gov/rabies/about/
+  - 动物咬伤：急救: https://www.mayoclinic.org/first-aid/first-aid-animal-bites/basics/art-20056591?p=1
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防蝙蝠狂犬病: https://www.cdc.gov/rabies/prevention/bats.html
+  - 狂犬病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rabies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 狂犬病: https://www.who.int/en/news-room/fact-sheets/detail/rabies
+  - 狂犬病: https://medlineplus.gov/ency/article/001334.htm
+  - 狂犬病在美国：保护公众健康: https://www.cdc.gov/rabies/php/protecting-public-health/
+  - 如何保护孩子免受狂犬病感染: https://www.healthychildren.org/English/health-issues/conditions/from-insects-animals/Pages/Rabies.aspx
+  - 狂犬病暴露后预防指导: https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html
+  - 狂犬病预防与控制: https://www.cdc.gov/rabies/prevention/
+  - 各国狂犬病状况: https://www.cdc.gov/rabies/country-data/index.html
+  - 狂犬病疫苗：您需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/rabies.pdf
+  - 狂犬病：被遗忘的杀手: https://www.cdc.gov/vitalsigns/rabies/
+  - 狂犬病：常见问题解答: https://www.immunize.org/wp-content/uploads/catg.d/p4216.pdf
+  - 旅行者健康：狂犬病: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/rabies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

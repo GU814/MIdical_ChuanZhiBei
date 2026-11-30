@@ -1,0 +1,40 @@
+砷
+===
+
+分类：中毒、毒理与环境健康
+概要：汞可以通过食物、土壤和水进入人体。低水平的汞可能不会对你造成伤害，但高水平的汞可能导致问题。了解更多关于汞的信息
+
+砷是一种自然元素，存在于土壤和矿物质中。砷化合物用于防腐木材、作为杀虫剂，并在某些工业中使用。风蚀尘土可以将砷带入空气、水和地面。此外，地下水也可能因径流而含有砷。
+
+你可能通过以下方式接触到砷：
+
+• 在食物、饮用水或空气中摄入少量砷
+
+• 呼吸经过砷处理木材的锯末或燃烧产生的烟雾
+
+• 生活在岩石中砷含量较高的地区
+
+• 在涉及砷制造或使用的行业中工作
+
+长期接触低剂量砷可导致皮肤变色，引起鸡眼和小疣。高剂量砷暴露可能导致死亡。
+
+毒物学及疾病注册处
+
+MeSH：砷中毒；砷
+
+参考文献：
+  - 5种减少儿童饮食中砷的方法: https://www.healthychildren.org/english/ages-stages/baby/feeding-nutrition/pages/reduce-arsenic.aspx
+  - 砷: https://www.who.int/en/news-room/fact-sheets/detail/arsenic
+  - 砷: https://www.niehs.nih.gov/health/topics/agents/arsenic
+  - 砷与癌症风险: https://www.cancer.org/cancer/risk-prevention/chemicals/arsenic.html
+  - 食物中的砷: https://www.fda.gov/food/environmental-contaminants-food/arsenic-food
+  - 氧化砷化合物: https://www.epa.gov/ingredients-used-pesticide-products/chromated-arsenicals-cca
+  - 环境保护署: https://www.epa.gov/
+  - 血液重金属检测: https://medlineplus.gov/lab-tests/heavy-metal-blood-test/
+  - 砷: https://pubmed.ncbi.nlm.nih.gov/?term=%22Arsenic%22%5Bmajr%3Anoexp%5D+OR+%22Arsenic+Poisoning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 毒性物质门户 -- 砷: https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/arsenic.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

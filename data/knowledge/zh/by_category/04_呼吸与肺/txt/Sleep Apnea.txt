@@ -1,0 +1,62 @@
+睡眠呼吸暂停
+======
+
+又称：睡眠呼吸暂停
+分类：脑与神经；肺与呼吸
+概要：睡眠呼吸暂停是一种常见疾病，会导致你在睡眠时呼吸停止或变得非常浅。发现睡眠呼吸暂停的症状和治疗方法
+
+睡眠呼吸暂停是一种常见的障碍，会导致你的呼吸停止或变得非常浅。呼吸暂停可以持续几秒到几分钟。它们每小时可能会发生30次或更多。
+
+最常见的类型是阻塞性睡眠呼吸暂停。它会在你睡眠时导致气道塌陷或堵塞。正常呼吸会通过打鼾或呛咳的声音重新开始。患有睡眠呼吸暂停的人通常鼾声很大。然而，并非所有打鼾的人都患有睡眠呼吸暂停。
+
+如果你超重、男性或有家族史或气道狭窄，你更容易患上睡眠呼吸暂停。儿童如果扁桃体或腺样体肿大也可能患病。
+
+医生会根据你的病史和家族史、身体检查以及睡眠研究的结果来诊断睡眠呼吸暂停。
+
+如果你整夜睡眠被中断，白天可能会感到困倦。患有睡眠呼吸暂停的人更容易发生交通事故、工伤以及其他健康问题。如果你有此病症，及时治疗非常重要。生活方式的改变、牙套、手术和呼吸辅助设备可以治疗许多人的睡眠呼吸暂停。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：睡眠呼吸暂停综合征
+相关主题：
+  - 呼吸问题 (https://medlineplus.gov/breathingproblems.html)
+  - 睡眠障碍 (https://medlineplus.gov/sleepdisorders.html)
+  - 打鼾 (https://medlineplus.gov/snoring.html)
+参见：睡眠呼吸暂停；睡眠呼吸障碍
+
+参考文献：
+  - 总是感到疲倦？你可能患有睡眠呼吸暂停: https://www.fda.gov/consumers/consumer-updates/always-tired-you-may-have-sleep-apnea
+  - 早产儿呼吸暂停: https://medlineplus.gov/ency/article/007227.htm
+  - 早产儿呼吸暂停（给父母的）: https://kidshealth.org/en/parents/aop.html
+  - 中枢性睡眠呼吸暂停: https://medlineplus.gov/ency/article/003997.htm
+  - 中枢性睡眠呼吸暂停: https://www.mayoclinic.org/diseases-conditions/central-sleep-apnea/symptoms-causes/syc-20352109?p=1
+  - 临床试验网：睡眠呼吸暂停综合征: https://clinicaltrials.gov/search?cond=%22Sleep+Apnea+Syndromes%22&aggFilters=status:not%20rec
+  - CPAP（持续正压气道通气）: https://www.nhlbi.nih.gov/health/cpap
+  - CPAP机器：避免10个常见问题的提示: https://www.mayoclinic.org/diseases-conditions/sleep-apnea/in-depth/cpap/art-20044164?p=1
+  - 你需要一款声称能清洁CPAP机器的设备吗？: https://www.fda.gov/consumers/consumer-updates/do-you-need-device-claims-clean-cpap-machine
+  - 如何准确解读脉搏血氧仪读数: https://magazine.medlineplus.gov/article/getting-an-accurate-read-on-pulse-oximeters
+  - 如何检测睡眠呼吸暂停：在家或实验室: https://www.health.harvard.edu/sleep/how-to-test-for-sleep-apnea-at-home-or-in-a-lab
+  - 国家睡眠障碍研究资源中心: https://www.nhlbi.nih.gov/about/divisions/division-lung-diseases/national-center-sleep-disorders-research
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 肥胖低通气综合征 (OHS): https://medlineplus.gov/ency/article/000085.htm
+  - 阻塞性睡眠呼吸暂停: https://www.mayoclinic.org/diseases-conditions/obstructive-sleep-apnea/symptoms-causes/syc-20352090?p=1
+  - 成人阻塞性睡眠呼吸暂停: https://medlineplus.gov/ency/article/000811.htm
+  - 阻塞性睡眠呼吸暂停与心脏病: https://www.thoracic.org/patients/patient-resources/resources/obstructive-sleep-apnea-and-heart.pdf
+  - 阻塞性睡眠呼吸暂停：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/obstructive-sleep-apnea/
+  - 儿童阻塞性睡眠呼吸暂停: https://www.mayoclinic.org/diseases-conditions/pediatric-sleep-apnea/symptoms-causes/syc-20376196?p=1
+  - 儿童睡眠呼吸暂停: https://medlineplus.gov/ency/article/007660.htm
+  - 气道正压治疗: https://medlineplus.gov/ency/article/001916.htm
+  - 睡眠呼吸暂停: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sleep+Apnea+Syndromes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血氧饱和度监测: https://medlineplus.gov/lab-tests/pulse-oximetry/
+  - 睡眠呼吸暂停: https://www.mayoclinic.org/diseases-conditions/sleep-apnea/symptoms-causes/syc-20377631?p=1
+  - 儿童睡眠呼吸暂停：检测与治疗: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleep-Apnea-Detection.aspx
+  - 睡眠中心目录: https://sleepeducation.org/sleep-center/
+  - 睡眠监测: https://medlineplus.gov/lab-tests/sleep-study/
+  - 多导睡眠图检查（For Parents）: https://kidshealth.org/en/parents/sleep-study.html
+  - 悬雍垂腭咽成形术（UPPP）: https://medlineplus.gov/ency/article/007663.htm
+  - 什么是睡眠呼吸暂停？: https://www.nhlbi.nih.gov/health/sleep-apnea
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sleepapnea.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

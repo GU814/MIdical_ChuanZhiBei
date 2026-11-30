@@ -1,0 +1,67 @@
+用药差错
+====
+
+分类：药物治疗
+概要：药物可以治愈感染、预防问题和缓解疼痛。如果不正确使用，药物也可能造成伤害。了解用药错误
+
+药物可以治疗传染性疾病、预防慢性病问题以及缓解疼痛。但如果不正确使用，药物也可能引起不良反应。错误可能发生在医院、医护人员办公室、药店或家中。你可以通过以下方式帮助预防错误：
+
+• 了解你的药物。当你拿到处方时，询问药物名称并确认药房给你的是正确的药物。确保你明白应该多久服用一次以及需要服用多长时间。
+
+• 保持药物清单。
+
+• 记录你正在服用的所有药物，包括药物名称、剂量和服药时间。确保包括非处方药、维生素、补充剂和草药。
+
+• 列出你过敏的药物或过去服用后出现问题的药物。
+
+• 每次看医护人员时都带上这个清单。
+
+• 阅读药物标签并遵循说明。不要仅仅依赖记忆，每次服用前都要阅读药物标签。特别注意给儿童服药时要格外小心。
+
+• 提出问题。如果你不知道这些问题的答案，可以向医护人员或药师询问：
+
+• 我为什么要服用这种药物？
+
+• 常见的副作用有哪些？
+
+• 如果出现副作用怎么办？
+
+• 我应该在什么时候停止服用这种药物？
+
+• 我可以同时服用清单上的其他药物和补充剂吗？
+
+• 服用这种药物时需要避免某些食物或酒精吗？
+
+食品和药物管理局
+
+MeSH：处方药误用；用药差错
+相关主题：
+  - 药物反应 (https://medlineplus.gov/drugreactions.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 药物与儿童 (https://medlineplus.gov/medicinesandchildren.html)
+  - 非处方药 (https://medlineplus.gov/overthecountermedicines.html)
+  - 患者安全 (https://medlineplus.gov/patientsafety.html)
+参见：药物错误
+
+参考文献：
+  - ClinicalTrials.gov：药物错误: https://clinicaltrials.gov/search?cond=%22Medication+Errors%22&aggFilters=status:not%20rec
+  - 食品和药物管理局: https://www.fda.gov/
+  - 防止医院错误的方法: https://medlineplus.gov/ency/patientinstructions/000618.htm
+  - 如何及何时处理未使用药物: https://medlineplus.gov/ency/patientinstructions/000943.htm
+  - 有序管理您的药物: https://medlineplus.gov/ency/patientinstructions/000600.htm
+  - 药物液体给药: https://medlineplus.gov/ency/article/002209.htm
+  - 药物安全 - 填写处方: https://medlineplus.gov/ency/patientinstructions/000766.htm
+  - 住院期间的药物安全: https://medlineplus.gov/ency/patientinstructions/000501.htm
+  - 安全用药（针对家长）: https://kidshealth.org/en/parents/medication-safety.html
+  - 用药差错: https://pubmed.ncbi.nlm.nih.gov/?term=%22Medication+Errors%22%5Bmajr%3Anoexp%5D+OR+%22Prescription+Drug+Misuse%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于您的药物，请问个明白: https://www.jointcommission.org/en-us/knowledge-library/for-patients/speak-ups/about-your-medications
+  - 药物储存: https://medlineplus.gov/ency/patientinstructions/000534.htm
+  - 在家服药 - 制定常规: https://medlineplus.gov/ency/patientinstructions/000613.htm
+  - 服药 - 向提供者提问: https://medlineplus.gov/ency/patientinstructions/000535.htm
+  - 年龄增长：您与药物: https://www.nia.nih.gov/health/medicines-and-medication-management/taking-medicines-safely-you-age
+  - 安全用药: https://odphp.health.gov/myhealthfinder/healthy-living/safety/use-medicines-safely
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicationerrors.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

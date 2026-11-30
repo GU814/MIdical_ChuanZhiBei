@@ -1,0 +1,68 @@
+脊髓损伤
+====
+
+分类：脑与神经；损伤与创伤
+概要：脊髓损伤会中断大脑与身体之间的信号传递。这可能导致诸如无力和瘫痪等问题。了解更多关于治疗和康复的信息
+
+你的脊髓是一束神经，沿着背部中间下行。它负责在你的身体和大脑之间传递信号。脊髓损伤会中断这些信号的传递。脊髓损伤通常始于一次撞击，导致椎骨（vertebrae）骨折或脱位，椎骨是由一系列骨头组成的脊柱。大多数情况下，损伤并不会直接穿透脊髓。而是由于椎骨碎片撕裂脊髓组织或压迫传递信号的神经部分，从而造成损害。
+
+脊柱损伤可以是完全性或不完全性的。在完全性脊柱损伤中，脊髓无法向损伤水平以下的部分发送信号，因此你会在损伤以下部分瘫痪。在不完全性损伤中，你可以在损伤以下部分保留一些运动和感觉功能。
+
+脊髓损伤是一种医疗紧急情况。立即治疗可以减轻长期影响。治疗方法可能包括药物、支具或牵引以稳定脊柱，以及手术。后期治疗通常包括药物和康复疗法。助行器具和辅助设备可以帮助你行动并完成一些日常任务。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：脊髓损伤
+相关主题：
+  - 瘫痪 (https://medlineplus.gov/paralysis.html)
+
+参考文献：
+  - 脊髓损伤简介: https://www.nichd.nih.gov/health/topics/spinalinjury/conditioninfo
+  - 脊髓损伤辅助技术: https://www.mayoclinic.org/tests-procedures/assistive-technology-for-spinal-cord-injury/about/pac-20392986?p=1
+  - 自主神经功能障碍: https://medlineplus.gov/ency/article/001431.htm
+  - 尿管管理: https://sci.washington.edu/info/pamphlets/bladder.asp
+  - 大脑基础知识：神经元的生与死: https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron
+  - 中央脊髓综合征: https://www.ninds.nih.gov/health-information/disorders/central-cord-syndrome
+  - 中枢性疼痛综合征: https://www.ninds.nih.gov/health-information/disorders/central-pain-syndrome
+  - ClinicalTrials.gov: 脊髓损伤: https://clinicaltrials.gov/search?cond=%22Spinal+Cord+Injuries%22&aggFilters=status:not%20rec
+  - 脑脊液漏: https://medlineplus.gov/ency/article/001068.htm
+  - 每日肠道护理计划: https://medlineplus.gov/ency/patientinstructions/000133.htm
+  - 脊髓损伤与抑郁: https://sci.washington.edu/info/pamphlets/depression_sci.asp
+  - 穿衣轻松、时尚又舒适: https://www.als.org/navigating-als/resources/fyi-dressing-ease-style-and-comfort
+  - 脊髓损伤常见问题: https://www.uab.edu/medicine/sci/faqs-about-spinal-cord-injury-sci
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 招聘护理人员以照顾脊髓损伤患者: https://veteranshealthlibrary.va.gov/LivingWith/SpinalCordInjury/Coping/3,41199
+  - 如何诊断脊髓损伤（SCI）: https://www.nichd.nih.gov/health/topics/spinalinjury/conditioninfo/diagnosed
+  - 留置导尿管护理: https://medlineplus.gov/ency/patientinstructions/000140.htm
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 全国脊髓损伤统计中心: https://sites.uab.edu/nscisc/
+  - 脊髓损伤与营养: https://www.nutrition.va.gov/docs/UpdatedPatientEd/NutritionandSCI2021.pdf
+  - 脊髓疾病的概述: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/overview-of-spinal-cord-disorders
+  - 预防褥疮（压疮）: https://facingdisability.com/expert-topics/preventing-pressure-sores
+  - 脊髓损伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Spinal+Cord+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 女性自我导尿: https://medlineplus.gov/ency/patientinstructions/000144.htm
+  - 男性自我导尿: https://medlineplus.gov/ency/patientinstructions/000143.htm
+  - 脊髓梗死: https://www.ninds.nih.gov/health-information/disorders/spinal-cord-infarction
+  - 脊髓损伤（为家长而设）: https://kidshealth.org/en/parents/spinal-cord-injuries.html
+  - 脊髓损伤: https://www.ninds.nih.gov/health-information/disorders/spinal-cord-injury
+  - 脊髓损伤 - 症状和原因: https://www.mayoclinic.org/diseases-conditions/spinal-cord-injury/symptoms-causes/syc-20377890?p=1
+  - 脊髓损伤基础: https://facingdisability.com/expert-topics/spinal-cord-injury-101
+  - 脊髓损伤康复基础: https://facingdisability.com/expert-topics/the-basics-of-sci-rehabilitation
+  - 脊髓刺激: https://medlineplus.gov/ency/article/007560.htm
+  - 脊髓创伤: https://medlineplus.gov/ency/article/001066.htm
+  - 脊柱损伤: https://medlineplus.gov/ency/article/000029.htm
+  - 脊柱损伤：急救: https://www.mayoclinic.org/first-aid/first-aid-spinal-injury/basics/art-20056677?p=1
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 腹股沟导尿管护理: https://medlineplus.gov/ency/patientinstructions/000145.htm
+  - 压力性溃疡的护理: https://sci.washington.edu/info/pamphlets/pressure_sores.asp
+  - 关于大便护理的基础知识: https://sci.washington.edu/info/pamphlets/bowels_1.asp
+  - 胸椎CT扫描: https://medlineplus.gov/ency/article/007442.htm
+  - 导尿管: https://medlineplus.gov/ency/article/003981.htm
+  - 尿液引流袋: https://medlineplus.gov/ency/patientinstructions/000142.htm
+  - 脊髓损伤（SCI）的治疗方法是什么？: https://www.nichd.nih.gov/health/topics/spinalinjury/conditioninfo/treatments
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/spinalcordinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

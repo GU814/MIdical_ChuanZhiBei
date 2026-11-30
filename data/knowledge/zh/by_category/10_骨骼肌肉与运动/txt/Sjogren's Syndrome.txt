@@ -1,0 +1,130 @@
+干燥综合征
+=====
+
+又称：斯约格林综合征
+分类：骨骼、关节与肌肉；免疫系统
+概要：莎格伦综合征是一种自身免疫性疾病，会导致口腔、眼睛及其他身体部位干燥。了解如何缓解症状
+
+干燥综合征是什么？
+
+干燥综合征，又称舍格伦综合征，是一种慢性自身免疫性疾病。当患有自身免疫性疾病时，你的免疫系统会错误地攻击健康的组织和器官。在干燥综合征中，你的免疫系统会攻击产生眼睛、口腔及其他身体部位水分的腺体，导致口干和眼干。你可能还会在需要水分的地方感到干燥，比如鼻腔、咽喉和皮肤。干燥综合征也可能影响身体的其他部位，包括关节、肺部、肾脏、血管、消化器官和神经。
+
+干燥综合征的病因是什么？
+
+通常情况下，你的免疫系统会保护身体免受感染和疾病的侵害。但在舍格伦综合征和其他自身免疫性疾病中，免疫系统会错误地攻击健康的组织和器官。研究人员并不完全清楚是什么导致了免疫系统的这种反应。但他们认为这可能是由遗传和环境因素的综合作用引起的。研究已经将舍格伦综合征与多个基因中的基因变化联系起来。一些研究人员还认为，该疾病可能由环境中的某些因素触发。例如，他们认为一种可能的触发因素可能是先前的病毒感染或细菌感染。
+
+哪些人更容易患上干燥综合征？
+
+大多数干燥综合征患者是女性。你可以在任何年龄患病，但最常见于40至50岁的人群。
+
+患有其他自身免疫性疾病如类风湿关节炎和红斑狼疮的人更容易患上干燥综合征。这种情况被称为继发性舍格伦综合征。没有其他自身免疫性疾病的人则患有原发性舍格伦综合征。
+
+干燥综合征的症状有哪些？
+
+干燥综合征可能对身体产生不同的影响，不是每个人都会有相同的症状。有些人可能会经历轻微和严重症状的周期性变化。
+
+主要症状包括：
+
+• 干眼症。你的眼睛可能会有灼热感或痒感，感觉像是有沙子在里面。有时你的视力可能会模糊，或者对强光感到不适。
+
+• 口干。你的舌头和咽喉可能感觉干燥。你可能会吞咽、说话和品尝食物有困难。
+
+干燥综合征也可能影响身体的其他部位，引起如下的症状：
+
+• 关节和肌肉疼痛
+
+• 皮肤干燥
+
+• 手或脚部皮肤出现皮疹
+
+• 手或脚部麻木或刺痛感
+
+• 阴道干涩
+
+• 持续不退的干咳
+
+• 持续不退的疲劳
+
+如何诊断干燥综合征？
+
+没有单一的检查可以确诊干燥综合征。医生会通过以下方式来判断你是否患病：
+
+• 询问你的病史和症状。
+
+• 进行体格检查，包括检查口干的体征以及相关自身免疫性疾病的体征。
+
+• 可能会进行一些检查，包括：
+
+• 眼部检查以确定你是否产生正常数量的眼泪，并检查眼睛是否因干燥受损。
+
+• 腮腺功能检查以测量你的口腔产生多少唾液。这些检查可能包括影像学检查和活检。
+
+• 血液检查。
+
+干燥综合征的治疗方法有哪些？
+
+目前没有治愈干燥综合征的方法。治疗主要集中在缓解症状上。每个人的治疗方法可能不同，取决于哪些部位受到影响。可能包括：
+
+• 使用人工泪液或眼膏来缓解眼睛干燥。
+
+• 唾液替代品。
+
+• 处方药物以刺激唾液腺产生更多唾液。
+
+• 一种小手术，将小型塞子放置在眼睛眼角的泪管中。这些塞子可以阻止眼泪流出，使眼泪留在眼睛中更长时间。
+
+• 治疗其他由干燥综合征引起的症状的药物，如止痛药和消炎药。
+
+• 抑制（减弱）免疫系统的药物（针对严重病例）。
+
+你还可以通过含无糖糖果、多喝水、增加室内湿度以及不吸烟来缓解一些症状。因为口干会增加患龋齿的风险，所以要特别注意口腔卫生并定期看牙医。
+
+MeSH：干燥综合征
+相关主题：
+  - 关节炎 (https://medlineplus.gov/arthritis.html)
+  - 口干 (https://medlineplus.gov/drymouth.html)
+  - 泪液 (https://medlineplus.gov/tears.html)
+参见：斯约格林综合征
+
+参考文献：
+  - 干燥口腔五大常见问题: https://magazine.medlineplus.gov/article/5-common-questions-about-dry-mouth
+  - ANA（抗核抗体）检测: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/
+  - 车莉安·因巴不因干燥综合症而止步: https://magazine.medlineplus.gov/article/carrie-ann-inaba-doesnt-let-sjogrens-syndrome-stand-in-her-way
+  - ClinicalTrials.gov: 干燥综合症: https://clinicaltrials.gov/search?cond=%22Sjogren's+Syndrome%22&aggFilters=status:not%20rec
+  - 干眼症: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye
+  - 口干: https://www.nidcr.nih.gov/health-info/dry-mouth
+  - 口干：MedlinePlus 健康主题: https://medlineplus.gov/drymouth.html
+  - 皮肤干燥: https://sjogrens.org/sites/default/files/inline-files/Dry%20Skin%20Patient%20Education%20Sheet_0.pdf
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 干燥综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sjogren%27s+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 类风湿因子 (RF): https://medlineplus.gov/ency/article/003548.htm
+  - 类风湿因子（RF）检测: https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 唾液腺活检: https://medlineplus.gov/ency/article/003847.htm
+  - Schirmer试验: https://medlineplus.gov/ency/article/003501.htm
+  - 简单解决干眼问题的方法: https://sjogrens.org/sites/default/files/inline-files/Dry%20Eye%20Patient%20Education%20Sheet.pdf
+  - 干燥综合症: https://medlineplus.gov/ency/article/000456.htm
+  - 斯约格林综合征: https://www.nidcr.nih.gov/health-info/sjogrens-disease
+  - 干燥综合症基金会: https://sjogrens.org/
+  - 干燥综合征: https://www.mayoclinic.org/diseases-conditions/sjogrens-syndrome/symptoms-causes/syc-20353216?p=1
+  - 干燥综合症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/sjogren-syndrome
+  - 干燥综合症: https://www.niams.nih.gov/health-topics/sjogrens-disease
+  - 干燥综合症: https://rheumatology.org/patients/sjogrens-disease
+  - 儿童干燥综合症: https://sjogrens.org/understanding-sjogrens/sjogrens-in-children
+  - Sjögren's Syndrome: 你需要了解的事项: https://magazine.medlineplus.gov/article/sjogrens-syndrome-what-you-need-to-know
+  - 舍格伦综合征与妊娠: https://www.arthritis.org/health-wellness/healthy-living/family-relationships/family-planning/sjogren-syndrome-pregnancy
+  - 日光与Sjogren's综合征: https://sjogrens.org/sites/default/files/inline-files/Sun%20&%20Sjogren's%20Patient%20Education%20Sheet.pdf
+  - 手术、医院和药物: https://sjogrens.org/sites/default/files/inline-files/Surgery_Hospitals_Meds%20Patient%20Education%20Sheet.pdf
+  - 如何与Sjögren's综合征共存: https://magazine.medlineplus.gov/article/thriving-with-sjogrens-syndrome
+  - 甲状腺过氧化物酶抗体: https://medlineplus.gov/ency/article/003556.htm
+  - 适用于Sjogren's综合征航空旅客的小贴士: https://sjogrens.org/sites/default/files/inline-files/Airline%20Travel%20Tips%20Patient%20Education%20Sheet.pdf
+  - 干燥性慢性疼痛小贴士: https://sjogrens.org/sites/default/files/inline-files/Chronic%20Pain%20Tips%20Patient%20Education%20Sheet.pdf
+  - Sjogren's患者睡眠小贴士: https://sjogrens.org/sites/default/files/inline-files/Sleep%20Tips%20Patient%20Education%20Sheet.pdf
+  - 干眼是什么？: https://www.aao.org/eye-health/diseases/what-is-dry-eye
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sjogrenssyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

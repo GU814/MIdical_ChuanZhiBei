@@ -1,0 +1,47 @@
+结节性硬化症
+======
+
+又称：TSC；胶质瘤病
+分类：脑与神经；遗传与出生缺陷
+概要：牛皮癣（TSC）是一种罕见的遗传性疾病。它会导致大脑和其他器官出现良性肿瘤。了解症状及治疗方法
+
+tuberous sclerosis 是一种罕见的遗传性疾病，会导致大脑和其他器官长出良性肿瘤。症状因肿瘤生长的位置而异，可能包括：
+
+• 皮肤问题，如白斑和皮肤增厚
+
+• 癫痫发作
+
+• 行为问题
+
+• 智力障碍
+
+• 肾脏问题
+
+有些人出生时就可能出现 tuberous sclerosis 的体征。在其他人身上，症状可能需要一段时间才会显现。这种疾病可能是轻微的，也可能导致严重的功能障碍。在极少数情况下，重要器官的肿瘤或其他症状可能会威胁生命。
+
+tuberous sclerosis 目前无法治愈，但治疗方法可以帮助缓解症状。治疗选项包括药物、教育和职业疗法、手术或针对特定并发症的手术。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：结节性硬化症
+参见：TSC
+
+参考文献：
+  - 1型多囊肾病伴 tuberous sclerosis: https://rarediseases.info.nih.gov/diseases/9481/autosomal-dominant-polycystic-kidney-disease-type-1-with-tuberous-sclerosis
+  - 临床试验数据库：结节性硬化症: https://clinicaltrials.gov/search?cond=%22Tuberous+Sclerosis%22&aggFilters=status:not%20rec
+  - 婴儿痉挛症和 tuberous sclerosis 复合征: https://www.tscalliance.org/wp-content/uploads/2024/01/Infantile-or-Epileptic-Spasms-and-TSC-2021.pdf
+  - 医疗专科医生: https://www.tscalliance.org/wp-content/uploads/2021/09/Specialists-You-May-Encounter.pdf
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 结节性硬化症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tuberous+Sclerosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 与 TSC 相关的生殖决策: https://www.tscalliance.org/wp-content/uploads/2021/09/2021-Reproductive-Decision-Making-and-TSC-1.pdf
+  - 减少 SUDEP 的步骤: https://www.tscalliance.org/wp-content/uploads/2021/09/Stop-SUDEP.pdf
+  - 肾母细胞瘤: https://medlineplus.gov/ency/article/000787.htm
+  - 肾母细胞瘤综合征: https://www.ninds.nih.gov/health-information/disorders/tuberous-sclerosis-complex
+  - tuberous sclerosis complex（供家长阅读）: https://kidshealth.org/en/parents/tuberous-sclerosis.html
+  - 肾母细胞瘤综合征:MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tuberous-sclerosis-complex/
+  - tuberous sclerosis: 诊断与治疗: https://www.mayoclinic.org/diseases-conditions/tuberous-sclerosis/diagnosis-treatment/drc-20365971?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tuberoussclerosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

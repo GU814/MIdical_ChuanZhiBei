@@ -1,0 +1,81 @@
+疝
+===
+
+又称：Enterocele. 肠膨出
+分类：消化系统
+概要：腹股沟疝可以发生在任何人身上。它们是由肌肉薄弱和压力共同引起的。了解几种类型及其治疗方法
+
+疝是指内脏或组织的一部分通过肌肉的薄弱区域突出。大多数疝发生在腹部。
+
+疝有几种类型，包括：
+
+• 腹股沟疝，在腹股沟区。这是最常见的类型。
+
+• 脐疝，在肚脐周围
+
+• 切口疝，通过疤痕
+
+• 食管裂孔疝，膈肌上的一个小开口，允许胃的上部移至胸部。
+
+• 先天性膈疝，需要手术治疗的出生缺陷
+
+疝很常见，可以影响男性、女性和儿童。肌肉薄弱和用力，如重物提起，可能会导致疝的发生。有些人天生腹肌较弱，可能更容易发生疝。
+
+治疗通常为手术修复肌肉壁上的开口。未治疗的疝可能导致疼痛和其他健康问题。
+
+MeSH：疝
+相关主题：
+  - 胃食管反流病（GERD） (https://medlineplus.gov/gerd.html)
+参见：先天性膈疝；膈疝；Enterocele. 肠膨出；腹股沟疝；脐疝
+
+参考文献：
+  - 腹部超声: https://medlineplus.gov/ency/article/003777.htm
+  - 腹壁缺损：梅林多基因: https://medlineplus.gov/genetics/condition/abdominal-wall-defect/
+  - 抗顶骨突出：不要忽视你的腹股沟痛: https://newsinhealth.nih.gov/2017/12/battling-bulging-hernia
+  - ClinicalTrials.gov：疝气: https://clinicaltrials.gov/search?cond=Hernia+NOT+disc&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：膈疝: https://clinicaltrials.gov/search?cond=%22Hernia,+Diaphragmatic%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：腹股沟疝: https://clinicaltrials.gov/search?cond=%22Hernia,+Inguinal%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：脐疝: https://clinicaltrials.gov/search?cond=%22Hernia,+Umbilical%22&aggFilters=status:not%20rec
+  - 先天性膈疝矫正: https://medlineplus.gov/ency/article/002936.htm
+  - 先天性膈疝：梅林多基因: https://medlineplus.gov/genetics/condition/congenital-diaphragmatic-hernia/
+  - 膈疝: https://medlineplus.gov/ency/article/001135.htm
+  - 膈疝矫正 - 系列: https://medlineplus.gov/ency/presentations/100014_1.htm
+  - 上腹疝: https://kidshealth.org/en/parents/epigastric-hernias.html
+  - 股疝: https://medlineplus.gov/ency/article/001136.htm
+  - 股疝修补: https://medlineplus.gov/ency/article/007399.htm
+  - 寻找SAGES外科医生: https://www.sages.org/public-search/
+  - 胃裂畸形: https://medlineplus.gov/ency/article/000992.htm
+  - 胃裂畸形: https://www.cdc.gov/birth-defects/about/gastroschisis.html
+  - 胃裂畸形矫正: https://medlineplus.gov/ency/article/002924.htm
+  - 胃裂畸形矫正 - 系列: https://medlineplus.gov/ency/presentations/100023_1.htm
+  - 处理疝气：当某物移位时: https://newsinhealth.nih.gov/2026/03/handling-hernia-1
+  - 疝: https://medlineplus.gov/ency/article/000960.htm
+  - 疝气: https://kidshealth.org/en/teens/hernias.html
+  - 腹股沟疝: https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia
+  - 婴幼儿腹股沟疝: https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Inguinal-Hernia.aspx
+  - 腹股沟疝修补: https://medlineplus.gov/ency/article/007406.htm
+  - 腹股沟疝修补-出院指导: https://medlineplus.gov/ency/patientinstructions/000274.htm
+  - 腹股沟疝修补-系列: https://medlineplus.gov/ency/presentations/100027_1.htm
+  - 腹股沟疝手术: https://www.sages.org/publications/patient-information/inguinal-hernia-repair-surgery-patient-information-from-sages/
+  - 腹部肿块: https://medlineplus.gov/ency/article/003277.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 脐膨出: https://www.cdc.gov/birth-defects/about/omphalocele.html
+  - 脐膨出: https://medlineplus.gov/ency/article/000994.htm
+  - 脐膨出矫正: https://medlineplus.gov/ency/article/002938.htm
+  - 脐膨出矫正-系列: https://medlineplus.gov/ency/presentations/100033_1.htm
+  - 疝: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hernia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 用于疝气修补的补片: https://www.fda.gov/medical-devices/implants-and-prosthetics/surgical-mesh-used-hernia-repair
+  - 治疗肠疝（腹壁疝）——肠疝袋: https://kidshealth.org/en/parents/gastroschisis_silo.html
+  - 治疗间接腹股沟疝（给父母的）: https://kidshealth.org/en/parents/inguinal-hernia-animation.html
+  - 脐疝: https://www.mayoclinic.org/diseases-conditions/umbilical-hernia/symptoms-causes/syc-20378685?p=1
+  - 脐疝: https://medlineplus.gov/ency/article/000987.htm
+  - 脐疝修补: https://medlineplus.gov/ency/article/002935.htm
+  - 脐疝修补-系列: https://medlineplus.gov/ency/presentations/100105_1.htm
+  - 脐疝: https://kidshealth.org/en/parents/umbilical-hernias.html
+  - 腹壁疝修补: https://medlineplus.gov/ency/article/007661.htm
+  - 腹股沟疝修补手术: https://www.sages.org/publications/patient-information/patient-information-for-laparoscopic-ventral-hernia-repair-from-sages/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hernia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,70 @@
+眼部感染
+====
+
+分类：眼与视觉
+概要：眼部感染可能由细菌、真菌或病毒引起。了解不同类型的眼部感染，包括麦粒肿及其症状和治疗方法
+
+你的眼睛可能会受到细菌、真菌或病毒的感染。眼部感染可能发生在眼睛的不同部位，可能影响一只眼睛或两只眼睛。两种常见的眼部感染是：
+
+• 结膜炎——也称为红眼病。结膜炎通常是由感染引起的。儿童经常患此病，且具有很强的传染性。
+
+• 睑腺炎——眼睑上的一个小肿块，当皮肤上的细菌进入睫毛的毛囊时发生。
+
+眼部感染的症状可能包括红眼、痒感、肿胀、分泌物、疼痛或视力问题。治疗取决于感染的原因，可能包括热敷、眼药水、乳膏或抗生素。
+
+MeSH：眼部感染
+相关主题：
+  - 眼部疾病 (https://medlineplus.gov/eyediseases.html)
+  - 结膜炎 (https://medlineplus.gov/pinkeye.html)
+
+参考文献：
+  - 关于眼睛: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/about-eye
+  - 鞭毛虫感染: https://www.cdc.gov/acanthamoeba/about/
+  - 视力全书：术语表: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/glossary
+  - 睑缘炎: https://skinsight.com/skin-conditions/blepharitis/?Imiw9cApl=1
+  - 睑缘炎: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/blepharitis
+  - 睑缘炎: https://medlineplus.gov/ency/article/001619.htm
+  - 蜂窝织炎: https://www.aapos.org/glossary/cellulitis
+  - 临床试验资料库：眼部感染: https://clinicaltrials.gov/search?cond=%22Eye+Infections%22&aggFilters=status:not%20rec
+  - 巨细胞病毒视网膜炎: https://medlineplus.gov/ency/article/000665.htm
+  - 常见类型的眼部感染: https://www.aao.org/eye-health/eye-infections
+  - 角膜溃疡和感染: https://medlineplus.gov/ency/article/001032.htm
+  - 泪腺炎: https://medlineplus.gov/ency/article/001625.htm
+  - 泪囊炎: https://www.merckmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/dacryocystitis
+  - 散瞳滴眼液: https://www.aapos.org/glossary/dilating-eye-drops
+  - 内眼炎: https://www.merckmanuals.com/home/eye-disorders/uveitis-and-related-disorders/endophthalmitis
+  - 内眼炎: https://medlineplus.gov/ency/article/001626.htm
+  - 眼部烧灼感、瘙痒和分泌物: https://medlineplus.gov/ency/article/003034.htm
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 配戴隐形眼镜引起的眼部感染: https://www.aao.org/eye-health/diseases/contact-lens-related-eye-infections
+  - 婴幼儿及儿童眼部感染: https://www.healthychildren.org/English/health-issues/conditions/eyes/Pages/Eye-Infections.aspx
+  - 眼部症状：症状检查流程图: https://familydoctor.org/symptom/eye-problems/
+  - 眼红: https://medlineplus.gov/ency/article/003031.htm
+  - 眼部问题: https://www.aao.org/eye-health/symptoms-list
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 真菌性眼部感染基础知识: https://www.cdc.gov/fungal-eye-infections/about/
+  - 疱疹性眼部感染：什么是疱疹性角膜炎？: https://www.aao.org/eye-health/diseases/herpes-keratitis
+  - 如何安全使用眼部化妆品: https://www.aao.org/eye-health/tips-prevention/eye-makeup
+  - 如何正确使用眼药水: https://www.safemedication.com/-/media/SafeMed/Flyers/Eye-Drops-Flyer.pdf
+  - 如何正确使用眼膏和凝胶: https://www.safemedication.com/how-to-use-medication/eye-gels
+  - 眶部炎症: https://www.merckmanuals.com/home/eye-disorders/eye-socket-disorders/inflammation-of-the-orbit
+  - 睑板腺炎: https://medlineplus.gov/ency/article/001621.htm
+  - 传染性软疣: https://www.aapos.org/glossary/molluscum-contagiosum
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 严禁未经处方购买装饰性隐形眼镜: https://www.aao.org/eye-health/news/scary-lenses
+  - 眶蜂窝组织炎: https://medlineplus.gov/ency/article/001012.htm
+  - 帕里农眼睑腺肿综合征: https://medlineplus.gov/ency/article/000736.htm
+  - 眼睑蜂窝组织炎: https://medlineplus.gov/ency/article/000976.htm
+  - 眼部感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Eye+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 带状疱疹: https://familydoctor.org/condition/shingles/
+  - 直接前房镜检查: https://medlineplus.gov/ency/article/003880.htm
+  - 睑板腺囊肿（霰粒肿）: https://www.mayoclinic.org/diseases-conditions/sty/symptoms-causes/syc-20378017?p=1
+  - 沙眼: https://medlineplus.gov/ency/article/001486.htm
+  - 睑内翻: https://www.merckmanuals.com/home/eye-disorders/eyelid-and-tearing-disorders/trichiasis
+  - 菌性角膜炎是什么？: https://www.aao.org/eye-health/diseases/what-is-bacterial-keratitis
+  - 真菌性角膜炎是什么？: https://www.aao.org/eye-health/diseases/what-is-fungal-keratitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/eyeinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

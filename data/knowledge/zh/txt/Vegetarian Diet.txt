@@ -1,0 +1,45 @@
+素食饮食
+====
+
+分类：食品与营养
+概要：素食饮食以植物为食物来源。没有单一类型的素食饮食。需要关注的营养素包括蛋白质、铁和钙
+
+素食饮食主要以植物为食物来源。这些包括水果、蔬菜、豆类和豌豆、谷物、种子和坚果。素食饮食没有单一类型，通常可以分为以下几类：
+
+• 全素饮食（Vegan Diet），不包含任何肉类和动物产品
+
+• 奶素饮食（Lacto Vegetarian Diet），包括植物食品以及乳制品
+
+• 奶蛋素饮食（Lacto-Ovo Vegetarian Diet），包括乳制品和鸡蛋
+
+遵循素食饮食的人可以获得他们所需的所有营养素。然而，他们必须注意摄入多种食物以满足营养需求。素食者可能需要特别关注的营养素包括蛋白质、铁、钙、锌和维生素B12。
+
+美国农业部（USDA）
+
+MeSH：素食者；饮食，素食
+相关主题：
+  - 营养 (https://medlineplus.gov/nutrition.html)
+参见：素食饮食；素食者
+
+参考文献：
+  - 素食主义: https://kidshealth.org/en/teens/vegetarian.html
+  - 如何构建健康素食饮食：迷思与事实: https://www.eatright.org/health/wellness/vegetarian-and-plant-based/building-a-healthy-vegetarian-diet-myths
+  - ClinicalTrials.gov：饮食，纯素食: https://clinicaltrials.gov/search?cond=%22Diet,+Vegan%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：饮食，素食: https://clinicaltrials.gov/search?cond=%22Diet,+Vegetarian%22&aggFilters=status:not%20rec
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 素食者获取五种重要营养素的食物来源: https://www.eatright.org/health/wellness/vegetarian-and-plant-based/food-sources-of-5-important-nutrients-for-vegetarians
+  - 素食健康食谱: https://medlineplus.gov/recipes/vegetarian/
+  - 妊娠期素食者的饮食需求: https://mothertobaby.org/baby-blog/meeting-dietary-requirements-as-a-pregnant-vegetarian/
+  - 你的素食孩子需要的蛋白质食品: https://www.eatright.org/food/food-groups/protein-foods/protein-foods-for-your-vegetarian-child
+  - 素食饮食: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vegetarians%22%5Bmajr%3Anoexp%5D+OR+%22Diet%2C+Vegetarian%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 素食者的肾脏饮食：蛋白质问题？: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/expert-answers/renal-diet/faq-20058205?p=1
+  - 素食饮食: https://medlineplus.gov/ency/article/002465.htm
+  - 素食饮食：它能帮助我控制糖尿病吗？: https://www.mayoclinic.org/diseases-conditions/diabetes/expert-answers/diabetes/faq-20058117?p=1
+  - 素食饮食：如何获得最佳营养: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/vegetarian-diet/art-20046446?p=1
+  - 素食饮食: https://womenshealth.gov/healthy-eating/how-eat-health/vegetarian-eating
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vegetariandiet.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,63 @@
+实验室检查
+=====
+
+分类：诊断检查
+概要：实验室检查帮助医生确定你体内的情况。许多因素会影响检查结果。了解这些因素的列表
+
+实验室检查会检测你的血液、尿液或组织样本。技术人员或医生会分析这些样本，看结果是否在正常范围内。这些检查使用一个范围，因为每个人的正常值可能不同。影响检查结果的因素包括：
+
+• 你的性别、年龄和种族
+
+• 你吃的食物和喝的饮料
+
+• 你服用的药物
+
+• 你是否按照检查前的指示行事
+
+医生还可能会将你的结果与之前检查的结果进行比较。实验室检查通常作为常规体检的一部分，用于寻找健康状况的变化。它们也有助于医生诊断疾病、制定或评估治疗方案以及监测疾病。
+
+MeSH：临床实验室技术
+相关主题：
+  - A1C（糖化血红蛋白） (https://medlineplus.gov/a1c.html)
+  - 血细胞计数检查 (https://medlineplus.gov/bloodcounttests.html)
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 甲状腺检查 (https://medlineplus.gov/thyroidtests.html)
+  - 尿液分析 (https://medlineplus.gov/urinalysis.html)
+参见：血液检查
+
+参考文献：
+  - 认证实验室及生物样本库目录: https://www.cap.org/laboratory-quality-solutions/accreditation/accredited-laboratory-and-biorepository-directory/
+  - 家用医疗检测: https://medlineplus.gov/lab-tests/at-home-medical-tests/
+  - 为父母提供的基本血液化学检查: https://kidshealth.org/en/parents/labtest5.html
+  - 生物样本库（为家长而设）: https://kidshealth.org/en/parents/biobanks.html
+  - 为父母解释血液培养: https://kidshealth.org/en/parents/labtest3.html
+  - 临床试验资料库：血液学检测: https://clinicaltrials.gov/search?cond=%22Hematologic+Tests%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：尿液分析: https://clinicaltrials.gov/search?cond=%22Urinalysis%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 待排除诊断: https://medlineplus.gov/lab-tests/differential-diagnosis/
+  - 妊娠期空腹血糖检测: https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/
+  - 如何进行血液检测（为家长而设）: https://kidshealth.org/en/parents/blood-tests.html
+  - 如何进行尿液检测（为孩子而设）: https://kidshealth.org/en/kids/video-urtest.html
+  - 家用测试：词汇表: https://www.fda.gov/medical-devices/home-use-tests/home-use-tests-glossary
+  - 癌症的诊断方法: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis
+  - 如何应对医疗检查焦虑: https://medlineplus.gov/lab-tests/how-to-cope-with-medical-test-anxiety/
+  - 如何准备进行实验室检测: https://medlineplus.gov/lab-tests/how-to-prepare-for-a-lab-test/
+  - 如何为儿童实验室检查做准备: https://medlineplus.gov/lab-tests/how-to-prepare-your-child-for-a-lab-test/
+  - 如何阅读您的病理报告: https://www.cap.org/article/how-to-read-your-pathology-report/
+  - 如何理解你的化验结果: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/
+  - 如何获得家用测试的最佳结果: https://www.fda.gov/medical-devices/home-use-tests/how-you-can-get-best-results-home-use-tests
+  - 实验室检测信息: https://medlineplus.gov/lab-tests/
+  - 重要血液检测的新观点: https://www.health.harvard.edu/healthy-aging-and-longevity/new-thinking-on-important-blood-tests
+  - 实验室检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Clinical+Laboratory+Techniques%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 如何阅读您的病理报告: https://www.youtube.com/watch?v=ANDKgo6ptrU
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+  - 临床护理中使用的检测: https://www.fda.gov/medical-devices/in-vitro-diagnostics/tests-used-clinical-care
+  - 血液检测类型（为家长而设）: https://kidshealth.org/en/parents/blood-test-types.html
+  - 静脉采样: https://www.radiologyinfo.org/en/info/venous-sampling
+  - 你需要了解的血液检测事项: https://medlineplus.gov/lab-tests/what-you-need-to-know-about-blood-testing/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/laboratorytests.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

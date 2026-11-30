@@ -1,0 +1,114 @@
+行走障碍
+====
+
+分类：骨骼、关节与肌肉；脑与神经
+概要：“步态”是指一个人行走的方式。异常步态可能是由潜在的身体状况、疾病或损伤引起的。更多详情请参阅此处
+
+行走障碍是什么？
+
+如果你和大多数人一样，每天会走数千步。你走路是为了日常活动、移动和锻炼。这通常是不假思索的。但对于那些有行走问题的人来说，日常生活可能会更加困难。
+
+行走障碍可能导致你：
+
+• 身体前倾，头部和颈部弯曲
+
+• 拖着脚走，或者拖地
+
+• 步行时动作不规则、突然
+
+• 步子变小
+
+• 鸡胸样走路
+
+• 行走速度变慢或僵硬
+
+行走障碍的病因是什么？
+
+你行走的方式称为步态。许多不同的疾病和状况会影响你的步态并导致行走问题。它们包括：
+
+• 腿部或脚部肌肉或骨骼的异常发育
+
+• 髋关节、膝关节、踝关节或足部关节炎
+
+• 小脑障碍，即控制协调和平衡的大脑区域的疾病
+
+• 足部问题，包括鸡眼与胼胝、溃疡和疣
+
+• 感染
+
+• 伤害，如骨折（broken bones）、扭伤和肌腱炎
+
+• 运动障碍，如帕金森病
+
+• 神经系统疾病，包括多发性硬化症和周围神经障碍
+
+• 视力问题
+
+行走障碍的病因如何诊断？
+
+为了做出诊断，医护人员会询问你的病史并进行体格检查。这将包括检查骨骼和肌肉以及神经系统检查。在某些情况下，你可能还需要其他检查，如实验室或影像学检查。
+
+行走障碍的治疗方法有哪些？
+
+行走障碍的治疗取决于病因。如果病因是某种医疗状况，治疗该状况通常会改善你的行走。一些常见的行走障碍治疗方法可能包括：
+
+• 药物
+
+• 助行器具，如助行器和拐杖
+
+• 物理治疗
+
+• 特殊鞋、鞋垫、矫形器或支具
+
+• 手术
+
+MeSH：神经性步态障碍；步态共济失调；步态失用
+相关主题：
+  - 踝部损伤和疾病 (https://medlineplus.gov/ankleinjuriesanddisorders.html)
+  - 平衡障碍 (https://medlineplus.gov/balanceproblems.html)
+  - 跌倒 (https://medlineplus.gov/falls.html)
+  - 足部损伤和疾病 (https://medlineplus.gov/footinjuriesanddisorders.html)
+  - 髋部损伤和疾病 (https://medlineplus.gov/hipinjuriesanddisorders.html)
+  - 膝关节损伤和疾病 (https://medlineplus.gov/kneeinjuriesanddisorders.html)
+  - 下肢损伤和疾病 (https://medlineplus.gov/leginjuriesanddisorders.html)
+  - 运动障碍 (https://medlineplus.gov/movementdisorders.html)
+参见：步态异常
+
+参考文献：
+  - 高弓足（ Cavus Foot）: https://www.foothealthfacts.org/conditions/cavus-foot-(high-arched-foot)
+  - 慢性踝关节不稳: https://www.foothealthfacts.org/conditions/chronic-ankle-instability
+  - ClinicalTrials.gov: 步态apraxia: https://clinicaltrials.gov/search?cond=%22Gait+Apraxia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 步态共济失调: https://clinicaltrials.gov/search?cond=%22Gait+Ataxia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 步态障碍，神经学: https://clinicaltrials.gov/search?cond=%22Gait+Disorders,+Neurologic%22&aggFilters=status:not%20rec
+  - 髋关节发育不良（DDH）: https://www.orthoinfo.org/diseases--conditions/developmental-dislocation-dysplasia-of-the-hip-ddh/
+  - 不要忽视孩子足跟疼痛: https://www.foothealthfacts.org/article/don-t-ignore-your-kid-s-heel-pain
+  - 家庭照护中的老年人移动问题: https://www.healthinaging.org/tools-and-tips/caregiver-guide-mobility-problems
+  - 足下垂: https://www.foothealthfacts.org/conditions/equinus
+  - 寻找您附近的物理治疗师: https://www.choosept.com/find-a-pt
+  - 柔软性扁平足: https://www.foothealthfacts.org/conditions/flexible-flatfoot
+  - 足下垂综合征: https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome
+  - 足部问题: https://familydoctor.org/symptom/foot-problems/
+  - 足部推举测试: https://www.foothealthfacts.org/article/foot-push-up-test
+  - 大脚骨僵硬: https://www.foothealthfacts.org/conditions/hallux-rigidus
+  - 进步性足内翻: https://kidshealth.org/en/parents/gait.html
+  - 勒格-卡利-佩尔特斯病（给家长）: https://kidshealth.org/en/parents/perthes-disease.html
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 足外翻: https://kidshealth.org/en/parents/out-toeing.html
+  - 处方定制矫形器和鞋垫: https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/prescription-custom-orthotics-and-shoe-inserts/
+  - 进行性塌陷足畸形（平足）: https://www.orthoinfo.org/diseases--conditions/posterior-tibial-tendon-dysfunction/
+  - 行走障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gait+Disorders%2C+Neurologic%22%5Bmajr%3Anoexp%5D+OR+%22Gait+Apraxia%22%5Bmajr%3Anoexp%5D+OR+%22Gait+Ataxia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 赛尔氏病: https://kidshealth.org/en/parents/severs-disease.html
+  - 股骨头滑脱: https://familydoctor.org/condition/slipped-capital-femoral-epiphysis/
+  - 跟骨融合症: https://www.foothealthfacts.org/conditions/tarsal-coalition
+  - 腰部疼痛可能与您的脚有关: https://www.foothealthfacts.org/article/that-pain-in-your-back-could-be-linked-to-your-fee
+  - 趾行步态: https://kidshealth.org/en/parents/toe-walking.html
+  - 儿童足跟行走: https://www.mayoclinic.org/diseases-conditions/toe-walking/symptoms-causes/syc-20378410?p=1
+  - 运动或行走困难: https://www.parkinson.org/understanding-parkinsons/movement-symptoms/trouble-moving
+  - 步态困难: https://www.nationalmssociety.org/understanding-ms/what-is-ms/ms-symptoms/walking-gait-difficulties
+  - 步态异常: https://medlineplus.gov/ency/article/003199.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/walkingproblems.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

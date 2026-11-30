@@ -1,0 +1,53 @@
+儿童安全
+====
+
+分类：儿童与青少年；安全问题
+概要：你应该采取哪些步骤来确保孩子的安全？了解有关儿童安全的具体信息
+
+作为父母，我们希望保护孩子免受伤害。采取措施保护你的孩子：
+
+• 在汽车中安装合适的儿童安全座椅
+
+• 教会孩子如何安全过马路
+
+• 确保他们参加运动时穿戴适当的装备
+
+• 安装并测试烟雾报警器
+
+• 将药品、清洁剂和其他危险物质存放在上锁的柜子里
+
+• 对家进行婴儿防护
+
+• 不要单独留下小宝宝
+
+MeSH：安全
+相关主题：
+  - 婴儿和新生儿护理 (https://medlineplus.gov/infantandnewborncare.html)
+  - 机动车辆安全 (https://medlineplus.gov/motorvehiclesafety.html)
+  - 学校健康 (https://medlineplus.gov/schoolhealth.html)
+参见：儿童安全
+
+参考文献：
+  - 锚定它：固定家具和电视：保护儿童: https://www.anchorit.gov/
+  - 背包安全: https://kidshealth.org/en/parents/backpack.html
+  - 儿童浴室安全: https://medlineplus.gov/ency/patientinstructions/000154.htm
+  - 儿童安全座椅: https://medlineplus.gov/ency/patientinstructions/000670.htm
+  - 为保护儿童而家庭儿童防护装置: https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home
+  - 家庭儿童防护: https://www.emergencyphysicians.org/article/health--safety-tips/Childproofing-Your-house
+  - 睡眠床和安全: https://medlineplus.gov/ency/patientinstructions/000542.htm
+  - 你知道如何成为街头智者吗？: https://kidshealth.org/en/kids/street-smart.html
+  - 烟花: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks
+  - 急救与安全: https://kidshealth.org/en/parents/firstaid-safe/
+  - 情人节安全提示：服装、糖果和彩色隐形眼镜: https://www.fda.gov/consumers/consumer-updates/halloween-safety-tips-costumes-candy-and-colored-contact-lenses
+  - 新奇化妆品: https://www.fda.gov/cosmetics/cosmetic-products/novelty-makeup
+  - 游乐场安全（为家长）: https://kidshealth.org/en/parents/playground.html
+  - 冬季户外玩耍：让孩子保持温暖和安全的小贴士: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx
+  - 预防儿童头部受伤: https://medlineplus.gov/ency/patientinstructions/000130.htm
+  - 儿童安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Safety%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红十字会移动应用程序: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html
+  - 2023年儿童交通相关行人伤害: https://www.safekids.org/sites/default/files/documents/fast_facts_-_2025-_pedestrian_injuries_updated.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childsafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

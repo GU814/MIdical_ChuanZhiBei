@@ -1,0 +1,84 @@
+胃癌
+===
+
+又称：胃病
+分类：癌症；消化系统
+概要：你知道胃癌的风险因素包括高盐或熏制食物的饮食或幽门螺杆菌感染吗？了解更多详情
+
+胃位于食管和小肠之间。它将食物与胃酸混合并帮助消化蛋白质。胃癌主要影响老年人——患有此病的患者中有三分之二的人超过65岁。如果你有以下情况，你的患病风险也会更高：
+
+• 曾经感染过幽门螺杆菌
+
+• 有过胃炎
+
+• 是男性
+
+• 经常食用大量腌制、烟熏或泡菜食物
+
+• 吸烟
+
+• 有胃癌家族史
+
+早期胃癌难以诊断。消化不良和胃部不适可能是早期癌症的症状，但其他问题也可能导致相同的症状。在晚期病例中，可能出现大便带血、呕吐、不明原因的体重下降、黄疸或吞咽困难。医生会通过体格检查、血液和影像学检查、内镜检查以及活检来诊断胃癌。
+
+由于通常是在晚期发现，治疗胃癌也颇具挑战性。治疗选项包括手术、化疗、放疗或它们的组合。
+
+NIH：美国国家癌症研究所
+
+MeSH：胃恶性肿瘤
+相关主题：
+  - 胃部疾病 (https://medlineplus.gov/stomachdisorders.html)
+参见：胃癌
+
+参考文献：
+  - 腹部放疗-出院指导: https://medlineplus.gov/ency/patientinstructions/000054.htm
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 胃癌治疗后: https://www.cancer.org/cancer/types/stomach-cancer/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 肿瘤统计数据：胃癌: https://seer.cancer.gov/statfacts/html/stomach.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 儿童胃癌: https://www.cancer.gov/types/stomach/childhood
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 胃恶性肿瘤: https://clinicaltrials.gov/search?cond=%22Stomach+Neoplasms%22&aggFilters=status:not%20rec
+  - 应对胃癌: https://www.cancer.gov/types/stomach/coping
+  - 批准用于治疗胃（胃窦）癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/stomach
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 胃切除术: https://medlineplus.gov/ency/article/002945.htm
+  - 胃切除术系列: https://medlineplus.gov/ency/presentations/100022_1.htm
+  - 胃组织活检和培养: https://medlineplus.gov/ency/article/003728.htm
+  - 溶组织阿米巴（H. pylori）与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet
+  - 遗传性弥漫性胃癌：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-diffuse-gastric-cancer
+  - 美国年轻成人下胃癌发病率上升: https://www.cancer.gov/news-events/cancer-currents-blog/2018/lower-stomach-cancer-incidence-changing
+  - 胃癌主要统计数据: https://www.cancer.org/cancer/types/stomach-cancer/key-statistics.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 帕博利珠单抗获FDA批准用于治疗胃癌: https://www.cancer.gov/news-events/cancer-currents-blog/2017/gastric-cancer-fda-keytruda
+  - 胃癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Stomach+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性肠炎: https://medlineplus.gov/ency/article/000300.htm
+  - 胃癌的风险因素: https://www.cancer.org/cancer/types/stomach-cancer/causes-risks-prevention/risk-factors.html
+  - 胃癌: https://www.cancer.org/cancer/types/stomach-cancer.html
+  - 胃癌: https://medlineplus.gov/ency/article/000223.htm
+  - 胃癌病因和风险因素: https://www.cancer.gov/types/stomach/causes-risk-factors
+  - 胃癌的病因、风险因素及预防: https://www.cancer.org/cancer/types/stomach-cancer/causes-risks-prevention.html
+  - 胃癌诊断: https://www.cancer.gov/types/stomach/diagnosis
+  - 胃癌早期检测、诊断与分期: https://www.cancer.org/cancer/types/stomach-cancer/detection-diagnosis-staging.html
+  - 胃癌筛查: https://www.cancer.gov/types/stomach/screening
+  - 胃癌分期: https://www.cancer.gov/types/stomach/stages
+  - 胃癌生存率和预后: https://www.cancer.gov/types/stomach/survival
+  - 胃癌症状: https://www.cancer.gov/types/stomach/symptoms
+  - 胃癌治疗: https://www.cancer.gov/types/stomach/treatment
+  - 不同阶段胃癌的治疗方法: https://www.cancer.gov/types/stomach/treatment/by-stage
+  - 胃腺瘤: https://www.mayoclinic.org/diseases-conditions/stomach-polyps/symptoms-causes/syc-20377992?p=1
+  - 胃癌手术: https://www.cancer.org/cancer/types/stomach-cancer/treating/types-of-surgery.html
+  - 胃癌检查测试: https://www.cancer.org/cancer/types/stomach-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 胃癌的治疗: https://www.cancer.org/cancer/types/stomach-cancer/treating.html
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+  - 什么是胃癌？: https://www.cancer.gov/types/stomach
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/stomachcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

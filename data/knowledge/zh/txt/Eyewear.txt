@@ -1,0 +1,58 @@
+眼镜与护目用品
+=======
+
+又称：隐形眼镜；眼镜
+分类：眼与视觉
+概要：你可能佩戴眼镜、隐形眼镜来矫正视力，或佩戴护目镜来保护眼睛。这些都是眼镜的一种类型。阅读如何使用它们
+
+眼镜与护目用品保护或矫正视力。例如：
+
+• 太阳镜
+
+• 安全护目镜
+
+• 眼镜（又称眼镜）
+
+• 隐形眼镜
+
+如果你需要矫正镜片，可以选择隐形眼镜或眼镜。通常都需要处方。几乎任何人都可以佩戴眼镜。隐形眼镜则需要更加小心地处理。
+
+许多工作和一些运动都有眼部受伤的风险。每年有成千上万的儿童和成人发生眼部损伤。大多数眼部损伤通过正确的眼部保护是可以预防的。一年四季，每个人都有可能因阳光曝晒而造成眼部损伤。定期佩戴能阻挡至少99%紫外线的太阳镜非常重要。
+
+MeSH：镜片；眼镜
+相关主题：
+  - 屈光不正 (https://medlineplus.gov/refractiveerrors.html)
+参见：镜片；眼镜；保护性眼镜
+
+参考文献：
+  - 蓝光阻断眼镜值得拥有吗？: https://www.aao.org/eye-health/tips-prevention/are-computer-glasses-worth-it
+  - ClinicalTrials.gov: 角膜接触镜: https://clinicaltrials.gov/search?intr=%22Contact+Lenses%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 眼镜: https://clinicaltrials.gov/search?intr=%22Eyeglasses%22&aggFilters=status:not%20rec
+  - 色素和装饰性隐形眼镜：必须有处方: https://www.fda.gov/consumers/consumer-updates/colored-and-decorative-contact-lenses-prescription-must
+  - 角膜接触镜护理: https://www.fda.gov/consumers/womens-health-topics/contact-lens-care
+  - 角膜接触镜的风险: https://www.fda.gov/medical-devices/contact-lenses/contact-lens-risks
+  - 用于视力矫正的角膜接触镜: https://www.aao.org/eye-health/glasses-contacts/contact-lens-102
+  - 配戴隐形眼镜引起的眼部感染: https://www.aao.org/eye-health/diseases/contact-lens-related-eye-infections
+  - 感染控制中的眼部保护: https://www.cdc.gov/niosh/ppe/eye-safety/infection-control.html
+  - 眼镜：如何选择用于视力矫正的眼镜: https://www.aao.org/eye-health/glasses-contacts/glasses
+  - 寻找眼科医生: https://www.aoa.org/healthy-eyes/find-a-doctor?sso=y
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 儿童眼镜: https://www.aapos.org/glossary/glasses-for-children
+  - 眼睛如何工作: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 渐进镜片的利弊: https://www.aao.org/eye-health/glasses-contacts/pros-cons-progressive-lenses-computer-glasses
+  - 防护眼镜: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/protective-eyewear
+  - 眼镜与护目用品: https://pubmed.ncbi.nlm.nih.gov/?term=%22Contact+Lenses%22%5Bmajr%3Anoexp%5D+OR+%22Eyeglasses%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 推荐的太阳镜类型: https://www.aao.org/eye-health/glasses-contacts/sunglasses-recommended-types
+  - 安全眼镜：如何预防致盲性眼伤: https://www.aao.org/eye-health/tips-prevention/injuries-protective-eyewear
+  - 阳光、紫外线与眼睛: https://www.aao.org/eye-health/tips-prevention/sun
+  - 如何在阳光下保持安全：从防晒霜到太阳镜: https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses
+  - 角膜接触镜的类型: https://www.fda.gov/medical-devices/contact-lenses/types-contact-lenses
+  - 使用家庭视力测试在线订购眼镜: https://www.aao.org/eye-health/tips-prevention/self-home-vision-test-order-glasses-online
+  - 如果您的孩子想佩戴角膜接触镜您需要了解什么: https://www.fda.gov/consumers/consumer-updates/what-know-if-your-child-wants-contact-lenses
+  - 您的眼镜处方权利: https://www.ftc.gov/media/your-eyewear-prescription-rights
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/eyewear.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

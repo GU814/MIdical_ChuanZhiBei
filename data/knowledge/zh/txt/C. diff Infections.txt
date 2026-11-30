@@ -1,0 +1,97 @@
+艰难梭菌感染
+======
+
+又称：产气荚膜梭菌感染；产气荚膜梭菌肠炎；腺癌
+分类：消化系统；感染
+概要：C. diff 或 C. difficile 是一种引起腹泻的细菌。如果你服用抗生素或是老年人，更容易感染 C. diff
+
+艰难梭菌感染是什么？
+
+艰难梭菌是一种细菌，可以引起腹泻和更严重的肠道疾病，如结肠炎。你可能会看到其他名称，比如Clostridioides difficile（新名称）、Clostridium difficile（旧名称）和C. difficile。它每年导致近五十万例疾病。
+
+艰难梭菌感染的病因是什么？
+
+艰难梭菌细菌通常存在于环境中，但人们通常只有在服用抗生素时才会感染这种细菌。这是因为抗生素不仅会消灭有害细菌，还会杀死保护你免受感染的好细菌。抗生素的效果可能持续数月。在此期间，如果你接触到艰难梭菌细菌，可能会生病。如果你连续服用抗生素超过一周，更容易感染艰难梭菌。
+
+艰难梭菌通过接触被含有艰难梭菌患者粪便污染的食物、表面或物体传播。
+
+谁更易患艰难梭菌感染？
+
+你更易患艰难梭菌感染，如果：
+
+• 正在服用抗生素
+
+• 年龄在65岁以上
+
+• 最近住在医院或养老院
+
+• 免疫系统较弱
+
+• 之前曾感染过艰难梭菌或接触过它
+
+艰难梭菌感染的症状是什么？
+
+艰难梭菌感染的症状包括：
+
+• 腹泻（稀水样大便）或几天内频繁排便
+
+• 发热
+
+• 胃部不适或疼痛
+
+• 食欲下降
+
+• 恶心
+
+严重腹泻会导致大量体液流失，从而增加脱水的风险。
+
+如何诊断艰难梭菌感染？
+
+如果你最近服用过抗生素并且出现艰难梭菌感染的症状，应去看医护人员。他们会询问你的症状并进行粪便检测。在某些情况下，你可能还需要做影像学检查如X光或CT扫描来检查并发症。
+
+艰难梭菌感染的治疗方法是什么？
+
+某些抗生素可以治疗艰难梭菌感染。如果你之前正在服用其他抗生素时感染了艰难梭菌，医护人员可能会让你停止使用那一种。
+
+如果你病情严重，可能需要住院治疗。如果疼痛非常剧烈或出现严重并发症，可能需要手术切除结肠病变部分。
+
+约六分之一曾经患过艰难梭菌感染的人会在接下来的2到8周内再次感染。这被称为复发性艰难梭菌感染。可能是原发感染复发，也可能是新感染。如果你的症状再次出现，请联系医护人员。
+
+对于反复发生艰难梭菌感染的人，粪便微生物群移植（FMT）等治疗方法已经显示出积极的结果。FMT 通过使用健康捐赠者的粪便（或粪便中的细菌）来尝试恢复肠道内健康细菌的平衡。
+
+艰难梭菌感染可以预防吗？
+
+你可以采取一些措施来预防感染或传播艰难梭菌：
+
+• 使用洗手间后和进食前，用肥皂和水洗手。
+
+• 如果你有腹泻，请在其他人使用之前清洁使用过的浴室。使用漂白剂稀释液或其它消毒剂清洁马桶座、把手和盖子。
+
+医护人员也可以通过采取感染控制措施并改进抗生素的开具方式来帮助预防艰难梭菌感染。
+
+疾病控制与预防中心（CDC）
+
+MeSH：艰难梭菌；假膜性肠炎
+参见：产气荚膜梭菌感染；艰难梭菌感染
+
+参考文献：
+  - 抗生素相关性腹泻: https://www.mayoclinic.org/diseases-conditions/antibiotic-associated-diarrhea/symptoms-causes/syc-20352231?p=1
+  - C. diff（艰难梭菌）: https://www.cdc.gov/c-diff/
+  - C. diff检测: https://medlineplus.gov/lab-tests/c-diff-testing/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：艰难梭菌: https://clinicaltrials.gov/search?cond=%22Clostridioides+difficile%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 假膜性肠炎: https://clinicaltrials.gov/search?cond=%22Enterocolitis,+Pseudomembranous%22&aggFilters=status:not%20rec
+  - 产毒梭状芽孢杆菌: https://www.healthychildren.org/English/health-issues/conditions/abdominal/pages/Clostridium-difficile.aspx
+  - 肠道菌群移植: https://medlineplus.gov/ency/article/007703.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 益生菌：功效与安全性: https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety
+  - 腺癌: https://medlineplus.gov/ency/article/000259.htm
+  - 假膜性结肠炎: https://www.mayoclinic.org/diseases-conditions/pseudomembranous-colitis/symptoms-causes/syc-20351434?p=1
+  - 艰难梭菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Clostridioides+difficile%22%5Bmajr%5D+AND+%22Enterocolitis%2C+Pseudomembranous%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 大便C. difficile毒素: https://medlineplus.gov/ency/article/003590.htm
+  - 大便检测：C. difficile毒素（供家长参考）: https://kidshealth.org/en/parents/test-difficile.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cdiffinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

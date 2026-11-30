@@ -1,0 +1,99 @@
+止痛药
+===
+
+又称：止痛药；疼痛药物
+分类：药物治疗
+概要：有许多止痛药可供选择。了解非处方止痛药与处方止痛药的区别以及它们各自可能对健康的影响
+
+什么是止痛药？
+
+止痛药是用于减轻或缓解头痛、肌肉疼痛、关节炎或其他疼痛的药物。有许多不同类型的止痛药，每种都有其优点和风险。某些类型的疼痛对某些药物的反应更好。每个人对止痛药的反应也可能略有不同。
+
+非处方止痛药有哪些类型？
+
+非处方药（OTC）对于许多类型的疼痛都很有效。通常推荐两种OTC止痛药来缓解轻度到中度的疼痛。
+
+• 对乙酰氨基酚（泰诺）被用于许多非处方和处方药物中。它通常被认为比其他止痛药更安全。不幸的是，人们常常会不小心服用过量。请务必不要每天服用过多或同时使用多种含有对乙酰氨基酚的药物。在连续服用对乙酰氨基酚超过十天或孩子服用超过五天之前，请咨询医护人员。
+
+• 非甾体抗炎药（NSAIDs）包括阿司匹林、萘普生（扶他林）和布洛芬（美林）。这些止痛药在你有疼痛和炎症（肿胀），如关节炎或月经痛时，通常效果最好。如果你服用的剂量超过推荐量，NSAIDs可能会引起恶心、胃痛或溃疡。
+
+什么是处方止痛药？
+
+如果非处方止痛药不能缓解你的疼痛，医护人员可能会开一些更强效的药物。许多NSAIDs也有更高剂量的处方药形式。
+
+最强大的止痛药是阿片类药物，有时也称为麻醉剂。它们包括如奥施康定、氢可酮或吗啡等强效处方止痛药。阿片类药物有时用于治疗中度到重度疼痛。在你遭受重大伤害或手术后，医护人员可能会给你开处方来减轻疼痛。
+
+阿片类药物非常有效，但有时也可能产生严重的副作用。还存在成瘾的风险。由于这些风险，你必须在医护人员的监督下使用它们。
+
+有哪些非药物治疗方法可以缓解疼痛？
+
+止痛药只是疼痛治疗计划的一部分。环境因素、压力以及对疼痛的看法可能会影响你对疼痛的感受及对治疗的反应。
+
+有很多方法可以帮助缓解疼痛。治疗方法取决于疼痛的原因和类型。在尝试任何方法之前，请务必咨询医护人员。一些非药物治疗方法包括：
+
+• 针灸
+
+• 热敷或冷敷
+
+• 按摩疗法
+
+• 物理治疗
+
+• 放松技巧
+
+MeSH：非阿片类镇痛药
+相关主题：
+  - 慢性疼痛 (https://medlineplus.gov/chronicpain.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 阿片类药物与阿片类药物使用障碍（OUD） (https://medlineplus.gov/opioidsandopioidusedisorderoud.html)
+  - 非处方药 (https://medlineplus.gov/overthecountermedicines.html)
+  - 疼痛 (https://medlineplus.gov/pain.html)
+参见：止痛药；麻醉性镇痛药
+
+参考文献：
+  - 儿童误接触芬太尼贴剂继续致命: https://www.fda.gov/consumers/consumer-updates/accidental-exposures-fentanyl-patches-continue-be-deadly-children
+  - 对于儿童，为什么剂量很重要：对乙酰氨基酚: https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/acetaminophen/art-20046721?p=1
+  - 儿童对乙酰氨基酚剂量: https://medlineplus.gov/ency/patientinstructions/000783.htm
+  - 对乙酰氨基酚水平: https://medlineplus.gov/lab-tests/acetaminophen-level/
+  - 对乙酰氨基酚过量: https://medlineplus.gov/ency/article/002598.htm
+  - 镇痛药肾病: https://medlineplus.gov/ency/article/000482.htm
+  - 阿司匹林过量: https://medlineplus.gov/ency/article/002542.htm
+  - 慢性疼痛药物: https://familydoctor.org/chronic-pain-medicines/
+  - 慢性疼痛：药物选择: https://www.mayoclinic.org/diseases-conditions/back-pain/in-depth/chronic-pain-medication-decisions/art-20360371?p=1
+  - ClinicalTrials.gov: 止痛药: https://clinicaltrials.gov/search?intr=%22Analgesics%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 麻醉性药物: https://clinicaltrials.gov/search?intr=narcotics&aggFilters=status:not%20rec
+  - 可的松注射: https://www.mayoclinic.org/tests-procedures/cortisone-shots/about/pac-20384794?p=1
+  - 双氯芬酸钠过量: https://medlineplus.gov/ency/article/002630.htm
+  - 不要滥用对乙酰氨基酚: https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
+  - 钙化烯丙酚过量: https://medlineplus.gov/ency/article/002649.htm
+  - 食品和药物管理局: https://www.fda.gov/
+  - 儿童布洛芬剂量: https://medlineplus.gov/ency/patientinstructions/000772.htm
+  - 布洛芬过量: https://medlineplus.gov/ency/article/002655.htm
+  - 吲哚美辛过量: https://medlineplus.gov/ency/article/002657.htm
+  - 保护肾脏：明智选择药物: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
+  - 奎普罗芬过量: https://medlineplus.gov/ency/article/002661.htm
+  - 氯芬那酸过量: https://medlineplus.gov/ency/article/002671.htm
+  - 奈普罗芬钠过量: https://medlineplus.gov/ency/article/002507.htm
+  - 神经阻滞: https://www.radiologyinfo.org/en/info/nerveblock
+  - NSAIDs（非甾体抗炎药）: https://rheumatology.org/patients/nsaids-nonsteroidal-anti-inflammatory-drugs
+  - 非处方止痛药: https://medlineplus.gov/ency/article/002123.htm
+  - 术后疼痛管理: https://familydoctor.org/pain-management-after-surgery/
+  - 镇痛药-麻醉性镇痛药: https://medlineplus.gov/ency/article/007489.htm
+  - 止痛药：了解您的非处方选择: https://familydoctor.org/pain-relievers-understanding-your-otc-options/
+  - pentazocine 过量: https://medlineplus.gov/ency/article/002519.htm
+  - 噻氯匹定过量: https://medlineplus.gov/ency/article/002534.htm
+  - 处方非甾体抗炎药: https://familydoctor.org/prescription-nonsteroidal-anti-inflammatory-medicines/
+  - 麻醉性止痛药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Analgesics%2C+Non-Narcotic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 水杨酸水平: https://medlineplus.gov/lab-tests/salicylates-level/
+  - 您应服用片剂还是使用贴剂来缓解疼痛？: https://www.health.harvard.edu/pain/should-you-take-pills-or-use-patches-for-pain-relief
+  - 硫利达嗪过量: https://medlineplus.gov/ency/article/002551.htm
+  - 癌症患者的支持：癌症疼痛控制: https://www.cancer.gov/publications/patient-education/paincontrol.pdf
+  - 用止痛药治疗腰痛: https://medlineplus.gov/ency/patientinstructions/000413.htm
+  - 咪唑立宾过量: https://medlineplus.gov/ency/article/002558.htm
+  - 疼痛的治疗: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/pain/treatment-of-pain
+  - 女性与止痛药: https://www.fda.gov/consumers/womens-health-topics/women-and-pain-medicines
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/painrelievers.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,71 @@
+男性不育
+====
+
+分类：男性；男性生殖系统
+概要：不孕症是指女性在一岁内未能怀孕或反复流产。阅读男性不育的原因及治疗方法
+
+不育是指男性在尝试怀孕一年以上未能使女性怀孕的情况下，医生使用的术语。男性不育的病因包括：
+
+• 睾丸的物理问题
+
+• 输精管道阻塞
+
+• 激素问题
+
+• 既往高热或腮腺炎病史
+
+• 遗传障碍
+
+• 生活方式或环境因素
+
+大约三分之一的时间，不育问题是男性引起的。三分之一的时间，是女性的问题。有时可能找不到原因。
+
+如果你怀疑自己不育，应去看医生。有检查可以判断是否存在问题。当能够找到原因时，治疗方法可能包括药物、手术或辅助生殖技术。令人高兴的是，许多接受不育治疗的夫妇最终能够拥有自己的宝宝。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：男性不育
+相关主题：
+  - 辅助生殖技术 (https://medlineplus.gov/assistedreproductivetechnology.html)
+  - 女性不孕 (https://medlineplus.gov/femaleinfertility.html)
+  - 不孕症 (https://medlineplus.gov/infertility.html)
+参见：男性不育；精子计数低
+
+参考文献：
+  - 48,XXYY 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/48xxyy-syndrome
+  - 关于克兰费尔特综合征: https://www.genome.gov/Genetic-Disorders/Klinefelter-Syndrome
+  - 辅助生殖技术：MedlinePlus 健康主题: https://medlineplus.gov/assistedreproductivetechnology.html
+  - ClinicalTrials.gov：男性不育: https://clinicaltrials.gov/search?cond=%22Infertility,+Male%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：少精子症: https://clinicaltrials.gov/search?cond=%22Oligospermia%22&aggFilters=status:not%20rec
+  - 先天性双侧输精管缺如：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-bilateral-absence-of-the-vas-deferens
+  - 干射精: https://www.mayoclinic.org/symptoms/dry-orgasm/basics/definition/SYM-20050906?p=1
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 癌症患者男性的生育问题: https://www.cancer.gov/about-cancer/treatment/side-effects/fertility-men
+  - 氟他胺与妊娠: https://mothertobaby.org/fact-sheets/finasteride/
+  - 影响生育的食物: https://www.eatright.org/health/pregnancy/fertility-and-reproduction/fertility-foods
+  - 精子头部畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/globozoospermia
+  - 健康精子：提高生育能力: https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/in-depth/fertility/art-20047584?p=1
+  - 男性不育的常见程度及其原因是什么？: https://www.nichd.nih.gov/health/topics/menshealth/conditioninfo/infertility
+  - 男性低性腺功能: https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism
+  - 卵胞浆内单精子注射: https://medlineplus.gov/ency/anatomyvideos/000074.htm
+  - 宫腔内人工授精（IUI）: https://www.mayoclinic.org/tests-procedures/intrauterine-insemination/about/pac-20384722?p=1
+  - 精子计数低: https://www.mayoclinic.org/diseases-conditions/low-sperm-count/symptoms-causes/syc-20374585?p=1
+  - 宏精子症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/macrozoospermia
+  - 男性不育: https://www.mayoclinic.org/diseases-conditions/male-infertility/symptoms-causes/syc-20374773?p=1
+  - 男性不育: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infertility%2C+Male%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 射精逆向射精: https://medlineplus.gov/ency/article/001282.htm
+  - 精液分析: https://medlineplus.gov/lab-tests/semen-analysis/
+  - 精液分析: https://medlineplus.gov/ency/article/003627.htm
+  - 感音神经性耳聋与男性不育：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/deafness-infertility-syndrome
+  - 精子形态（形状）：会影响生育能力吗？: https://www.reproductivefacts.org/news-and-publications/patient-fact-sheets-and-booklets/documents/fact-sheets-and-info-booklets/sperm-morphology-shape-does-it-affect-fertility/
+  - 精子释放途径: https://medlineplus.gov/ency/anatomyvideos/000121.htm
+  - 睾丸活检: https://medlineplus.gov/ency/article/003908.htm
+  - 血清睾酮水平测试: https://medlineplus.gov/lab-tests/testosterone-levels-test/
+  - 什么是卵胞浆内单精子注射（ICSI）？: https://www.reproductivefacts.org/news-and-publications/patient-fact-sheets-and-booklets/documents/fact-sheets-and-info-booklets/what-is-intracytoplasmic-sperm-injection-icsi/
+  - 男性不育的治疗选项有哪些？: https://www.nichd.nih.gov/health/topics/menshealth/conditioninfo/treatments
+  - X连锁先天性肾上腺皮质发育不全：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-adrenal-hypoplasia-congenita
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/maleinfertility.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,39 @@
+腓骨肌萎缩症（CMT）
+===========
+
+又称：遗传性感觉运动神经病；腓骨肌萎缩症
+分类：脑与神经；遗传与出生缺陷
+概要：查马里-托斯 Tooth 病，CMT 影响周围神经。中断大脑关于周围事物（如触觉）的信息传递
+
+腓骨肌萎缩症（CMT）是一组遗传性神经障碍。该病以发现它的三位医生命名。在美国，CMT 患者约占人口的 1/2500。
+
+CMT 影响你的周围神经。周围神经在大脑和脊髓与身体其他部位之间传递运动和感觉信号。症状通常在青少年时期开始。足部问题如高弓足或锤状趾可能是早期症状。随着 CMT 的进展，你的小腿可能会变弱。后来，你的手也可能变得无力。
+
+医生通过进行神经学检查、神经测试、基因测试或神经活检来诊断 CMT。目前尚无治愈方法。该病可能轻到你意识不到自己患病，也可能重到使你变得虚弱。物理治疗、职业治疗、矫形器和其他装置有时甚至手术可以帮助缓解症状。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：腓骨肌萎缩症（CMT）
+相关主题：
+  - 退行性神经疾病 (https://medlineplus.gov/degenerativenervediseases.html)
+  - 肌肉疾病 (https://medlineplus.gov/muscledisorders.html)
+
+参考文献：
+  - Charcot-Marie-Tooth病（CMT）的病因/遗传: https://www.mda.org/disease/charcot-marie-tooth/causes-inheritance
+  - Charcot-Marie-Tooth病: https://medlineplus.gov/ency/article/000727.htm
+  - 腓骨肌萎缩症（CMT）: https://www.mda.org/sites/default/files/2021/07/CMT_factSheet_Jun2021.pdf
+  - 腓骨肌萎缩症（CMT）: https://www.ninds.nih.gov/health-information/disorders/charcot-marie-tooth-disease
+  - Charcot-Marie-Tooth 病：梅林普莱斯基因学: https://medlineplus.gov/genetics/condition/charcot-marie-tooth-disease/
+  - ClinicalTrials.gov: Charcot-Marie-Tooth 病: https://clinicaltrials.gov/search?cond=%22Charcot-Marie-Tooth+Disease%22&aggFilters=status:not%20rec
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 医疗管理: https://www.mda.org/disease/charcot-marie-tooth/medical-management
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 周围神经病变: https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy
+  - 腓骨肌萎缩症（CMT）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Charcot-Marie-Tooth+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - Charcot-Marie-Tooth 病（CMT）的症状和体征: https://www.mda.org/disease/charcot-marie-tooth/signs-and-symptoms
+  - CMT 类型: https://www.mda.org/disease/charcot-marie-tooth/types
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/charcotmarietoothdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

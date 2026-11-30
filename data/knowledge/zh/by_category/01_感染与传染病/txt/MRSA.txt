@@ -1,0 +1,60 @@
+耐甲氧西林金黄色葡萄球菌（MRSA）
+==================
+
+又称：甲氧西林耐药金黄色葡萄球菌
+分类：感染
+概要：甲氧西林耐药性金黄色葡萄球菌（MRSA）感染是一种对某些抗生素具有抗性的葡萄球菌感染。了解MRSA的症状、治疗及预防
+
+MRSA 是耐甲氧西林金黄色葡萄球菌的缩写。它会导致一种对多种常见抗生素具有抗性的皮肤感染（发音为“staf感染”）。这种感染有两种类型。医院相关性 MRSA 发生在医疗机构中的人员身上。社区相关性 MRSA 发生在与他人有密切皮肤接触的人群中，如足球运动员和摔跤运动员。
+
+感染控制是防止医院内 MRSA 传播的关键。要预防社区相关性 MRSA：
+
+• 维持良好的个人卫生
+
+• 保持伤口和擦伤清洁并用纱布包扎直至痊愈
+
+• 避免接触他人的伤口或纱布
+
+• 避免共用个人物品，如毛巾、洗脸巾、剃须刀或衣物
+
+• 将脏的床单、毛巾和衣物用热水并加入漂白剂洗涤，并在高温下烘干
+
+如果伤口看起来有感染迹象，请就医。治疗可能包括排出感染和使用抗生素。
+
+MeSH：甲氧西林耐药金黄色葡萄球菌
+相关主题：
+  - 抗生素耐药性 (https://medlineplus.gov/antibioticresistance.html)
+  - 抗生素 (https://medlineplus.gov/antibiotics.html)
+  - 感染控制 (https://medlineplus.gov/infectioncontrol.html)
+  - 金黄色葡萄球菌感染 (https://medlineplus.gov/staphylococcalinfections.html)
+参见：甲氧西林耐药金黄色葡萄球菌
+
+参考文献：
+  - 脓肿: https://skinsight.com/skin-conditions/abscess/?Imiw9cApl=1
+  - 抗菌素耐药性威胁: https://www.niaid.nih.gov/research/antimicrobial-resistance-threats
+  - 运动员：MRSA的预防与控制: https://www.cdc.gov/mrsa/prevention/athletes.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 医疗机构中耐甲氧西林金黄色葡萄球菌（MRSA）的临床概览: https://www.cdc.gov/mrsa/hcp/clinical-overview/
+  - ClinicalTrials.gov：耐甲氧西林金黄色葡萄球菌: https://clinicaltrials.gov/search?cond=%22Methicillin-Resistant+Staphylococcus+aureus%22&aggFilters=status:not%20rec
+  - 耐甲氧西林金黄色葡萄球菌（MRSA）: https://medlineplus.gov/ency/article/007261.htm
+  - 甲氧西林耐药金黄色葡萄球菌（MRSA）: https://www.cff.org/managing-cf/methicillin-resistant-staphylococcus-aureus-mrsa
+  - 耐甲氧西林金黄色葡萄球菌（MRSA）基础知识: https://www.cdc.gov/mrsa/about/
+  - 耐甲氧西林金黄色葡萄球菌（MRSA）: https://skinsight.com/disease-groups/mrsa/?Imiw9cApl
+  - 耐甲氧西林金黄色葡萄球菌（MRSA）: https://kidshealth.org/en/teens/mrsa.html
+  - MRSA（给家长的）: https://kidshealth.org/en/parents/mrsa.html
+  - MRSA感染: https://www.mayoclinic.org/diseases-conditions/mrsa/symptoms-causes/syc-20375336?p=1
+  - MRSA检测: https://medlineplus.gov/lab-tests/mrsa-tests/
+  - 鼻咽拭子: https://medlineplus.gov/lab-tests/nasal-swab/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 游泳池预防头虱、蛲虫和MRSA感染: https://www.cdc.gov/healthy-swimming/prevention/preventing-lice-pinworms-and-mrsa-at-the-pool.html
+  - 预防耐甲氧西林金黄色葡萄球菌（MRSA）: https://www.cdc.gov/mrsa/prevention/
+  - 耐甲氧西林金黄色葡萄球菌（MRSA）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Methicillin-Resistant+Staphylococcus+aureus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 幼儿园和托儿所：MRSA预防与应对: https://www.cdc.gov/mrsa/prevention/schools-and-daycares.html
+  - 流感和金黄色葡萄球菌感染: https://www.cdc.gov/flu/signs-symptoms/flustaph.html
+  - 医院内的金黄色葡萄球菌感染: https://medlineplus.gov/ency/patientinstructions/000449.htm
+  - 金黄色葡萄球菌（Staph感染）与妊娠: https://mothertobaby.org/fact-sheets/staphylococcus-aureus-pregnancy/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mrsa.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

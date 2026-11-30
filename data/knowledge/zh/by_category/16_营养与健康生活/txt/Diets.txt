@@ -1,0 +1,79 @@
+各类饮食法
+=====
+
+分类：食品与营养；健康与生活方式
+概要：许多人遵循饮食计划以减肥。一些饮食计划是流行或速效饮食，通常难以实现长期减重效果。了解哪些方法有效
+
+如果你超重或肥胖，减轻体重可以改善你的健康状况。它也可能帮助你预防与体重相关的疾病，如心脏病、糖尿病、关节炎和某些癌症。健康的饮食是减重计划的重要组成部分。它：
+
+• 可能包括水果、蔬菜、全谷物以及无脂或低脂奶制品
+
+• 可能包括瘦肉、家禽、鱼类、豆类、鸡蛋和坚果
+
+• 减少饱和脂肪、反式脂肪、胆固醇、盐（钠）和添加糖的摄入量
+
+减轻体重的关键是消耗的热量比你所摄入的要多。饮食可以通过控制分量来帮助你实现这一点。有许多不同类型的饮食。例如，地中海饮食描述了一种特定地区的传统饮食方式。而像DASH饮食计划或降低胆固醇的饮食，则是为有某些健康问题的人设计的。但它们也可能帮助你减轻体重。还有一些速效或极端节食，会严重限制热量摄入或允许食用的食物种类。虽然听起来很有吸引力，但它们通常难以实现持久减重，并且可能无法提供你的身体所需的所有营养素。
+
+除了饮食外，在日常生活中加入运动也可以帮助你减轻体重。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：减少饮食
+相关主题：
+  - 儿童营养 (https://medlineplus.gov/childnutrition.html)
+  - DASH 饮食计划 (https://medlineplus.gov/dasheatingplan.html)
+  - 糖尿病饮食 (https://medlineplus.gov/diabeticdiet.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+  - 老年人营养 (https://medlineplus.gov/nutritionforolderadults.html)
+  - 素食饮食 (https://medlineplus.gov/vegetariandiet.html)
+  - 体重管理 (https://medlineplus.gov/weightcontrol.html)
+参见：减肥；减重饮食
+
+参考文献：
+  - 每天减少500卡路里的10种方法: https://medlineplus.gov/ency/patientinstructions/000892.htm
+  - 间歇性禁食的5个问题: https://magazine.medlineplus.gov/article/5-questions-about-intermittent-fasting
+  - 美国注册饮食营养师学院: https://www.eatright.org
+  - 阿特金斯饮食：背后的真相: https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/atkins-diet/art-20048485?p=1
+  - 警惕HCG减肥产品: https://www.fda.gov/consumers/consumer-updates/avoid-dangerous-hcg-diet-products
+  - 酒精饮料的卡路里计数: https://medlineplus.gov/ency/patientinstructions/000886.htm
+  - 快餐的卡路里计数: https://medlineplus.gov/ency/patientinstructions/000887.htm
+  - 苏打水和能量饮料的热量计数: https://medlineplus.gov/ency/patientinstructions/000888.htm
+  - 碳水化合物: https://youngwomenshealth.org/guides/low-carb-diet/
+  - ClinicalTrials.gov：饮食、减重: https://clinicaltrials.gov/search?intr=diet+reducing&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：减重: https://clinicaltrials.gov/search?intr=%22weight+loss%22&aggFilters=status:not%20rec
+  - DASH饮食：梅林戴尔健康主题: https://medlineplus.gov/dasheatingplan.html
+  - 健康术语定义：营养: https://medlineplus.gov/definitions/nutritiondefinitions.html
+  - 清理你的饮食：超加工食品的弊端: https://newsinhealth.nih.gov/2024/02/dejunking-your-diet
+  - 快速减肥饮食: https://medlineplus.gov/ency/patientinstructions/000885.htm
+  - 饮食误区与事实: https://medlineplus.gov/ency/patientinstructions/000895.htm
+  - 促进健康的饮食食物: https://medlineplus.gov/ency/patientinstructions/000810.htm
+  - 破坏健康的饮食食物: https://medlineplus.gov/ency/patientinstructions/000812.htm
+  - 减肥与胆结石: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting
+  - 解毒饮食和清洁疗法有效吗？: https://newsinhealth.nih.gov/2021/12/do-detox-diets-cleanses-work
+  - 流行饮食 vs. 健康行为: https://youngwomenshealth.org/guides/fad-diets/
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食物分量：选择适合你的份量: https://www.niddk.nih.gov/health-information/weight-management/just-enough-food-portions
+  - 健康生活方式促进老年人健康: https://www.eatright.org/health/wellness/healthful-habits/healthy-weights-for-healthy-older-adults
+  - 健康食谱: https://medlineplus.gov/recipes/
+  - 无乳制品健康食谱: https://medlineplus.gov/recipes/dairy-free/
+  - 健康食谱：低钠: https://medlineplus.gov/recipes/low-sodium/
+  - 健康食谱：低脂: https://medlineplus.gov/recipes/low-fat/
+  - 素食健康食谱: https://medlineplus.gov/recipes/vegetarian/
+  - 如何应对食物渴望: https://www.eatright.org/health/wellness/healthful-habits/how-to-handle-food-cravings
+  - 控制分量（为家长提供）: https://kidshealth.org/en/parents/portions.html
+  - 低碳水化合物饮食：它能帮助你减肥吗？: https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/low-carb-diet/art-20045831?p=1
+  - 地中海饮食: https://medlineplus.gov/ency/patientinstructions/000110.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 营养与健康饮食: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/low-glycemic-index-diet/art-20048478?p=1
+  - 各类饮食法: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diet%2C+Reducing%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于营养和体育活动的一些误区: https://www.niddk.nih.gov/health-information/weight-management/myths-nutrition-physical-activity
+  - 节食还是不节食：进食时间重要吗？: https://newsinhealth.nih.gov/2019/12/fast-or-not-fast
+  - 减肥广告背后的真相: https://consumer.ftc.gov/articles/truth-behind-weight-loss-ads
+  - 超加工食品: https://medlineplus.gov/ency/article/007847.htm
+  - 减重：选择适合你的饮食计划: https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/weight-loss/art-20048466?p=1
+  - 减重与健康生活小贴士: https://www.niddk.nih.gov/health-information/community-health-outreach/healthy-living-tips
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/diets.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

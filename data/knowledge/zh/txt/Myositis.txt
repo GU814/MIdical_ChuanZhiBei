@@ -1,0 +1,62 @@
+肌炎
+===
+
+分类：骨骼、关节与肌肉
+概要：肌炎是指肌肉的炎症。两种特定类型是多发性肌炎和皮肌炎。了解肌炎的症状及其管理
+
+肌炎是指影响你用来移动身体的肌肉的炎症。受伤、感染或自身免疫疾病都可能导致肌炎。两种特定类型是多发性肌炎和皮肌炎。多发性肌炎会导致肌肉无力，通常在靠近躯干的肌肉中出现。皮肌炎则会导致肌肉无力，同时还伴有皮肤疹。
+
+肌炎的其他症状可能包括：
+
+• 走路或站立后感到疲乏
+
+• 碎步或跌倒
+
+• 吞咽或呼吸困难
+
+医生可能会通过体格检查、实验室检查、影像学检查和肌肉活检来诊断肌炎。这些疾病目前没有根治方法，但可以通过治疗症状来缓解病情。多发性肌炎和皮肌炎通常首先使用大剂量的皮质类固醇进行治疗。其他治疗选择包括药物、物理治疗、运动、热疗、辅助设备和休息。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：肌炎
+相关主题：
+  - 肌肉疾病 (https://medlineplus.gov/muscledisorders.html)
+参见：皮肌炎；多发性肌炎
+
+参考文献：
+  - ANA（抗核抗体）检测: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/
+  - 国家临床试验数据库：皮肌炎: https://clinicaltrials.gov/search?cond=%22Dermatomyositis%22&aggFilters=status:not%20rec
+  - 国家临床试验数据库：肌炎: https://clinicaltrials.gov/search?cond=%22Myositis%22&aggFilters=status:not%20rec
+  - 国家临床试验数据库：多发性肌炎: https://clinicaltrials.gov/search?cond=%22Polymyositis%22&aggFilters=status:not%20rec
+  - 结缔组织病: https://medlineplus.gov/ency/article/001223.htm
+  - 肌酸磷酸激酶检测: https://medlineplus.gov/ency/article/003503.htm
+  - 皮肌炎: https://rarediseases.info.nih.gov/diseases/6263/dermatomyositis
+  - 皮肌炎: https://medlineplus.gov/ency/article/000839.htm
+  - 少年皮肌炎: https://rheumatology.org/patients/dermatomyositis-juvenile
+  - 皮肌炎的诊断: https://www.mda.org/disease/dermatomyositis/diagnosis
+  - 皮肌炎的症状与体征: https://www.mda.org/disease/dermatomyositis/signs-and-symptoms
+  - 皮肌炎的医疗管理: https://www.mda.org/disease/dermatomyositis/medical-management
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 原发性炎症性肌病: https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies
+  - 原发性炎症性肌病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/idiopathic-inflammatory-myopathy
+  - 包括体肌炎: https://www.ninds.nih.gov/health-information/disorders/inclusion-body-myositis
+  - 包括体肌炎：诊断: https://www.mda.org/disease/inclusion-body-myositis/diagnosis
+  - 炎症性肌病: https://www.ninds.nih.gov/health-information/disorders/inflammatory-myopathies
+  - 炎症性肌病（症状/体征及常见治疗）: https://rheumatology.org/patients/inflammatory-myopathies
+  - 儿童皮肌炎（给父母的）: https://kidshealth.org/en/parents/jdm.html
+  - 代谢性肌病: https://rheumatology.org/patients/metabolic-myopathies
+  - 肌红蛋白血液检测: https://medlineplus.gov/ency/article/003663.htm
+  - 肌红蛋白尿液检测: https://medlineplus.gov/ency/article/003664.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 多发性肌炎: https://www.mayoclinic.org/diseases-conditions/polymyositis/symptoms-causes/syc-20353208?p=1
+  - 多发性肌炎（PM）：医疗管理: https://www.mda.org/disease/polymyositis/medical-management
+  - 成人多发性肌炎: https://medlineplus.gov/ency/article/000428.htm
+  - 多发性肌炎：诊断: https://www.mda.org/disease/polymyositis/diagnosis
+  - 肌炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Myositis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/myositis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

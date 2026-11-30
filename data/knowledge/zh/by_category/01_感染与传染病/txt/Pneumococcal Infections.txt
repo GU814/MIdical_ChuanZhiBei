@@ -1,0 +1,58 @@
+肺炎链球菌感染
+=======
+
+又称：肺链球菌感染
+分类：感染
+概要：肺炎是由肺炎链球菌引起的感染，可轻可重。最常见的感染类型为脑膜炎、败血症、肺炎及耳部和鼻窦感染
+
+肺炎链球菌是一种链球菌细菌。细菌通过与生病的人接触或通过健康但携带细菌（位于鼻后部）的人传播。肺炎链球菌感染可以是轻微的也可以是严重的。最常见的感染类型有：
+
+• 耳部感染
+
+• 鼻窦炎
+
+• 肺炎
+
+• 脓毒症
+
+• 脑膜炎
+
+诊断方法取决于感染部位。医生会进行体格检查并询问你的病史。可能需要进行血液、影像学检查或实验室检查。治疗通常使用抗生素。疫苗可以预防肺炎链球菌感染。有两种疫苗，一种适用于婴儿和幼儿，另一种适用于高风险人群，包括65岁以上的老年人、患有慢性疾病或免疫系统较弱的人、吸烟者、哮喘患者以及长期居住在护理机构的人。
+
+疾病控制与预防中心（CDC）
+
+MeSH：肺炎链球菌感染
+相关主题：
+  - 脑膜炎 (https://medlineplus.gov/meningitis.html)
+  - 肺炎 (https://medlineplus.gov/pneumonia.html)
+  - 脓毒症 (https://medlineplus.gov/sepsis.html)
+  - 鼻窦炎 (https://medlineplus.gov/sinusitis.html)
+  - 链球菌感染 (https://medlineplus.gov/streptococcalinfections.html)
+参见：肺链球菌感染
+
+参考文献：
+  - 关于肺炎球菌病: https://www.cdc.gov/pneumococcal/about/
+  - 抗生素：梅林达普斯健康专题: https://medlineplus.gov/antibiotics.html
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - 临床试验数据库：肺炎球菌感染: https://clinicaltrials.gov/search?cond=%22Pneumococcal+Infections%22&aggFilters=status:not%20rec
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 肺炎链球菌结合疫苗：您需要了解的内容: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/pcv.pdf
+  - 肺炎球菌病监测与趋势: https://www.cdc.gov/pneumococcal/php/surveillance/
+  - 肺链球菌疾病症状与并发症: https://www.cdc.gov/pneumococcal/signs-symptoms/
+  - 肺链球菌疾病检查: https://medlineplus.gov/lab-tests/pneumococcal-disease-tests/
+  - 肺链球菌疾病：病因及传播方式: https://www.cdc.gov/pneumococcal/causes/
+  - 肺炎链球菌性脑膜炎: https://medlineplus.gov/ency/article/000607.htm
+  - 肺炎链球菌多糖疫苗（PPSV23）：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/ppv.pdf
+  - 肺链球菌疫苗接种: https://www.cdc.gov/pneumococcal/vaccines/
+  - 肺炎链球菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pneumococcal+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 分泌物革兰氏染色: https://medlineplus.gov/ency/article/003765.htm
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 您孩子的疫苗：肺炎链球菌疫苗（PCV，PPSV）: https://kidshealth.org/en/parents/pneumococcal-vaccine.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pneumococcalinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

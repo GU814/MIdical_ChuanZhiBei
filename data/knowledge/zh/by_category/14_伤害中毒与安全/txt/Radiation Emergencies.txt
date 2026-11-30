@@ -1,0 +1,35 @@
+放射紧急情况
+======
+
+分类：灾害
+概要：放射紧急情况涉及大量辐射暴露。了解应对可能情况的方法并制定灾难计划
+
+辐射是一种能量。人们每天都会从诸如阳光等来源接触到少量的辐射。辐射紧急情况涉及较大的辐射量，可能由以下原因引起：
+
+• 污染炸弹 - 爆炸物与放射性粉末的混合
+
+• 核弹爆炸后的放射性尘埃
+
+• 核反应堆或核武器工厂的意外泄漏
+
+短时间内接触到大量辐射可能会造成烧伤或辐射病。如果暴露量足够大，还可能导致早衰甚至死亡。
+
+虽然在辐射紧急情况下无法保证安全，但你可以采取措施保护自己。你应该制定一个灾难计划。做好准备可以帮助减少恐惧、焦虑和损失。如果你确实经历了灾难，感到压力是正常的。你可能需要帮助找到应对的方法。
+
+疾病控制与预防中心（CDC）
+
+MeSH：放射性危险释放
+参见：人为灾难
+
+参考文献：
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 辐射紧急情况常见问题: https://www.cdc.gov/radiation-emergencies/faq/
+  - 放射紧急情况: https://pubmed.ncbi.nlm.nih.gov/?term=%22Radioactive+Hazard+Release%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射紧急情况: https://www.cdc.gov/radiation-emergencies/index.html
+  - 辐射防护: https://www.epa.gov/radiation
+  - 污染与暴露的区别: https://www.cdc.gov/radiation-emergencies/causes/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/radiationemergencies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

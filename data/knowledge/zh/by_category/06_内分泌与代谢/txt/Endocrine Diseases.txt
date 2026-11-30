@@ -1,0 +1,93 @@
+内分泌疾病
+=====
+
+分类：内分泌系统
+概要：内分泌系统有八大主要腺体产生激素。糖尿病是美国最常见的内分泌疾病
+
+你的内分泌系统包括身体内分布的八大腺体。这些腺体产生激素。激素是化学信使，通过血液循环到达组织或器官。激素作用缓慢，影响从头到脚的身体各个过程，包括：
+
+• 生长和发育
+
+• 代谢 - 消化、排泄、呼吸、血液循环和维持体温
+
+• 性功能
+
+• 生殖
+
+• 心情
+
+如果你的激素水平过高或过低，可能会出现激素障碍。如果身体对激素的反应与正常情况不符，也会发生激素疾病。压力、感染以及血液中水与电解质平衡的变化也可能影响激素水平。
+
+在美国，最常见的内分泌疾病是糖尿病。还有许多其他疾病。它们通常通过控制体内激素的产生量来治疗。如果问题是激素过少，激素补充剂可以帮助。
+
+MeSH：内分泌系统疾病
+相关主题：
+  - 艾迪生病 (https://medlineplus.gov/addisondisease.html)
+  - 肾上腺疾病 (https://medlineplus.gov/adrenalglanddisorders.html)
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+  - 生长障碍 (https://medlineplus.gov/growthdisorders.html)
+  - 激素 (https://medlineplus.gov/hormones.html)
+  - 胰腺疾病 (https://medlineplus.gov/pancreaticdiseases.html)
+  - 甲状旁腺疾病 (https://medlineplus.gov/parathyroiddisorders.html)
+  - 垂体疾病 (https://medlineplus.gov/pituitarydisorders.html)
+  - 甲状腺疾病 (https://medlineplus.gov/thyroiddiseases.html)
+参见：多发内分泌腺瘤病
+
+参考文献：
+  - 17-β羟类固醇脱氢酶3缺乏症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/17-beta-hydroxysteroid-dehydrogenase-3-deficiency
+  - 46,XX性别发育差异：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/46xx-testicular-difference-of-sex-development/
+  - 5-α还原酶缺乏症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/5-alpha-reductase-deficiency
+  - 酯酶缺乏症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/aromatase-deficiency
+  - 雌激素过多综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/aromatase-excess-syndrome
+  - 自身免疫性多内分泌腺病-慢性黏膜念珠菌病-毛发异常症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/autoimmune-polyendocrinopathy-candidiasis-ectodermal-dystrophy
+  - 双酚A(BPA): https://www.niehs.nih.gov/health/topics/agents/sya-bpa
+  - 卡尼综合征（CNC）: https://www.cancer.org/cancer/risk-prevention/genetics/family-cancer-syndromes/carney-syndrome.html
+  - 中枢性性早熟: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/central-precocious-puberty/
+  - 儿童多发内分泌腺瘤病1型(MEN1)综合征: https://www.cancer.gov/types/multiple-endocrine-neoplasia/men-type-1-childhood
+  - 儿童多发内分泌腺瘤病2型(MEN2)综合征: https://www.cancer.gov/types/multiple-endocrine-neoplasia/men-type-2-childhood
+  - ClinicalTrials.gov: 内分泌系统疾病: https://clinicaltrials.gov/search?cond=%22Endocrine+System+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 多发内分泌腺瘤: https://clinicaltrials.gov/search?cond=%22Multiple+Endocrine+Neoplasia%22&aggFilters=status:not%20rec
+  - 细胞色素P450还原酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cytochrome-p450-oxidoreductase-deficiency
+  - 性发育差异: https://medlineplus.gov/ency/article/001669.htm
+  - 内分泌疾病: https://www.niddk.nih.gov/health-information/endocrine-diseases
+  - 内分泌干扰物: https://www.niehs.nih.gov/health/topics/agents/endocrine
+  - 内分泌腺: https://medlineplus.gov/ency/article/002351.htm
+  - 内分泌腺: https://medlineplus.gov/ency/anatomyvideos/000048.htm
+  - 内分泌系统: https://kidshealth.org/en/parents/endocrine-system.html
+  - 内分泌系统（给青少年）: https://kidshealth.org/en/teens/endocrine.html
+  - 内分泌干扰化学物质(EDCs): https://www.endocrine.org/patient-engagement/endocrine-library/edcs
+  - 家族性男性限局性性早熟: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-male-limited-precocious-puberty
+  - 寻找内分泌科医生: https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory
+  - 胃泌素检测: https://medlineplus.gov/ency/article/003697.htm
+  - 胰高血糖素检测: https://medlineplus.gov/ency/article/003716.htm
+  - 高胰岛素血症：是糖尿病吗？: https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/expert-answers/hyperinsulinemia/faq-20058488?p=1
+  - 低性腺功能: https://medlineplus.gov/ency/article/001195.htm
+  - 男性低性腺功能: https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism
+  - 促性腺激素释放激素(GnRH)兴奋试验中的低促性腺激素性腺功能减退: https://medlineplus.gov/ency/article/000390.htm
+  - 艾拉森综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/isolated-growth-hormone-deficiency
+  - 卡兰姆综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kallmann-syndrome
+  - 睾丸细胞发育不全: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/leydig-cell-hypoplasia
+  - 促性腺激素释放激素(GnRH)兴奋试验中的LH反应: https://medlineplus.gov/ency/article/003709.htm
+  - 男性低性腺功能: https://www.mayoclinic.org/diseases-conditions/male-hypogonadism/symptoms-causes/syc-20354881?p=1
+  - 麦考布-阿尔布莱特综合征: https://medlineplus.gov/ency/article/001217.htm
+  - 麦考布-阿尔布莱特综合征：梅林普lus遗传学: https://medlineplus.gov/genetics/condition/mccune-albright-syndrome
+  - 多发内分泌腺瘤(MEN)I型: https://medlineplus.gov/ency/article/000398.htm
+  - 多发内分泌腺瘤(MEN)II型: https://medlineplus.gov/ency/article/000399.htm
+  - 多发内分泌腺瘤(MEN)综合征: https://www.cancer.gov/types/multiple-endocrine-neoplasia
+  - 原发性内分泌肿瘤I型: https://www.niddk.nih.gov/health-information/endocrine-diseases/multiple-endocrine-neoplasia-type-1
+  - 多发内分泌腺瘤: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/multiple-endocrine-neoplasia
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 内分泌干扰概述: https://www.epa.gov/endocrine-disruption/overview-endocrine-disruption
+  - 内分泌系统概述: https://www.epa.gov/endocrine-disruption/overview-endocrine-system
+  - 内分泌疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Endocrine+System+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - Swyer综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/swyer-syndrome
+  - 什么是儿科内分泌学家？: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Endocrinologist.aspx
+  - Woodhouse-Sakati综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/woodhouse-sakati-syndrome
+  - 你的内分泌系统（给孩子的）: https://kidshealth.org/en/kids/endocrine.html
+  - 哲洛宁-埃利森综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/zollinger-ellison-syndrome
+  - 哲洛宁-埃利森综合征: https://medlineplus.gov/ency/article/000325.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/endocrinediseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

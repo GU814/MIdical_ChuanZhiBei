@@ -1,0 +1,80 @@
+孤独症谱系障碍（自闭症）
+============
+
+又称：自闭症谱系障碍；发育迟缓（PDD）
+分类：儿童与青少年；心理健康与行为
+概要：了解自闭症谱系障碍的症状、病因、治疗及其他相关问题
+
+孤独症谱系障碍（ASD）是一种神经发育障碍，通常在儿童早期开始并持续终生。它会影响一个人的行为、互动方式、沟通能力和学习能力。它包括以前被称为阿斯伯格综合征和广泛性发育障碍的病症。
+
+由于ASD患者症状范围广泛，因此被称为“谱系”障碍。他们可能与你交流有困难，或者在交谈时不会看你的眼睛。他们还可能有狭窄的兴趣和重复行为。他们可能会花大量时间整理东西，或者反复说同一句话。他们有时似乎生活在自己的世界里。
+
+在常规儿童体检中，医护人员应检查孩子的发育情况。如果发现ASD的迹象，孩子将接受全面评估。这可能包括由专家团队进行的各种检查和评估以做出诊断。
+
+目前尚不清楚ASD的具体病因。研究表明，基因和环境都起着重要作用。
+
+目前没有统一的ASD治疗方法。有许多方法可以提高孩子的成长和学习新技能的能力。早期干预通常能取得更好的效果。治疗方法包括行为和沟通疗法、技能培训以及控制症状的药物。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：孤独症谱系障碍（自闭症）
+相关主题：
+  - 儿童行为障碍 (https://medlineplus.gov/childbehaviordisorders.html)
+  - 儿童发展 (https://medlineplus.gov/childdevelopment.html)
+  - 脆性X综合征 (https://medlineplus.gov/fragilexsyndrome.html)
+参见：阿斯伯格综合征；自闭症；广泛性发育障碍
+
+参考文献：
+  - 16p11.2缺失综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/16p112-deletion-syndrome
+  - 自闭症谱系障碍的6个关键事实: https://magazine.medlineplus.gov/article/6-key-facts-about-autism-spectrum-disorder
+  - 自闭症简介: https://www.genome.gov/Genetic-Disorders/Autism
+  - ADNP综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/adnp-syndrome
+  - 自闭症: https://www.niehs.nih.gov/health/topics/conditions/autism
+  - 孤独症谱系障碍（自闭症）: https://kidshealth.org/en/teens/autism.html
+  - 自闭症谱系障碍: https://medlineplus.gov/ency/article/001526.htm
+  - 孤独症谱系障碍（自闭症）: https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder
+  - 自闭症谱系障碍（ASD）: https://www.nichd.nih.gov/health/topics/autism
+  - 自闭症谱系障碍筛查: https://medlineplus.gov/lab-tests/autism-spectrum-disorder-asd-screening/
+  - 自闭症谱系障碍-阿斯伯格综合症: https://medlineplus.gov/ency/article/001549.htm
+  - 自闭症谱系障碍-儿童解体障碍: https://medlineplus.gov/ency/article/001535.htm
+  - 自闭症谱系障碍：儿童的沟通问题: https://www.nidcd.nih.gov/health/autism-spectrum-disorder-communication-problems-children
+  - 自闭症谱系障碍：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/autism-spectrum-disorder
+  - 自闭症：成人诊断的挑战与机遇: https://www.health.harvard.edu/mind-and-mood/autism-the-challenges-and-opportunities-of-an-adult-diagnosis
+  - 中心疾病控制与预防中心的发展里程碑: https://www.cdc.gov/act-early/milestones/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：阿斯伯格综合症: https://clinicaltrials.gov/search?cond=%22Asperger+Syndrome%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：自闭症谱系障碍: https://clinicaltrials.gov/search?cond=%22Autism+Spectrum+Disorder%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：孤独症: https://clinicaltrials.gov/search?cond=%22Autistic+Disorder%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：广泛性发育障碍儿童: https://clinicaltrials.gov/search?cond=%22Child+Development+Disorders,+Pervasive%22&aggFilters=status:not%20rec
+  - 自闭症谱系障碍的数据与统计: https://www.cdc.gov/autism/data-research/
+  - 接受自闭症诊断有助于家庭掌握主动权: https://magazine.medlineplus.gov/article/embracing-autism-diagnosis-helps-family-take-charge
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 关于自闭症谱系障碍的常见问题: https://www.cdc.gov/autism/faq/
+  - 我如何帮助自闭症患者？: https://kidshealth.org/en/teens/help-autism.html
+  - 自闭症患者如何建立友谊: https://kidshealth.org/en/kids/autism-friends.html
+  - 个别化教育计划（IEPs）: https://kidshealth.org/en/parents/iep.html
+  - 疫苗与自闭症之间是否存在关联？: https://kidshealth.org/en/parents/autism-studies.html
+  - MBD5相关神经发育障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mbd5-associated-neurodevelopmental-disorder
+  - 美国国家精神卫生研究所: https://www.nimh.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 新诊断的自闭症: https://autismsociety.org/resources/new-autism-diagnosis/
+  - 自闭症谱系障碍患儿的营养: https://www.eatright.org/health/health-conditions/intellectual-and-developmental-disabilities/nutrition-for-your-child-with-autism-spectrum-disorder-asd
+  - 职业治疗: https://www.autismspeaks.org/occupational-therapy
+  - 心理学家查找器: https://locator.apa.org/?partner=nlm
+  - PTEN基因检测: https://medlineplus.gov/lab-tests/pten-genetic-test/
+  - 孤独症谱系障碍（自闭症）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Autism+Spectrum+Disorder%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 识别自闭症的筛查和诊断: https://autismsociety.org/screening-diagnosis/
+  - 自闭症谱系障碍的筛查: https://www.cdc.gov/autism/diagnosis/
+  - 自闭症谱系障碍的症状: https://www.cdc.gov/autism/signs-symptoms/
+  - 蒂莫西综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/timothy-syndrome
+  - 自闭症谱系障碍的治疗与干预: https://www.cdc.gov/autism/treatment/
+  - 自闭症的治疗方法有哪些？: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments
+  - 你该如何表达：给自闭症青少年的回答: https://kidshealth.org/en/teens/autism-conversation.html
+  - 白-斯敦综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/white-sutton-syndrome
+  - 如果担心发育问题，为何要早期行动？: https://www.cdc.gov/act-early/families/why-act-early.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/autismspectrumdisorder.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

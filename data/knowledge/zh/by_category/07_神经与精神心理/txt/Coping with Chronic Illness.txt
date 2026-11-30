@@ -1,0 +1,41 @@
+应对慢性疾病
+======
+
+分类：心理健康与行为
+概要：慢性疾病会导致压力、焦虑和愤怒。寻求帮助并重新获得控制非常重要。了解应对慢性疾病的方法
+
+患有长期或慢性疾病会以多种方式扰乱你的生活。你可能会经常感到疲劳和疼痛。疾病可能会影响你的外貌或身体能力及独立性。你可能无法工作，导致经济问题。对于儿童来说，慢性疾病可能会令人害怕，因为他们可能不明白为什么会发生这种情况。
+
+这些变化可能会引起压力、焦虑和愤怒。如果出现这种情况，寻求帮助是很重要的。经过培训的心理咨询师可以帮助你制定策略，重新获得控制感。支持小组也可能有所帮助。你会发现你并不孤单，并且可能会学到一些新的应对技巧。
+
+如果你更多地了解自己的疾病，可能有助于更好地管理它。确保评估找到的信息是否可靠非常重要。同时，找到一个你可以信任的医护人员也很重要。
+
+MeSH：慢性疾病
+相关主题：
+  - 癌症——与癌症共存 (https://medlineplus.gov/cancerlivingwithcancer.html)
+  - 慢性疼痛 (https://medlineplus.gov/chronicpain.html)
+  - 携带HIV的生活 (https://medlineplus.gov/livingwithhiv.html)
+参见：慢性疾病应对
+
+参考文献：
+  - 照顾患有严重或慢性疾病的儿童: https://kidshealth.org/en/parents/system/ill/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：慢性病: https://clinicaltrials.gov/search?cond=%22Chronic+Disease%22&aggFilters=status:not%20rec
+  - 慢性疾病的诊断应对: https://www.apa.org/topics/chronic-illness/coping-diagnosis?partner=nlm
+  - 基于证据的慢性疾病自我管理教育项目: https://www.ncoa.org/article/evidence-based-chronic-disease-self-management-education-programs/
+  - 我如何使用远程医疗管理慢性疾病？: https://telehealth.hhs.gov/patients/how-can-i-use-telehealth-manage-chronic-conditions
+  - 如何帮助患有慢性疾病的挚友或亲人: https://www.apa.org/topics/chronic-illness/help?partner=nlm
+  - 慢性疾病的日常生活: https://www.cdc.gov/chronic-disease/living-with/index.html
+  - 慢性疾病的日常生活 - 应对情绪: https://medlineplus.gov/ency/patientinstructions/000601.htm
+  - 慢性疾病的日常生活 - 寻求他人帮助: https://medlineplus.gov/ency/patientinstructions/000602.htm
+  - 多种健康问题的应对：老年人应知事项: https://www.healthinaging.org/tools-and-tips/tip-sheet-living-multiple-health-problems-what-older-adults-should-know
+  - 自然灾害后慢性疾病的管理: https://www.cdc.gov/natural-disasters/media/pdfs/2024/managing-chronic-conditions-after-natural-disaster-508.pdf
+  - 诊断后的下一步：寻找信息和支持: https://www.ahrq.gov/questions/resources/diagnosis/index.html
+  - 应对慢性疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Chronic+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老年人最常见的10种慢性疾病: https://www.ncoa.org/article/the-top-10-most-common-chronic-conditions-in-older-adults/
+  - 慢性疾病与抑郁的关系: https://www.nimh.nih.gov/health/publications/chronic-illness-mental-health
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/copingwithchronicillness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

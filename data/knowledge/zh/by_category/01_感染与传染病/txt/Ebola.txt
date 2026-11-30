@@ -1,0 +1,107 @@
+埃博拉
+===
+
+又称：埃博拉病；埃博拉出血热；埃博拉病毒病
+分类：感染
+概要：埃博拉是一种出血热，由几种不同的埃博拉病毒引起，是一种罕见且通常致命的疾病。了解治疗方法和预防措施
+
+什么是埃博拉？
+
+埃博拉，也称为埃博拉病毒病（EVD），是一种出血热。这是一种罕见且常致命的疾病。它由几种不同的埃博拉病毒引起。埃博拉偶尔会爆发，主要发生在非洲。
+
+埃博拉是如何传播的？
+
+研究人员认为，病毒最初是通过感染动物传播给人类的。埃博拉随后可以通过直接接触传播给其他人：
+
+• 感染埃博拉病毒的人或已故者的血液或其他体液。
+
+• 被感染埃博拉病毒的人或已故者体液污染的物品（如衣物、床单、针头和医疗设备）。
+
+• 从已康复但仍然携带病毒的男性通过口交、阴道交或肛交传播的精液。即使感染者不再出现症状，病毒仍可能存在于精液和其他体液中。
+
+当人们感染埃博拉病毒后，并不会立即出现任何迹象或症状。在出现症状之前，他们无法将病毒传染给他人。
+
+埃博拉的症状有哪些？
+
+从接触埃博拉病毒到出现症状的时间可能为2至21天，平均大约8至10天。常见症状包括：
+
+• 发热
+
+• 头痛
+
+• 关节和肌肉疼痛
+
+• 乏力和疲乏
+
+• 喉咙痛
+
+• 消化系统症状，包括腹痛、腹泻和呕吐
+
+• 食欲下降
+
+• 无明显原因的出血或瘀伤
+
+其他症状可能包括皮疹、红眼和打嗝。
+
+如何诊断埃博拉？
+
+埃博拉的早期症状与其他常见疾病相似，这使得在感染后几天内诊断埃博拉变得困难。如果一个人出现埃博拉的症状并且可能接触过病毒，医护人员可以进行血液检查以检测埃博拉。从症状开始到血液检查中出现埃博拉迹象可能需要几天时间。
+
+埃博拉的治疗方法有哪些？
+
+在美国，有两种被批准用于治疗由特定类型病毒（扎伊尔埃博拉病毒）引起的埃博拉病的药物。这些药物尚未被评估用于治疗其他类型的埃博拉病毒感染。
+
+即使没有治疗埃博拉病的药物，仍可以提供支持性护理。这种护理可以提高生存机会，尤其是在早期提供时。支持性护理包括：
+
+• 补充液体和电解质
+
+• 使用药物维持血压、减少呕吐和腹泻，并管理发热和疼痛
+
+• 提供氧气
+
+• 治疗任何其他并发症或感染
+
+康复者可能会在之后出现副作用，如疲乏、肌肉酸痛、眼和视力问题以及胃痛。
+
+埃博拉病可以预防吗？
+
+在美国，有一种疫苗被批准用于预防由特定类型埃博拉病毒（扎伊尔埃博拉病毒）引起的埃博拉病。这种疫苗可能提供给将要或可能治疗埃博拉病患者以及在实验室处理活体埃博拉病毒的医护人员。
+
+如果你居住在或计划前往可能存在埃博拉病毒的地区，可以通过避免接触以下内容来保护自己：
+
+• 病人血液和体液
+
+• 从康复者身上获得的精液，在精液中病毒检测结果为阴性之前
+
+• 可能被病人血液或体液污染的物品
+
+• 果蝠、森林羚羊和非人灵长类动物（如猴子和黑猩猩），包括它们的血液、体液或肉
+
+疾病控制与预防中心（CDC）
+
+MeSH：埃博拉病毒；埃博拉疫苗；埃博拉出血热
+相关主题：
+  - 出血热 (https://medlineplus.gov/hemorrhagicfevers.html)
+
+参考文献：
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：埃博拉疫苗: https://clinicaltrials.gov/search?cond=%22Ebola+Vaccines%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：埃博拉病毒: https://clinicaltrials.gov/search?cond=%22Ebolavirus%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：出血热，埃博拉: https://clinicaltrials.gov/search?cond=%22Hemorrhagic+Fever,+Ebola%22&aggFilters=status:not%20rec
+  - 埃博拉（给父母的）: https://kidshealth.org/en/parents/ebola.html
+  - 埃博拉疾病: https://www.who.int/news-room/fact-sheets/detail/ebola-disease
+  - 埃博拉疾病基础知识: https://www.cdc.gov/ebola/about/
+  - 埃博拉传播：埃博拉可以通过空气传播吗？: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/expert-answers/can-ebola-spread-through-air/faq-20115575?p=1
+  - 埃博拉疫苗：你需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/ebola.pdf
+  - 埃博拉病毒病: https://medlineplus.gov/ency/article/001339.htm
+  - 美国埃博拉疫情事实: https://www.cdc.gov/ebola/hcp/communication-resources/facts-about-ebola-in-the-u-s.html
+  - 埃博拉疾病如何传播: https://www.cdc.gov/ebola/causes/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 爆发历史: https://www.cdc.gov/ebola/outbreaks/
+  - 埃博拉: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hemorrhagic+Fever%2C+Ebola%22%5Bmajr%3Anoexp%5D+OR+%22Ebola+Vaccines%22%5Bmajr%3Anoexp%5D+OR+%22Ebolavirus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 埃博拉疾病的体征与症状: https://www.cdc.gov/ebola/signs-symptoms/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ebola.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

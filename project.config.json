@@ -1,0 +1,27 @@
+{
+  "miniprogramRoot": "miniapp/dist/",
+  "projectname": "知况-医学问诊智能体",
+  "description": "小程序代码位于 miniapp/（Taro，构建产物在 miniapp/dist）。此文件仅为兼容「在仓库根目录打开开发者工具」的情况：根目录无 app.json，必须显式指向产物目录，否则会报「在项目根目录未找到 app.json」。推荐做法仍是直接把 miniapp 目录作为项目打开。",
+  "setting": {
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "uglifyFileName": false,
+    "enhance": true,
+    "packNpmRelationList": [],
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    },
+    "useCompilerPlugins": false
+  },
+  "compileType": "miniprogram",
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "appid": "wx888a3e0c2a627881",
+  "editorSetting": {}
+}

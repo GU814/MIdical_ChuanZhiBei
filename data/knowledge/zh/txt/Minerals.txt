@@ -1,0 +1,62 @@
+矿物质
+===
+
+分类：食品与营养
+概要：你的身体利用矿物质构建骨骼、制造激素并调节心跳。了解不同类型的矿物质及其获取方式
+
+矿物质对保持身体健康非常重要。你的身体利用矿物质来完成许多不同的工作，包括让骨骼、肌肉、心脏和脑部正常运作。矿物质还参与酶和激素的生成。
+
+矿物质可以分为两大类：宏量矿物质和微量元素。你需要较多的宏量矿物质，它们包括钙、磷、镁、钠、钾、氯和硫。你只需要少量的微量元素，它们包括铁、锰、铜、碘、锌、钴、氟和硒。
+
+大多数人通过食用各种食物可以获得所需的矿物质。在某些情况下，医生可能会建议服用矿物质补充剂。患有某些健康问题或服用某些药物的人可能需要减少某种矿物质的摄入量。例如，慢性肾病患者需要限制高钾食物的摄入。
+
+MeSH：矿物质
+相关主题：
+  - 抗氧化剂 (https://medlineplus.gov/antioxidants.html)
+  - 钙 (https://medlineplus.gov/calcium.html)
+  - 膳食补充剂 (https://medlineplus.gov/dietarysupplements.html)
+  - 水与电解质平衡 (https://medlineplus.gov/fluidandelectrolytebalance.html)
+  - 铁 (https://medlineplus.gov/iron.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+  - 钾 (https://medlineplus.gov/potassium.html)
+  - 钠 (https://medlineplus.gov/sodium.html)
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+参见：铬；铜；镁；磷；硒；锌
+
+参考文献：
+  - 饮食中的氯: https://medlineplus.gov/ency/article/002417.htm
+  - 铬: https://ods.od.nih.gov/factsheets/Chromium-Consumer/
+  - 饮食中的铬: https://medlineplus.gov/ency/article/002418.htm
+  - ClinicalTrials.gov：矿物质: https://clinicaltrials.gov/search?term=%22Mineral+Supplements%22+OR+%22Mineral+Deficiency%22+OR+Microminerals+OR+%22Trace+Minerals%22&aggFilters=status:not%20rec
+  - 饮食中的铜: https://medlineplus.gov/ency/article/002419.htm
+  - 健康术语定义：矿物质: https://medlineplus.gov/definitions/mineralsdefinitions.html
+  - 膳食补充剂标签数据库（DSLD）: https://dsld.od.nih.gov/
+  - 金属吸收障碍: https://www.chop.edu/conditions-diseases/disorders-metal-absorption
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 氟: https://ods.od.nih.gov/factsheets/Fluoride-Consumer/
+  - 饮食中的氟化物: https://medlineplus.gov/ency/article/002420.htm
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 碘: https://ods.od.nih.gov/factsheets/Iodine-Consumer/
+  - 饮食中的碘: https://medlineplus.gov/ency/article/002421.htm
+  - 镁: https://ods.od.nih.gov/factsheets/Magnesium-Consumer/
+  - 饮食中的镁: https://medlineplus.gov/ency/article/002423.htm
+  - 锰: https://ods.od.nih.gov/factsheets/Manganese-Consumer/
+  - 矿物质: https://kidshealth.org/en/kids/minerals.html
+  - 矿物质：它们的作用，如何获取: https://www.texasheart.org/heart-health/heart-information-center/topics/minerals-what-they-do-where-to-get-them/
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 矿物质概述: https://www.merckmanuals.com/home/disorders-of-nutrition/minerals/overview-of-minerals
+  - 饮食中的磷: https://medlineplus.gov/ency/article/002424.htm
+  - 矿物质: https://pubmed.ncbi.nlm.nih.gov/?term=%22Minerals%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 硒: https://ods.od.nih.gov/factsheets/Selenium-Consumer/
+  - 饮食中的硒: https://medlineplus.gov/ency/article/002414.htm
+  - 微量元素：它们的作用和来源: https://www.texasheart.org/heart-health/heart-information-center/topics/trace-elements/
+  - 维生素与矿物质: https://kidshealth.org/en/teens/vitamins-minerals.html
+  - 维生素与矿物质：如何获取所需: https://familydoctor.org/vitamins-and-minerals-how-to-get-what-you-need/
+  - 锌: https://ods.od.nih.gov/factsheets/Zinc-Consumer/
+  - 饮食中的锌: https://medlineplus.gov/ency/article/002416.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/minerals.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

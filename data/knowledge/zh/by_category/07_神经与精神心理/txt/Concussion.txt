@@ -1,0 +1,86 @@
+脑震荡
+===
+
+又称：Brain concussion 脑震荡
+分类：脑与神经；损伤与创伤
+概要：脑震荡是一种轻微的脑部损伤，由于头部受到打击或撞击引起。症状可能不会立即显现。了解何时就医
+
+脑震荡是一种脑损伤。它涉及大脑功能的短暂丧失。当头部或身体受到撞击，导致头部和大脑快速前后移动时就会发生。这种突然的移动会使大脑在颅骨内碰撞或扭曲，从而在大脑中产生化学变化。有时还会拉伸并损伤脑细胞。
+
+有时人们会称脑震荡为“轻微”的脑损伤。虽然脑震荡可能不会危及生命，但它们仍然可能是严重的。
+
+脑震荡是运动损伤中最常见的一种类型。其他导致脑震荡的原因包括头部受到打击、摔倒时碰头、剧烈摇晃以及车祸。
+
+脑震荡的症状可能不会立即出现；它们可能在受伤几天或几周后才开始显现。症状可能包括头痛或颈部疼痛。你可能会感到恶心、耳鸣、头晕或疲劳。在受伤后的几天或几周内，你可能会感觉迷糊或不像是平常的自己。如果任何症状加重，或者出现更严重的症状如：
+
+• 抽搐或癫痫发作
+
+• 昏昏欲睡或无法唤醒
+
+• 头痛加剧且持续不退
+
+• 肢体无力、麻木或协调能力下降
+
+• 反复呕吐或恶心
+
+• 混乱
+
+• 说话含糊不清
+
+• 意识丧失
+
+医护人员会通过体检和询问你的受伤情况来诊断脑震荡。你很可能会接受神经学检查，这会检查你的视力、平衡、协调能力和反射。医护人员还会评估你的记忆力和思维能力。在某些情况下，你可能还需要进行大脑扫描，如CT扫描或MRI。扫描可以检查大脑内的出血或炎症，以及是否有颅骨骨折（颅骨破裂）。
+
+大多数人在脑震荡后可以完全恢复，但需要一定的时间。脑震荡后休息非常重要，因为它有助于大脑恢复。最初，你可能需要限制体力活动或需要大量集中注意力的活动，比如学习、使用电脑或玩视频游戏。进行这些活动可能会导致脑震荡症状（如头痛或疲劳）再次出现或加重。只有当医护人员说可以了，你才能慢慢恢复正常活动。
+
+疾病控制与预防中心（CDC）
+
+MeSH：脑震荡
+相关主题：
+  - 头部损伤 (https://medlineplus.gov/headinjuries.html)
+  - 创伤性脑损伤 (https://medlineplus.gov/traumaticbraininjury.html)
+参见：脑震荡；脑损伤
+
+参考文献：
+  - 父母应知的5件事关于脑震荡: https://magazine.medlineplus.gov/article/5-things-parents-should-know-about-concussions
+  - 脑震荡护理：不只是头部撞伤: https://newsinhealth.nih.gov/2020/05/caring-concussions
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 慢性创伤性脑病: https://www.mayoclinic.org/diseases-conditions/chronic-traumatic-encephalopathy/symptoms-causes/syc-20370921?p=1
+  - ClinicalTrials.gov：脑震荡: https://clinicaltrials.gov/search?cond=%22Brain+Concussion%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：脑损伤: https://clinicaltrials.gov/search?cond=%22Brain+Injuries%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：颅脑外伤: https://clinicaltrials.gov/search?cond=%22Craniocerebral+Trauma%22&aggFilters=status:not%20rec
+  - 脑震荡: https://www.mayoclinic.org/diseases-conditions/concussion/symptoms-causes/syc-20355594?p=1
+  - 脑震荡: https://medlineplus.gov/ency/anatomyvideos/000034.htm
+  - 成人脑震荡出院指导: https://medlineplus.gov/ency/patientinstructions/000126.htm
+  - 儿童脑震荡出院指导: https://medlineplus.gov/ency/patientinstructions/000125.htm
+  - 脑震荡基础知识: https://www.cdc.gov/heads-up/about/
+  - 成人脑震荡：您应向医生询问什么: https://medlineplus.gov/ency/patientinstructions/000212.htm
+  - 儿童脑震荡：您应向医生询问什么: https://medlineplus.gov/ency/patientinstructions/000213.htm
+  - 儿童脑震荡：症状有哪些: https://www.mayoclinic.org/diseases-conditions/concussion/expert-answers/concussion-in-children/faq-20058282?p=1
+  - 脑震荡信息单: https://www.cdc.gov/heads-up/media/pdfs/youthsports/parent_athlete_info_sheet-a.pdf
+  - 脑震荡检查: https://medlineplus.gov/lab-tests/concussion-tests/
+  - 对家长的脑震荡信息: https://kidshealth.org/en/parents/concussions.html
+  - 脑震荡主题中心: https://kidshealth.org/en/teens/center/concussions-ctr.html
+  - 运动和休闲活动数据: https://www.cdc.gov/heads-up/data/index.html
+  - 脑震荡后重返学校: https://kidshealth.org/en/teens/school-concussions.html
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 头部损伤: https://familydoctor.org/condition/head-injuries/
+  - 从脑震荡中恢复：起步指南: https://magazine.medlineplus.gov/article/a-head-start-on-concussion-recovery
+  - 妙佑医疗国际：面向教练的青年体育脑震荡在线培训: https://www.cdc.gov/heads-up/training/youth-sports.html
+  - 妙佑医疗国际：11-13岁运动员脑震荡事实单: https://www.cdc.gov/heads-up/media/pdfs/youthsports/factsheet_athletes_ages11-13-a.pdf
+  - 新的大学运动员脑震荡模型可能有助于预测更长的恢复时间: https://www.nibib.nih.gov/news-events/newsroom/new-concussion-model-college-athletes-may-help-predict-longer-recovery-times
+  - 持续性脑震荡后症状（脑震荡综合征）: https://www.mayoclinic.org/diseases-conditions/post-concussion-syndrome/symptoms-causes/syc-20353352?p=1
+  - 预防脑震荡: https://www.cdc.gov/heads-up/prevention/
+  - 预防儿童头部受伤: https://medlineplus.gov/ency/patientinstructions/000130.htm
+  - 脑震荡: https://pubmed.ncbi.nlm.nih.gov/?term=%22Brain+Concussion%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脑震荡的症状和体征: https://www.cdc.gov/heads-up/signs-symptoms/
+  - 颅骨X线检查: https://medlineplus.gov/ency/article/003802.htm
+  - 轻度TBI和脑震荡的症状: https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/
+  - 创伤性脑损伤: https://medlineplus.gov/ency/article/000799.htm
+  - 轻度TBI或脑震荡后应采取的措施: https://www.cdc.gov/traumatic-brain-injury/response/
+  - 青少年脑震荡后何时可以重返体育活动: https://kidshealth.org/en/teens/concussions-sports.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/concussion.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

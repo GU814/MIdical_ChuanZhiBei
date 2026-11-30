@@ -1,0 +1,64 @@
+胰腺炎
+===
+
+分类：消化系统
+概要：胰腺炎是胰腺的炎症。胰腺炎可以是急性的也可以是慢性的。了解更多关于胰腺炎的症状及治疗方法
+
+胰腺位于胃后方，靠近小肠的起始部分。它通过一条称为胰管的管道分泌消化液进入小肠。胰腺还会将激素胰岛素和胰高血糖素释放到血液中。
+
+胰腺炎是胰腺发炎的情况。当消化酶开始消化胰腺本身时就会发生这种情况。胰腺炎可以是急性或慢性。无论是哪种形式都很严重，可能导致并发症。
+
+急性胰腺炎突然发作，通常在几天的治疗后会好转。最常见的原因是胆石症。常见症状包括上腹部剧烈疼痛、恶心和呕吐。治疗通常是住院几天，通过静脉（IV）输液、抗生素以及止痛药来缓解疼痛。
+
+慢性胰腺炎不会痊愈或改善，会随着时间恶化并导致永久性损伤。最常见的原因是长期大量饮酒。其他原因包括囊性纤维化和其他遗传性疾病、血液中钙或脂肪水平过高、某些药物和自身免疫状况。症状包括恶心、呕吐、体重减轻和油性大便。治疗可能还包括住院几天通过静脉（IV）输液、止痛药以及营养支持。之后，你可能需要开始服用消化酶并遵循特殊饮食。戒烟和戒酒也很重要。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：胰腺炎
+相关主题：
+  - 胰腺疾病 (https://medlineplus.gov/pancreaticdiseases.html)
+参见：急性胰腺炎；慢性胰腺炎；坏死性胰腺炎
+
+参考文献：
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 腹部超声: https://medlineplus.gov/ency/article/003777.htm
+  - 急性胰腺炎: https://medlineplus.gov/ency/article/000287.htm
+  - 血清淀粉酶: https://medlineplus.gov/ency/article/003464.htm
+  - 尿淀粉酶: https://medlineplus.gov/ency/article/003607.htm
+  - 淀粉酶检测: https://medlineplus.gov/lab-tests/amylase-test/
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 胆道疾病、胆囊疾病和胆石性胰腺炎: https://gi.org/topics/biliary-tract-disorders-gallbladder-disorders-and-gallstone-pancreatitis/
+  - 慢性胰腺炎: https://medlineplus.gov/ency/article/000221.htm
+  - 临床试验：胰腺炎: https://clinicaltrials.gov/search?cond=%22Pancreatitis%22&aggFilters=status:not%20rec
+  - 临床试验：急性坏死性胰腺炎: https://clinicaltrials.gov/search?cond=%22Pancreatitis,+Acute+Necrotizing%22&aggFilters=status:not%20rec
+  - 临床试验：慢性胰腺炎: https://clinicaltrials.gov/search?cond=%22Pancreatitis,+Chronic%22&aggFilters=status:not%20rec
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 外分泌胰腺不足（EPI）: https://www.niddk.nih.gov/health-information/digestive-diseases/exocrine-pancreatic-insufficiency
+  - 遗传性胰腺炎: https://pancreasfoundation.org/pancreas-disease/familial-and-hereditary-pancreatitis/
+  - 血糖水平测试: https://medlineplus.gov/lab-tests/glucagon-blood-test/
+  - 遗传性胰腺炎：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/hereditary-pancreatitis
+  - 脂肪酶试验: https://medlineplus.gov/ency/article/003465.htm
+  - 高脂血症: https://medlineplus.gov/lab-tests/lipase-tests/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 胰腺癌疼痛治疗与管理: https://pancreasfoundation.org/patient-resources/pain-management/
+  - 胰腺假性囊肿: https://medlineplus.gov/ency/article/000272.htm
+  - 胰腺炎: https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis
+  - 胰腺炎: https://kidshealth.org/en/parents/pancreatitis.html
+  - 儿童胰腺炎: https://medlineplus.gov/ency/article/007679.htm
+  - 胰腺炎 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000201.htm
+  - 胰腺炎 - 系列: https://medlineplus.gov/ency/presentations/100149_1.htm
+  - 胰腺炎 - 胰腺炎的病因: https://familydoctor.org/condition/pancreatitis/
+  - 儿童胰腺炎: https://pancreasfoundation.org/pancreas-disease/pediatric-pancreatitis/
+  - 经皮肝穿胆道造影: https://medlineplus.gov/ency/article/003820.htm
+  - 你的胰腺的力量：保持消化液畅通: https://newsinhealth.nih.gov/2017/02/power-your-pancreas
+  - 胰腺炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pancreatitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 粪便弹性蛋白酶: https://medlineplus.gov/lab-tests/stool-elastase/
+  - 粪便中的胰蛋白酶和中性肽酶: https://medlineplus.gov/ency/article/003594.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pancreatitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

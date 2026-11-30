@@ -1,0 +1,152 @@
+脱水
+===
+
+分类：症状；代谢问题
+概要：脱水意味着你的身体缺乏足够的液体。了解脱水的症状和体征，以及如何应对
+
+脱水是什么？
+
+脱水是一种由于体内丢失过多液体而引起的情况。当你的体液流失量超过摄入量，身体缺乏足够液体正常运作时就会发生脱水。
+
+脱水的病因有哪些？
+
+你可能会因为以下原因脱水：
+
+• 腹泻
+
+• 呕吐
+
+• 出汗过多
+
+• 尿量过多，这可能是由于某些药物和疾病引起的
+
+• 发热
+
+• 没有喝足够的水或其他液体
+
+谁更容易出现脱水？
+
+某些人更容易出现脱水：
+
+• 老年人。随着年龄增长，有些人会失去对口渴的感觉，因此没有摄入足够的液体。
+
+• 婴儿和幼儿，他们更容易出现腹泻或呕吐
+
+• 患有导致尿量增多或出汗增多的慢性疾病的患者，如糖尿病、囊性纤维化或肾脏问题
+
+• 服用可能导致尿量增多或出汗增多药物的人
+
+• 在炎热天气下进行运动或户外工作的人
+
+脱水的症状有哪些？
+
+在成人中，脱水的症状包括：
+
+• 非常口渴
+
+• 口腔干燥
+
+• 尿量和汗液分泌比平时少
+
+• 尿液颜色深
+
+• 皮肤干燥
+
+• 感到疲劳
+
+• 头晕
+
+在婴儿和幼儿中，脱水的症状包括：
+
+• 口腔和舌头干燥
+
+• 哭泣但没有眼泪
+
+• 3小时内没有湿尿布
+
+• 高烧
+
+• 异常嗜睡或昏昏欲睡
+
+• 易怒
+
+• 眼睛凹陷
+
+脱水可能是轻微的，也可能是严重到危及生命的情况。如果出现以下症状，请立即寻求医疗帮助：
+
+• 混乱
+
+• 昏迷
+
+• 无尿
+
+• 心跳加快
+
+• 呼吸加快
+
+• 休克
+
+脱水如何被诊断？
+
+为了确定你是否脱水，医护人员会：
+
+• 进行体格检查
+
+• 检查生命体征
+
+• 询问你的症状
+
+医生也可能要求进行以下检查：
+
+• 血液检查以检测电解质水平，特别是钾和钠。电解质是体内具有电荷的矿物质，它们有许多重要功能，包括帮助维持体内的液体平衡。
+
+• 血液检查以检测肾脏功能。
+
+• 尿液检查以检测脱水及其原因。
+
+脱水的治疗方法是什么？
+
+脱水的治疗是补充你丢失的液体和电解质。对于轻度病例，你可能只需要多喝水。如果你丢失了电解质，运动饮料可能会有帮助。还有专为儿童设计的口服补水盐溶液，你可以不用处方购买。
+
+严重脱水可能需要在医院通过静脉注射（IV）补液加盐进行治疗。
+
+脱水可以预防吗？
+
+预防脱水的关键是确保你获得足够的液体：
+
+• 每天要喝足够的水。每个人的需要量不同，所以请咨询你的医护人员你每天应该喝多少水。
+
+• 避免饮用含糖和咖啡因的饮料。
+
+• 天气炎热时要多喝水，尤其是你在运动或户外工作时。如果你通过汗水丢失了很多矿物质，运动饮料可以帮助补充，但一些运动饮料含糖量很高，所以要小心不要喝太多。
+
+• 生病时要多喝水。如果你难以保持液体的摄入，可以尝试小口喝水或含冰块。
+
+MeSH：脱水
+相关主题：
+  - 腹泻 (https://medlineplus.gov/diarrhea.html)
+  - 水与电解质平衡 (https://medlineplus.gov/fluidandelectrolytebalance.html)
+  - 热相关疾病 (https://medlineplus.gov/heatillness.html)
+  - 恶心和呕吐 (https://medlineplus.gov/nauseaandvomiting.html)
+参见：口渴
+
+参考文献：
+  - 临床试验资料库：脱水: https://clinicaltrials.gov/search?cond=%22Dehydration%22&aggFilters=status:not%20rec
+  - 脱水: https://kidshealth.org/en/kids/dehydration.html
+  - 脱水: https://medlineplus.gov/ency/article/000982.htm
+  - 脱水: https://www.mayoclinic.org/diseases-conditions/dehydration/symptoms-causes/syc-20354086?p=1
+  - 儿童和青少年的脱水: https://kidshealth.org/en/parents/dehydration.html
+  - 孩子呕吐时预防脱水的饮料: https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Drinks-to-Prevent-Dehydration-in-a-Vomiting-Child.aspx
+  - 水与健康老龄化: https://magazine.medlineplus.gov/article/h20-for-healthy-aging
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 渗透压测定: https://medlineplus.gov/lab-tests/osmolality-tests/
+  - 脱水: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dehydration%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 运动脱水安全提示: https://www.safekids.org/sites/default/files/documents/sports/DEHYDRATION%20SAFETY%20TIP%20SHEET%202013.pdf
+  - 口渴缺失: https://medlineplus.gov/ency/article/003086.htm
+  - 口渴过度: https://medlineplus.gov/ency/article/003085.htm
+  - 如何应对脱水: https://kidshealth.org/en/parents/dehydration-sheet.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dehydration.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,60 @@
+神经管缺陷
+=====
+
+分类：脑与神经；遗传与出生缺陷
+概要：神经管缺陷是发生在大脑、脊柱或脊髓的出生缺陷。它们通常在怀孕的第一个月发生。了解如何预防这些缺陷
+
+神经管缺陷是发生在脑、脊柱或脊髓的出生缺陷。它们通常在妊娠的第一个月发生，往往在女性还不知道自己怀孕的情况下就已经发生了。最常见的两种神经管缺陷是脊柱裂和无脑儿。在脊柱裂中，胎儿的脊椎柱没有完全闭合，通常会导致下肢至少部分瘫痪。在无脑儿中，大部分大脑和头骨都没有发育，患有无脑儿的婴儿通常要么胎死腹中，要么出生后不久死亡。另一种缺陷Chiari畸形会导致脑组织延伸至脊髓内。
+
+神经管缺陷的确切病因尚不清楚。如果你有以下情况之一，患神经管缺陷的风险会增加：
+
+• 肥胖
+
+• 糖尿病控制不佳
+
+• 服用某些抗癫痫药物
+
+在怀孕前和怀孕期间摄取足够的叶酸（一种B族维生素），可以预防大多数神经管缺陷。
+
+神经管缺陷通常在婴儿出生前通过实验室或影像学检查被诊断出来。目前尚无治愈神经管缺陷的方法。出生时存在的神经损伤和功能丧失通常是永久性的。然而，多种治疗方法有时可以防止进一步的损害并帮助处理并发症。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：神经管缺陷
+相关主题：
+  - 脑畸形 (https://medlineplus.gov/brainmalformations.html)
+  - Chiari 畸形 (https://medlineplus.gov/chiarimalformation.html)
+  - 脑积水 (https://medlineplus.gov/hydrocephalus.html)
+  - 脊柱裂 (https://medlineplus.gov/spinabifida.html)
+参见：无脑儿
+
+参考文献：
+  - 关于神经管缺陷（NTDs）: https://www.nichd.nih.gov/health/topics/ntds/conditioninfo
+  - 甲胎蛋白: https://medlineplus.gov/ency/article/003573.htm
+  - 甲胎蛋白（AFP）检测: https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-test/
+  - 无脑儿: https://medlineplus.gov/ency/article/001580.htm
+  - 无脑儿: https://www.cdc.gov/birth-defects/about/anencephaly.html
+  - 无脑畸形：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/anencephaly
+  - 神经管缺陷（NTDs）相关是否有疾病或状况？: https://www.nichd.nih.gov/health/topics/ntds/conditioninfo/disorders
+  - 脑和脊髓的出生缺陷: https://www.ninds.nih.gov/health-information/disorders/birth-disorders-brain-and-spinal-cord
+  - ClinicalTrials.gov: 卡-里亚畸形: https://clinicaltrials.gov/search?cond=%22Arnold-Chiari+Malformation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：神经管缺陷: https://clinicaltrials.gov/search?cond=%22Neural+Tube+Defects%22&aggFilters=status:not%20rec
+  - 脑膜膨出: https://www.cdc.gov/birth-defects/about/encephalocele.html
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 寻找遗传咨询师: https://findageneticcounselor.nsgc.org
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 叶酸：梅林PLUS健康主题: https://medlineplus.gov/folicacid.html
+  - 医护人员如何诊断神经管缺陷（NTDs）: https://www.nichd.nih.gov/health/topics/ntds/conditioninfo/diagnosed
+  - 神经管缺陷（NTDs）的风险人群有多少？: https://www.nichd.nih.gov/health/topics/ntds/conditioninfo/risk
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 神经管缺陷: https://www.marchofdimes.org/find-support/topics/planning-baby/neural-tube-defects
+  - 神经管缺陷: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neural+Tube+Defects%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 隐性脊柱裂：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spina-bifida
+  - 脊髓栓系综合征: https://www.ninds.nih.gov/health-information/disorders/tethered-spinal-cord-syndrome
+  - 神经管缺陷（NTDs）的治疗方法: https://www.nichd.nih.gov/health/topics/ntds/conditioninfo/treatment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/neuraltubedefects.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

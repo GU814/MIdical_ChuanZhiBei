@@ -1,0 +1,37 @@
+脊髓空洞症
+=====
+
+分类：脑与神经
+概要：在脊髓空洞症中，脊髓内形成囊肿。随着时间推移，囊肿增大，破坏部分脊髓。了解其原因及治疗
+
+脊髓空洞症是一种罕见的障碍，会导致脊髓内形成囊肿。这种囊肿称为脊髓空洞（syrinx），会随着时间逐渐增大并延长，破坏脊髓的部分结构。脊髓空洞造成的损伤可能会引起以下症状：
+
+• 背部、肩膀、手臂或腿部的疼痛和无力
+
+• 头痛
+
+• 无法感知温度变化
+
+症状会根据脊髓空洞的大小和位置而有所不同。它们通常在成年早期开始出现。
+
+脊髓空洞通常是由一种称为Chiari I畸形的颅骨异常引起的。肿瘤、脑膜炎或物理创伤也可能导致此病。手术是主要治疗方法。有些人还需要将囊肿引流。药物可以帮助缓解疼痛。在某些情况下，可能没有症状，因此你可能不需要治疗。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：脊髓空洞症
+
+参考文献：
+  - ClinicalTrials.gov: 脊髓空洞症: https://clinicaltrials.gov/search?cond=%22Syringomyelia%22&aggFilters=status:not%20rec
+  - 伴Chiari畸形和脊髓空洞症的应对策略: https://asap.org/disorders/coping-with-chiari-and-syringomyelia/
+  - 脊髓空洞症患者的锻炼概念: https://asap.org/exercise-concepts-for-individuals-with-syringomyelia/
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 脊髓空洞症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Syringomyelia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脊髓空洞症: https://medlineplus.gov/ency/article/001398.htm
+  - 脊髓空洞症: https://www.ninds.nih.gov/health-information/disorders/syringomyelia
+  - 脊髓空洞症: https://www.mayoclinic.org/diseases-conditions/syringomyelia/symptoms-causes/syc-20354771?p=1
+  - 脊髓或延髓空洞: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/syrinx-of-the-spinal-cord-or-brain-stem
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/syringomyelia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

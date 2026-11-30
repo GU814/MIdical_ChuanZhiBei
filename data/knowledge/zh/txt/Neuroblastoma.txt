@@ -1,0 +1,103 @@
+神经母细胞瘤
+======
+
+分类：癌症；脑与神经
+概要：神经母细胞瘤是一种发生在肾上腺、颈部、胸部或脊髓中的神经组织的癌症，常影响儿童。了解治疗方法
+
+神经母细胞瘤是什么？
+
+神经母细胞瘤是一种起源于神经节细胞的癌症。神经节细胞是未成熟的神经组织。它们通常会发展成为功能性的神经细胞。但在神经母细胞瘤中，这些细胞会形成肿瘤。
+
+神经母细胞瘤通常起源于肾上腺。你有两个肾上腺，分别位于两个肾脏上方。肾上腺产生重要的激素，帮助控制心率、血压、血糖（血液中的糖分）以及身体对压力的反应。神经母细胞瘤也可能起源于颈部、胸部或脊髓。
+
+神经母细胞瘤的原因是什么？
+
+神经母细胞瘤是由基因变化引起的。基因变化也称为基因变异或突变。在大多数情况下，突变的原因不明。在某些其他情况下，突变会从父母遗传给子女。
+
+神经母细胞瘤的症状有哪些？
+
+神经母细胞瘤通常在儿童早期开始，有时甚至在孩子出生前就开始了。最常见的症状是由肿瘤生长时压迫周围组织或癌症扩散到骨骼所引起的。这些症状包括：
+
+• 腹部、颈部或胸部的肿块
+
+• 眼球突出
+
+• 眼周的黑圈
+
+• 骨骼疼痛
+
+• 婴儿腹部肿胀和呼吸困难
+
+• 婴儿皮肤下无痛的青紫色肿块
+
+• 肢体无力或瘫痪（丧失某部位的运动能力）
+
+如何诊断神经母细胞瘤？
+
+为了诊断神经母细胞瘤，医护人员会进行各种检查和程序，可能包括：
+
+• 病史。
+
+• 神经系统检查。
+
+• 影像学检查，如X光、CT扫描、超声检查、MRI或MIBG扫描。在MIBG扫描中，会向静脉注射少量放射性物质。它会通过血液循环并附着在任何神经母细胞瘤细胞上。扫描仪会检测这些细胞。
+
+• 血液和尿液检查。
+
+• 活检，即取出组织样本并在显微镜下检查。
+
+• 骨髓穿刺和活检，即取出骨髓、血液和一小块骨头进行测试。
+
+神经母细胞瘤的治疗方法有哪些？
+
+神经母细胞瘤的治疗方法包括：
+
+• 观察疗法，又称随访观察，是指医护人员在孩子出现症状或症状发生变化之前不给予任何治疗。
+
+• 手术
+
+• 放射治疗。
+
+• 化疗。
+
+• 高剂量化疗和伴随干细胞救援的放射治疗。孩子将接受高剂量的化疗和放射治疗，这会杀死癌细胞，但也会杀死健康细胞。因此，孩子将接受干细胞移植，通常是使用之前采集的自身干细胞进行移植，以帮助替换丢失的健康细胞。
+
+• 131I-MIBG疗法，一种带有放射性碘的治疗方法。放射性碘会聚集在神经母细胞瘤细胞中，并通过释放的辐射杀死这些细胞。
+
+• 靶向疗法，使用药物或其他物质攻击特定的癌细胞，同时较少伤害正常细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：神经母细胞瘤
+相关主题：
+  - 儿童癌症 (https://medlineplus.gov/cancerinchildren.html)
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 儿茶酚胺血液检测: https://medlineplus.gov/ency/article/003561.htm
+  - 儿茶酚胺检测: https://medlineplus.gov/lab-tests/catecholamine-tests/
+  - 尿液中儿茶酚胺: https://medlineplus.gov/ency/article/003613.htm
+  - 儿童嗅神经胚瘤治疗: https://www.cancer.gov/types/head-and-neck/patient/child/esthesioneuroblastoma-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：神经母细胞瘤: https://clinicaltrials.gov/search?cond=%22Neuroblastoma%22&aggFilters=status:not%20rec
+  - 批准用于治疗神经母细胞瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/neuroblastoma
+  - 神经母细胞瘤-神经节细胞瘤: https://medlineplus.gov/ency/article/001436.htm
+  - 神经母细胞瘤的关键统计数据: https://www.cancer.org/cancer/types/neuroblastoma/key-statistics.html
+  - MIBG显像扫描: https://medlineplus.gov/ency/article/003830.htm
+  - 为父母解释神经母细胞瘤的MIBG治疗: https://kidshealth.org/en/parents/mibg.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 神经母细胞瘤: https://www.cancer.org/cancer/types/neuroblastoma.html
+  - 神经母细胞瘤: https://medlineplus.gov/ency/article/001408.htm
+  - 为父母解释神经母细胞瘤: https://kidshealth.org/en/parents/neuroblastoma.html
+  - 神经母细胞瘤筛查: https://www.cancer.gov/types/neuroblastoma/patient/neuroblastoma-screening-pdq#_19
+  - 神经母细胞瘤治疗: https://www.cancer.gov/types/neuroblastoma/patient/neuroblastoma-treatment-pdq
+  - 神经母细胞瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/neuroblastoma
+  - 神经母细胞瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neuroblastoma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+human%5Bmh%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D
+  - 神经母细胞瘤检查方法: https://www.cancer.org/cancer/types/neuroblastoma/detection-diagnosis-staging/how-diagnosed.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/neuroblastoma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

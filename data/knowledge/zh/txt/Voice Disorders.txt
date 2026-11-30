@@ -1,0 +1,75 @@
+嗓音障碍
+====
+
+又称：声带障碍
+分类：口腔与牙齿
+概要：过度使用声带可能导致多种声音障碍，如声带息肉、结节或溃疡。这些症状可能表明存在某种疾病
+
+声音是由空气从肺部通过声带，即喉部的两块肌肉振动而发出的声音。在喉部，声带振动产生声音。对我们大多数人来说，声音在我们的个性、行为和交流中扮演着重要角色。就像指纹一样，每个人的声线都是独一无二的。
+
+许多日常行为可能会损伤声带。说话过多、尖叫、频繁清嗓子或吸烟都可能导致声音嘶哑。这些行为还可能引发声带结节、声带息肉及声带溃疡等问题。其他导致嗓音障碍的原因包括感染、胃酸反流至咽喉、病毒感染引起的生长物、癌症以及影响声带的疾病。
+
+如果你的声音不健康，可能会出现以下体征：
+
+• 你的声音变得嘶哑或沙哑
+
+• 在唱歌时你失去了某些高音的能力
+
+• 你的声音突然变低沉
+
+• 你经常感觉喉咙干涩、疼痛或紧张
+
+• 说话变得费力
+
+嗓音障碍的治疗方法因病因不同而异。大多数声带问题在早期诊断后可以成功治疗。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：嗓音障碍
+相关主题：
+  - 头颈部癌 (https://medlineplus.gov/headandneckcancer.html)
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+  - 语言和沟通障碍 (https://medlineplus.gov/speechandcommunicationdisorders.html)
+  - 咽喉疾病 (https://medlineplus.gov/throatdisorders.html)
+参见：喉炎；声带问题；声带疾病
+
+参考文献：
+  - 美国耳鼻喉头颈外科学会: https://www.entnet.org/
+  - 肺嗜神经毒素注射: https://medlineplus.gov/ency/article/007637.htm
+  - ClinicalTrials.gov: 喉疾病: https://clinicaltrials.gov/search?cond=%22Laryngeal+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 喉炎: https://clinicaltrials.gov/search?cond=%22Laryngitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 声带功能障碍: https://clinicaltrials.gov/search?cond=%22Vocal+Cord+Dysfunction%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 声音障碍: https://clinicaltrials.gov/search?cond=%22Voice+Disorders%22&aggFilters=status:not%20rec
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 声嘶: https://medlineplus.gov/ency/article/003054.htm
+  - 声嘶: https://www.nidcd.nih.gov/health/hoarseness
+  - 保护您的声音：如何预防和避免声音问题: https://newsinhealth.nih.gov/2017/04/keep-your-voice-sound
+  - 喉神经损伤: https://medlineplus.gov/ency/article/001643.htm
+  - 喉炎: https://www.mayoclinic.org/diseases-conditions/laryngitis/symptoms-causes/syc-20374262?p=1
+  - 喉炎: https://medlineplus.gov/ency/article/001385.htm
+  - 喉镜检查: https://kidshealth.org/en/parents/laryngoscopy.html
+  - 喉镜检查系列: https://medlineplus.gov/ency/presentations/100167_1.htm
+  - 喉镜检查和鼻喉镜检查: https://medlineplus.gov/ency/article/007507.htm
+  - 声门痉挛：是什么引起的？: https://www.mayoclinic.org/diseases-conditions/gerd/expert-answers/laryngospasm/faq-20058269?p=1
+  - 更多关于您的声音知识: https://www.enthealth.org/be_ent_smart/learn-more-about-your-voice/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 声音障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Voice+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于声音、言语和语言的快速统计数据: https://www.nidcd.nih.gov/health/statistics/quick-statistics-voice-speech-language
+  - 反复发作的呼吸道乳头状瘤或喉乳头状瘤: https://www.nidcd.nih.gov/health/recurrent-respiratory-papillomatosis
+  - 痉挛性失声: https://medlineplus.gov/ency/article/000753.htm
+  - 阵发性发声障碍: https://www.nidcd.nih.gov/health/spasmodic-dysphonia
+  - 保护您的声音: https://www.nidcd.nih.gov/health/taking-care-your-voice
+  - 维护健康声音的小贴士: https://www.enthealth.org/be_ent_smart/tips-for-maintaining-a-healthy-voice/
+  - 声带功能障碍（VCD）: https://kidshealth.org/en/parents/vocal-cord-dysfunction.html
+  - 喉返神经功能障碍：是一种哮喘吗？: https://www.mayoclinic.org/diseases-conditions/asthma/expert-answers/vocal-cord-dysfunction/faq-20058019?p=1
+  - 声带麻痹: https://www.mayoclinic.org/diseases-conditions/vocal-cord-paralysis/symptoms-causes/syc-20378873?p=1
+  - 声带麻痹: https://www.nidcd.nih.gov/health/vocal-fold-paralysis
+  - 声音、言语和语言: https://www.nidcd.nih.gov/health/voice-speech-and-language
+  - 什么是声带功能障碍（VCD）和吸气性喉阻塞（ILO）？: https://www.thoracic.org/patients/patient-resources/resources/vocal-cord-dysfunction.pdf
+  - 什么是喉结？（为孩子）: https://kidshealth.org/en/kids/adams-apple.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/voicedisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

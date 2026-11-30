@@ -1,0 +1,59 @@
+水安全（休闲）
+=======
+
+分类：安全问题
+概要：在水中玩耍可以很有趣，但也可能很危险。水上安全可以帮助预防伤害和溺水。了解如何保持安全
+
+玩水——无论是游泳、划船还是跳水——都很有趣。但对儿童来说，也存在危险。保持安全可以预防受伤和溺水。为了在水中安全：
+
+• 游泳或划船时避免饮酒
+
+• 无论何时在船上都要穿救生衣
+
+• 不要单独游泳，或在恶劣天气下游泳
+
+• 学会心肺复苏
+
+• 学会游泳并教会你的儿童学会游泳
+
+• 当孩子在水中时，请监督他们。
+
+• 预防晒伤 - 请使用足够的防晒霜
+
+MeSH：休闲活动；水上运动；安全
+相关主题：
+  - 气压伤 (https://medlineplus.gov/barotrauma.html)
+  - 溺水 (https://medlineplus.gov/drowning.html)
+  - 安全 (https://medlineplus.gov/safety.html)
+参见：休闲安全
+
+参考文献：
+  - 关于游泳者瘙痒症: https://www.cdc.gov/swimmers-itch/about/
+  - 美国急诊医师学院: https://www.acep.org/
+  - 家庭海滩安全：在阳光、沙滩和海水中安全玩乐: https://www.healthychildren.org/english/safety-prevention/at-play/pages/beach-safety-for-families-safe-fun-in-the-sun-sand-and-sea.aspx
+  - 乘船安全提示和资源: https://www.weather.gov/safety/safeboating
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 潜水安全: https://dan.org/safety-prevention/diver-safety/
+  - 好奇的幼儿溺水预防：家长需要了解的内容: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+  - 耳压伤: https://medlineplus.gov/ency/article/001064.htm
+  - 海洋动物蜇伤或咬伤: https://medlineplus.gov/ency/article/000032.htm
+  - 户外水上安全: https://kidshealth.org/en/parents/water-safety-outdoors.html
+  - 预防腹泻性疾病（健康游泳）: https://www.cdc.gov/healthy-swimming/prevention/preventing-diarrheal-illnesses.html
+  - 预防浴缸疹: https://www.cdc.gov/healthy-swimming/prevention/preventing-hot-tub-rash.html
+  - 学校、日托和游泳池中预防传染性软疣: https://www.cdc.gov/molluscum-contagiosum/special-environments/
+  - 预防游泳者耳炎: https://www.cdc.gov/healthy-swimming/prevention/preventing-swimmers-ear.html
+  - 预防游泳相关疾病: https://www.cdc.gov/healthy-swimming/prevention/
+  - 水安全（休闲）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Water+Sports%22%5Bmajr%3Anoexp%5D+OR+%28+%22Safety%22%5Bmajr%3Anoexp%5D+AND+%22Recreation%22%5Bmajr%3Anoexp%5D+%29+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 危险饮酒会破坏你的夏日乐趣: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/risky-drinking-can-put-chill-on-your-summer-fun
+  - 游泳时防菌：在水中保持安全: https://newsinhealth.nih.gov/2022/06/staying-safe-water
+  - 游泳池肉芽肿: https://medlineplus.gov/ency/article/001357.htm
+  - 水上乐园安全: https://kidshealth.org/en/parents/water-park-safety.html
+  - 水上安全: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html
+  - 水上安全: https://kidshealth.org/en/parents/water-safety.html
+  - 水上安全: https://www.fs.usda.gov/visit/know-before-you-go/water-safety
+  - 咬伤防范与治疗：海洋生物咬伤: https://dan.org/safety-prevention/diver-safety/divers-blog/well-this-bites-prevention-treatment-of-marine-bites/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/watersafetyrecreational.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

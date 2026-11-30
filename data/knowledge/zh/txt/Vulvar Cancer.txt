@@ -1,0 +1,57 @@
+外阴癌
+===
+
+分类：癌症；女性；女性生殖系统
+概要：外阴癌是女性外阴部位或生殖器皮肤的癌症。虽然非常罕见，但可以治疗。感染HPV是风险因素。了解更多详情
+
+外阴癌是一种较为罕见的癌症。它发生在女性的外生殖器部位，即称为外阴的区域。这种癌症通常会缓慢生长数年。首先，外阴皮肤上会长出异常细胞，这被称为外阴上皮内瘤变（VIN）或不典型增生。并非所有VIN都会发展成癌症，但最好早期治疗。
+
+通常情况下，外阴癌初期不会引起症状。然而，如果你注意到以下情况，请去看医生进行检查：
+
+• 外阴部位出现肿块
+
+• 外阴瘙痒或疼痛
+
+• 非月经期出血
+
+• 外阴皮肤变化，如颜色改变或类似疣或溃疡的生长物
+
+如果你曾感染过人类乳头瘤病毒（HPV）或有生殖器疣病史，你的患病风险较高。医护人员会通过体格检查和活检来诊断外阴癌。治疗方式因人而异，取决于你的整体健康状况以及癌症的发展程度。可能包括手术、放射治疗、化疗或生物疗法。生物疗法可以增强你身体自身对抗癌症的能力。
+
+NIH：美国国家癌症研究所
+
+MeSH：外阴肿瘤
+相关主题：
+  - 阴道癌 (https://medlineplus.gov/vaginalcancer.html)
+  - 阴道疾病 (https://medlineplus.gov/vaginaldiseases.html)
+  - 外阴疾病 (https://medlineplus.gov/vulvardisorders.html)
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 阴道癌可以预防吗？: https://www.cancer.org/cancer/types/vulvar-cancer/causes-risks-prevention/prevention.html
+  - 阴道癌统计事实: https://seer.cancer.gov/statfacts/html/vulva.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 阴道肿瘤: https://clinicaltrials.gov/search?cond=%22Vulvar+Neoplasms%22&aggFilters=status:not%20rec
+  - 批准用于治疗阴道癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/vulvar
+  - 不孕问题: https://www.cancer.org/cancer/side-effects/fertility.html
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 阴道癌关键统计数据: https://www.cancer.org/cancer/types/vulvar-cancer/about/key-statistics.html
+  - 作为阴道癌幸存者的生活: https://www.cancer.org/cancer/types/vulvar-cancer/after-treatment/follow-up.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 盆腔放疗出院须知: https://medlineplus.gov/ency/patientinstructions/000059.htm
+  - 外阴癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vulvar+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 向医生询问关于阴道癌的问题: https://www.cancer.org/cancer/types/vulvar-cancer/detection-diagnosis-staging/talking-with-doctor.html
+  - 阴道癌的风险因素: https://www.cancer.org/cancer/types/vulvar-cancer/causes-risks-prevention/risk-factors.html
+  - 阴道和外阴癌的症状: https://www.cdc.gov/vaginal-vulvar-cancers/symptoms/
+  - 阴道癌检查: https://www.cancer.org/cancer/types/vulvar-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 阴道和外阴癌: https://www.cdc.gov/vaginal-vulvar-cancers/
+  - 阴道癌: https://medlineplus.gov/ency/article/000902.htm
+  - 阴道癌治疗: https://www.cancer.gov/types/vulvar/treatment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vulvarcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

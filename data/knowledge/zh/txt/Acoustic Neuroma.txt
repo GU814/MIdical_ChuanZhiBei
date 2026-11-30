@@ -1,0 +1,57 @@
+听神经瘤
+====
+
+又称：听神经鞘瘤；听神经纤维瘤；听神经肿瘤；颅后窝神经鞘瘤
+分类：脑与神经；耳鼻喉
+概要：听神经瘤是一种良性肿瘤，生长在连接耳朵和大脑的颅神经上。它可能会影响听觉和平衡神经
+
+听神经瘤是一种良性肿瘤，生长在连接耳和脑的神经上。这种肿瘤通常生长缓慢。随着其增大，会压迫听觉和平衡神经。最初你可能没有任何症状或仅有轻微症状，包括：
+
+• 单侧听力丧失
+
+• 耳鸣
+
+• 头晕和平衡障碍
+
+肿瘤还可能导致面部麻木或瘫痪。如果肿瘤足够大，会压迫脑部，从而变得危及生命。
+
+听神经瘤可能难以诊断，因为其症状与中耳问题相似。耳部检查、听力测试和扫描可以显示你是否患有此病。
+
+如果肿瘤保持较小，你可能只需要定期检查。如果需要治疗，手术和放疗是选项。
+
+如果肿瘤影响双侧听觉神经，通常是由于一种名为神经纤维瘤病的基因障碍所致。
+
+NIH：美国国家聋病与交流障碍研究所
+
+MeSH：听神经瘤
+相关主题：
+  - 神经纤维瘤病 (https://medlineplus.gov/neurofibromatosis.html)
+参见：听觉肿瘤；听神经瘤；蜗神经鞘瘤
+
+参考文献：
+  - 听神经瘤: https://medlineplus.gov/ency/article/000778.htm
+  - 听神经瘤教育视频: https://anausa.org/learn-about-acoustic-neuroma/educational-video
+  - 听神经瘤治疗方法概览: https://anausa.org/learn-about-acoustic-neuroma/treatment-options/overview
+  - 听神经瘤治疗方法的副作用: https://anausa.org/learn-about-acoustic-neuroma/side-effects-of-an-acoustic-neuroma
+  - 头部MRI（脑部MRI）: https://www.radiologyinfo.org/en/info/mri-brain
+  - 临床试验.gov：听神经瘤: https://clinicaltrials.gov/search?cond=%22Neuroma,+Acoustic%22&aggFilters=status:not%20rec
+  - 听神经瘤诊断: https://anausa.org/learn-about-acoustic-neuroma/diagnosing-an-acoustic-neuroma
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 您需要进行听力测试吗？: https://www.nidcd.nih.gov/health/do-you-need-hearing-test
+  - 术语表: https://www.nidcd.nih.gov/glossary
+  - 头部CT（计算机断层扫描，CT 扫描）: https://www.radiologyinfo.org/en/info/headct
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 听神经瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neuroma%2C+Acoustic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 立体定向放射外科 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000131.htm
+  - 立体定向放射外科 - Gamma Knife: https://medlineplus.gov/ency/article/007577.htm
+  - 听神经瘤的症状: https://anausa.org/learn-about-acoustic-neuroma/symptoms-from-an-acoustic-neuroma
+  - 耳蜗神经瘤（听神经瘤）和神经纤维瘤病: https://www.nidcd.nih.gov/health/vestibular-schwannoma-acoustic-neuroma-and-neurofibromatosis
+  - 什么是听神经瘤？: https://anausa.org/learn-about-acoustic-neuroma/what-is-acoustic-neuroma
+  - 就医时：听神经瘤: https://www.health.harvard.edu/diseases-and-conditions/when-you-visit-your-doctor-acoustic-neuroma
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/acousticneuroma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

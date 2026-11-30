@@ -1,0 +1,103 @@
+肾脏检查
+====
+
+又称：肾功能检查
+分类：肾脏与泌尿系统；诊断检查
+概要：肾脏过滤和净化血液。了解医生用于诊断和监控肾脏疾病的血液、尿液及影像学检查
+
+你有两个肾脏。它们是位于腰部以上脊柱两侧的拳头大小的器官。肾脏过滤和清洁血液，去除废物并产生尿液。肾功能检查可以了解你的肾脏是否正常工作。它们包括血液、尿液和影像学检查。
+
+早期肾病通常没有体征或症状。只有通过检测才能知道你的肾脏状况如何。如果你有糖尿病、高血压、心脏病或家族肾衰竭史等主要危险因素，你应该定期进行肾病筛查。
+
+特定的肾功能检查包括：
+
+• 肾小球滤过率（GFR）- 一种常用的血液检查，用于检测慢性肾病。它能告诉你肾脏过滤功能如何。
+
+• 血液和尿液中的肌酐测试 - 检测血液中肌酐的水平，肌酐是肾脏清除的废物
+
+• 尿液中的白蛋白测试 - 检查白蛋白，如果肾脏受损，白蛋白可能会进入尿液
+
+• 影像学检查，如超声检查 - 提供肾脏的图像。这些图像帮助医护人员观察肾脏的大小和形状，并检查是否有异常。
+
+• 肾活检 - 一种涉及取出一小块肾组织进行显微镜检查的程序。它用于确定肾病的原因以及肾脏受损的程度。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肾功能检查
+相关主题：
+  - 肾癌 (https://medlineplus.gov/kidneycancer.html)
+  - 肾脏疾病 (https://medlineplus.gov/kidneydiseases.html)
+参见：肾活检；肾功能检查
+
+参考文献：
+  - 24小时尿蛋白: https://medlineplus.gov/ency/article/003622.htm
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 酸负荷试验（pH）: https://medlineplus.gov/ency/article/003615.htm
+  - 血清白蛋白检测: https://medlineplus.gov/ency/article/003480.htm
+  - 血清白蛋白检测: https://medlineplus.gov/lab-tests/albumin-blood-test/
+  - 尿淀粉酶: https://medlineplus.gov/ency/article/003607.htm
+  - 抗基底膜肾小球抗体血液检测: https://medlineplus.gov/ency/article/003524.htm
+  - 基本代谢面板: https://medlineplus.gov/ency/article/003462.htm
+  - 基本代谢面板（BMP）: https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/
+  - 血尿素氮（BUN）: https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/
+  - 血尿素氮 - 血液检测: https://medlineplus.gov/ency/article/003474.htm
+  - 游离钙: https://medlineplus.gov/ency/article/003486.htm
+  - 尿钙: https://medlineplus.gov/ency/article/003603.htm
+  - 血钙测定: https://medlineplus.gov/lab-tests/calcium-blood-test/
+  - 血钙测定: https://medlineplus.gov/ency/article/003477.htm
+  - 尿钙检测: https://medlineplus.gov/lab-tests/calcium-in-urine-test/
+  - 尿氯检测: https://medlineplus.gov/ency/article/003601.htm
+  - 血液氯化物检测: https://medlineplus.gov/lab-tests/chloride-blood-test/
+  - 慢性肾脏疾病检查与诊断: https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis
+  - 尿中柠檬酸盐测定: https://medlineplus.gov/ency/article/003618.htm
+  - 临床试验：肾功能检查: https://clinicaltrials.gov/search?cond=%22Kidney+Function+Tests%22&aggFilters=status:not%20rec
+  - 血液中的二氧化碳检测: https://medlineplus.gov/ency/article/003469.htm
+  - 全面代谢面板 (CMP): https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/
+  - 创伤试验: https://medlineplus.gov/lab-tests/creatinine-test/
+  - 膀胱镜和输尿管镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy
+  - 妊娠期空腹血糖检测: https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/
+  - 氯化钠排泄分数: https://medlineplus.gov/ency/article/003602.htm
+  - 肾小球滤过率: https://medlineplus.gov/ency/article/007305.htm
+  - 肾小球滤过率（GFR）检测: https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/
+  - 血红蛋白尿检测: https://medlineplus.gov/ency/article/003363.htm
+  - 尿液免疫电泳: https://medlineplus.gov/ency/article/003592.htm
+  - 静脉肾盂造影: https://medlineplus.gov/ency/article/003782.htm
+  - 静脉肾盂造影（IVP）: https://medlineplus.gov/lab-tests/intravenous-pyelogram-ivp/
+  - 肾脏活检: https://medlineplus.gov/ency/article/003907.htm
+  - 肾活检: https://www.niddk.nih.gov/health-information/diagnostic-tests/kidney-biopsy
+  - 肾结石分析: https://medlineplus.gov/lab-tests/kidney-stone-analysis/
+  - 血清镁测试: https://medlineplus.gov/lab-tests/magnesium-blood-test/
+  - 微白蛋白尿检测: https://medlineplus.gov/ency/article/003591.htm
+  - 血清磷酸盐: https://medlineplus.gov/lab-tests/phosphate-in-blood/
+  - 尿液磷酸盐: https://medlineplus.gov/lab-tests/phosphate-in-urine/
+  - 血磷检测: https://medlineplus.gov/ency/article/003478.htm
+  - 钾尿检测: https://medlineplus.gov/ency/article/003600.htm
+  - 血清蛋白质电泳: https://medlineplus.gov/ency/article/003540.htm
+  - 免疫固定电泳血清蛋白电泳检测: https://medlineplus.gov/lab-tests/immunofixation-ife-blood-test/
+  - 肾脏检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Kidney+Function+Tests%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞尿液检查: https://medlineplus.gov/ency/article/003582.htm
+  - 肾动脉造影: https://medlineplus.gov/ency/article/003781.htm
+  - 肾脏灌注显像扫描: https://medlineplus.gov/ency/article/003831.htm
+  - 肾脏扫描: https://medlineplus.gov/ency/article/003790.htm
+  - 肾静脉造影: https://medlineplus.gov/ency/article/003770.htm
+  - 尿钠检测: https://medlineplus.gov/ency/article/003599.htm
+  - TBG血液检测: https://medlineplus.gov/ency/article/003374.htm
+  - 慢性肾脏疾病的检测: https://www.cdc.gov/kidney-disease/testing/
+  - 肾脏疾病检查: https://www.kidneyfund.org/all-about-kidneys/tests-kidney-disease
+  - 总蛋白: https://medlineplus.gov/ency/article/003483.htm
+  - 总蛋白和白蛋白/球蛋白（A/G）比值: https://medlineplus.gov/lab-tests/total-protein-and-albumin-globulin-a-g-ratio/
+  - 尿素氮测定: https://medlineplus.gov/ency/article/003605.htm
+  - 尿酸 - 血液: https://medlineplus.gov/ency/article/003476.htm
+  - 尿液分析：MedlinePlus 健康主题: https://medlineplus.gov/urinalysis.html
+  - 尿中管型: https://medlineplus.gov/ency/article/003586.htm
+  - 尿24小时排出量: https://medlineplus.gov/ency/article/003425.htm
+  - 尿蛋白试纸检测: https://medlineplus.gov/ency/article/003580.htm
+  - 尿蛋白电泳检测: https://medlineplus.gov/ency/article/003589.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kidneytests.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,45 @@
+运动健身
+====
+
+分类：健康与生活方式；体能与运动
+概要：运动是保持身材或塑形的好方法。了解在运动健身前后可以采取哪些措施来维护健康
+
+运动可以是保持身材或维持身材的好方式。设定一个具体的目标可以是一个很好的激励。从身体的角度来说，你需要力量和耐力。你的训练会根据你的运动项目而有所不同。例如，撑杆跳高和游泳的训练方式就不一样。不过，你也可以进行交叉训练。交叉训练意味着在你的计划中包含多种健身活动。研究显示，交叉训练可以增强骨骼。
+
+记得要听从身体的信号。如果你经常感到极度疲倦或有疼痛感，可能就是过度了。这可能会导致受伤。同时，确保你安全地使用身体和设备也很重要。你吃什么喝什么也很关键。对于活跃的人来说，水是最重要的一种营养素。在锻炼前后都要喝水。
+
+MeSH：运动医学
+相关主题：
+  - 合成类固醇 (https://medlineplus.gov/anabolicsteroids.html)
+  - 锻炼的好处 (https://medlineplus.gov/benefitsofexercise.html)
+  - 锻炼与体能 (https://medlineplus.gov/exerciseandphysicalfitness.html)
+  - 儿童锻炼 (https://medlineplus.gov/exerciseforchildren.html)
+  - 老年人锻炼 (https://medlineplus.gov/exerciseforolderadults.html)
+  - 我需要做多少运动？ (https://medlineplus.gov/howmuchexercisedoineed.html)
+  - 运动损伤 (https://medlineplus.gov/sportsinjuries.html)
+  - 运动安全 (https://medlineplus.gov/sportssafety.html)
+参见：体适能；提高性能药物；力量训练
+
+参考文献：
+  - 5公里跑：初学者7周训练计划: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/5k-run/art-20050962?p=1
+  - 美国运动医学学院: https://acsm.org
+  - ClinicalTrials.gov：运动医学: https://clinicaltrials.gov/search?cond=%22Sports+Medicine%22&aggFilters=status:not%20rec
+  - 健康术语定义：体适能: https://medlineplus.gov/definitions/fitnessdefinitions.html
+  - 关于锻炼或体力活动的快速统计数据: https://www.cdc.gov/nchs/fastats/exercise.htm
+  - 运动员儿童的喂养: https://kidshealth.org/en/parents/feed-child-athlete.html
+  - 运动员三联征: https://kidshealth.org/en/teens/triad.html
+  - 不喜欢运动的儿童如何健身: https://kidshealth.org/en/parents/hate-sports.html
+  - 运动饮食指南: https://kidshealth.org/en/teens/eatnrun.html
+  - 你有多 fit？看看你的体能水平: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/fitness/art-20046433?p=1
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 运动与营养表现: https://medlineplus.gov/ency/article/002458.htm
+  - 提高性能的药物：了解风险: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/performance-enhancing-drugs/art-20046134?p=1
+  - 总统体育健身与营养委员会: https://odphp.health.gov/pcsfn
+  - 运动健身: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sports+Medicine%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 拉伸：注重柔韧性: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931?p=1
+  - 力量训练：正确技术的做与不做: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sportsfitness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

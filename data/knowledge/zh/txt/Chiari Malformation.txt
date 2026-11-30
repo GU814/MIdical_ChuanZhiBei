@@ -1,0 +1,45 @@
+Chiari 畸形
+=========
+
+又称：阿尔诺-奇里畸形
+分类：脑与神经；遗传与出生缺陷
+概要：查里亚畸形（CMs）是一种先天性疾病，脑组织延伸至脊髓管。了解不同类型及其症状
+
+Chiari 畸形（CMs）是小脑的结构缺陷。小脑负责控制平衡。在 CM 中，脑组织会延伸到脊髓管腔内。这可能是由于颅骨的一部分过小，从而将脑组织向下推。Chiari 畸形有几种类型。一种类型常发生在有神经管缺陷的儿童中。某些类型的 Chiari 畸形不会引起症状且不需要治疗。如果你出现症状，可能包括：
+
+• 颈部疼痛
+
+• 平衡障碍
+
+• 上肢或下肢麻木或其他异常感觉
+
+• 头晕
+
+• 视力问题
+
+• 吞咽困难
+
+• 手部协调能力差
+
+医生通过影像学检查诊断 Chiari 畸形。药物可能缓解一些症状，如疼痛。手术是唯一可用于纠正或阻止神经损伤进展的治疗方法。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：阿尔诺-奇里畸形
+参见：阿尔诺-奇里畸形
+
+参考文献：
+  - Chiari Ⅰ畸形: https://kidshealth.org/en/parents/chiari.html
+  - Chiari 畸形: https://www.ninds.nih.gov/health-information/disorders/chiari-malformation
+  - ClinicalTrials.gov: 卡-里亚畸形: https://clinicaltrials.gov/search?cond=%22Arnold-Chiari+Malformation%22&aggFilters=status:not%20rec
+  - 征服卡-里亚：诊断: https://www.conquerchiari.org/documents/presentations/DIAGNOSIS%20Presentation.pdf
+  - Conquering Chiari: 猬尾综合征症状: https://www.conquerchiari.org/documents/presentations/SYMPTOMS%20Presentation.pdf
+  - Conquering Chiari: 猬尾综合征治疗: https://www.conquerchiari.org/documents/presentations/TREATMENT%20Presentation%20.pdf
+  - Pediatric Chiari: 儿童海绵状畸形: https://www.conquerchiari.org/pediatric/pediatric-home.asp
+  - Chiari 畸形: https://pubmed.ncbi.nlm.nih.gov/?term=%22Arnold-Chiari+Malformation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - Taking Chiari to School: A Guide for Parents: 猬尾综合征家长指南：带孩子上学: https://www.conquerchiari.org/pediatric/documents/Taking%20Chiari%20to%20School%20-%20Parent%20Guide.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chiarimalformation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

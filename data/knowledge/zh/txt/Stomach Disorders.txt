@@ -1,0 +1,90 @@
+胃部疾病
+====
+
+又称：Strep 组β溶血性链球菌感染
+分类：消化系统
+概要：对于肚子痛的原因有疑问吗？查看有关胃部疾病的信息，了解儿童和成人的情况
+
+胃位于食管和小肠之间，是蛋白质消化开始的地方。胃有三项任务：储存吞咽的食物；将食物与胃酸混合；然后将混合物送入小肠。
+
+大多数人在某个时候都会遇到胃部问题。消化不良和胃灼热是很常见的问题。你可以通过服用非处方药和生活方式的改变来缓解一些胃部问题，比如避免高脂肪食物或吃得慢一些。其他问题如消化性溃疡或胃食管反流病（GERD）则需要医生的治疗。
+
+如果你有以下任何一种情况，应该去看医生：
+
+• 排便时有血
+
+• 严重腹痛
+
+• 胃灼热未被抗酸药缓解
+
+• 无故体重减轻
+
+• 持续呕吐或腹泻
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：胃病
+相关主题：
+  - 腹痛 (https://medlineplus.gov/abdominalpain.html)
+  - 肠胃炎 (https://medlineplus.gov/gastroenteritis.html)
+  - 消化不良 (https://medlineplus.gov/indigestion.html)
+  - 恶心和呕吐 (https://medlineplus.gov/nauseaandvomiting.html)
+  - 消化性溃疡 (https://medlineplus.gov/pepticulcer.html)
+  - 胃癌 (https://medlineplus.gov/stomachcancer.html)
+参见：胃病；胃炎；胃轻瘫；胃痛
+
+参考文献：
+  - 腹痛（胃痛），长期: https://familydoctor.org/symptom/abdominal-pain-stomach-pain-long-term/
+  - 腹痛（胃痛），短期: https://familydoctor.org/symptom/abdominal-pain-stomach-pain-short-term/
+  - 美国胃肠病学院: https://gi.org
+  - 抗壁细胞抗体检测: https://medlineplus.gov/ency/article/003351.htm
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 硫酸钡吞咽检查: https://medlineplus.gov/lab-tests/barium-swallow/
+  - 结石: https://medlineplus.gov/ency/article/001582.htm
+  - ClinicalTrials.gov: 胃轻瘫: https://clinicaltrials.gov/search?cond=%22Gastroparesis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胃疾病: https://clinicaltrials.gov/search?cond=%22Stomach+Diseases%22&aggFilters=status:not%20rec
+  - 消化系统（青少年版）: https://kidshealth.org/en/teens/digestive-system.html
+  - 胃部疾病: https://aboutgimotility.org/learn-about-gi-motility/disorders-of-the-stomach/
+  - 倾倒综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome
+  - 倾倒综合征: https://www.mayoclinic.org/diseases-conditions/dumping-syndrome/symptoms-causes/syc-20371915?p=1
+  - EGD出院指导: https://medlineplus.gov/ency/patientinstructions/000898.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 寻找SAGES外科医生: https://www.sages.org/public-search/
+  - 冲洗型试剂粪便血液测试: https://medlineplus.gov/ency/article/007007.htm
+  - 消化道中的气体: https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract
+  - 胃切除术: https://medlineplus.gov/ency/article/002945.htm
+  - 胃切除术系列: https://medlineplus.gov/ency/presentations/100022_1.htm
+  - 胃排空试验: https://medlineplus.gov/lab-tests/gastric-emptying-tests/
+  - 胃吸引术: https://medlineplus.gov/ency/article/003882.htm
+  - 胃组织活检和培养: https://medlineplus.gov/ency/article/003728.htm
+  - 胃泌素检测: https://medlineplus.gov/ency/article/003697.htm
+  - 胃炎: https://medlineplus.gov/ency/article/001150.htm
+  - 胃炎与胃病: https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy
+  - 胃轻瘫: https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis
+  - 胃轻瘫: https://gi.org/topics/gastroparesis/
+  - 胃轻瘫: https://medlineplus.gov/ency/article/000297.htm
+  - 肠胃不适：疼痛、胀气、腹胀及其他: https://newsinhealth.nih.gov/2020/02/gut-troubles
+  - 婴儿幽门狭窄 - 系列: https://medlineplus.gov/ency/presentations/100095_1.htm
+  - 消化术语的医学定义: https://iffgd.org/resources/medical-definitions-glossary-dictionary/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 胃部疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Stomach+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 幽门狭窄: https://kidshealth.org/en/parents/pyloric-stenosis.html
+  - 婴儿幽门狭窄: https://medlineplus.gov/ency/article/000970.htm
+  - 婴儿幽门狭窄: https://medlineplus.gov/ency/article/002922.htm
+  - 胃: https://www.merckmanuals.com/home/multimedia/video/the-stomach
+  - 胃腺瘤: https://www.mayoclinic.org/diseases-conditions/stomach-polyps/symptoms-causes/syc-20377992?p=1
+  - 胃痛（给青少年）: https://kidshealth.org/en/teens/stomachaches.html
+  - 谈论消化系统疾病: https://aboutkidsgi.org/living-with-gi-disorders/talking-about-gi-disorders/
+  - 上消化道和小肠系列影像学检查: https://medlineplus.gov/ency/article/003816.htm
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+  - 如何处理胃痛: https://kidshealth.org/en/parents/stomachaches-sheet.html
+  - 什么是呕逆？（给孩子的解释）: https://kidshealth.org/en/kids/puke.html
+  - 为什么我嗳气？: https://kidshealth.org/en/kids/burp.html
+  - 你的消化系统: https://kidshealth.org/en/kids/digestive-system.html
+  - 你的消化系统及其工作原理: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/stomachdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

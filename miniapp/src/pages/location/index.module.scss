@@ -1,0 +1,165 @@
+@use '@/styles/variables.scss' as *;
+
+// ============================================
+// 我的地点页
+// - 全部字号走 var(--fs-*)，配合全局字号调节三档（标准/大/特大）
+// - 配色沿用主题令牌（$color-primary 主色不变）
+// ============================================
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $page-padding $page-padding 60rpx;
+  box-sizing: border-box;
+
+  // 字号档位变量（默认 = 标准档）
+  --fs-btn: 28rpx;   // 操作按钮
+  --fs-tip: 26rpx;   // 提示文字
+  --fs-name: 30rpx;  // 地点名称
+  --fs-addr: 24rpx;  // 详细地址
+  --fs-op: 26rpx;    // 卡片操作（设为默认/删除）
+  --fs-tag: 22rpx;   // 「默认」标签
+  --fs-empty: 28rpx; // 空状态文案
+}
+
+// 字号放大档位（由 useFontScale 注入）
+.fsLarge {
+  --fs-btn: 32rpx;
+  --fs-tip: 30rpx;
+  --fs-name: 34rpx;
+  --fs-addr: 28rpx;
+  --fs-op: 30rpx;
+  --fs-tag: 26rpx;
+  --fs-empty: 32rpx;
+}
+
+.fsXlarge {
+  --fs-btn: 36rpx;
+  --fs-tip: 34rpx;
+  --fs-name: 38rpx;
+  --fs-addr: 32rpx;
+  --fs-op: 34rpx;
+  --fs-tag: 28rpx;
+  --fs-empty: 36rpx;
+}
+
+// ---------- 顶部操作区：两个主操作 + 字号调节按钮 ----------
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-lg;
+}
+
+.actions {
+  display: flex;
+  gap: $spacing-sm;
+  flex: 1;
+  min-width: 0;
+}
+
+.primaryBtn {
+  @include button-reset; // 重置原生 Button 样式，强制不换行
+  flex: 1;
+  height: $button-height-md; // 80rpx 主流按钮高度
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: var(--fs-btn);
+  border-radius: $radius-lg;
+}
+
+.ghostBtn {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-md;
+  background: $color-bg-card;
+  color: $color-primary;
+  font-size: var(--fs-btn);
+  border-radius: $radius-lg;
+  border: 1rpx solid $color-primary;
+  box-sizing: border-box;
+}
+
+// ---------- 状态提示 ----------
+.tip {
+  display: block;
+  text-align: center;
+  color: $color-text-tertiary;
+  font-size: var(--fs-tip);
+  margin-top: 60rpx;
+}
+
+// ---------- 空状态 ----------
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 160rpx;
+}
+
+.emptyIcon {
+  font-size: 80rpx;
+  margin-bottom: $spacing-sm;
+}
+
+.emptyText {
+  color: $color-text-tertiary;
+  font-size: var(--fs-empty);
+}
+
+// ---------- 地点卡片 ----------
+.card {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  margin-bottom: $spacing-sm;
+  box-shadow: $shadow-card;
+}
+
+.cardMain {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0; // 关键：允许文本区收缩，防止长地址把右侧操作挤出/重叠
+}
+
+.name {
+  font-size: var(--fs-name);
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-normal;
+  word-break: break-all;
+}
+
+.addr {
+  font-size: var(--fs-addr);
+  color: $color-text-tertiary;
+  margin-top: 8rpx;
+  line-height: $line-height-normal;
+  word-break: break-all;
+}
+
+.cardOps {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  margin-left: $spacing-sm;
+  flex-shrink: 0; // 操作区不参与收缩，保证点击区域稳定
+}
+
+.op {
+  font-size: var(--fs-op);
+  color: $color-primary;
+  padding: 12rpx 8rpx; // 扩大热区至 44rpx+，符合最小可点击尺寸
+}
+
+.defaultTag {
+  font-size: var(--fs-tag);
+  color: $color-success;
+  background: rgba($color-success, 0.10);
+  padding: 6rpx 16rpx;
+  border-radius: $radius-sm;
+  margin-right: 8rpx;
+}

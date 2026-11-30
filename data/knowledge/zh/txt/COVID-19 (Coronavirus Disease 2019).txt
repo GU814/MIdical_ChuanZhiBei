@@ -1,0 +1,82 @@
+新型冠状病毒感染（COVID-19）
+==================
+
+又称：新冠肺炎；Coronavirus 冠状病毒
+分类：感染；肺与呼吸
+概要：新冠肺炎（COVID-19）是由病毒引起的呼吸系统疾病。它非常具有传染性。了解症状、预防和治疗方法
+
+新型冠状病毒感染（COVID-19）是由病毒引起的疾病。这种病毒被称为SARS-CoV-2，是一种冠状病毒。当感染者呼出含有病毒的飞沫和微小颗粒时，病毒就会传播。本页面将提供关于症状、风险以及如何保护自己和家人的重要信息资源链接。
+
+我们还提供了以下内容的页面：
+
+• 新冠病毒感染检测
+
+• 新冠病毒疫苗
+
+• 新冠感染后长期症状（长新冠）
+
+MeSH：新冠肺炎
+相关主题：
+  - 清洁、消毒与杀菌 (https://medlineplus.gov/cleaningdisinfectingandsanitizing.html)
+  - 新冠肺炎检测 (https://medlineplus.gov/covid19testing.html)
+  - 新冠肺炎疫苗 (https://medlineplus.gov/covid19vaccines.html)
+  - 病原体与卫生 (https://medlineplus.gov/germsandhygiene.html)
+  - 肺炎 (https://medlineplus.gov/pneumonia.html)
+  - 新冠感染后长期症状（长新冠） (https://medlineplus.gov/postcovidconditionslongcovid.html)
+  - 旅行健康 (https://medlineplus.gov/travelershealth.html)
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+
+参考文献：
+  - 关于MIS（多系统炎症综合征）: https://www.cdc.gov/mis/about/
+  - 关于Covid-19再次感染: https://www.cdc.gov/covid/about/reinfection.html
+  - 社区呼吸防护器和口罩: https://www.cdc.gov/niosh/ppe/php/community-respirators-masks/
+  - Coronavirus 冠状病毒: https://medlineplus.gov/ency/article/007767.htm
+  - 新冠病毒（COVID-19）：孩子生病时应采取的措施: https://kidshealth.org/en/parents/coronavirus-child-is-sick.html
+  - 新冠病毒与你的健康保险：了解基本知识: https://www.cms.gov/files/document/c2c-covid-overview.pdf
+  - 2019冠状病毒病（COVID-19）: https://www.cdc.gov/covid/
+  - 2019冠状病毒病（COVID-19）: https://medlineplus.gov/ency/article/007768.htm
+  - 新冠肺炎: https://kidshealth.org/en/parents/coronavirus.html
+  - 新冠肺炎（COVID-19）患病时应采取的措施: https://medlineplus.gov/ency/patientinstructions/000975.htm
+  - WIC支持下的爸爸们: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/covid-19.html
+  - 新冠肺炎（COVID-19）与口罩: https://medlineplus.gov/ency/patientinstructions/000974.htm
+  - 新冠肺炎（COVID-19）与儿童多系统炎症综合征（MIS-C）: https://kidshealth.org/en/parents/pmis.html
+  - 新冠肺炎（COVID-19）症状: https://medlineplus.gov/ency/article/007770.htm
+  - 新冠肺炎（COVID-19）症状及辅助疗法：你需要了解什么: https://www.nccih.nih.gov/health/covid-19-symptoms-and-complementary-approaches-what-you-need-to-know
+  - 新冠肺炎（COVID-19）检测：梅林PLUS健康主题: https://medlineplus.gov/covid19testing.html
+  - 新冠肺炎（COVID-19）疫苗：你需要了解什么: https://medlineplus.gov/ency/article/007804.htm
+  - 新冠肺炎（COVID-19）疫苗：梅林PLUS健康主题: https://medlineplus.gov/covid19vaccines.html
+  - 新冠肺炎（COVID-19）如何保护自己和他人: https://www.cdc.gov/covid/prevention/
+  - 新冠肺炎（COVID-19）与妊娠相关问题: https://kidshealth.org/en/parents/coronavirus-pregnancy.html
+  - 新冠肺炎（COVID-19）变异株: https://kidshealth.org/en/parents/covid-delta-variant.html
+  - COVID-19：癌症患者应了解的内容: https://www.cancer.gov/about-cancer/coronavirus/coronavirus-cancer-patient-information
+  - 澄清新冠肺炎（冠状病毒）的误区: https://www.mayoclinic.org/diseases-conditions/coronavirus/in-depth/coronavirus-myths/art-20485720?p=1
+  - 如何准确解读脉搏血氧仪读数: https://magazine.medlineplus.gov/article/getting-an-accurate-read-on-pulse-oximeters
+  - HIV与新冠肺炎: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-covid-19
+  - 如何保护自己和他人免受新冠肺炎侵害: https://medlineplus.gov/ency/patientinstructions/000973.htm
+  - 是感冒、流感、RSV感染还是COVID-19？: https://kidshealth.org/en/parents/flu-vs-cold.html
+  - 是流感、COVID-19、过敏还是普通感冒？: https://newsinhealth.nih.gov/2022/01/it-flu-covid-19-allergies-or-cold
+  - 如果我患有新冠肺炎，母乳喂养安全吗？: https://kidshealth.org/en/parents/coronavirus-breastfeeding.html
+  - 伊维菌素与新冠肺炎: https://www.fda.gov/consumers/consumer-updates/ivermectin-and-covid-19
+  - 了解新冠肺炎（COVID-19）的治疗选择: https://www.fda.gov/consumers/consumer-updates/know-your-treatment-options-covid-19
+  - 轻中度新冠肺炎（COVID-19）出院指导: https://medlineplus.gov/ency/patientinstructions/000976.htm
+  - 儿童多系统炎症综合征: https://magazine.medlineplus.gov/article/multisystem-inflammatory-syndrome-in-children
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 高危人群：严重呼吸道疾病: https://www.cdc.gov/respiratory-viruses/risk-factors/index.html#cdc_risk_factors_impact-people-with-disabilities
+  - 某些医疗状况下的新冠肺炎风险因素: https://www.cdc.gov/covid/risk-factors/
+  - 新冠感染后长期症状（长新冠）：MedlinePlus 健康主题: https://medlineplus.gov/postcovidconditionslongcovid.html
+  - 呼吸道病毒预防: https://www.cdc.gov/respiratory-viruses/prevention/
+  - 患病时防止呼吸道病毒传播: https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html
+  - 新型冠状病毒感染（COVID-19）: https://pubmed.ncbi.nlm.nih.gov/?term=%22COVID-19%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血氧饱和度监测: https://medlineplus.gov/lab-tests/pulse-oximetry/
+  - 呼吸道病毒感染严重病情的风险因素: https://www.cdc.gov/respiratory-viruses/risk-factors/
+  - 严重COVID-19 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000978.htm
+  - COVID-19症状: https://www.cdc.gov/covid/signs-symptoms/
+  - COVID-19药物治疗查找器: https://treatments.hhs.gov/
+  - COVID-19治疗方法类型: https://www.cdc.gov/covid/treatment/index.html
+  - 您应了解的关于COVID-19和宠物的信息: https://www.cdc.gov/coronavirus/2019-ncov/animals/pets.html
+  - 您的COVID-19术语表: https://magazine.medlineplus.gov/article/your-covid-19-glossary
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/covid19coronavirusdisease2019.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

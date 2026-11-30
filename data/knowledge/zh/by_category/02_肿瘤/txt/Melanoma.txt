@@ -1,0 +1,84 @@
+黑色素瘤
+====
+
+分类：癌症；皮肤、毛发与指甲
+概要：黑色素瘤是最严重的皮肤癌类型。大多数都有黑色或黑蓝色区域。了解需要观察的“ABCDE”标准和治疗选项
+
+黑色素瘤是最严重的皮肤癌类型。通常，黑色素瘤的第一个体征是痣的大小、形状、颜色或触感发生变化。大多数黑色素瘤都有黑色或黑蓝色区域。黑色素瘤也可能表现为新出现的痣，可能是黑色、异常或“丑陋”的。
+
+记住“ABCDE”可以帮助你留意：
+
+• 不对称 - 一半的形状与另一半不匹配
+
+• 边缘 - 边缘是锯齿状、模糊或不规则的
+
+• 颜色 - 颜色不均匀，可能包括深浅不一的黑色、棕色和米色
+
+• 直径 - 大小发生变化，通常是增大
+
+• 发展 - 这个痣在过去几周或几个月内发生了变化
+
+手术是所有阶段黑色素瘤的第一种治疗方法。其他治疗方法包括化疗、放疗、生物疗法和靶向疗法。生物疗法可以增强你身体自身对抗癌症的能力。靶向疗法使用物质攻击癌细胞而不损害正常细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：黑色素瘤
+相关主题：
+  - 皮肤癌 (https://medlineplus.gov/skincancer.html)
+  - 日光暴露 (https://medlineplus.gov/sunexposure.html)
+  - 晒黑 (https://medlineplus.gov/tanning.html)
+参见：睫状环黑色素瘤
+
+参考文献：
+  - 黑色素瘤及其他皮肤癌研究进展: https://www.cancer.gov/types/skin/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 黑色素瘤皮肤癌治疗后: https://www.cancer.org/cancer/types/melanoma-skin-cancer/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - BRAF基因检测: https://medlineplus.gov/lab-tests/braf-genetic-test/
+  - 黑色素瘤皮肤癌统计事实: https://seer.cancer.gov/statfacts/html/melan.html
+  - 儿童内生性（脉络膜）黑色素瘤治疗: https://www.cancer.gov/types/eye/patient/child-intraocular-melanoma-treatment-pdq
+  - 儿童黑色素瘤治疗: https://www.cancer.gov/types/skin/patient/child-melanoma-treatment-pdq
+  - ClinicalTrials.gov：眼内黑色素瘤: https://clinicaltrials.gov/search?cond=%22intraocular+melanoma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：黑色素瘤: https://clinicaltrials.gov/search?cond=%22Melanoma%22&aggFilters=status:not%20rec
+  - 常见痣、痣细胞痣与黑色素瘤风险: https://www.cancer.gov/types/skin/moles-fact-sheet
+  - 皮肤癌筛查：身体痣图谱: https://assets.ctfassets.net/1ny4yoiyrqia/6wNdpZvXXhBc1sutZyaLno/a57b563481dab97b01985655ceaefb5e/body-mole-map.pdf
+  - 批准用于治疗黑色素瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/melanoma
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 内生性（脉络膜）黑色素瘤一般信息: https://www.cancer.gov/types/eye/patient/intraocular-melanoma-treatment-pdq
+  - 黑色素瘤概述: https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq#_67
+  - 大型先天性色素痣：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/giant-congenital-melanocytic-nevus
+  - 淋巴显像: https://www.radiologyinfo.org/en/info/lympho
+  - 黑色素瘤: https://kidshealth.org/en/teens/melanoma.html
+  - 黑色素瘤: https://medlineplus.gov/ency/article/000850.htm
+  - 黑色素瘤: https://www.aad.org/public/diseases/skin-cancer/types/common/melanoma?NoAds
+  - 黑色素瘤: https://skinsight.com/skin-conditions/melanoma/?Imiw9cApl=1
+  - 眼部黑色素瘤: https://medlineplus.gov/ency/article/001022.htm
+  - 黑色素瘤皮肤癌统计数据: https://www.cdc.gov/skin-cancer/statistics/
+  - 黑色素瘤皮肤癌: https://www.cancer.org/cancer/types/melanoma-skin-cancer.html
+  - 黑色素瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/melanoma
+  - 痣：概览: https://www.aad.org/public/diseases/a-z/moles-overview?NoAds
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 眼黑色素瘤: https://www.aao.org/eye-health/diseases/what-is-ocular-melanoma
+  - PDL1（免疫治疗）检测: https://medlineplus.gov/lab-tests/pdl1-immunotherapy-tests/
+  - 黑色素瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Melanoma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 相关疾病（帕金森病）: https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/related-conditions
+  - 黑色素瘤皮肤癌的风险因素: https://www.cancer.org/cancer/types/melanoma-skin-cancer/causes-risks-prevention.html#risk-factors-for-melanoma-skin-cancer
+  - sentinel 淋巴结活检: https://medlineplus.gov/lab-tests/sentinel-lymph-node-biopsy/
+  - 皮肤活检: https://skinsight.com/skin-conditions/skin-biopsy/?Imiw9cApl=1
+  - 皮肤癌预防: https://www.cancer.gov/types/skin/patient/skin-prevention-pdq
+  - 皮肤癌筛查: https://medlineplus.gov/lab-tests/skin-cancer-screening/
+  - 皮肤癌筛查: https://www.cancer.gov/types/skin/patient/skin-screening-pdq
+  - 有些黑色素瘤可能起源于毛囊: https://www.nih.gov/news-events/nih-research-matters/some-melanomas-may-start-hair-follicles
+  - 黑色素瘤分期: https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq#_96
+  - 黑色素瘤皮肤癌的检查: https://www.cancer.org/cancer/types/melanoma-skin-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 黑色素瘤治疗概览: https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq#_135
+  - 紫外线辐射: https://canceratlas.cancer.org/risk-factors/ultraviolet-radiation/
+  - 黑色素瘤皮肤癌的病因: https://www.cancer.org/cancer/types/melanoma-skin-cancer/causes-risks-prevention.html#what-causes-melanoma-skin-cancer?
+  - 莫氏痣长什么样: https://www.cancer.gov/types/skin/mole-photos
+  - 黑色素瘤长什么样: https://www.cancer.gov/types/skin/melanoma-photos
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/melanoma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

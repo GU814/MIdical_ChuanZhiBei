@@ -1,0 +1,50 @@
+天花
+===
+
+分类：感染；中毒、毒理与环境健康
+概要：天花是一种由天花病毒引起的传染病。它是传染性的，并导致成千上万人死亡。了解与天花相关的症状列表
+
+天花是由Variola major病毒引起的疾病。一些专家认为，在数个世纪中，它造成的死亡人数比所有其他传染性疾病加起来还要多。全球范围内的疫苗接种在三十多年前就阻止了天花的传播。最后一次报告病例是在1977年。仍有两家研究实验室保存着少量的该病毒。专家担心生物恐怖分子可能会利用这种病毒传播疾病。
+
+天花很容易从一个人传给另一个人。症状类似于流感，包括：
+
+• 高热
+
+• 疲劳
+
+• 头痛
+
+• 背痛
+
+• 皮疹，伴有平滑的红色水泡
+
+目前没有治疗方法。补充液体和用于缓解疼痛或发热的药物可以帮助控制症状。大多数人可以康复，但有些人可能会死亡。康复者可能会留下严重的疤痕。
+
+美国在1972年停止了常规天花疫苗接种。军事人员和其他高风险群体继续接种疫苗。近年来，美国增加了疫苗的储备量。由于疫苗会让一些人感到不适，医生会将其保存给那些最有可能患病的人群。
+
+MeSH：天花；水痘疫苗
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+
+参考文献：
+  - 关于天花: https://www.cdc.gov/smallpox/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：天花: https://clinicaltrials.gov/search?cond=%22Smallpox%22&aggFilters=status:not%20rec
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 天花: https://pubmed.ncbi.nlm.nih.gov/?term=%22Smallpox%22%5Bmajr%3Anoexp%5D+OR+%22Smallpox+Vaccine%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 天花相关问答: https://www.who.int/news-room/questions-and-answers/item/smallpox
+  - 天花的症状与体征: https://www.cdc.gov/smallpox/signs-symptoms/
+  - 天花: https://www.mayoclinic.org/diseases-conditions/smallpox/symptoms-causes/syc-20353027?p=1
+  - 天花: https://medlineplus.gov/ency/article/001356.htm
+  - 天花: https://www.niaid.nih.gov/diseases-conditions/smallpox
+  - 天花: https://kidshealth.org/en/parents/smallpox.html
+  - 天花研究: https://www.cdc.gov/smallpox/data-research/index.html
+  - 水痘疫苗: https://www.cdc.gov/smallpox/vaccines/
+  - 天花疫苗：患有湿疹的人存在哪些风险？: https://www.aad.org/public/diseases/eczema/childhood/health-concerns/smallpox?NoAds
+  - 小儿麻痹/猴痘疫苗（JYNNEOS）：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/smallpox-monkeypox.pdf
+  - 世界卫生组织: https://www.who.int/en/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/smallpox.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,105 @@
+麻醉
+===
+
+分类：外科与康复
+概要：局部麻醉、区域麻醉、全身麻醉 - 均为麻醉类型。了解麻醉如何在手术前减少或阻断疼痛
+
+麻醉是什么？
+
+麻醉是使用称为麻醉药的药物，防止手术和其他医疗程序中的疼痛。药物可以通过注射、吸入、外用乳膏、喷雾、眼药水或皮肤贴片给予。
+
+麻醉可以导致感觉丧失、意识丧失或两者兼有。麻醉时可能会使用镇静剂。与完全麻醉不同，镇静不会让你完全失去意识，恢复也更快。它有助于减轻疼痛、保持冷静，并在如小手术、内镜检查、影像学检查或牙科治疗等过程中减少你的意识。
+
+镇静的级别包括：
+
+• 轻度镇静。你清醒但更放松。
+
+• 中度镇静（清醒镇静）。你可能会感到困倦并记不住很多，但你仍然可以回应说话或触碰。
+
+• 深度镇静。你非常困倦，可能仅对重复或更强的刺激作出反应。
+
+麻醉用于什么？
+
+麻醉可用于：
+
+• 如补牙等小手术。
+
+• 分娩或结肠镜检查等程序。
+
+• 小手术和大手术。
+
+在某些情况下，牙医、护士或医生可能会给你使用麻醉。在其他情况下，你可能需要麻醉科医生。麻醉科医生是专门从事麻醉的医生。
+
+麻醉有哪些类型？
+
+有几种不同的麻醉类型：
+
+• 局部麻醉会麻木一个小区域，如牙齿或需要缝合的伤口。局部麻醉时你清醒。
+
+• 区域麻醉会麻木一个较大的区域，如手臂、腿或腰部以下。你可能在手术过程中保持清醒，或者可能会给予镇静。它可用于分娩、剖宫产（C-section）或小手术。
+
+• 全身麻醉会影响你的整个身体。感觉像是深度睡眠，但你不会感到任何疼痛。它用于大手术，如心脏手术、脑部手术、背部手术和器官移植。
+
+• 监护镇静会使你放松或困倦。根据镇静的程度，你可能能够说话，并且你很可能不会记得这个过程。它可用于结肠镜检查或牙科治疗。
+
+你的整体健康状况、医疗史、将要进行的手术类型以及其他因素将帮助确定你接受哪种麻醉。
+
+麻醉的风险有哪些？
+
+麻醉通常是安全的。但仍然存在风险，尤其是全身麻醉，包括：
+
+• 心律失常（心律问题）。
+
+• 呼吸问题。
+
+• 对麻醉药物的过敏反应。
+
+• 术后短暂的混乱状态（谵妄），在60岁以上的人群中可能会持续数天，在儿童清醒后则可能短暂出现。
+
+• 全身麻醉下的意识。这通常意味着患者能听到声音。但有时他们也可能感到疼痛。这种情况较为罕见。
+
+与医护人员讨论麻醉的好处和风险。
+
+MeSH：麻醉
+相关主题：
+  - 疼痛 (https://medlineplus.gov/pain.html)
+  - 手术 (https://medlineplus.gov/surgery.html)
+
+参考文献：
+  - 麻醉: https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia
+  - 麻醉（给父母）: https://kidshealth.org/en/parents/anesthesia-basics.html
+  - 麻醉 - 向医生提问 - 成人: https://medlineplus.gov/ency/patientinstructions/000183.htm
+  - 麻醉 - 向医生提问 - 儿童: https://medlineplus.gov/ency/patientinstructions/000184.htm
+  - 手术中的麻醉意识（苏醒）: https://madeforthismoment.asahq.org/preparing-for-surgery/risks/waking-up-during-surgery/
+  - 麻醉恢复: https://madeforthismoment.asahq.org/preparing-for-surgery/recovery/
+  - ClinicalTrials.gov: 麻醉: https://clinicaltrials.gov/search?intr=Anesthesia&aggFilters=status:not%20rec
+  - 手术中的清醒镇静: https://medlineplus.gov/ency/article/007409.htm
+  - 脑脊液漏: https://medlineplus.gov/ency/article/001068.htm
+  - 麻醉的影响: https://madeforthismoment.asahq.org/anesthesia-101/effects-of-anesthesia/
+  - 妊娠期硬膜外阻滞: https://medlineplus.gov/ency/patientinstructions/000484.htm
+  - 硬膜外注射: https://www.radiologyinfo.org/en/info/epidural
+  - 全身麻醉: https://medlineplus.gov/ency/article/007410.htm
+  - 全麻: https://www.mayoclinic.org/tests-procedures/anesthesia/about/pac-20384568?p=1
+  - 帮助孩子准备手术: https://kidshealth.org/en/parents/anesthesia-prepare.html
+  - 中草药和膳食补充剂与麻醉: https://madeforthismoment.asahq.org/wp-content/uploads/2020/10/ASA_Supplements-Anesthesia_Updated-1.pdf
+  - 分娩疼痛: https://madeforthismoment.asahq.org/pain-management/types-of-pain/labor/
+  - 恶性高热: https://medlineplus.gov/ency/article/001315.htm
+  - 肥胖与麻醉: https://madeforthismoment.asahq.org/preparing-for-surgery/risks/obesity/
+  - 门诊手术: https://madeforthismoment.asahq.org/preparing-for-surgery/procedures/outpatient-surgery/
+  - 儿科镇静: https://www.radiologyinfo.org/en/info/safety-pediatric-sedation
+  - 手术前准备：检查清单: https://madeforthismoment.asahq.org/preparing-for-surgery/prep/preparing-for-surgery-checklist/
+  - 麻醉: https://pubmed.ncbi.nlm.nih.gov/?term=%22Anesthesia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 镇静（给家长）: https://kidshealth.org/en/parents/sedation.html
+  - 老年人与麻醉——副作用: https://madeforthismoment.asahq.org/preparing-for-surgery/risks/age/
+  - 言之有物：麻醉与镇静: https://digitalassets.jointcommission.org/api/public/content/27d22c3596384d10b09610bd28943e1d?v=d714bc6a
+  - 硬膜外和脊麻: https://medlineplus.gov/ency/article/007413.htm
+  - 脊头痛: https://www.mayoclinic.org/diseases-conditions/spinal-headaches/symptoms-causes/syc-20377913?p=1
+  - 手术与唐氏综合征: https://ndss.org/resources/surgery-down-syndrome
+  - 麻醉科医师做什么？: https://madeforthismoment.asahq.org/anesthesia-101/role-of-physician-anesthesiologist/
+  - 什么是儿科麻醉科医师？: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Anesthesiologist.aspx
+  - 术前、术中及术后预期（针对家长）: https://kidshealth.org/en/parents/anesthesia.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/anesthesia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

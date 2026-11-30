@@ -1,0 +1,71 @@
+出血
+===
+
+又称：血肿；出血
+分类：血液、心脏与循环；损伤与创伤；症状
+概要：出血是体内或体外血液丧失。出血过多是严重的出血。了解出血的原因及治疗方法
+
+出血是血液的丧失。它可以发生在身体外部，比如割伤或伤口；也可以发生在身体内部，比如内脏受伤。某些出血，如消化道出血、咳血或阴道出血，可能是疾病的症状。
+
+通常情况下，当你受伤开始出血时，会形成血栓来迅速止血。之后，血栓会自然溶解。为了能够形成血栓，你的血液需要称为凝血因子的蛋白质和一种名为血小板的血细胞。有些人由于其他疾病或遗传性障碍存在凝血问题。这类问题有两种类型：
+
+• 你的血液可能不能正常形成血栓，这被称为出血障碍。这种情况发生在你的身体不能产生足够的血小板或凝血因子，或者它们不能正常工作。
+
+• 你的血液可能生成过多的血栓，或者血栓不能正常溶解
+
+有时出血可能会引起其他问题。瘀伤是皮肤下的出血。有些卒中是由于脑内出血引起的。严重出血可能需要进行急救或前往急诊室。
+
+MeSH：出血
+相关主题：
+  - 出血性疾病 (https://medlineplus.gov/bleedingdisorders.html)
+  - 血液疾病 (https://medlineplus.gov/blooddisorders.html)
+  - 消化道出血 (https://medlineplus.gov/gastrointestinalbleeding.html)
+  - 血小板疾病 (https://medlineplus.gov/plateletdisorders.html)
+  - 阴道出血 (https://medlineplus.gov/vaginalbleeding.html)
+参见：血肿；出血
+
+参考文献：
+  - 维生素 K 缺乏性出血简介: https://www.cdc.gov/vitamin-k-deficiency/about/
+  - 出血过多引起的贫血: https://www.merckmanuals.com/home/blood-disorders/anemia/anemia-due-to-excessive-bleeding
+  - 出血: https://medlineplus.gov/ency/article/000045.htm
+  - 治疗期间出血: https://medlineplus.gov/ency/patientinstructions/000022.htm
+  - 牙龈出血: https://medlineplus.gov/ency/article/003062.htm
+  - 皮肤内出血: https://medlineplus.gov/ency/article/003235.htm
+  - 凝血功能: https://medlineplus.gov/ency/anatomyvideos/000011.htm
+  - 精液中带血: https://medlineplus.gov/ency/article/003163.htm
+  - 尿液带血（血尿）（给家长的）: https://kidshealth.org/en/parents/hematuria.html
+  - 尿液中带血: https://medlineplus.gov/lab-tests/blood-in-urine/
+  - 血小板活化因子活性检测: https://kidshealth.org/en/parents/test-factor8.html
+  - 凝血酶原时间检测: https://kidshealth.org/en/parents/test-pt.html
+  - 国家临床试验数据库：血肿: https://clinicaltrials.gov/search?cond=%22Hematoma%22&aggFilters=status:not%20rec
+  - 国家临床试验数据库：出血: https://clinicaltrials.gov/search?cond=%22Hemorrhage%22&aggFilters=status:not%20rec
+  - 咳血（家长版）: https://medlineplus.gov/ency/article/003073.htm
+  - 处理割伤（家长版）: https://kidshealth.org/en/parents/bleeding.html
+  - 血栓栓塞（家长版）: https://kidshealth.org/en/parents/embolization.html
+  - 颅内血肿: https://medlineplus.gov/ency/article/001412.htm
+  - 寻找血液科医生: https://www.hematology.org/education/patients/find-a-hematologist
+  - 消化道出血：梅林达Plus健康主题: https://medlineplus.gov/gastrointestinalbleeding.html
+  - 血液学词汇表: https://www.hematology.org/education/patients/blood-basics/hematology-glossary
+  - 内出血: https://www.merckmanuals.com/home/injuries-and-poisoning/first-aid/internal-bleeding
+  - 颅内血肿: https://www.mayoclinic.org/diseases-conditions/intracranial-hematoma/symptoms-causes/syc-20356145?p=1
+  - 新生儿脑室内出血: https://medlineplus.gov/ency/article/007301.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 鼻出血: https://medlineplus.gov/ency/article/003106.htm
+  - 鼻出血: https://familydoctor.org/condition/nosebleeds/
+  - 儿童鼻出血: https://kidshealth.org/en/parents/nose-bleed.html
+  - 凝血酶原时间检测: https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/
+  - 出血: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hemorrhage%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 严重出血：急救处理: https://www.mayoclinic.org/first-aid/first-aid-severe-bleeding/basics/art-20056661?p=1
+  - 破裂性出血: https://medlineplus.gov/ency/article/003283.htm
+  - 蛛网膜下腔出血: https://medlineplus.gov/ency/article/000701.htm
+  - 睑结膜出血: https://medlineplus.gov/ency/article/001616.htm
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 阴道出血：梅林PLUS健康主题: https://medlineplus.gov/vaginalbleeding.html
+  - 华法林敏感性：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/warfarin-sensitivity
+  - 我的急救包里需要什么？: https://familydoctor.org/what-do-i-need-in-my-first-aid-kit/
+  - 什么是痂？: https://kidshealth.org/en/kids/scab.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bleeding.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

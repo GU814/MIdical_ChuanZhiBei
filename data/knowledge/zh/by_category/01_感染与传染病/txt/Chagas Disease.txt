@@ -1,0 +1,99 @@
+恰加斯病
+====
+
+又称：美洲锥虫病；南美锥虫病
+分类：感染
+概要：查加斯病，又称美洲锥虫病，是由寄生虫引起的疾病。主要由接吻虫传播，接吻虫在拉丁美洲较为常见。早期治疗很重要。了解其症状和体征
+
+恰加斯病是什么？
+
+恰加斯病，或美洲锥虫病，是一种可能导致严重心脏和胃部问题的疾病。它是由寄生虫引起的。恰加斯病在拉丁美洲较为常见，尤其是在贫穷的农村地区。在美国也有发现，通常是在移民到美国之前就已经被感染的人身上。
+
+什么会导致恰加斯病？
+
+恰加斯病是由锥虫（Trypanosoma cruzi）寄生虫引起的。它通常是由名为三叶虫的吸血昆虫传播的。这些昆虫也被称为“接吻虫”，因为它们常常咬人的脸部。当这些昆虫叮咬你时，会留下含有寄生虫的排泄物。如果你用手揉眼睛、鼻子，或者伤口或割伤处，就可能被感染。
+
+恰加斯病还可以通过受污染的食物、输血、捐赠器官，或者从怀孕的母亲传给胎儿来传播。
+
+谁更容易患上恰加斯病？
+
+接吻虫遍布整个美洲地区，但在某些区域更为常见。以下人群更易患恰加斯病：
+
+• 居住在拉丁美洲的农村地区
+
+• 见过这些昆虫，尤其是在那些地区
+
+• 住在茅草屋顶的房子或有裂缝和缝隙的墙壁中
+
+恰加斯病的症状有哪些？
+
+最初可能没有症状。有些人可能会出现轻微的症状，如：
+
+• 发热
+
+• 疲劳
+
+• 肌肉疼痛
+
+• 头痛
+
+• 食欲下降
+
+• 腹泻
+
+• 呕吐
+
+• 皮疹
+
+• 眼睑肿胀
+
+这些早期症状通常会消失。然而，如果不治疗感染，它会留在你的体内。之后可能会导致严重的肠道和心脏问题，如：
+
+• 严重的心律失常（心率或心跳节奏问题），可能导致突然死亡
+
+• 心脏扩大且不能有效泵血
+
+• 消化和排便问题
+
+• 中风的风险增加
+
+如何诊断恰加斯病？
+
+为了确定你是否患有恰加斯病，医护人员会：
+
+• 进行体格检查
+
+• 询问你的病史，包括症状、居住和旅行经历
+
+• 做一个恰加斯病的血液检查
+
+• 可能会进行检查以确定疾病是否影响了你的肠和心脏
+
+恰加斯病的治疗方法有哪些？
+
+药物可以杀死寄生虫，尤其是在早期。你还可以治疗相关问题。例如，起搏器可以帮助处理某些心脏并发症。
+
+恰加斯病可以预防吗？
+
+目前没有针对恰加斯病的疫苗或药物。如果你前往该病流行地区并露宿户外或居住在条件差的环境中，感染风险较高。使用杀虫剂防止叮咬并注意食品安全非常重要。
+
+疾病控制与预防中心（CDC）
+
+MeSH：恰加斯病
+参见：南美锥虫病
+
+参考文献：
+  - 关于查加斯病: https://www.cdc.gov/chagas/about/
+  - 查加斯病: https://medlineplus.gov/ency/article/001372.htm
+  - 查加斯病（美洲锥虫病）: https://www.who.int/en/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)
+  - 查加斯病的临床检测与诊断: https://www.cdc.gov/chagas/hcp/diagnosis-testing/
+  - ClinicalTrials.gov: 查加斯病: https://clinicaltrials.gov/search?cond=%22Chagas+Disease%22&aggFilters=status:not%20rec
+  - 寄生虫病的诊断: https://www.cdc.gov/parasites/testing-diagnosis/
+  - 恰加斯病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Chagas+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 查加斯病的治疗: https://www.cdc.gov/chagas/treatment/
+  - 美国的锥蝽: https://www.cdc.gov/chagas/spreads/species.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chagasdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

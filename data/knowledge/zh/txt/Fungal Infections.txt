@@ -1,0 +1,70 @@
+真菌感染
+====
+
+又称：真菌感染
+分类：感染；皮肤、毛发与指甲
+概要：真菌感染，或称真菌病（Mycoses），是由真菌引起的。许多真菌感染较轻且容易治疗，但也有非常严重的。了解不同类型的真菌感染及其治疗方法
+
+如果你曾经得过足癣或念珠菌感染，那就要怪罪真菌了。真菌是一种原始的生物。蘑菇、霉菌和霉斑都是真菌的例子。真菌生活在空气中、土壤中、植物上以及水中，有些甚至存在于人体内。大约只有半数的真菌种类对人体有害。
+
+一些真菌通过空气中的微小孢子进行繁殖。你可能会吸入这些孢子，或者它们会落在你的皮肤上。因此，真菌感染往往从肺部或皮肤开始。如果你的免疫系统较弱或正在服用抗生素，就更容易患上真菌感染。
+
+真菌很难被杀死。对于皮肤和指甲感染，可以直接将药物涂抹在受感染部位。对于严重的感染，口服抗真菌药物也是可用的选择。
+
+MeSH：真菌感染
+相关主题：
+  - 曲霉病 (https://medlineplus.gov/aspergillosis.html)
+  - 足癣 (https://medlineplus.gov/athletesfoot.html)
+  - 组织胞浆菌病 (https://medlineplus.gov/histoplasmosis.html)
+  - 霉菌 (https://medlineplus.gov/molds.html)
+  - 肺孢子菌感染 (https://medlineplus.gov/pneumocystisinfections.html)
+  - 皮肤癣菌感染 (https://medlineplus.gov/tineainfections.html)
+  - 谷热病（球孢子菌病） (https://medlineplus.gov/valleyfever.html)
+  - 念珠菌感染 (https://medlineplus.gov/yeastinfections.html)
+参见：隐球菌病；真菌感染
+
+参考文献：
+  - 关于隐球菌病: https://www.cdc.gov/cryptococcosis/about/
+  - 关于真菌性脑膜炎: https://www.cdc.gov/meningitis/about/fungal-meningitis.html
+  - 螺旋体病: https://medlineplus.gov/ency/article/000102.htm
+  - 螺旋体病基础知识: https://www.cdc.gov/blastomycosis/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 组织胞浆菌病: https://clinicaltrials.gov/search?cond=%22Histoplasmosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 真菌感染: https://clinicaltrials.gov/search?cond=%22Mycoses%22&aggFilters=status:not%20rec
+  - 隐球菌病: https://medlineplus.gov/ency/article/001328.htm
+  - 真菌性关节炎: https://medlineplus.gov/ency/article/000444.htm
+  - 真菌培养试验: https://medlineplus.gov/lab-tests/fungal-culture-test/
+  - 真菌性疾病: https://www.cdc.gov/fungal/
+  - 真菌性甲沟炎: https://medlineplus.gov/ency/article/001330.htm
+  - 真菌性甲沟炎（甲癣）: https://skinsight.com/skin-conditions/onychomycosis/?Imiw9cApl=1
+  - 真菌性鼻窦炎: https://www.enthealth.org/conditions/fungal-sinusitis/
+  - 真菌感染：防止复发的方法: https://www.aocd.org/page/FungusInfectionsP?
+  - 调查真菌疾病暴发的指导原则: https://www.cdc.gov/fungal/php/guidance-investigating-outbreaks/
+  - 过敏性肺炎: https://medlineplus.gov/ency/article/000109.htm
+  - 淋巴结培养: https://medlineplus.gov/ency/article/003737.htm
+  - 真菌性霉形体病: https://medlineplus.gov/ency/article/000649.htm
+  - 真菌性霉形体病基础知识: https://www.cdc.gov/mucormycosis/about/
+  - 甲真菌病: https://www.mayoclinic.org/diseases-conditions/nail-fungus/symptoms-causes/syc-20353294?p=1
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 防止 C. auris 的传播: https://www.cdc.gov/candida-auris/prevention/
+  - 真菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mycoses%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮疹评估: https://medlineplus.gov/lab-tests/rash-evaluation/
+  - 环形癣和真菌性甲炎基础: https://www.cdc.gov/ringworm/about/
+  - 真菌性疾病的风险因素: https://www.cdc.gov/fungal/risk-factors/
+  - 草莓状毛霉病的皮肤病变: https://medlineplus.gov/ency/article/000865.htm
+  - 皮疹及其他皮肤问题: https://familydoctor.org/symptom/skin-rashes-other-skin-problems-2/
+  - 芽生菌病: https://medlineplus.gov/ency/article/001338.htm
+  - 芽生菌病基础知识: https://www.cdc.gov/sporotrichosis/about/
+  - 咳痰培养: https://medlineplus.gov/lab-tests/sputum-culture/
+  - 咳痰真菌涂片: https://medlineplus.gov/ency/article/003736.htm
+  - 关节滑膜活检: https://medlineplus.gov/ency/article/003922.htm
+  - 白色糠疹: https://medlineplus.gov/ency/article/001465.htm
+  - 白色糠疹: https://skinsight.com/skin-conditions/tinea-versicolor/?Imiw9cApl=1
+  - 白色糠疹：概览: https://www.aad.org/public/diseases/a-z/tinea-versicolor-overview?NoAds
+  - 使用抗真菌药物治疗真菌性疾病: https://www.cdc.gov/fungal/treatment/index.html
+  - 真菌性角膜炎是什么？: https://www.aao.org/eye-health/diseases/what-is-fungal-keratitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fungalinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

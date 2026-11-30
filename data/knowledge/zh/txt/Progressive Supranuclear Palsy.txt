@@ -1,0 +1,69 @@
+进行性核上性麻痹
+========
+
+又称：PSP；里查森-斯蒂尔-奥尔谢夫斯基综合征；斯蒂尔-里查森-奥尔谢夫斯基综合征
+分类：脑与神经
+概要：前庭小脑萎缩症（PSP）是一种罕见的大脑疾病，会导致平衡、眼球运动和行走方面的问题。了解如何帮助患者
+
+进行性核上性麻痹（PSP）是什么？
+
+进行性核上性麻痹（PSP）是一种罕见的脑部疾病。它是因为大脑中的神经细胞受损而引起的。PSP 影响你的运动，包括行走和平衡的控制。它还会影响你的思维和眼球运动。
+
+PSP 是一种进行性疾病，这意味着它会随着时间逐渐恶化。
+
+进行性核上性麻痹（PSP）的病因是什么？
+
+PSP 的病因尚不清楚。在极少数情况下，病因可能是特定基因的突变。
+
+PSP 的一个迹象是大脑中神经细胞内异常聚集的 tau 病变。tau 是神经系统中的蛋白质，包括在神经细胞中。其他一些疾病也会导致大脑中 tau 的积累，如阿尔茨海默病。
+
+谁容易患进行性核上性麻痹（PSP）？
+
+PSP 通常影响 60 岁以上的人，但在某些情况下可能会更早发病。它在男性中更为常见。
+
+进行性核上性麻痹（PSP）的症状有哪些？
+
+每个人的症状都不同，但可能包括：
+
+• 行走时的平衡丧失。这通常是第一个症状。
+
+• 说话问题
+
+• 吞咽困难
+
+• 视力模糊和眼球运动控制问题
+
+• 情绪和行为的变化，包括抑郁和冷漠（缺乏兴趣和热情）
+
+• 轻度痴呆症
+
+进行性核上性麻痹（PSP）如何诊断？
+
+目前没有特定的 PSP 检测方法。由于其症状与其他疾病如帕金森病和阿尔茨海默病相似，因此诊断起来可能比较困难。
+
+为了做出诊断，医护人员会询问你的病史并进行身体检查和神经学检查。你可能需要做 MRI 或其他影像学检查。
+
+进行性核上性麻痹（PSP）的治疗方法有哪些？
+
+目前尚无有效治疗 PSP 的方法。药物可能有助于减轻某些症状。一些非药物治疗方法，如助行器和特殊眼镜，也可能有所帮助。严重吞咽困难的人可能需要胃造口术。这是一种将喂食管插入胃部的手术。
+
+PSP 随时间逐渐恶化。许多人在发病后三到五年内会变得严重残疾。PSP 本身不会直接威胁生命，但它会增加患肺炎、吞咽问题导致的窒息以及跌倒受伤的风险。但通过关注医疗和营养需求，许多 PSP 患者可以在首次出现症状后的十年甚至更长时间内维持生活。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：上核性麻痹，进行性
+参见：斯蒂尔-里查森-奥尔什韦特综合征
+
+参考文献：
+  - ClinicalTrials.gov：进行性核上性麻痹，渐进性: https://clinicaltrials.gov/search?cond=%22Supranuclear+Palsy,+Progressive%22&aggFilters=status:not%20rec
+  - 进行性核上性麻痹: https://medlineplus.gov/ency/article/000767.htm
+  - 进行性核上性麻痹: https://www.mayoclinic.org/diseases-conditions/progressive-supranuclear-palsy/symptoms-causes/syc-20355659?p=1
+  - 进行性上视束萎缩症（PSP）: https://www.ninds.nih.gov/health-information/disorders/progressive-supranuclear-palsy-psp
+  - 进行性核上性麻痹（PSP）常见问题解答: https://www.psp.org/iwanttolearn/faq
+  - 进行性核上性麻痹：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/progressive-supranuclear-palsy
+  - 进行性核上性麻痹: https://pubmed.ncbi.nlm.nih.gov/?term=%22Supranuclear+Palsy%2C+Progressive%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/progressivesupranuclearpalsy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

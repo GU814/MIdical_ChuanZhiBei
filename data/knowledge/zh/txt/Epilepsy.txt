@@ -1,0 +1,91 @@
+癫痫
+===
+
+分类：脑与神经
+概要：癫痫是一种大脑疾病，会导致人们出现癫痫发作。发作可能轻重不一。了解病因、诊断和治疗
+
+癫痫是一种脑障碍，会导致人们反复出现癫痫发作。发作时，大脑中一群神经细胞或神经元会发出错误信号。患者可能会出现奇怪的感觉、情绪或行为异常，也可能出现剧烈的肌肉抽搐或意识丧失。
+
+癫痫可能由多种原因引起，包括疾病、脑损伤和大脑发育异常。在许多情况下，病因不明。
+
+医生会通过脑部扫描和其他检查来诊断癫痫。及时开始治疗非常重要。癫痫目前没有根治方法，但药物可以控制大多数人的发作。如果药物效果不佳，可以考虑手术或植入设备如迷走神经刺激器。某些癫痫儿童可以通过特殊饮食得到帮助。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：癫痫
+相关主题：
+  - 癫痫发作 (https://medlineplus.gov/seizures.html)
+
+参考文献：
+  - 自主型癫痫伴耳部特征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-epilepsy-with-auditory-features
+  - 自主型睡眠相关肌阵挛癫痫：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-sleep-related-hypermotor-epilepsy
+  - 家族性新生儿良性惊厥：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/benign-familial-neonatal-seizures/
+  - 脑PET扫描: https://medlineplus.gov/ency/article/007341.htm
+  - 脑外科手术: https://medlineplus.gov/ency/article/003018.htm
+  - 脑外科手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000124.htm
+  - CDKL5缺陷障碍：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cdkl5-deficiency-disorder
+  - CHD2 肌阵挛脑病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/chd2-myoclonic-encephalopathy
+  - 儿童失神癫痫：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/childhood-absence-epilepsy/
+  - 临床试验.gov：癫痫: https://clinicaltrials.gov/search?cond=%22Epilepsy%22&aggFilters=status:not%20rec
+  - CLN8 疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cln8-disease
+  - 开颅术 - 系列: https://medlineplus.gov/ency/presentations/100048_1.htm
+  - 治愈癫痫的希望：研究进展: https://www.ninds.nih.gov/current-research/focus-disorders/epilepsy-research/curing-epilepsies-promise-research
+  - 发育性和癫痫性脑病1型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/developmental-and-epileptic-encephalopathy-1/
+  - 癫痫患者/发作员工: https://www.ninds.nih.gov/health-information/disorders/dravet-syndrome
+  - 事件相关电位（ERP）: https://medlineplus.gov/ency/article/003931.htm
+  - 脑电图（EEG）: https://www.mayoclinic.org/tests-procedures/eeg/about/pac-20393875?p=1
+  - 癫痫/发作患者的症状、病因、治疗及其他: https://askjan.org/disabilities/Epilepsy-Seizure-Disorder.cfm
+  - 癫痫: https://kidshealth.org/en/kids/epilepsy.html
+  - 癫痫: https://kidshealth.org/en/teens/epilepsy.html
+  - 癫痫: https://medlineplus.gov/ency/article/000694.htm
+  - 癫痫与妊娠：你需要了解的内容: https://www.epilepsy.va.gov/Information/about.asp
+  - 癫痫与发作: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20048417?p=1
+  - 癫痫事实与统计数据: https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures
+  - 成人癫痫 - 你应向医生询问的问题: https://www.cdc.gov/epilepsy/data-research/facts-stats/
+  - 儿童癫痫: https://medlineplus.gov/ency/patientinstructions/000221.htm
+  - 儿童癫痫 - 出院指导: https://medlineplus.gov/ency/article/007681.htm
+  - 儿童癫痫 - 你应向医生询问的问题: https://medlineplus.gov/ency/patientinstructions/000127.htm
+  - 婴儿迁移性局灶性发作癫痫：MedlinePlus 遗传学: https://medlineplus.gov/ency/patientinstructions/000222.htm
+  - 癫痫/发作患者的出院指导: https://medlineplus.gov/genetics/condition/epilepsy-of-infancy-with-migrating-focal-seizures/
+  - 癫痫手术: https://medlineplus.gov/ency/patientinstructions/000128.htm
+  - 卡米拉·科埃略谈癫痫诊断: https://kidshealth.org/en/parents/epilepsy-surgery.html
+  - 卡米拉·科埃略谈癫痫诊断: https://www.mayoclinic.org/tests-procedures/epilepsy-surgery/about/pac-20393981?p=1
+  - 癫痫-失语症谱系：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/epilepsy-aphasia-spectrum
+  - 艾尔帕西奥诊断真实谈——卡米拉·科埃略时尚偶像分享癫痫之旅: https://magazine.medlineplus.gov/article/fashion-icon-camila-coelho-gets-real-about-epilepsy-diagnosis
+  - 就医指南: https://my.aesnet.org/FindaDoctor
+  - 癫痫发作的急救措施: https://www.cdc.gov/epilepsy/first-aid-for-seizures/
+  - 功能性磁共振成像（fMRI）: https://www.radiologyinfo.org/en/info/fmribrain
+  - 发热性惊厥伴遗传性癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/genetic-epilepsy-with-febrile-seizures-plus/
+  - GM3 合成酶缺乏症：梅林PLUS基因: https://medlineplus.gov/genetics/condition/gm3-synthase-deficiency
+  - 头部CT（计算机断层扫描，CT 扫描）: https://www.radiologyinfo.org/en/info/headct
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 如何帮助癫痫发作的人: https://magazine.medlineplus.gov/article/how-to-help-someone-who-is-having-a-seizure
+  - 婴儿痉挛症：症状、病因及治疗: https://www.healthychildren.org/English/health-issues/conditions/seizures/Pages/Infantile-Spasms-What-Parents-Need-to-Know.aspx
+  - 青少年肌阵挛癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/juvenile-myoclonic-epilepsy/
+  - 拉福亚进行性肌阵挛癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/lafora-progressive-myoclonus-epilepsy
+  - 伦nox-加斯托特综合征: https://www.ninds.nih.gov/health-information/disorders/lennox-gastaut-syndrome
+  - 伦nox-加斯托特综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/lennox-gastaut-syndrome
+  - 癫痫的管理: https://www.cdc.gov/epilepsy/living-with/
+  - 肌阵挛性癫痫伴红纤维：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/myoclonic-epilepsy-with-ragged-red-fibers/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 一个家庭寻找癫痫答案的旅程: https://magazine.medlineplus.gov/article/one-familys-journey-to-find-epilepsy-answers
+  - 药物基因检测: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+  - PRICKLE1 相关进行性肌阵挛共济失调癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/prickle1-related-progressive-myoclonus-epilepsy-with-ataxia
+  - 进行性肌阵挛癫痫类型1：梅林PLUS基因: https://medlineplus.gov/genetics/condition/progressive-myoclonic-epilepsy-type-1
+  - 癫痫: https://pubmed.ncbi.nlm.nih.gov/?term=%22Epilepsy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 维生素B6依赖性癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/pyridoxine-dependent-epilepsy/
+  - 第14号染色体环状综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ring-chromosome-14-syndrome
+  - 20号染色体环状综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/ring-chromosome-20-syndrome
+  - 脊髓性肌萎缩伴进行性肌阵挛癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy-with-progressive-myoclonic-epilepsy
+  - STXBP1 脑病：梅林PLUS基因: https://medlineplus.gov/genetics/condition/stxbp1-encephalopathy/
+  - 癫痫相关的突发意外死亡: https://www.cdc.gov/epilepsy/sudep/
+  - 药物自杀警告: https://aapp.org/faq/471018/suicide-warnings-medications
+  - 追踪癫痫发作: https://www.epilepsy.com/manage/tracking
+  - 迷走神经刺激: https://medlineplus.gov/ency/article/007854.htm
+  - 迷走神经刺激: https://www.mayoclinic.org/tests-procedures/vagus-nerve-stimulation/about/pac-20384565?p=1
+  - 迷走神经刺激疗法治疗癫痫（给父母的）: https://kidshealth.org/en/parents/vagus-nerve-stimulator.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/epilepsy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

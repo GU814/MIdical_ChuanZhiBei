@@ -1,0 +1,65 @@
+麻疹
+===
+
+又称：麻疹
+分类：儿童与青少年；感染；皮肤、毛发与指甲
+概要：麻疹或麻疹病毒病是由病毒引起的传染病。它容易通过人与人之间传播，会引起红色斑丘疹及其他症状
+
+麻疹是由病毒引起的传染病，很容易从一个人传染给另一个人。它会引起斑驳的红色皮疹。皮疹通常从头部开始，然后蔓延到身体其他部位。其他症状包括：
+
+• 发热
+
+• 咳嗽
+
+• 流鼻涕
+
+• 结膜炎（红眼）
+
+• 感觉酸痛和疲惫
+
+• 口腔内出现小而白的斑点
+
+有时麻疹可能会导致严重的并发症。目前尚无治疗麻疹的方法，但麻疹-腮腺炎-风疹（MMR）疫苗可以预防。
+
+“德国麻疹”，也称为风疹，是一种完全不同的疾病。
+
+疾病控制与预防中心（CDC）
+
+MeSH：麻疹
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+参见：麻疹
+
+参考文献：
+  - 麻疹简介: https://www.cdc.gov/measles/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：麻疹: https://clinicaltrials.gov/search?cond=%22Measles%22&aggFilters=status:not%20rec
+  - 如何在麻疹爆发期间保护儿童: https://www.healthychildren.org/English/safety-prevention/immunizations/Pages/how-to-protect-your-children-during-a-measles-outbreak.aspx
+  - 麻疹: https://medlineplus.gov/ency/article/001569.htm
+  - 麻疹（鲁贝拉）: https://kidshealth.org/en/parents/measles.html
+  - 麻疹（鲁贝拉）病症、治疗和儿童图片: https://skinsight.com/skin-conditions/rubeola-measles/?Imiw9cApl=1
+  - 麻疹和腮腺炎检测: https://medlineplus.gov/lab-tests/measles-and-mumps-tests/
+  - 麻疹病例与爆发: https://www.cdc.gov/measles/data-research/
+  - 麻疹症状与并发症: https://www.cdc.gov/measles/signs-symptoms/
+  - 麻疹疫苗接种: https://www.cdc.gov/measles/vaccines/
+  - 孕妇和哺乳期妇女的麻疹、风疹和腮腺炎疫苗: https://mothertobaby.org/fact-sheets/measles-mumps-and-rubella-mmr-vaccine/
+  - 麻疹、腮腺炎和风疹（MMR）疫苗安全性: https://www.cdc.gov/vaccine-safety/vaccines/mmr.html
+  - 麻疹：家长需要了解的: https://www.healthychildren.org/English/health-issues/vaccine-preventable-diseases/Pages/Measles.aspx
+  - 麻疹：你需要了解的: https://kidshealth.org/en/parents/measles-keeping-family-safe.html
+  - 麻疹、腮腺炎和风疹（MMR）疫苗——你需要了解的: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmr.pdf
+  - MMRV Vaccine (Measles, Mumps, Rubella, and Varicella): What You Need to Know: 关于麻疹、腮腺炎、风疹和水痘联合疫苗（MMRV）您需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmrv.pdf
+  - 鼻咽拭子: https://medlineplus.gov/lab-tests/nasal-swab/
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 麻疹图片: https://www.cdc.gov/measles/signs-symptoms/photos.html
+  - 旅行计划：麻疹（鲁贝拉）: https://www.cdc.gov/measles/travel/index.html
+  - 麻疹: https://pubmed.ncbi.nlm.nih.gov/?term=%22Measles%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于麻疹的问题: https://www.cdc.gov/measles/about/questions.html
+  - 慢性进行性多灶性白质脑病: https://medlineplus.gov/ency/article/001419.htm
+  - 美国麻疹追踪系统: https://publichealth.jhu.edu/ivac/resources/us-measles-tracker
+  - 接种疫苗是预防麻疹的最佳保护措施: https://www.fda.gov/consumers/consumer-updates/vaccination-best-protection-against-measles
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/measles.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

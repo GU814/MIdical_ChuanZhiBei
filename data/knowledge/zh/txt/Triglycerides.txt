@@ -1,0 +1,110 @@
+甘油三酯
+====
+
+分类：血液、心脏与循环；食品与营养
+概要：甘油三酯是血液中的一种脂肪类型。高水平可能增加心脏病风险，尤其是女性。了解如何降低它
+
+什么是甘油三酯？
+
+甘油三酯是一种脂肪，是您体内最常见的脂肪类型。它们来源于食物，尤其是黄油、油和其他食用脂肪。甘油三酯还来自多余的热量，即您摄入但身体暂时不需要的热量。您的身体会将这些多余的热量转化为甘油三酯并储存在脂肪细胞中。当身体需要能量时，会释放甘油三酯。极低密度脂蛋白胆固醇（VLDL）颗粒负责将甘油三酯运输到组织中。
+
+甘油三酯水平过高会增加你患心脏病的风险，如冠状动脉疾病。
+
+高甘油三酯的病因是什么？
+
+可能升高你甘油三酯水平的因素包括：
+
+• 经常摄入的热量超过消耗，尤其是摄入大量糖分，可能导致体重增加。
+
+• 超重或肥胖
+
+• 吸烟
+
+• 过量饮酒
+
+• 某些药物
+
+• 一些遗传障碍
+
+• 甲状腺疾病（thyroid）
+
+• 糖尿病控制不佳
+
+• 肝脏或肾脏疾病
+
+高甘油三酯如何被诊断？
+
+有一种血液检查可以测量你的甘油三酯和胆固醇水平。甘油三酯的单位是毫克每分升（mg/dL）。甘油三酯水平的指导标准为
+
+类别 |
+
+甘油三酯水平
+
+正常 |
+
+低于150毫克/分升 |
+
+边缘升高 |
+
+150～199 mg/dL |
+
+升高 |
+
+200～499 mg/dL |
+
+非常高
+
+500 mg/dL 以上
+
+水平高于150mg/dL可能会增加你患心脏病的风险。甘油三酯水平在150 mg/dL或以上也是代谢综合征的危险因素。
+
+高甘油三酯的治疗方法有哪些？
+
+你可能可以通过生活方式的改变来降低甘油三酯水平：
+
+• 控制体重
+
+• 定期进行身体活动
+
+• 不吸烟
+
+• 限制糖分和精制食品
+
+• 限制饮酒
+
+• 用更健康的脂肪替代饱和脂肪
+
+有些人还需要服用降脂药物来降低血液中的极低密度脂蛋白胆固醇（VLDL）。
+
+MeSH：高三酰甘油血症
+相关主题：
+  - 胆固醇 (https://medlineplus.gov/cholesterol.html)
+  - 膳食脂肪 (https://medlineplus.gov/dietaryfats.html)
+  - 极低密度脂蛋白胆固醇（VLDL） (https://medlineplus.gov/vldlcholesterol.html)
+参见：家族性混合型高脂血症；遗传性高甘油三酯血症；高脂血症；高三酰甘油血症
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - ClinicalTrials.gov：家族性混合型高脂血症: https://clinicaltrials.gov/search?cond=%22Hyperlipidemia,+Familial+Combined%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：高脂血症: https://clinicaltrials.gov/search?cond=%22Hyperlipidemias%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 高乳糜微粒血症类型IV: https://clinicaltrials.gov/search?cond=%22Hyperlipoproteinemia+Type+IV%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 高甘油三酯血症: https://clinicaltrials.gov/search?cond=%22Hypertriglyceridemia%22&aggFilters=status:not%20rec
+  - 家族性高甘油三酯血症: https://medlineplus.gov/ency/article/000397.htm
+  - 纤维酸类药物: https://medlineplus.gov/ency/patientinstructions/000789.htm
+  - HDL（有益），LDL（有害）胆固醇和甘油三酯: https://www.heart.org/en/health-topics/cholesterol/hdl-good-ldl-bad-cholesterol-and-triglycerides
+  - 肝脂酶缺乏：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hepatic-lipase-deficiency/
+  - 高甘油三酯血症: https://www.nhlbi.nih.gov/health/high-blood-triglycerides
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 高胆固醇（高脂血症）的预防与治疗: https://www.heart.org/en/health-topics/cholesterol/prevention-and-treatment-of-high-cholesterol-hyperlipidemia
+  - 甘油三酯: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hypertriglyceridemia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 科学片段：脂质闪耀: https://nigms.nih.gov/biobeat/2022/07/science-snippet-lipids-in-the-limelight
+  - 控制高甘油三酯: https://www.health.harvard.edu/heart-health/taming-high-triglycerides
+  - 甘油三酯水平: https://medlineplus.gov/ency/article/003493.htm
+  - 甘油三酯测试: https://medlineplus.gov/lab-tests/triglycerides-test/
+  - 为什么甘油三酯很重要？: https://www.mayoclinic.org/diseases-conditions/high-blood-cholesterol/in-depth/triglycerides/art-20048186?p=1
+  - VLDL 测试: https://medlineplus.gov/ency/article/003494.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/triglycerides.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

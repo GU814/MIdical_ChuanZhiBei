@@ -1,0 +1,90 @@
+胆管疾病
+====
+
+分类：消化系统
+概要：感染、胆石和癌症可能导致胆管问题。发现胆管疾病的类型、原因、症状及治疗方法
+
+你的肝脏会制造一种消化液，叫做胆汁。胆囊在餐间储存胆汁。当你进食时，胆囊会将胆汁推入称为胆管的管道中。胆汁会被输送到小肠。胆汁有助于分解脂肪，还能帮助肝脏排除毒素和废物。
+
+不同的疾病可能会阻塞胆管，导致胆汁流动出现问题：
+
+• 胆石，这会增加胆囊内的压力并引发胆囊发作。疼痛通常持续一到数小时。
+
+• 癌症
+
+• 感染
+
+• 出生缺陷，如胆道闭锁。它是美国儿童进行肝脏移植最常见的原因。
+
+• 炎症，这会导致瘢痕形成。随着时间的推移，这可能会导致肝功能衰竭。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：胆管疾病
+相关主题：
+  - 胆管癌 (https://medlineplus.gov/bileductcancer.html)
+  - 胆囊疾病 (https://medlineplus.gov/gallbladderdiseases.html)
+参见：胆汁性肝硬化；胆道疾病；胆管炎；胆汁淤积
+
+参考文献：
+  - 5'-核苷酸酶: https://medlineplus.gov/ency/article/003575.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 关于肝吸虫: https://www.cdc.gov/liver-flukes/about/index.html
+  - Alagille 综合征：梅林多基因遗传学: https://medlineplus.gov/genetics/condition/alagille-syndrome/
+  - 碱性磷酸酶: https://medlineplus.gov/lab-tests/alkaline-phosphatase/
+  - ALP - 血液检测: https://medlineplus.gov/ency/article/003470.htm
+  - ALP 同工酶检测: https://medlineplus.gov/ency/article/003497.htm
+  - 美国肝脏基金会: https://liverfoundation.org/
+  - 抗线粒体抗体: https://medlineplus.gov/ency/article/003529.htm
+  - 动脉-肝发育不良: https://rarediseases.info.nih.gov/diseases/804/alagille-syndrome
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 胆汁培养: https://medlineplus.gov/ency/article/003734.htm
+  - 胆管疾病: https://www.health.harvard.edu/a_to_z/bile-duct-diseases-a-to-z
+  - 胆管阻塞: https://medlineplus.gov/ency/article/000263.htm
+  - 胆管狭窄: https://medlineplus.gov/ency/article/000220.htm
+  - 胆汁反流: https://www.mayoclinic.org/diseases-conditions/bile-reflux/symptoms-causes/syc-20370115?p=1
+  - 胆管闭锁: https://medlineplus.gov/ency/article/001145.htm
+  - 胆管闭锁: https://kidshealth.org/en/parents/biliary-atresia.html
+  - 胆管闭锁: https://www.niddk.nih.gov/health-information/liver-disease/biliary-atresia
+  - 胆绞痛: https://www.health.harvard.edu/digestive-health/biliary-colic-a-to-z
+  - 胆道干预: https://www.radiologyinfo.org/en/info/biliary
+  - 胆道阻塞 - 系列: https://medlineplus.gov/ency/presentations/100199_1.htm
+  - 胆道疾病、胆囊疾病和胆石性胰腺炎: https://gi.org/topics/biliary-tract-disorders-gallbladder-disorders-and-gallstone-pancreatitis/
+  - 血清胆红素检测: https://medlineplus.gov/lab-tests/bilirubin-blood-test/
+  - 胆道活检: https://medlineplus.gov/ency/article/003894.htm
+  - 胆管炎: https://medlineplus.gov/ency/article/000290.htm
+  - 胆汁淤积: https://medlineplus.gov/ency/article/000215.htm
+  - 胆汁淤积: https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/cholestasis
+  - ClinicalTrials.gov: 胆管疾病: https://clinicaltrials.gov/search?cond=%22Bile+Duct+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胆管炎: https://clinicaltrials.gov/search?cond=%22Cholangitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胆汁淤积: https://clinicaltrials.gov/search?cond=%22Cholestasis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胆管性肝硬化: https://clinicaltrials.gov/search?cond=%22Liver+Cirrhosis,+Biliary%22&aggFilters=status:not%20rec
+  - 内镜逆行胰胆管造影（ERCP）系列: https://medlineplus.gov/ency/presentations/100180_1.htm
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 胆囊和胆管系统: https://www.merckmanuals.com/home/liver-and-gallbladder-disorders/biology-of-the-liver-and-gallbladder/gallbladder-and-biliary-tract
+  - 胆囊核素扫描: https://medlineplus.gov/ency/article/003826.htm
+  - γ-谷氨酰转移酶（GGT）检测: https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/
+  - γ-谷氨酰转移酶（GGT）血液检测: https://medlineplus.gov/ency/article/003458.htm
+  - HIDA 扫描: https://www.mayoclinic.org/tests-procedures/hida-scan/about/pac-20384701?p=1
+  - MRCP（磁共振胰胆管成像）: https://www.radiologyinfo.org/en/info/mrcp
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 经皮肝穿胆道造影: https://medlineplus.gov/ency/article/003820.htm
+  - 原发性胆汁性胆管炎: https://www.mayoclinic.org/diseases-conditions/primary-biliary-cholangitis/symptoms-causes/syc-20376874?p=1
+  - 原发性胆管炎（原发性胆汁性肝硬化）: https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis
+  - 原发性胆汁性肝硬化: https://medlineplus.gov/ency/article/000282.htm
+  - 原发性硬化性胆管炎: https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis
+  - 原发性硬化性胆管炎（PSC）: https://liverfoundation.org/liver-diseases/autoimmune-liver-diseases/primary-sclerosing-cholangitis-psc/
+  - 原发性硬化性胆管炎：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/primary-sclerosing-cholangitis/
+  - 家族性进行性肝内胆汁淤积症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/progressive-familial-intrahepatic-cholestasis/
+  - 胆管疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bile+Duct+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胆管炎性硬化: https://medlineplus.gov/ency/article/000285.htm
+  - 奥迪括约肌功能障碍: https://iffgd.org/gi-disorders/upper-gi-disorders/sphincter-of-oddi-dysfunction/
+  - 你的消化系统及其工作原理: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bileductdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

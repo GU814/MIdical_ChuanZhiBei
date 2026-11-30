@@ -1,0 +1,43 @@
+气候变化
+====
+
+分类：中毒、毒理与环境健康
+概要：气候变化不仅仅是全球变暖。它是温度、降雨、降雪或风向等模式的重大变化。了解它如何影响健康
+
+气候是指一个地区在一段时间内的平均天气状况。气候变化则是指温度、降雨、降雪或风向等模式发生长时间的重大改变。它可能由自然因素或人类活动引起。如今，气候变化正在以越来越快的速度发生。
+
+气候变化会影响我们的健康。它可能导致：
+
+• 更多与高温相关的疾病和死亡
+
+• 更多花粉、霉菌和空气污染。这会导致过敏、哮喘和呼吸问题的增加。
+
+• 传播疾病的蚊子和其他昆虫向过去太冷无法生存的地区扩散。
+
+• 更多洪水和海平面上升。这会导致食物和水源污染的增加。
+
+• 更多极端天气事件，如飓风和野火。这些事件会导致死亡、受伤、压力和心理健康问题。
+
+研究人员正在研究减少气候变化并减轻其对我们健康影响的最佳方法。
+
+NIH：美国国家环境健康科学研究所
+
+MeSH：气候变化
+参见：全球变暖
+
+参考文献：
+  - 气候与健康资源: https://hsph.harvard.edu/research/climate-health-c-change/climate-and-health-resources/
+  - 气候与传染病: https://www.cdc.gov/ncezid/topics-programs/climate-infectious-disease.html
+  - 气候变化影响健康：心理健康: https://www.apha.org/topics-and-issues/climate-health-and-equity/mental-wellness
+  - ClinicalTrials.gov：气候变化: https://clinicaltrials.gov/search?cond=%22Climate+Change%22&aggFilters=status:not%20rec
+  - 气候变化对健康的影响: https://www.cdc.gov/climate-health/php/effects/
+  - 气候与健康快速事实: https://www.un.org/sites/un2.un.org/files/2025-12-02-fast-facts/Health_FastFacts.pdf
+  - 更高的气温威胁人类健康: https://magazine.medlineplus.gov/article/hotter-days-put-human-health-at-risk
+  - 气候变化如何让儿童生病：家长需要了解的内容: https://www.healthychildren.org/English/safety-prevention/all-around/Pages/how-climate-change-can-make-children-sick-what-parents-need-to-know.aspx
+  - 室内空气质量与不断变化的外部环境: https://www.epa.gov/indoor-air-quality-iaq/indoor-air-quality-and-changing-outdoor-environments
+  - 气候变化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Climate+Change%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/climatechange.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

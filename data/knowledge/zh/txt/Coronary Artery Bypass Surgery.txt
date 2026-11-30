@@ -1,0 +1,98 @@
+冠状动脉旁路移植术
+=========
+
+又称：Bypass surgery 血管搭桥手术；CABG 冠状动脉旁路移植术；Coronary artery bypass graft 冠状动脉旁路移植术
+分类：血液、心脏与循环；外科与康复
+概要：了解冠状动脉旁路手术（或移植，CABG）。它使用身体其他部位的血管来绕过狭窄的心脏动脉
+
+冠状动脉旁路手术是什么？
+
+冠状动脉旁路移植手术为血液流向心脏创建一个新的路径。这种手术有时也被称为冠状动脉旁路移植术（CABG）或心脏搭桥手术。它是成人中最常见的心脏手术。如果你的心脏动脉被堵塞或部分堵塞，你可能需要进行这种手术。
+
+这种手术常用于治疗冠状动脉疾病（CAD）。你的冠状动脉负责向心脏供血。如果你患有冠状动脉疾病，一种名为斑块的粘性物质会在冠状动脉中堆积。这会导致动脉硬化和狭窄。当这种情况发生时，心脏的部分区域可能无法获得足够的血液。
+
+在推荐手术之前，医护人员可能会尝试其他治疗方法，如生活方式改变、药物或血管成形术（一种打开动脉的程序）。如果这些治疗无效，你可能需要进行冠状动脉旁路移植手术。
+
+哪些人可以从冠状动脉旁路移植手术中获益？
+
+如果你患有阻塞性冠状动脉疾病，医护人员可能会建议手术以降低发生心肌梗死的风险。他们会根据你的整体健康状况来决定是否选择手术作为最佳治疗方案。
+
+你可能可以从手术中获益，如果你有以下情况：
+
+• 冠状动脉疾病伴胸痛（心绞痛）
+
+• 糖尿病
+
+• 多个阻塞的冠状动脉
+
+• 严重的心力衰竭
+
+你可能需要紧急冠状动脉旁路移植手术来治疗严重的急性心肌梗死。
+
+冠状动脉旁路移植手术过程中会发生什么？
+
+在手术过程中，外科医生会从身体其他部位取健康的血管，并将其连接到阻塞动脉上下方的血管上，以让血液绕过阻塞。你可能需要进行多条旁路手术，如果有多处动脉被堵塞的话。
+
+冠状动脉旁路移植手术的方法包括：
+
+• 传统冠状动脉旁路移植术（CABG）。切开胸骨以到达心脏。手术过程中，一台机器会为你的身体泵血。这是最常见的CABG手术类型。
+
+• 无心停跳冠状动脉旁路移植术（Off-pump CABG）。切开胸骨以到达心脏，但不使用泵血机器。
+
+• 小切口冠状动脉旁路移植术。在胸部做几个小切口，不需要使用泵血机器。
+
+• 机器人辅助手术。这是一种微创手术类型。外科医生使用计算机来控制机器手臂上的工具。可能需要使用泵血机器。
+
+冠状动脉旁路移植术有哪些风险？
+
+尽管冠状动脉旁路移植术的结果通常很好，但像所有手术一样，它仍然存在风险。这些风险包括：
+
+• 心律失常
+
+• 出血
+
+• 心肌梗死
+
+• 感染
+
+• 肾脏衰竭
+
+• 卒中
+
+冠状动脉旁路移植术后，许多人在数年里可以保持无症状。如果移植物的动脉或静脉再次出现阻塞，或者未阻塞的动脉出现阻塞，您可能需要再次手术。生活方式改变和药物可能有助于防止动脉再次堵塞。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：冠状动脉旁路移植术
+相关主题：
+  - 血管成形术 (https://medlineplus.gov/angioplasty.html)
+  - 心脏康复 (https://medlineplus.gov/cardiacrehabilitation.html)
+  - 心脏手术 (https://medlineplus.gov/heartsurgery.html)
+参见：冠状动脉搭桥手术；CABG 冠状动脉旁路移植术；冠状动脉旁路移植术
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 心脏康复：梅林PLUS健康主题: https://medlineplus.gov/cardiacrehabilitation.html
+  - 临床试验：冠状动脉旁路手术: https://clinicaltrials.gov/search?intr=coronary+artery+bypass&aggFilters=status:not%20rec
+  - 冠状动脉旁路移植术: https://www.texasheart.org/heart-health/heart-information-center/topics/coronary-artery-bypass/
+  - 冠状动脉疾病：冠状动脉成形术或搭桥手术？: https://www.mayoclinic.org/diseases-conditions/coronary-artery-disease/expert-answers/coronary-artery-disease/faq-20058302?p=1
+  - 冠状动脉CTA（计算机断层血管成像）: https://www.radiologyinfo.org/en/info/angiocoroct
+  - 心脏解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/heart-anatomy/
+  - 心脏搭桥手术: https://medlineplus.gov/ency/anatomyvideos/000065.htm
+  - 心脏搭桥手术: https://medlineplus.gov/ency/article/002946.htm
+  - 心脏搭桥手术出院指导: https://medlineplus.gov/ency/patientinstructions/000102.htm
+  - 微创心脏搭桥手术: https://medlineplus.gov/ency/article/007012.htm
+  - 微创心脏搭桥手术出院指导: https://medlineplus.gov/ency/patientinstructions/000103.htm
+  - 心脏搭桥手术系列: https://medlineplus.gov/ency/presentations/100190_1.htm
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 有限入路心脏手术: https://www.texasheart.org/heart-health/heart-information-center/topics/limited-access-heart-surgery/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 冠状动脉旁路移植术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Coronary+Artery+Bypass%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 冠状动脉旁路移植术是什么？: https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting
+  - 冠状动脉旁路手术是什么？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-is-coronary-bypass-surgery.pdf
+  - 心脏手术后预期情况: https://www.sts.org/sites/default/files/AHSBrochureFinal.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/coronaryarterybypasssurgery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

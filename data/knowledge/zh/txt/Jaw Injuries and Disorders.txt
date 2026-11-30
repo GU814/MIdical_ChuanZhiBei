@@ -1,0 +1,71 @@
+下颌损伤与疾病
+=======
+
+分类：骨骼、关节与肌肉；口腔与牙齿；损伤与创伤
+概要：可能导致问题的颌部损伤和紊乱类型包括脱位、骨折、牙齿错位等。了解更多关于这些情况的信息
+
+你的下颌是一组骨头，用来固定牙齿。它包括：
+
+• 上颌骨，这是你上颌的一部分。它固定着你的上排牙齿，并且不会移动。它还支持参与咀嚼和面部表情的肌肉。
+
+• 下颌骨，这是你下颌的一部分。当你说话或咀嚼时会移动。它也固定着你的下排牙齿。
+
+• 颞下颌关节（TMJs），这是两个关节（每边一个），将你的下颌骨连接到颅骨上。
+
+下颌问题可能包括：
+
+• 骨折（断裂的骨头）。
+
+• 脱位，即关节损伤导致骨骼末端移位。
+
+• 颞下颌关节障碍（TMDs），即影响颞下颌关节的状况。
+
+• 骨髓炎，这是由于血液供应中断导致骨组织分解的情况。
+
+• 下颌肿瘤，可能是良性（非癌症）或恶性（癌症）。
+
+• 下颌缺陷，这是出生缺陷，可能导致下颌缺失或畸形。
+
+影像学检查通常用于诊断下颌损伤和障碍。你的治疗将取决于你所患的具体下颌问题。
+
+MeSH：下颌 / 伤情；下颌骨折；下颌疾病
+相关主题：
+  - 面部损伤和疾病 (https://medlineplus.gov/facialinjuriesanddisorders.html)
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+  - 颞下颌关节紊乱 (https://medlineplus.gov/temporomandibulardisorders.html)
+  - 三叉神经痛 (https://medlineplus.gov/trigeminalneuralgia.html)
+参见：下颌疾病；上颌疾病
+
+参考文献：
+  - 耳和髁骨综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/auriculo-condylar-syndrome
+  - 下颌骨骨折或脱位: https://medlineplus.gov/ency/article/000019.htm
+  - 磨牙症: https://medlineplus.gov/ency/article/001413.htm
+  - 下巴整形: https://medlineplus.gov/ency/article/002986.htm
+  - 下巴整形 - 系列: https://medlineplus.gov/ency/presentations/100009_1.htm
+  - ClinicalTrials.gov: 颌骨疾病: https://clinicaltrials.gov/search?cond=%22Jaw+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 颌骨骨折: https://clinicaltrials.gov/search?cond=%22Jaw+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 下颌疾病: https://clinicaltrials.gov/search?cond=%22Mandibular+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 上颌疾病: https://clinicaltrials.gov/search?cond=%22Maxillary+Diseases%22&aggFilters=status:not%20rec
+  - 矫正颌面手术: https://myoms.org/what-we-do/corrective-jaw-surgery/
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 颌骨和中面部骨折: https://www.merckmanuals.com/home/injuries-and-poisoning/facial-injuries/fractures-of-the-jaw-and-midface
+  - 高钙血症-颌骨肿瘤综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperparathyroidism-jaw-tumor-syndrome
+  - 颌面手术：在家恢复: https://www.veteranshealthlibrary.va.gov/3,89731
+  - 下颌脱位: https://www.merckmanuals.com/home/mouth-and-dental-disorders/urgent-dental-problems/jaw-dislocation
+  - 与骨改良药物相关的颌骨问题并不像想象中那么罕见: https://www.cancer.gov/news-events/cancer-currents-blog/2024/breast-cancer-jaw-osteonecrosis-antiresorptive
+  - 颌骨肿瘤和囊肿: https://www.mayoclinic.org/diseases-conditions/jaw-tumors-cysts/symptoms-causes/syc-20350973?p=1
+  - 牙齿错位（牙齿排列不齐）: https://www.merckmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/malocclusion
+  - 牙齿错位: https://medlineplus.gov/ency/article/001058.htm
+  - 小下颌: https://medlineplus.gov/ency/article/003306.htm
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 颌骨坏死（ONJ）: https://rheumatology.org/patients/osteonecrosis-of-the-jaw-onj
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 前突: https://medlineplus.gov/ency/article/003026.htm
+  - 下颌损伤与疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Jaw+Diseases%22%5Bmajr%3Anoexp%5D+OR+%22Jaw+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Jaw%2Finjuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 面部损伤的治疗: https://myoms.org/wp-content/uploads/2019/09/Ebook_facial_Injury_R.pdf
+  - 了解颌面解剖及问题: https://www.veteranshealthlibrary.va.gov/Encyclopedia/3,89723
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/jawinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,107 @@
+登革热
+===
+
+又称：壮热；登革热
+分类：感染
+概要：登革热是由病毒引起的感染。如果你被携带病毒的蚊子叮咬，就会得这种病。了解更多关于风险和预防的信息
+
+什么是登革热？
+
+登革热是由四种相关病毒引起的一种病毒感染。如果你被携带病毒的蚊子叮咬，就可能会感染。这种疾病在温暖潮湿地区较为常见。虽然在美国部分地区较为罕见，但在某些地方也有可能出现爆发。登革热多发于雨季。
+
+登革热是如何传播的？
+
+登革热通过携带病毒的蚊子叮咬传播给人类。它不会直接从人传人。然而，感染也可能在怀孕期间传给胎儿。在极少数情况下，它可以通过输血、器官移植或针刺伤害（使用过的针头造成的意外伤害）传播。
+
+登革热和严重登革热的症状是什么？
+
+大约四分之一的登革热感染者会生病。对于那些生病的人来说，感染可能是轻微的也可能是严重的。登革热的症状包括：
+
+• 高烧
+
+• 恶心和呕吐
+
+• 皮疹
+
+• 疼痛（眼痛，通常在眼球后，以及肌肉、关节或骨骼的疼痛）
+
+这些症状通常持续2至7天。
+
+严重登革热是一种严重的疾病形式。大约每20个感染登革热的人中就有1人会发展成严重登革热。它可能导致休克、内出血，甚至死亡。如果之前得过登革热、怀孕或为婴儿，更容易出现严重症状。
+
+注意观察严重登革热的症状和体征。警告体征通常在发热消失后的24至48小时内开始。如果你或你的家人出现以下症状，请立即就医：
+
+• 严重的腹部（肚脐）疼痛和触痛
+
+• 在24小时内呕吐至少3次
+
+• 鼻子或牙龈出血
+
+• 呕吐血液，或大便中有血液
+
+• 感到疲倦、烦躁或易怒
+
+登革热如何诊断？
+
+有一种血液检查可以显示你是否感染了登革热。
+
+登革热的治疗方法是什么？
+
+目前没有专门治疗登革热的药物。大多数人会在一周左右好转。如果你怀疑自己可能感染了登革热：
+
+• 看医护人员并提及最近的旅行史。
+
+• 尽可能多休息。
+
+• 服用对乙酰氨基酚来控制发热和缓解疼痛。但不要服用阿司匹林或布洛芬。
+
+• 多喝水以防止脱水。
+
+严重登革热通常需要在医院接受治疗。
+
+登革热可以预防吗？
+
+在美国，已批准一种登革热疫苗用于9至16岁的儿童。他们还必须之前得过登革热并且生活在登革热常见的地区。
+
+你还可以通过避免蚊虫叮咬来帮助预防登革热：
+
+• 使用含有DEET或其他美国环境保护署（EPA）注册的驱蚊剂的驱蚊产品。请务必按照说明书使用。
+
+• 穿着能够覆盖手臂、腿部和脚部的衣服。
+
+• 关闭未安装纱窗的门窗。
+
+疾病控制与预防中心（CDC）
+
+MeSH：登革热
+相关主题：
+  - 出血热 (https://medlineplus.gov/hemorrhagicfevers.html)
+  - 蚊虫叮咬 (https://medlineplus.gov/mosquitobites.html)
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+参见：骨折热
+
+参考文献：
+  - 关于登革热疫苗: https://www.cdc.gov/dengue/vaccine/
+  - 登革热风险地区: https://www.cdc.gov/dengue/areas-with-risk/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：登革热: https://clinicaltrials.gov/search?cond=%22Dengue%22&aggFilters=status:not%20rec
+  - 美国登革热数据与统计: https://www.cdc.gov/dengue/data-research/facts-stats/
+  - 登革热: https://www.cdc.gov/dengue/
+  - 登革热与重症登革热: https://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue
+  - 登革热: https://kidshealth.org/en/parents/dengue.html
+  - 登革热: https://www.niaid.nih.gov/diseases-conditions/dengue-fever
+  - 登革热: https://medlineplus.gov/ency/article/001374.htm
+  - 登革热检测: https://medlineplus.gov/lab-tests/dengue-fever-test/
+  - 预防登革热: https://www.cdc.gov/dengue/prevention/
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 婴儿登革热管理: https://www.cdc.gov/dengue/treatment/dengue-infants.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 旅行时防止蚊虫叮咬: https://www.cdc.gov/mosquitoes/pdfs/MosquitoBitePreventionTravelers_508.pdf
+  - 登革热: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dengue%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 登革热症状及检测: https://www.cdc.gov/dengue/signs-symptoms/
+  - 世界卫生组织: https://www.who.int/en/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dengue.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

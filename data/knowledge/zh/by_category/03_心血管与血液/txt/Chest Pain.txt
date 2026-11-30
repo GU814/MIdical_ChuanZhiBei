@@ -1,0 +1,52 @@
+胸痛
+===
+
+分类：血液、心脏与循环；症状
+概要：胸痛可能是心脏病发作引起的，但也可能有其他原因。了解其原因及何时应立即就医
+
+胸部疼痛可能会让人感到害怕。这并不总是意味着你正在经历心肌梗死。其他可能的原因包括：
+
+• 其他心脏问题，如心绞痛
+
+• 惊恐发作
+
+• 消化系统问题，如胃灼热或食管疾病
+
+• 肌肉疼痛
+
+• 肺部疾病，如肺炎、胸膜炎或肺栓塞
+
+• 胸肋软骨炎 - 胸部关节的炎症
+
+有些问题可能是严重的。如果你有持续不缓解的胸部疼痛、胸部压迫感或紧缩感，或者伴有恶心、出汗、头晕或呼吸困难等症状时，应立即寻求医疗帮助。治疗取决于疼痛的原因。
+
+MeSH：胸痛
+相关主题：
+  - 心绞痛 (https://medlineplus.gov/angina.html)
+  - 胃灼热（烧心） (https://medlineplus.gov/heartburn.html)
+参见：胸痛
+
+参考文献：
+  - 胸痛: https://medlineplus.gov/ency/article/003079.htm
+  - 胸痛: https://www.mayoclinic.org/diseases-conditions/chest-pain/symptoms-causes/syc-20370838?p=1
+  - 婴幼儿胸痛: https://familydoctor.org/symptom/chest-pain-in-infants-and-children/
+  - 儿童及青少年胸痛: https://kidshealth.org/en/parents/chest-pain.html
+  - 胸痛：急救: https://www.mayoclinic.org/first-aid/first-aid-chest-pain/basics/art-20056705?p=1
+  - ClinicalTrials.gov: 胸痛: https://clinicaltrials.gov/search?cond=%22Chest+Pain%22&aggFilters=status:not%20rec
+  - 肋软骨炎: https://www.mayoclinic.org/diseases-conditions/costochondritis/symptoms-causes/syc-20371175?p=1
+  - 肋软骨炎: https://medlineplus.gov/ency/article/000164.htm
+  - 肋软骨炎（给父母的）: https://kidshealth.org/en/parents/costochondritis.html
+  - CPK 同工酶检测: https://medlineplus.gov/ency/article/003504.htm
+  - 肌酸磷酸激酶检测: https://medlineplus.gov/ency/article/003503.htm
+  - 心肌炎: https://www.nhlbi.nih.gov/health/heart-inflammation
+  - 心绞痛或胃食管反流病：何时担忧: https://www.mayoclinic.org/diseases-conditions/heartburn/in-depth/heartburn-gerd/art-20046483?p=1
+  - 非心脏源性胸痛: https://gi.org/topics/non-cardiac-chest-pain/
+  - 疼痛联盟: https://www.ninds.nih.gov/current-research/trans-agency-activities/pain-consortium
+  - 胸痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Chest+Pain%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 压力测试: https://medlineplus.gov/lab-tests/stress-tests/
+  - 什么是心绞痛？: https://www.nhlbi.nih.gov/health/angina
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chestpain.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

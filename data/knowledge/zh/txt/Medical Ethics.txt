@@ -1,0 +1,43 @@
+医学伦理
+====
+
+分类：社会与家庭问题；卫生体系；个人健康问题
+概要：大部分医疗领域都涉及伦理问题。了解医疗伦理和生物伦理学中的伦理问题
+
+伦理学研究的是正确与错误的原则。几乎医学的每一个领域都涉及伦理问题。例如，有关于：
+
+• 生命末期护理：患者是否应该接受营养支持？关于预嘱和复苏指令又该如何处理？
+
+• 人工流产：生命何时开始？终止有出生缺陷妊娠是否合乎伦理？
+
+• 遗传与产前检查：如果你是某种缺陷的携带者，会发生什么？如果检查显示你的未出生婴儿有缺陷，又该怎么办？
+
+• 避孕：未成年人是否应该获得避孕服务？
+
+• 为了治疗疾病而提取胚胎干细胞是否合乎伦理？
+
+• 器官捐献：生病的亲属必须由家属捐献器官吗？
+
+• 你的个人健康信息：谁有权访问你的记录？
+
+• 患者权利：你是否有权拒绝接受治疗？
+
+与医生交谈时，她是否有权隐瞒信息而不告知你或你的家人？
+
+MeSH：医学伦理
+参见：生物伦理学
+
+参考文献：
+  - 人工智能在医疗保健中的应用: https://www.thehastingscenter.org/briefingbook/ai-in-healthcare/
+  - 临终关怀: https://www.healthinaging.org/age-friendly-healthcare-you/care-what-matters-most/end-life-care
+  - 遗传歧视: https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination
+  - 器官移植: https://www.thehastingscenter.org/briefingbook/organ-transplantation/
+  - 精神病预指令: https://www.psychiatry.org/patients-families/psychiatric-advance-directives-1
+  - 医学伦理: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ethics%2C+Medical%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 研究伦理时间轴: https://www.niehs.nih.gov/research/resources/bioethics/timeline
+  - 什么是研究伦理及其重要性？: https://www.niehs.nih.gov/research/resources/bioethics/whatis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicalethics.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,68 @@
+癫痫发作
+====
+
+分类：脑与神经
+概要：癫痫是由大脑突然出现异常电活动引起的。癫痫发作可以轻微也可以严重。了解不同类型、病因及治疗方法
+
+癫痫发作是脑部问题的症状，由于大脑中突然的异常电活动引起。人们通常认为癫痫发作会导致身体快速而无法控制地抽搐。并非所有癫痫发作都会导致抽搐。癫痫发作有许多类型，有些症状较轻。癫痫发作主要分为两大类。局灶性发作，又称部分性发作，发生在大脑的一个区域。全面性发作是由大脑两侧异常活动引起的。
+
+大多数癫痫发作持续30秒到2分钟，并不会造成持久伤害。然而，如果癫痫发作持续超过5分钟或一个人在多次发作后没有醒来，这就属于医疗紧急情况。癫痫发作可能由多种原因引起，包括药物、高热、头部受伤和某些疾病。由于脑部障碍反复出现癫痫发作的人患有癫痫。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：癫痫发作
+相关主题：
+  - 癫痫 (https://medlineplus.gov/epilepsy.html)
+
+参考文献：
+  - 15q13.3 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/15q133-microdeletion/
+  - 短暂性发作: https://medlineplus.gov/ency/article/000696.htm
+  - 短暂性发作（小发作）: https://www.mayoclinic.org/diseases-conditions/petit-mal-seizure/symptoms-causes/syc-20359683?p=1
+  - Alpers-Huttenlocher 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpers-huttenlocher-syndrome/
+  - 前庭小脑共济失调谱系：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ataxia-neuropathy-spectrum/
+  - 家族性新生儿良性惊厥：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/benign-familial-neonatal-seizures/
+  - 双侧强直阵挛发作: https://medlineplus.gov/ency/article/000695.htm
+  - 儿童失神癫痫：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/childhood-absence-epilepsy/
+  - ClinicalTrials.gov: 癫痫发作: https://clinicaltrials.gov/search?cond=%22Seizures%22&aggFilters=status:not%20rec
+  - 惊厥 - 急救 - 系列: https://medlineplus.gov/ency/presentations/100212_1.htm
+  - CPK 同工酶检测: https://medlineplus.gov/ency/article/003504.htm
+  - 事件相关电位（ERP）: https://medlineplus.gov/ency/article/003931.htm
+  - 脑电图（EEG）: https://www.mayoclinic.org/tests-procedures/eeg/about/pac-20393875?p=1
+  - 癫痫事实与统计数据: https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures
+  - 癫痫/发作患者的出院指导: https://medlineplus.gov/genetics/condition/epilepsy-of-infancy-with-migrating-focal-seizures/
+  - 癫痫手术: https://medlineplus.gov/ency/patientinstructions/000128.htm
+  - 遗传性局灶性癫痫伴多变病灶：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-focal-epilepsy-with-variable-foci/
+  - 发热惊厥: https://www.ninds.nih.gov/health-information/disorders/febrile-seizures
+  - 发热惊厥: https://medlineplus.gov/ency/article/000980.htm
+  - 发热惊厥 - 你应询问医生的问题: https://medlineplus.gov/ency/patientinstructions/000223.htm
+  - 就医指南: https://my.aesnet.org/FindaDoctor
+  - 癫痫发作的急救措施: https://www.cdc.gov/epilepsy/first-aid-for-seizures/
+  - 局灶性清醒发作（给家长）: https://kidshealth.org/en/parents/focal-aware-seizures.html
+  - 局灶性意识障碍发作（给家长）: https://kidshealth.org/en/parents/focal-impaired-aware-seizures.html
+  - 局灶性癫痫发作: https://medlineplus.gov/ency/article/000697.htm
+  - 额叶癫痫: https://www.mayoclinic.org/diseases-conditions/frontal-lobe-seizures/symptoms-causes/syc-20353958?p=1
+  - 全身强直阵挛发作（给家长）: https://kidshealth.org/en/parents/tonic-clonic-seizures.html
+  - 发热性惊厥伴遗传性癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/genetic-epilepsy-with-febrile-seizures-plus/
+  - 头部CT（计算机断层扫描，CT 扫描）: https://www.radiologyinfo.org/en/info/headct
+  - 癫痫患者如何预防发作？: https://www.brainhealth.com/explore/ask-neurologist/how-can-people-with-epilepsy-prevent-seizures
+  - 如何处理癫痫发作（给家长）: https://kidshealth.org/en/parents/seizures-sheet.html
+  - 如何帮助癫痫发作的人: https://magazine.medlineplus.gov/article/how-to-help-someone-who-is-having-a-seizure
+  - 青少年肌阵挛癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/juvenile-myoclonic-epilepsy/
+  - 钼辅因子缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/molybdenum-cofactor-deficiency/
+  - 肌阵挛性癫痫肌病感觉共济失调：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/myoclonic-epilepsy-myopathy-sensory-ataxia/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 一个家庭寻找癫痫答案的旅程: https://magazine.medlineplus.gov/article/one-familys-journey-to-find-epilepsy-answers
+  - 非癫痫发作: https://pubmed.ncbi.nlm.nih.gov/?term=%22Seizures%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 维生素B6依赖性癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/pyridoxine-dependent-epilepsy/
+  - 发作安全：父母提示: https://www.healthychildren.org/English/health-issues/conditions/seizures/Pages/Seizure-Safety-Tips-for-Parents.aspx
+  - 癫痫发作: https://medlineplus.gov/ency/article/003200.htm
+  - 颞叶发作: https://www.mayoclinic.org/diseases-conditions/temporal-lobe-seizure/symptoms-causes/syc-20378214?p=1
+  - 强直阵挛（大发作）发作: https://www.mayoclinic.org/diseases-conditions/grand-mal-seizure/symptoms-causes/syc-20363458?p=1
+  - 不同类型的癫痫发作理解: https://magazine.medlineplus.gov/article/understanding-different-kinds-of-seizures
+  - 迷走神经刺激: https://www.mayoclinic.org/tests-procedures/vagus-nerve-stimulation/about/pac-20384565?p=1
+  - 迷走神经刺激: https://medlineplus.gov/ency/article/007854.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/seizures.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

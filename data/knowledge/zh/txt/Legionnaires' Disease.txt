@@ -1,0 +1,115 @@
+军团病
+===
+
+又称：莱姆病
+分类：感染；肺与呼吸
+概要：莱姆病（Legionella 肺炎）是由细菌引起。通过吸入含有细菌的水雾而感染。了解更多详情
+
+军团病是什么？
+
+军团病是由军团菌引起的一种严重肺炎。这种疾病得名于一群人在一次美国退伍军人联合会会议上因感染这种类型的肺炎而生病。
+
+军团菌自然存在于淡水环境中，如湖泊和河流中，也可以存在于土壤中。但人们通常只有在这些细菌在人工水系统中生长和传播时才会生病。这些系统可能包括热水浴缸、喷泉以及大型建筑的管道系统，比如酒店或疗养院。
+
+军团菌也可能引起庞提亚克热。这是一种较轻的类似流感的疾病，不会感染肺部。
+
+军团病是由什么引起的？
+
+你可能会通过吸入含有细菌的雾气或小水滴而感染这种疾病。这些雾气可能来自热水浴缸、淋浴或大型建筑的空调系统。
+
+通常情况下，除非误吸入水（即不小心将水吸入肺部），否则不会通过饮用含有细菌的水而感染。细菌不会从一个人传染给另一个人。疾病爆发通常是由于许多人接触到同一个含有细菌的水源而发生的。
+
+哪些人更容易患军团病？
+
+大多数与细菌接触的健康人都不会生病。如果你有以下情况，更容易感染：
+
+• 年龄超过50岁
+
+• 现在或曾经是吸烟者
+
+• 患有糖尿病或其他慢性疾病（如肾功能衰竭）
+
+• 患有慢性肺部疾病（如COPD或肺气肿）
+
+• 免疫系统因疾病（如艾滋病或癌症）受损，或者正在服用抑制免疫系统的药物
+
+• 生活在疗养院
+
+• 最近住院或接受过需要麻醉的手术
+
+军团病的症状有哪些？
+
+症状通常在接触军团菌后的2到14天内出现。大多数症状与其他类型的肺炎相似，但军团病也可能引起胃肠道症状和精神状态改变。
+
+军团病的症状可能包括：
+
+• 咳嗽
+
+• 高热
+
+• 寒战
+
+• 头痛
+
+• 胸痛
+
+• 呼吸急促
+
+• 疲劳
+
+• 恶心和呕吐
+
+• 腹泻
+
+• 混乱
+
+军团病还可能引起哪些问题？
+
+军团病可能导致呼吸衰竭、肾功能衰竭和脓毒症等危及生命的并发症。
+
+每10名患军团病的人中约有1人因疾病并发症而死亡。
+
+如何诊断军团病？
+
+为了确定你是否患有军团病，医护人员可能会让你做胸部X光检查以查看是否有肺炎。如果有肺炎，实验室检查如尿液或痰液检查可以检测是否存在军团菌。医护人员还可能要求进行血液检查，以判断你是否接触过该细菌。
+
+军团病的治疗方法是什么？
+
+如果你患有军团病，通常需要住院治疗。治疗主要是使用抗生素。大多数人在早期接受治疗后会恢复健康，尤其是如果他们在患病前身体状况良好。早期治疗可以提高康复的机会。
+
+军团病可以预防吗？
+
+你可以通过以下方式降低患军团病的风险：
+
+• 定期清洁所有与水有关的设备。这可能包括便携式加湿器、热水器、空调和鼻腔冲洗器。
+
+• 如果你有一周或更长时间未使用水龙头和淋浴头，应在使用前先打开热水和冷水龙头至少两分钟进行冲洗。
+
+• 避免接触如装饰性喷泉或热水浴缸等未知维护情况的水源。
+
+• 在汽车挡风玻璃清洗液罐中使用玻璃清洗剂而不是水。
+
+• 询问你所在建筑的供水系统是否得到良好维护。
+
+疾病控制与预防中心（CDC）
+
+MeSH：军团病
+
+参考文献：
+  - 关于军团菌控制: https://www.cdc.gov/control-legionella/about/
+  - 关于军团病: https://www.cdc.gov/legionella/about/
+  - 关于庞提阿克热: https://www.cdc.gov/legionella/about/about-pontiac-fever.html
+  - ClinicalTrials.gov: 军团病: https://clinicaltrials.gov/search?cond=%22Legionnaires'+Disease%22&aggFilters=status:not%20rec
+  - 军团菌如何传播: https://www.cdc.gov/legionella/causes/
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 军团菌资源: https://www.cdc.gov/legionella/communication-resources/
+  - 军团菌检测: https://medlineplus.gov/lab-tests/legionella-tests/
+  - 军团病: https://medlineplus.gov/ency/article/000616.htm
+  - 军团病: https://www.mayoclinic.org/diseases-conditions/legionnaires-disease/symptoms-causes/syc-20351747?p=1
+  - 军团病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Legionnaires%27+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 咳痰直接荧光抗体（DFA）试验: https://medlineplus.gov/ency/article/003553.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/legionnairesdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

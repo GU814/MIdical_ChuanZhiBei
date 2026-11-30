@@ -1,0 +1,137 @@
+皮肤感染
+====
+
+分类：感染；皮肤、毛发与指甲
+概要：皮肤感染可由细菌、病毒、真菌或寄生虫引起。脓疱疮是儿童中的一种类型。带状疱疹是由水痘病毒重新激活引起
+
+皮肤感染是什么？
+
+你的皮肤是人体最大的器官。它有许多不同的功能，包括覆盖和保护身体。它有助于阻挡细菌入侵。但有时细菌可以通过皮肤上的裂口、割伤或伤口进入体内而引起皮肤感染。其他皮肤感染可能发生在皮肤摩擦的地方，尤其是如果该区域潮湿的话。当身体某部位的血液循环不良或免疫系统因其他疾病或医疗治疗而减弱时，也会发生感染。
+
+一些皮肤感染仅覆盖皮肤表面的一小块区域。其他感染可能会深入皮肤或扩散到更大范围。
+
+皮肤感染的病因是什么？
+
+皮肤感染由不同类型的细菌引起。例如：
+
+• 细菌引起蜂窝织炎、脓疱疮和葡萄球菌（金黄色葡萄球菌）感染
+
+• 病毒引起带状疱疹、疣和单纯疱疹
+
+• 真菌引起足癣和念珠菌感染
+
+• 寄生虫引起体虱、头虱和疥疮
+
+哪些人更容易患皮肤感染？
+
+如果你有以下情况，更容易患皮肤感染：
+
+• 循环不良
+
+• 糖尿病
+
+• 年龄较大
+
+• 免疫系统疾病，如艾滋病
+
+• 因化疗或其他抑制免疫系统的药物导致免疫系统减弱
+
+• 长时间保持一个姿势不动，例如生病卧床或瘫痪
+
+• 营养不良
+
+• 皮肤皱褶过多，这可能因肥胖而发生
+
+皮肤感染的症状是什么？
+
+症状取决于感染类型。许多皮肤感染的常见症状包括皮疹、肿胀、红斑、疼痛、脓液和瘙痒。
+
+如何诊断皮肤感染？
+
+为了诊断皮肤感染，医护人员会进行体格检查并询问你的症状。你可能需要做一些实验室检查，例如皮肤培养。这是一种通过从皮肤取样来确定感染类型的方法。医护人员可能会通过擦拭或刮取皮肤样本，或者取出一小块皮肤（活检）来获取样本。有时医护人员还会使用其他检查方法，如血液检查。
+
+皮肤感染如何治疗？
+
+治疗方法取决于感染的类型和严重程度。一些感染可能会自行痊愈。当你确实需要治疗时，可能包括涂抹在皮肤上的药膏或乳液。其他可能的治疗方法还包括药物治疗和排出脓液的程序。
+
+MeSH：传染性皮肤病
+相关主题：
+  - 细菌感染 (https://medlineplus.gov/bacterialinfections.html)
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 坏疽 (https://medlineplus.gov/gangrene.html)
+  - 皮肤状况 (https://medlineplus.gov/skinconditions.html)
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+参见：传染性软疣
+
+参考文献：
+  - 关于坏死性筋膜炎: https://www.cdc.gov/group-a-strep/about/necrotizing-fasciitis.html
+  - 关于河盲症: https://www.cdc.gov/filarial-worms/about/onchocerciasis.html
+  - 放线菌病: https://medlineplus.gov/ency/article/000599.htm
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 螺旋体病: https://medlineplus.gov/ency/article/000102.htm
+  - 螺旋体病基础知识: https://www.cdc.gov/blastomycosis/about/
+  - 疖: https://www.aocd.org/page/Boils?
+  - 疖: https://medlineplus.gov/ency/article/001474.htm
+  - 疖（痈）: https://skinsight.com/skin-conditions/furunculosis-boil/?Imiw9cApl=1
+  - 疖和痈: https://www.mayoclinic.org/diseases-conditions/boils-and-carbuncles/symptoms-causes/syc-20353770?p=1
+  - 皮肤念珠菌感染: https://medlineplus.gov/ency/article/000880.htm
+  - 痈: https://medlineplus.gov/ency/article/000825.htm
+  - 临床试验资料库:皮肤病、传染病: https://clinicaltrials.gov/search?cond=%22Skin+Diseases,+Infectious%22&aggFilters=status:not%20rec
+  - 蚊幼虫移行症: https://www.aocd.org/page/CutaneousLarvaMigr?
+  - 切割、擦伤和擦伤: https://kidshealth.org/en/teens/cuts.html
+  - 糖尿病与皮肤并发症: https://diabetes.org/about-diabetes/complications/skin-complications
+  - 淋巴肉芽肿（granuloma inguinale）: https://medlineplus.gov/ency/article/000636.htm
+  - 疱疹样皮炎: https://medlineplus.gov/ency/article/000864.htm
+  - 嗜血链球菌感染: https://medlineplus.gov/ency/article/000618.htm
+  - 嗜血链球菌感染: https://drive.google.com/file/d/1EGP0__kKznVJTlzAi4CDPT7aVXuXaOMH/view
+  - 多形红斑: https://medlineplus.gov/ency/article/000851.htm
+  - 红斑结节: https://medlineplus.gov/ency/article/000881.htm
+  - 红斑结节: https://www.aocd.org/page/ErythemaNodosum?
+  - 红斑结节: https://skinsight.com/skin-conditions/erythema-nodosum/?Imiw9cApl=1
+  - 赭藓: https://skinsight.com/skin-conditions/erythrasma/?Imiw9cApl=1
+  - 赭藓: https://medlineplus.gov/ency/article/001470.htm
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 皮肤病变的革兰氏染色: https://medlineplus.gov/ency/article/003760.htm
+  - 皱褶炎: https://medlineplus.gov/ency/article/003223.htm
+  - 皱褶炎: https://skinsight.com/skin-conditions/intertrigo/?Imiw9cApl=1
+  - 皱褶炎: https://familydoctor.org/condition/intertrigo/
+  - 传染性软疣: https://www.cdc.gov/molluscum-contagiosum/about/
+  - 传染性软疣: https://medlineplus.gov/ency/article/000826.htm
+  - 传染性软疣: https://skinsight.com/skin-conditions/molluscum-contagiosum/?Imiw9cApl=1
+  - 传染性软疣: https://youngwomenshealth.org/guides/molluscum-contagiosum/
+  - 传染性软疣: https://www.aapos.org/glossary/molluscum-contagiosum
+  - 传染性软疣（给家长）: https://kidshealth.org/en/parents/molluscum-contagiosum.html
+  - 传染性软疣概述: https://www.aad.org/public/diseases/a-z/molluscum-contagiosum-overview?NoAds
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections?query=necrotizing-skin-infections%20wingfield
+  - 坏死性软组织感染: https://medlineplus.gov/ency/article/001443.htm
+  - 尼科斯基征: https://medlineplus.gov/ency/article/003285.htm
+  - 细菌性皮肤病概述: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/overview-of-bacterial-skin-infections?query=overview%20of%20bacterial%20infections
+  - 真菌性皮肤病概述: https://www.merckmanuals.com/home/skin-disorders/fungal-skin-infections/overview-of-fungal-skin-infections
+  - 甲沟炎: https://medlineplus.gov/ency/article/001444.htm
+  - 学校、日托和游泳池中预防传染性软疣: https://www.cdc.gov/molluscum-contagiosum/special-environments/
+  - 皮肤感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Skin+Diseases%2C+Infectious%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮疹评估: https://medlineplus.gov/lab-tests/rash-evaluation/
+  - 热疮综合征: https://medlineplus.gov/ency/article/001352.htm
+  - 皮肤活检: https://medlineplus.gov/lab-tests/skin-biopsy/
+  - 皮肤病变穿刺: https://medlineplus.gov/ency/article/003451.htm
+  - 皮肤病变活检: https://medlineplus.gov/ency/article/003840.htm
+  - 皮肤病变KOH检查: https://medlineplus.gov/ency/article/003761.htm
+  - 草莓状毛霉病的皮肤病变: https://medlineplus.gov/ency/article/000865.htm
+  - 皮肤或指甲培养: https://medlineplus.gov/ency/article/003762.htm
+  - 皮疹及其他皮肤问题: https://familydoctor.org/symptom/skin-rashes-other-skin-problems-2/
+  - 芽生菌病: https://medlineplus.gov/ency/article/001338.htm
+  - 芽生菌病基础知识: https://www.cdc.gov/sporotrichosis/about/
+  - 游泳池肉芽肿: https://medlineplus.gov/ency/article/001357.htm
+  - 白色糠疹: https://medlineplus.gov/ency/article/001465.htm
+  - 白色糠疹: https://skinsight.com/skin-conditions/tinea-versicolor/?Imiw9cApl=1
+  - 白色糠疹: https://www.mayoclinic.org/diseases-conditions/tinea-versicolor/symptoms-causes/syc-20378385?p=1
+  - 白色糠疹：概览: https://www.aad.org/public/diseases/a-z/tinea-versicolor-overview?NoAds
+  - 伍德灯检查: https://medlineplus.gov/ency/article/003386.htm
+  - 伍德灯检查: https://skinsight.com/skin-conditions/woods-lamp-examination/?Imiw9cApl=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/skininfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

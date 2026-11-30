@@ -1,0 +1,56 @@
+类固醇（激素）
+=======
+
+又称：胃癌；糖皮质激素
+分类：药物治疗
+概要：肽类常被非法使用以增加肌肉。但皮质类固醇用于治疗多种健康问题。了解更多关于类固醇的信息
+
+你可能听说过类固醇，它们可能会带来不良影响。但还有一种叫做皮质类固醇的类固醇，可以治疗多种问题。这些类固醇与你肾上腺分泌的激素类似，用于对抗疾病和受伤引起的压力，能够减少炎症并影响免疫系统。
+
+你可能需要服用皮质类固醇来治疗：
+
+• 关节炎
+
+• 哮喘
+
+• 如狼疮和多发性硬化症等自身免疫性疾病
+
+• 如湿疹和皮疹等皮肤状况
+
+• 一些类型的癌症
+
+类固醇是强效药物，可能会有副作用，包括骨质变弱和白内障。因此，通常你会尽可能短时间服用。
+
+MeSH：糖皮质激素；肾上腺皮质激素；泼尼松
+相关主题：
+  - 艾迪生病 (https://medlineplus.gov/addisondisease.html)
+  - 库欣综合征 (https://medlineplus.gov/cushingssyndrome.html)
+参见：胃癌；糖皮质激素；泼尼松
+
+参考文献：
+  - ClinicalTrials.gov：肾上腺皮质激素: https://clinicaltrials.gov/search?intr=%22Adrenal+Cortex+Hormones%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：糖皮质激素: https://clinicaltrials.gov/search?intr=%22Glucocorticoids%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：泼尼松: https://clinicaltrials.gov/search?intr=%22Prednisone%22&aggFilters=status:not%20rec
+  - 胃癌: https://www.crohnscolitisfoundation.org/what-is-ibd/medication/corticosteroids
+  - 糖皮质激素过量: https://medlineplus.gov/ency/article/002582.htm
+  - 可的松注射: https://www.mayoclinic.org/tests-procedures/cortisone-shots/about/pac-20384794?p=1
+  - 脊髓糖皮质激素注射: https://www.hopkinsmedicine.org/health/conditions-and-diseases/epidural-corticosteroid-injections
+  - 糖皮质激素引起的骨质疏松: https://rheumatology.org/patients/glucocorticoid-induced-osteoporosis
+  - 如何安全停用类固醇药物: https://familydoctor.org/how-to-stop-steroid-medicines-safely/
+  - 吸入性哮喘药物: https://www.aaaai.org/tools-for-the-public/conditions-library/asthma/inhaled-asthma-medications
+  - 吸入性皮质激素（ICSs）与妊娠: https://mothertobaby.org/fact-sheets/inhaled-corticosteroids-icss-pregnancy/
+  - 类固醇（用于哮喘）: https://aafa.org/asthma/asthma-treatment/asthma-treatment-oral-corticosteroids-prednisone/
+  - 泼尼松: https://www.hopkinsvasculitis.org/vasculitis-treatments/prednisone/
+  - 泼尼松和其他皮质类固醇：权衡风险和益处: https://www.mayoclinic.org/tests-procedures/cortisone-shots/in-depth/steroids/art-20045692?p=1
+  - 泼尼松/泼尼松龙与妊娠: https://mothertobaby.org/fact-sheets/prednisoneprednisolone-pregnancy/
+  - 泼尼松：儿科用药: https://www.mskcc.org/cancer-care/patient-education/medications/pediatric/prednisone
+  - 类固醇（激素）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Glucocorticoids%22%5Bmajr%3Anoexp%5D+OR+%22Adrenal+Cortex+Hormones%22%5Bmajr%3Anoexp%5D+OR+%22Prednisone%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 腱、滑囊、关节糖皮质激素注射: https://medlineplus.gov/ency/article/007678.htm
+  - 治疗癌症的类固醇（给家长）: https://kidshealth.org/en/parents/steroid-treatment.html
+  - 什么是糖皮质激素？: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/Corticosteroids.aspx
+  - 什么是类固醇片剂？: https://www.aao.org/eye-health/drugs/steroid-tablets
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/steroids.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

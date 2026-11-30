@@ -1,0 +1,45 @@
+肝豆状核变性
+======
+
+又称：铜储存疾病；肝豆状核变性
+分类：消化系统；脑与神经；遗传与出生缺陷；代谢问题
+概要：肝豆状核变性是一种疾病，阻止身体排除多余的铜。过多的铜可能会影响肝脏和神经系统
+
+肝豆状核变性是一种罕见的遗传障碍，会阻止你的身体排出多余的铜。你需要从食物中摄取少量铜来保持健康。摄入过多的铜是有毒的。
+
+正常情况下，肝脏会将多余的铜释放到胆汁中，这是一种消化液。患有肝豆状核变性时，铜会在肝脏中积聚，并直接释放到血液中。这可能会对脑、肾和眼造成损害。
+
+肝豆状核变性在出生时就存在，但症状通常在5至35岁之间开始出现。它首先攻击肝脏、中枢神经系统或两者。最典型的体征是在眼球角膜周围形成一个锈棕色的环。体检和实验室检查可以诊断此病。
+
+治疗需要使用药物来从体内排出多余的铜。你需要终生服用药物并遵循低铜饮食。不要食用贝类或肝脏，因为这些食物可能含有高浓度的铜。在治疗初期，还需要避免巧克力、蘑菇和坚果。检查饮用水中的铜含量，并不要服用含铜的多种维生素。
+
+早期发现并正确治疗可以让你享受良好的健康。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：铜沉积病
+参见：铜储存疾病；铜沉积病
+
+参考文献：
+  - 尿铜24小时测定: https://medlineplus.gov/ency/article/003604.htm
+  - 血清铜蓝蛋白检测: https://medlineplus.gov/ency/article/003662.htm
+  - 血清铜蓝蛋白测定: https://medlineplus.gov/lab-tests/ceruloplasmin-test/
+  - ClinicalTrials.gov: 肝豆状核变性: https://clinicaltrials.gov/search?cond=%22Hepatolenticular+Degeneration%22&aggFilters=status:not%20rec
+  - 饮食与营养：铜意识饮食: https://wilsondisease.org/living-with-wilson-disease/copper-conscious-eating/
+  - Wilson病如何诊断？: https://wilsondisease.org/do-i-have-wilson-disease/diagnosis/
+  - Wilson病是如何遗传的？: https://wilsondisease.org/do-i-have-wilson-disease/family-genetics/
+  - Kayser-Fleischer环: https://wilsondisease.org/do-i-have-wilson-disease/kayser-fleischer-rings/
+  - 监测您的治疗: https://wilsondisease.org/living-with-wilson-disease/monitoring-your-treatment/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 肝豆状核变性: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hepatolenticular+Degeneration%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肝豆状核变性: https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease
+  - Wilson病: https://medlineplus.gov/ency/article/000785.htm
+  - Wilson 病：常见问题: https://wilsondisease.org/news-publications/faq/
+  - Wilson 病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/wilson-disease
+  - Wilson 病: https://www.mayoclinic.org/diseases-conditions/wilsons-disease/symptoms-causes/syc-20353251?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/wilsondisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,97 @@
+中草药
+===
+
+又称：Botanicals. 中草药；植物疗法
+分类：健康与生活方式；补充与替代疗法
+概要：中药是一类膳食补充剂。它们以片剂、胶囊、粉末、茶、提取物和植物的形式出售。了解更多
+
+草药是指用于其香气、味道或治疗特性的植物或植物部分。草药补充剂是一类膳食补充剂，它们以片剂、胶囊、粉末、茶、提取物以及新鲜或干燥的植物形式出售。人们使用草药补充剂来尝试维持或改善健康。
+
+很多人认为标有“天然”的产品总是安全且对他们有益的。这并不一定正确。草药无需像药物那样进行测试。某些草药，如紫锥菊和麻黄，可能会造成严重伤害。有些草药可能与处方药或非处方药相互作用。
+
+如果你考虑使用草药补充剂，首先从可靠来源获取相关信息，并确保告知你的医护人员你正在服用的任何草药补充剂。
+
+NIH：美国国家补充与整合健康中心
+
+MeSH：植物疗法
+相关主题：
+  - 癌症替代疗法 (https://medlineplus.gov/canceralternativetherapies.html)
+  - 补充与整合医学 (https://medlineplus.gov/complementaryandintegrativemedicine.html)
+  - 膳食补充剂 (https://medlineplus.gov/dietarysupplements.html)
+参见：Botanicals. 中草药；中药；植物疗法；药用茶；医疗用茶
+
+参考文献：
+  - 中草药指南: https://medlineplus.gov/ency/patientinstructions/000868.htm
+  - 关于草药、植物及其他产品: https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs
+  - 阿凯梨: https://www.nccih.nih.gov/health/acai
+  - 警示与建议: https://www.nccih.nih.gov/news/alerts
+  - 仙人掌科植物芦荟: https://www.nccih.nih.gov/health/aloe-vera
+  - 亚洲人参: https://www.nccih.nih.gov/health/asian-ginseng
+  - 黄芪: https://www.nccih.nih.gov/health/astragalus
+  - 蓝莓: https://www.nccih.nih.gov/health/bilberry
+  - 甜橙: https://www.nccih.nih.gov/health/bitter-orange
+  - 黑升麻: https://www.nccih.nih.gov/health/black-cohosh
+  - 中草药膳食补充剂背景信息: https://ods.od.nih.gov/factsheets/BotanicalBackground-Consumer/
+  - 芦荟: https://www.nccih.nih.gov/health/butterbur
+  - 猫爪藤: https://www.nccih.nih.gov/health/cats-claw
+  - 薰衣草: https://www.nccih.nih.gov/health/chamomile
+  - 绞股蓝: https://www.nccih.nih.gov/health/chasteberry
+  - 桂皮: https://www.nccih.nih.gov/health/cinnamon
+  - 临床试验：草药医学（ClinicalTrials.gov: Herbal Medicine）: https://clinicaltrials.gov/search?intr=%22herbal+medicine%22&aggFilters=status:not%20rec
+  - 蔓越莓: https://www.nccih.nih.gov/health/cranberry
+  - 牛蒡: https://www.nccih.nih.gov/health/dandelion
+  - 膳食和草本补充剂: https://www.nccih.nih.gov/health/dietary-and-herbal-supplements
+  - 膳食补充剂标签数据库（DSLD）: https://dsld.od.nih.gov/
+  - 银杏叶: https://www.nccih.nih.gov/health/echinacea
+  - 银杏叶：我需要了解什么？: https://familydoctor.org/echinacea-what-should-i-know-about-it/
+  - 接骨木: https://www.nccih.nih.gov/health/elderberry
+  - 麻黄: https://www.nccih.nih.gov/health/ephedra
+  - 欧洲冬青: https://www.nccih.nih.gov/health/european-mistletoe
+  - 夜来香油: https://www.nccih.nih.gov/health/evening-primrose-oil
+  - 芥蓝菜: https://www.nccih.nih.gov/health/fenugreek
+  - 风寒草: https://www.nccih.nih.gov/health/feverfew
+  - 亚麻籽和亚麻籽油: https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil
+  - 大蒜: https://www.nccih.nih.gov/health/garlic
+  - 姜: https://www.nccih.nih.gov/health/ginger
+  - 银杏: https://www.nccih.nih.gov/health/ginkgo
+  - 黄连: https://www.nccih.nih.gov/health/goldenseal
+  - 葡萄籽提取物: https://www.nccih.nih.gov/health/grape-seed-extract
+  - 绿茶: https://www.nccih.nih.gov/health/green-tea
+  - 山楂: https://www.nccih.nih.gov/health/hawthorn
+  - 中草药: https://www.hopkinsmedicine.org/health/wellness-and-prevention/herbal-medicine
+  - 中草药产品: https://mothertobaby.org/fact-sheets/herbal-products-pregnancy/
+  - 草药补充剂和心脏药物可能不相容: https://www.mayoclinic.org/healthy-lifestyle/consumer-health/in-depth/herbal-supplements/art-20046488?p=1
+  - 中草药概览: https://www.nccih.nih.gov/health/herbsataglance
+  - 海绒草: https://www.nccih.nih.gov/health/hoodia
+  - 银杏: https://www.nccih.nih.gov/health/horse-chestnut
+  - 花生草: https://www.nccih.nih.gov/health/kava
+  - 薰衣草: https://www.nccih.nih.gov/health/lavender
+  - 甘草根: https://www.nccih.nih.gov/health/licorice-root
+  - MedlinePlus：草药和补充剂: https://medlineplus.gov/druginfo/herb_All.html
+  - 围绝经期症状：详解: https://www.nccih.nih.gov/health/menopausal-symptoms-in-depth
+  - 甘草酸: https://www.nccih.nih.gov/health/milk-thistle
+  - 青蒿: https://www.nccih.nih.gov/health/mugwort
+  - 美国国家补充与整合健康中心: https://www.nccih.nih.gov/
+  - 自然不一定更安全，也不一定更好: https://www.nccih.nih.gov/health/know-science/natural-doesnt-mean-better
+  - 非尼: https://www.nccih.nih.gov/health/noni
+  - 玫瑰花: https://www.nccih.nih.gov/health/passionflower
+  - 薄荷油: https://www.nccih.nih.gov/health/peppermint-oil
+  - 中草药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Phytotherapy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红三叶草: https://www.nccih.nih.gov/health/red-clover
+  - 红曲米: https://www.nccih.nih.gov/health/red-yeast-rice
+  - 香蜂草: https://www.nccih.nih.gov/health/sage
+  - 榄仁子: https://www.nccih.nih.gov/health/saw-palmetto
+  - 大豆: https://www.nccih.nih.gov/health/soy
+  - 圣约翰草: https://www.nccih.nih.gov/health/st-johns-wort
+  - 圣约翰草与抑郁: https://www.nccih.nih.gov/health/st-johns-wort-and-depression-in-depth
+  - 桉树油: https://www.nccih.nih.gov/health/tea-tree-oil
+  - 雷公藤: https://www.nccih.nih.gov/health/thunder-god-vine
+  - 姜黄: https://www.nccih.nih.gov/health/turmeric
+  - 五味子: https://www.nccih.nih.gov/health/valerian
+  - 什么是奇亚籽？: https://www.eatright.org/food/food-groups/fats/what-are-chia-seeds
+  - 约翰木皮质素: https://www.nccih.nih.gov/health/yohimbe
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/herbalmedicine.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

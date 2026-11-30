@@ -1,0 +1,64 @@
+母乳喂养
+====
+
+又称：乳汁分泌；护理
+分类：女性；食品与营养；女性生殖系统
+概要：母乳喂养可为宝宝提供必需的营养，并可能保护宝宝免受某些疾病侵害。了解其所有益处及如何进行母乳喂养
+
+母乳喂养对你的宝宝有很多好处。母乳含有婴儿成长所需的正确营养平衡，有助于你的宝宝成长为一个强壮而健康的幼儿。母乳中的某些营养素还能帮助保护你的宝宝免受一些常见儿童疾病和感染的侵害。这对你的健康也有益处。有研究显示，某些类型的癌症在曾母乳喂养的女性中发生率较低。
+
+如果没有健康问题，建议你在宝宝出生后的前六个月尽量提供母乳喂养。大多数有健康问题的女性也可以进行母乳喂养。只有极少数情况下，医护人员会建议你不要母乳喂养，因为某些疾病可能会影响母乳的安全性。一些药物、非法毒品和酒精也可能通过母乳传递给你的宝宝并造成伤害。如有疑虑，请咨询医护人员。
+
+如果你在母乳喂养方面遇到问题，可以联系泌乳顾问。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：人工喂养
+
+参考文献：
+  - 特殊情况下关于哺乳的信息: https://www.cdc.gov/breastfeeding-special-circumstances/about/
+  - 母乳与酒精: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Alcohol-Breast-Milk.aspx
+  - 母乳的生物学：营养的良好开端: https://newsinhealth.nih.gov/2022/08/biology-breast-milk
+  - 母乳储存与准备: https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html
+  - 喂养您的宝宝母乳: https://odphp.health.gov/myhealthfinder/pregnancy/doctor-and-midwife-visits/breastfeed-your-baby
+  - 产后剖宫产后的母乳喂养: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Breastfeeding-After-Cesarean-Delivery.aspx
+  - 返回工作岗位的母乳喂养: https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html
+  - 超过第一年的母乳喂养: https://wicbreastfeeding.fna.usda.gov/breastfeeding-benefits-quiz
+  - 母乳喂养常见问题：每次喂养多少和多频繁: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Continuing-Breastfeeding-Beyond-the-First-Year.aspx
+  - 母乳喂养常见问题：泵奶: https://kidshealth.org/en/parents/breastfeed-often.html
+  - 母乳喂养与配方奶喂养的比较: https://kidshealth.org/en/parents/breastfeed-pump.html
+  - 帮助您顺利开始母乳喂养的小贴士: https://medlineplus.gov/ency/patientinstructions/000803.htm
+  - ClinicalTrials.gov：母乳喂养: https://familydoctor.org/breastfeeding-hints-to-help-you-get-off-to-a-good-start/
+  - 初乳：宝宝的第一餐: https://clinicaltrials.gov/search?cond=%22Breast+Feeding%22&aggFilters=status:not%20rec
+  - 常见的母乳喂养挑战: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Colostrum-Your-Babys-First-Meal.aspx
+  - COVID-19与母乳喂养: https://womenshealth.gov/breastfeeding/breastfeeding-challenges/common-breastfeeding-challenges
+  - WIC支持下的爸爸们: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/covid-19.html
+  - 药物与哺乳数据库（LactMed）: https://wicbreastfeeding.fna.usda.gov/dads
+  - 寻找助产士服务: https://www.ncbi.nlm.nih.gov/books/NBK501922/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 诱导泌乳：收养父母的母乳喂养: https://ams.midwife.org/web-directory/1
+  - 低奶量: https://www.healthychildren.org/English/family-life/family-dynamics/adoption-and-foster-care/Pages/Inducing-Lactation-Breastfeeding-for-Adoptive-Moms.aspx
+  - 哺乳姿势: https://wicbreastfeeding.fna.usda.gov/low-milk-supply
+  - 乳腺炎: https://www.mayoclinic.org/diseases-conditions/mastitis/symptoms-causes/syc-20374829?p=1
+  - 乳头皮炎: https://skinsight.com/skin-conditions/nipple-dermatitis/?Imiw9cApl=1
+  - 克服母乳喂养问题: https://kidshealth.org/en/parents/nursing-positions.html
+  - 孕期、哺乳与骨健康: https://medlineplus.gov/ency/article/002452.htm
+  - 怀孕与考虑母乳喂养: https://www.niams.nih.gov/health-topics/pregnancy-breastfeeding-and-bone-health
+  - 怀孕并考虑母乳喂养？: https://www.cdc.gov/breastfeeding/features/considering-breastfeeding.html
+  - 母乳喂养: https://pubmed.ncbi.nlm.nih.gov/?term=%22Breast+Feeding%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 性传播感染、妊娠与哺乳: https://womenshealth.gov/a-z-topics/stis-pregnancy-and-breastfeeding
+  - 哺乳期妈妈的健康饮食选择建议: https://wicworks.fna.usda.gov/sites/default/files/media/document/Tips_for_Breastfeeding_Moms_English.pdf
+  - 舌系带过短（ankyloglossia）: https://composer.publications.aap.org/media/5iyf2gnk/handout_tonguetie.pdf
+  - 母乳喂养期间的旅行建议: https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/travel-recommendations.html
+  - 识别宝宝饥饿信号测验: https://wicbreastfeeding.fna.usda.gov/understanding-baby-hunger-cues-quiz
+  - 哺乳期维生素D补充: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-d.html
+  - 哺乳问题警告信号: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Warning-Signs-of-Breastfeeding-Problems.aspx
+  - 断奶你的孩子: https://kidshealth.org/en/parents/weaning.html
+  - 购买或使用吸奶器时要知道的事: https://www.fda.gov/consumers/consumer-updates/what-know-when-buying-or-using-breast-pump
+  - 孕妇及哺乳期使用大麻（包括CBD）须知: https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding
+  - 哺乳期间妈妈和宝宝应摄入多少卡路里: https://www.nichd.nih.gov/health/topics/breastfeeding/conditioninfo/calories
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/breastfeeding.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

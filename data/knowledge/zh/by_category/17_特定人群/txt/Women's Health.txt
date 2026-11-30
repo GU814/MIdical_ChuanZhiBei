@@ -1,0 +1,64 @@
+女性健康
+====
+
+分类：女性；人群
+概要：女性在其一生中面临独特的健康问题。预防保健和筛查测试可以帮助降低某些疾病的风险，早期发现并改善结果
+
+女性有独特的健康问题。一些影响男女双方的健康问题也可能以不同的方式影响女性。
+
+独特的问题包括妊娠、绝经和女性器官的状况。通过早期和定期的产前护理，女性可以拥有健康的妊娠。她们还应接受推荐的乳腺癌、宫颈癌和骨密度筛查。
+
+女性和男性也有许多相同健康问题。但这些问题对女性的影响可能不同。例如：
+
+• 女性在心肌梗死后死亡的风险比男性更高
+
+• 女性出现抑郁和焦虑症状的可能性比男性更高
+
+• 传染性性病（STIs）对女性的影响可能更为严重
+
+• 骨关节炎影响的女性比男性更多
+
+• 女性更容易出现泌尿系统问题
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：女性健康
+相关主题：
+  - 乳腺疾病 (https://medlineplus.gov/breastdiseases.html)
+  - 女性心脏病 (https://medlineplus.gov/heartdiseaseinwomen.html)
+  - 绝经 (https://medlineplus.gov/menopause.html)
+  - 妊娠 (https://medlineplus.gov/pregnancy.html)
+  - 生殖危害 (https://medlineplus.gov/reproductivehazards.html)
+  - 女性性功能问题 (https://medlineplus.gov/sexualproblemsinwomen.html)
+  - 子宫疾病 (https://medlineplus.gov/uterinediseases.html)
+  - 女性健康检查 (https://medlineplus.gov/womenshealthcheckup.html)
+
+参考文献：
+  - 健康主题 A-Z: https://womenshealth.gov/a-z-topics
+  - AMA 找医生: https://find-doctor.ama-assn.org/
+  - 身体形象与心理健康: https://womenshealth.gov/mental-health/body-image-and-mental-health
+  - 临床试验资料库：女性健康: https://clinicaltrials.gov/search?cond=%22Women%27s%20Health%22&aggFilters=status:not%20rec
+  - 卫生与人类服务部，妇女健康办公室: https://womenshealth.gov/
+  - 女性多余或不想要的体毛: https://medlineplus.gov/ency/article/007622.htm
+  - 快速统计：女性健康: https://www.cdc.gov/nchs/fastats/womens-health.htm
+  - 生殖系统癌症意识: https://www.cdc.gov/cancer/features/gynecologic-cancer.html
+  - 健康饮食: https://womenshealth.gov/healthy-eating
+  - 按年龄健康生活: https://womenshealth.gov/healthy-living-age
+  - 女性的健康心脏: https://www.fda.gov/consumers/womens-health-topics/heart-health-women
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 绝经: https://www.fda.gov/consumers/womens-health-topics/menopause
+  - 美国国家卫生研究院，妇女健康研究办公室: https://orwh.od.nih.gov/
+  - 女性预防保健益处: https://www.healthcare.gov/preventive-care-women/
+  - 妇女健康问题: https://pubmed.ncbi.nlm.nih.gov/?term=%22Women%27s+Health%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 性别对健康的影响：作为男性或女性如何影响您的健康: https://newsinhealth.nih.gov/2016/05/sex-gender
+  - 脑卒中: https://womenshealth.gov/heart-disease-and-stroke/stroke
+  - 老年女性保持健康的小贴士: https://www.healthinaging.org/tools-and-tips/tip-sheet-good-health-later-life-older-women
+  - 阴道健康: https://www.acog.org/womens-health/faqs/vulvovaginal-health
+  - 女性与酒精: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/women-and-alcohol
+  - 女性健康: https://www.fda.gov/consumers/womens-health
+  - 女性健康: https://medlineplus.gov/ency/article/007458.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/womenshealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

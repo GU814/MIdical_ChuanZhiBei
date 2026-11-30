@@ -1,0 +1,32 @@
+管理式医疗
+=====
+
+分类：卫生体系
+概要：管理式护理计划是一种健康保险类型。限制选择的计划通常成本较低。灵活计划可能成本较高。了解更多相关信息
+
+管理式医疗计划是一种健康保险。它们与医护人员和医疗机构签订合同，为会员提供减低成本的医疗服务。这些提供者构成了计划的网络。计划将为你支付多少费用取决于网络的规定。
+
+限制你选择的计划通常成本较低。如果你想选择灵活的计划，可能会花费更多。有三种类型的管理式医疗计划：
+
+• 健康维护组织（HMO）通常只支付网络内的医疗服务费用。你可以选择一位全科医生来协调你的大部分治疗。
+
+• 优选提供者组织（PPO）通常在你接受网络内医疗服务时支付更多费用。即使你到网络外就医，他们仍然会支付部分费用。
+
+• 点服务计划（POS）允许你在每次需要医疗服务时选择HMO或PPO。
+
+MeSH：管理式医疗计划
+参见：HMO；健康维护组织；保险
+
+参考文献：
+  - 中央医疗保险与医疗补助服务中心: https://www.cms.gov/
+  - 健康维护组织（HMO）: https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/HMO
+  - 优选提供者组织（PPO）: https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/PPO
+  - 管理式医疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Managed+Care+Programs%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 特殊需求计划（SNP）: https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/SNP
+  - 妇女预防保健指南: https://www.hrsa.gov/womens-guidelines
+  - 你的健康计划选项（ Medicare Advantage 计划）: https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/managedcare.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

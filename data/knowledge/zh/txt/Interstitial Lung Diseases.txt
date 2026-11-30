@@ -1,0 +1,87 @@
+间质性肺疾病
+======
+
+分类：肺与呼吸
+概要：间质性肺疾病是一组导致肺部炎症或瘢痕化的疾病。吸入颗粒物（如石棉肺、矽肺）可引起某些类型
+
+间质性肺疾病是一组导致肺部发炎或形成疤痕的疾病的总称。发炎和疤痕会导致难以获得足够的氧气。疤痕称为肺纤维化。
+
+吸入空气中的灰尘或其他颗粒物是某些类型间质性肺疾病的病因。具体类型包括：
+
+• 煤工尘肺病，因吸入煤尘
+
+• 农民肺病，因吸入农场灰尘
+
+• 藻类肺病，因吸入石棉纤维
+
+• 铁尘肺病，因吸入矿井或焊接烟雾中的铁
+
+• 硅肺病，因吸入硅尘
+
+其他病因包括自身免疫性疾病或职业暴露于霉菌、气体或烟雾。某些类型的间质性肺疾病尚无明确病因。
+
+治疗取决于接触类型和疾病的阶段。可能涉及药物治疗、氧气疗法或在严重情况下进行肺移植。
+
+MeSH：间质性肺疾病
+相关主题：
+  - 石棉 (https://medlineplus.gov/asbestos.html)
+  - 肺部疾病 (https://medlineplus.gov/lungdiseases.html)
+  - 职业健康 (https://medlineplus.gov/occupationalhealth.html)
+  - 肺纤维化 (https://medlineplus.gov/pulmonaryfibrosis.html)
+  - 肺康复 (https://medlineplus.gov/pulmonaryrehabilitation.html)
+参见：煤矿工肺病；农民肺病；间质性肺炎；尘肺病
+
+参考文献：
+  - 美国肺协会: https://www.lung.org/
+  - 支气管镜检查: https://medlineplus.gov/ency/article/003857.htm
+  - 棉尘病: https://medlineplus.gov/ency/article/001089.htm
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - 儿童间质性肺疾病: https://www.nhlbi.nih.gov/health/childhood-interstitial-lung-diseases
+  - ClinicalTrials.gov：煤尘肺: https://clinicaltrials.gov/search?cond=%22Anthracosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：间质性肺疾病: https://clinicaltrials.gov/search?cond=%22Lung+Diseases,+Interstitial%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：矽肺病: https://clinicaltrials.gov/search?cond=%22Pneumoconiosis%22&aggFilters=status:not%20rec
+  - 煤工尘肺: https://medlineplus.gov/ency/article/000130.htm
+  - 煤工健康监护计划: https://www.cdc.gov/niosh/cwhsp/about/
+  - 晶体硅: https://www.osha.gov/silica-crystalline
+  - 尘埃与霉菌: https://www.marshfieldresearch.org/Media/Default/NFMC/PDFs/DustsandMolds.1.pdf
+  - 农民肺：由霉菌和灰尘引起的呼吸系统疾病的原因与症状: https://digitalpubs.ext.vt.edu/vcedigitalpubs/8311332682412886/MobilePagedReplica.action?pm=2&folio=1#pg1
+  - 组织细胞增多症: https://medlineplus.gov/ency/article/000068.htm
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 过敏性肺炎: https://medlineplus.gov/ency/article/000109.htm
+  - 过敏性肺炎: https://www.nhlbi.nih.gov/health/hypersensitivity-pneumonitis
+  - 工业性支气管炎: https://medlineplus.gov/ency/article/000072.htm
+  - 间质性肺病: https://medlineplus.gov/ency/article/000128.htm
+  - 间质性肺病: https://www.mayoclinic.org/diseases-conditions/interstitial-lung-disease/symptoms-causes/syc-20353108?p=1
+  - 间质性肺疾病 - 成人 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000016.htm
+  - 间质性肺疾病的治疗: https://www.nhlbi.nih.gov/health/interstitial-lung-diseases/treatment
+  - 了解矽肺: https://www.lung.org/lung-health-diseases/lung-disease-lookup/silicosis/learn-about-silicosis
+  - 肺部疾病治疗: https://www.nhlbi.nih.gov/health/lung-treatments
+  - 肺功能测试: https://medlineplus.gov/lab-tests/lung-function-tests/
+  - 肺部热线: https://www.lung.org/help-support/lung-helpline
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 职业性肺病: https://www.lung.org/lung-health-diseases/lung-disease-lookup/occupational-lung-diseases
+  - 特发性间质性肺炎概览: https://www.merckmanuals.com/home/lung-and-airway-disorders/interstitial-lung-diseases/overview-of-idiopathic-interstitial-pneumonias
+  - 氧疗：梅德林普健康主题: https://medlineplus.gov/oxygentherapy.html
+  - 颗粒物（PM）污染: https://www.epa.gov/pm-pollution
+  - 肺泡微石症：MedlinePlus 遗传学: https://www.mayoclinic.org/diseases-conditions/pneumonitis/symptoms-causes/syc-20352623?p=1
+  - 间质性肺疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lung+Diseases%2C+Interstitial%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 矽肺: https://medlineplus.gov/genetics/condition/pulmonary-alveolar-microlithiasis
+  - 肺功能测试: https://medlineplus.gov/ency/article/003853.htm
+  - 肺康复：梅林德普健康专题: https://medlineplus.gov/pulmonaryrehabilitation.html
+  - 呼吸道保护: https://www.osha.gov/respiratory-protection
+  - 类风湿性矽肺: https://medlineplus.gov/ency/article/000137.htm
+  - 正确佩戴工作用呼吸器的七个步骤: https://www.osha.gov/sites/default/files/publications/OSHA4015.pdf
+  - 呼吸困难: https://familydoctor.org/symptom/shortness-of-breath/
+  - 不健康的室内空气征兆: https://www.lung.org/clean-air/indoor-air/signs-unhealthy-indoor-air
+  - 矽肺: https://medlineplus.gov/ency/article/000134.htm
+  - 矽肺：了解事实！: https://www.cdc.gov/niosh/docs/2004-108/pdfs/2004-108.pdf
+  - 表面活性物质功能障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/surfactant-dysfunction
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 汞齐常见问题解答: https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=184&toxid=33
+  - 间质性肺疾病是什么？: https://www.nhlbi.nih.gov/health/interstitial-lung-diseases
+  - 什么是间质性肺病？: https://www.nationaljewish.org/conditions/interstitial-lung-disease-ild-center/what-is-ild
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/interstitiallungdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

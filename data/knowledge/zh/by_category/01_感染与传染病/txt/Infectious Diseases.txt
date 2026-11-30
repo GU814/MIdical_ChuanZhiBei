@@ -1,0 +1,102 @@
+传染病
+===
+
+又称：传染病
+分类：感染；免疫系统
+概要：传染病由四种主要类型的病原体引起。疫苗、正确洗手和药物可以帮助预防感染。了解更多相关信息
+
+什么是传染性疾病？
+
+微生物，或称病原体，无处不在——存在于空气中、土壤和水中。它们也存在于你的皮肤和体内。其中许多是无害的，甚至有些还能有益于人体。但有些病原体却能使人患病。传染性疾病是由病原体引起的疾病。
+
+引起传染性疾病的病原体有哪些类型？
+
+主要有四种类型的病原体：
+
+• 细菌是一类单细胞微生物，繁殖速度很快。它们可能会释放毒素，这是一种有害化学物质，能够使人患病。链球菌咽喉炎和泌尿道感染是常见的细菌性感染。
+
+• 病毒是一种微小的胶囊状结构，含有遗传物质。它们侵入你的细胞以进行复制，这可以杀死、损害或改变细胞并使人患病。病毒感染包括艾滋病和普通感冒。
+
+• 真菌是一类原始的植物样生物，如蘑菇、霉菌、霉斑和酵母菌。足癣和念珠菌感染是常见的真菌性感染。
+
+• 寄生虫是一种动物或植物，它们通过寄生在其他生物体内或体表生存。疟疾和头虱是由寄生虫引起的感染。
+
+你如何会患上传染性疾病？
+
+根据病原体的类型，你可能会通过多种方式感染传染性疾病。这些方式包括：
+
+• 与患病的人直接接触。这包括接吻、握手、咳嗽、打喷嚏和性接触。如果你怀孕了，可能会将一些病原体传给胎儿。
+
+• 间接接触，当你触摸到带有病原体的东西时。例如，如果一个生病的人摸过门把手，然后你再摸，就可能被感染。
+
+• 被昆虫或动物叮咬。
+
+• 通过受污染的食物、水、土壤或植物。
+
+传染性疾病的症状有哪些？
+
+传染性疾病可以引起多种不同的症状。有些症状非常轻微，你甚至可能不会注意到任何症状，而有些则可能是致命的。
+
+传染性疾病的治疗方法有哪些？
+
+有些传染性疾病有治疗方法，比如抗生素、抗病毒、抗真菌和抗寄生虫药物。但对一些由病毒引起的感染，你只能治疗症状，等待免疫系统对抗病原体。
+
+传染性疾病可以预防吗？
+
+你可以采取措施来预防许多传染性疾病：
+
+• 接种疫苗。
+
+• 经常洗手。
+
+• 注意食品安全。
+
+• 避免接触野生动物。
+
+• 每次性行为都使用乳胶避孕套。如果你或你的伴侣对乳胶过敏，可以使用聚氨酯避孕套。
+
+• 不要共用牙刷、梳子和吸管。
+
+MeSH：传染性疾病
+相关主题：
+  - 抗生素耐药性 (https://medlineplus.gov/antibioticresistance.html)
+  - 抗生素 (https://medlineplus.gov/antibiotics.html)
+  - 细菌感染 (https://medlineplus.gov/bacterialinfections.html)
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 感染控制 (https://medlineplus.gov/infectioncontrol.html)
+  - 寄生虫病 (https://medlineplus.gov/parasiticdiseases.html)
+  - 旅行健康 (https://medlineplus.gov/travelershealth.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+参见：传染性疾病
+
+参考文献：
+  - 港口卫生介绍: https://www.cdc.gov/port-health/about/
+  - 抗生素耐药性 - MedlinePlus 健康主题: https://medlineplus.gov/antibioticresistance.html
+  - 细菌与病毒感染：它们有何不同？: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/expert-answers/infectious-disease/faq-20058098?p=1
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 儿童传染病: https://skinsight.com/disease-groups/childhood-contagious-diseases/?Imiw9cApl
+  - ClinicalTrials.gov：传染病: https://clinicaltrials.gov/search?cond=%22Communicable+Diseases%22&aggFilters=status:not%20rec
+  - 传染病暴发期间应对压力的方法: https://library.samhsa.gov/sites/default/files/sma14-4885.pdf
+  - 脑脊液细胞计数: https://medlineplus.gov/ency/article/003625.htm
+  - 传染病快速统计信息: https://www.cdc.gov/nchs/fastats/infectious-disease.htm
+  - 微生物与卫生：梅林达普斯健康专题: https://medlineplus.gov/germsandhygiene.html
+  - 微生物：了解并防范细菌、病毒和感染: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/in-depth/germs/art-20045289?p=1
+  - 传染病: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/symptoms-causes/syc-20351173?p=1
+  - 鱼胶凝集试验: https://medlineplus.gov/ency/article/003334.htm
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 传染病概述: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Overview-of-Infectious-Diseases.aspx
+  - PCR 检测: https://medlineplus.gov/lab-tests/pcr-tests
+  - 传染病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Communicable+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 快速检测: https://medlineplus.gov/lab-tests/rapid-tests/
+  - 反复感染可能提示免疫缺陷: https://www.aaaai.org/tools-for-the-public/conditions-library/immuno-deficiency/recurrent-infections-immunodeficiencies
+  - 儿童反复感染: https://familydoctor.org/condition/repeated-infections-in-children/
+  - 应对传染病暴发期间的行为健康：社交距离、隔离和检疫小贴士: https://library.samhsa.gov/sites/default/files/PEP20-01-01-007_2.pdf
+  - 忽视的热带疾病类型: https://www.niaid.nih.gov/research/neglected-tropical-diseases-types
+  - 传染性和感染性有什么区别？: https://kidshealth.org/en/teens/contagious.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infectiousdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

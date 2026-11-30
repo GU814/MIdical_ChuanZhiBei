@@ -1,0 +1,115 @@
+新生儿筛查
+=====
+
+分类：儿童与青少年；遗传与出生缺陷
+概要：你的新生儿在出院前会接受筛查测试。了解这些测试的相关信息以及你的预期
+
+你的新生儿在出院前会接受筛查测试。不同州的测试项目可能有所不同，包括：
+
+• 出生后从婴儿脚跟取几滴血进行测试。这些测试可以发现遗传障碍。所有州都会检测至少30种这样的状况。
+
+• 听力测试，测量婴儿对声音的反应
+
+• 皮肤测试，测量血液中的氧气水平。这可以判断婴儿是否患有先天性心脏缺陷。
+
+这些测试旨在发现严重的医疗状况。如果不治疗，某些状况可能会导致终身健康问题，甚至早期死亡。通过早期诊断，可以在严重问题发生或变得永久之前立即开始治疗。
+
+如果筛查结果显示你的宝宝可能有某种状况，医护人员或州卫生部门会联系你。重要的是要尽快跟进。进一步的测试可以确认你的宝宝是否真的患有这种状况。如果是这样，治疗应立即开始。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：新生儿筛查
+相关主题：
+  - 基因检测 (https://medlineplus.gov/genetictesting.html)
+参见：新生儿筛查
+
+参考文献：
+  - 21-羟化酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/21-hydroxylase-deficiency
+  - 3-羟基-3-甲基戊二酰辅酶A裂解酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-hydroxy-3-methylglutaryl-coa-lyase-deficiency/
+  - 3-羟基酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-hydroxyacyl-coa-dehydrogenase-deficiency
+  - 3-甲基crotonyl辅酶A羧化酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-methylcrotonyl-coa-carboxylase-deficiency/
+  - 3-甲基戊二酸辅酶A水合酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-methylglutaconyl-coa-hydratase-deficiency/
+  - 腺苷脱氨酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/adenosine-deaminase-deficiency
+  - alpha-地中海贫血：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpha-thalassemia/
+  - 氨基酸尿症: https://medlineplus.gov/ency/article/003366.htm
+  - Apgar评分: https://medlineplus.gov/ency/article/003402.htm
+  - 精氨酸缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/arginase-deficiency/
+  - 精脒琥珀酸尿症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/argininosuccinic-aciduria/
+  - 巴索综合征：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/barth-syndrome/
+  - beta-地中海贫血：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/beta-thalassemia/
+  - β-羟基丁二酰辅酶A裂解酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/beta-ketothiolase-deficiency/
+  - 生物素酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/biotinidase-deficiency/
+  - 肉碱棕榈酰转移酶I缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-palmitoyltransferase-i-deficiency/
+  - 肉碱棕榈酰转移酶II缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-palmitoyltransferase-ii-deficiency/
+  - 肉碱-酰基肉碱转位酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-acylcarnitine-translocase-deficiency/
+  - 瓜氨酸血症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/citrullinemia/
+  - 新生儿筛查：临床试验.gov: https://clinicaltrials.gov/search?intr=%22Neonatal+Screening%22&aggFilters=status:not%20rec
+  - 由于11-β-羟化酶缺乏引起的先天性肾上腺增生：梅林多基因: https://medlineplus.gov/genetics/condition/congenital-adrenal-hyperplasia-due-to-11-beta-hydroxylase-deficiency
+  - 先天性甲状腺功能减退：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-hypothyroidism
+  - 库斯费尔德综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/costeff-syndrome/
+  - 危重症先天性心脏病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/critical-congenital-heart-disease
+  - 囊性纤维化：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cystic-fibrosis
+  - 伴有共济失调的扩张型心肌病综合征：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/dilated-cardiomyopathy-with-ataxia-syndrome
+  - 乙基甲基丙二酸尿症脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ethylmalonic-encephalopathy/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 乳糖不耐受检测: https://medlineplus.gov/lab-tests/galactosemia-tests/
+  - 乳糖不耐受症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/galactosemia/
+  - GeneReviews 词汇表: https://www.ncbi.nlm.nih.gov/books/NBK5191/
+  - 葡萄糖-6-磷酸脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/
+  - 谷氨酸形式iminotransferase缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glutamate-formiminotransferase-deficiency/
+  - 谷氨酸尿症I型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glutaric-acidemia-type-i/
+  - 草酰乙酸血症II型：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/glutaric-acidemia-type-ii/
+  - 谷胱甘肽合成酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glutathione-synthetase-deficiency/
+  - 儿童听力测试: https://medlineplus.gov/lab-tests/hearing-tests-for-children/
+  - 红细胞电泳: https://medlineplus.gov/ency/article/003639.htm
+  - 组氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/histidinemia
+  - 同型半胱氨酸尿症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/homocystinuria
+  - 新生儿筛查结果如何使用？: https://www.nichd.nih.gov/health/topics/newborn/conditioninfo/how-used
+  - 新生儿筛查是如何进行的？: https://www.nichd.nih.gov/health/topics/newborn/conditioninfo/how-done
+  - HSD10 疾病: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hsd10-disease
+  - 赖氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperlysinemia
+  - 甲硫氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypermethioninemia/
+  - 精氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperprolinemia/
+  - 继发性甲状腺素结合球蛋白缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/inherited-thyroxine-binding-globulin-deficiency
+  - 异丁酰辅酶 A 还原酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isobutyryl-coa-dehydrogenase-deficiency
+  - 异戊酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isovaleric-acidemia/
+  - 克拉贝病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/krabbe-disease
+  - 长链3-羟基酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/long-chain-3-hydroxyacyl-coa-dehydrogenase-deficiency
+  - 酰基-CoA脱羧酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/malonyl-coa-decarboxylase-deficiency/
+  - 糖尿病酮尿症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/maple-syrup-urine-disease
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 中链酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/medium-chain-acyl-coa-dehydrogenase-deficiency
+  - 血液中的甲基丙二酸检测: https://medlineplus.gov/ency/article/003565.htm
+  - 甲基丙二酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/methylmalonic-acidemia
+  - 线粒体三功能蛋白缺陷：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-trifunctional-protein-deficiency
+  - 美国国家人类基因组研究所: https://www.genome.gov/
+  - 新生儿囊性纤维化筛查试验: https://medlineplus.gov/ency/article/003409.htm
+  - 新生儿筛查: https://www.cdc.gov/newborn-screening/
+  - 新生儿筛查测试: https://kidshealth.org/en/parents/newborn-screening-tests.html
+  - 新生儿筛查测试: https://medlineplus.gov/ency/article/007257.htm
+  - 新生儿筛查测试: https://www.marchofdimes.org/find-support/topics/parenthood/newborn-screening-tests-your-baby
+  - 非酮症高甘氨酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/nonketotic-hyperglycinemia/
+  - 精氨琥珀酸转氨酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ornithine-transcarbamylase-deficiency/
+  - 鸟氨酸转运酶缺乏症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/ornithine-translocase-deficiency
+  - 苯丙酮尿症（PKU）筛查: https://medlineplus.gov/lab-tests/phenylketonuria-pku-screening/
+  - 苯丙酮尿症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/phenylketonuria
+  - 血浆氨基酸: https://medlineplus.gov/ency/article/003361.htm
+  - 原发性肉碱缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/primary-carnitine-deficiency
+  - 新生儿筛查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neonatal+Screening%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 新生儿严重先天性心脏病筛查: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.113.008522
+  - 血清苯丙氨酸筛查: https://medlineplus.gov/ency/article/003362.htm
+  - 短链酰基辅酶A脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/short-chain-acyl-coa-dehydrogenase-deficiency
+  - 短链/支链酰基辅酶A脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/short-branched-chain-acyl-coa-dehydrogenase-deficiency/
+  - 原发性球形红细胞增多症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/sickle-cell-disease
+  - 琥珀酸-辅酶A连接酶缺乏症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/sucla2-related-mitochondrial-dna-depletion-syndrome
+  - 四氢生物蝶呤缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/tetrahydrobiopterin-deficiency
+  - TORCH筛查: https://medlineplus.gov/ency/article/003350.htm
+  - 苯丙酮尿症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/tyrosinemia
+  - 美国新生儿筛查哪些疾病？: https://www.nichd.nih.gov/health/topics/newborn/conditioninfo/disorders
+  - X连锁严重联合免疫缺陷病：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/x-linked-severe-combined-immunodeficiency
+  - ZAP70相关严重联合免疫缺陷病：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/zap70-related-severe-combined-immunodeficiency
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/newbornscreening.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

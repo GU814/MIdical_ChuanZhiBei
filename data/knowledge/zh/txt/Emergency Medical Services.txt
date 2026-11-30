@@ -1,0 +1,35 @@
+急救医疗服务
+======
+
+分类：卫生体系
+概要：紧急医疗服务（EMS）可以挽救生命。911就是一个例子。通过了解更多相关知识为严重医疗情况做好准备
+
+如果你病情严重或受了重伤需要立即得到帮助，应该使用紧急医疗服务。这些服务由专门训练有素的人和特别装备的设施提供。
+
+你可能需要在医院急诊室（ER）接受治疗。那里的医生和护士会处理心肌梗死、创伤等紧急情况。对于某些紧急情况，你需要在现场获得帮助。急救医疗技术员，或EMTs，会执行特定的救援任务。他们会接听紧急电话并提供基本的医疗护理。有些EMTs是急救员——他们受过现场进行医疗操作的训练。他们通常会将你送到ER接受进一步治疗。
+
+如果你或你认识的人需要紧急医疗照顾，请前往你们医院的急诊室。如果你认为问题可能危及生命，请拨打911。
+
+MeSH：急救医疗服务
+
+参考文献：
+  - ClinicalTrials.gov：紧急医疗服务: https://clinicaltrials.gov/search?intr=%22Emergency+Medical+Services%22&aggFilters=status:not%20rec
+  - 特殊需求儿童的应急信息表: https://www.acep.org/siteassets/uploads/uploaded-files/acep/clinical-and-practice-management/resources/pediatrics/medical-forms/blank-interactive-emergency-information-form.doc
+  - 照顾者急诊室指南：全面指导: https://www.caregiveraction.org/10-tips-for-an-effective-emergency-room-visit/
+  - 带孩子去急诊室（给父母的指南）: https://kidshealth.org/en/parents/emergency-room.html
+  - 如何处理医疗紧急情况（给孩子的指南）: https://kidshealth.org/en/kids/emergency.html
+  - 医疗账单权利: https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights
+  - 精神健康急诊护理: https://www.childrensmn.org/services/care-specialties-departments/mental-health-program/emergency-care/
+  - 急救医疗服务: https://pubmed.ncbi.nlm.nih.gov/?term=%22Emergency+Medical+Services%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 识别医疗紧急情况: https://medlineplus.gov/ency/article/001927.htm
+  - 教会孩子如何拨打911: https://kidshealth.org/en/parents/911.html
+  - 这些急诊室适应老年人的需求: https://www.heart.org/en/news/2025/05/06/these-emergency-rooms-adapt-to-the-needs-of-older-adults
+  - 紧急情况须知（给家长）: https://kidshealth.org/en/parents/healthin.html
+  - 成人何时使用急诊室: https://medlineplus.gov/ency/patientinstructions/000593.htm
+  - 当何时使用急诊室 - 儿童: https://medlineplus.gov/ency/patientinstructions/000594.htm
+  - 儿童何时需要紧急医疗服务: https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/emergencymedicalservices.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

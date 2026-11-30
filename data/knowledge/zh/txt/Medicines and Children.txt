@@ -1,0 +1,80 @@
+药物与儿童
+=====
+
+分类：儿童与青少年；药物治疗
+概要：绝不要猜测如何给儿童服用药物。孩子并不是小大人，在服药方面要遵循药物标签上的指示。了解更多
+
+儿童并不是小大人。在给儿童用药时，这一点尤为重要。给孩子错误剂量或不适合儿童的药物可能会产生严重的副作用。
+
+处方药的说明书中有“儿科用法”一栏，会说明该药物是否已经针对儿童进行了研究，以及研究了哪些年龄段的儿童。一些非处方药（OTC），如退热镇痛药，已经被研究过其在儿童中的有效性、安全性或剂量问题。但许多其他非处方药尚未进行此类研究。因此，仔细阅读说明书非常重要，以确保药物适合您的孩子。
+
+以下是一些安全给儿童用药的其他建议：
+
+• 每次都要仔细阅读并遵循说明书上的指示。特别注意使用说明和警告。
+
+• 注意可能出现的问题。如果发现以下情况，请立即联系医护人员或药师：
+
+• 你的孩子出现了新的症状或意外副作用
+
+• 药物没有在预期的时间内起作用。例如，抗生素可能需要几天时间才能开始起效，但止痛药通常在孩子服用后不久就会起效。
+
+• 了解药物剂量的缩写：
+
+• 汤匙（tbsp.）
+
+• 茶匙（tsp.）
+
+• 毫克（mg.）
+
+• 毫升（mL.）
+
+• 盎司（oz.）
+
+• 使用正确的给药器具。如果说明书上说需要两茶匙，而你使用的是一次只能测量盎司的给药杯，不要试图猜测是多少茶匙。请使用适当的测量工具。不要用厨房用勺子代替。
+
+• 在同时给孩子服用两种药物之前，请咨询医护人员或药师，以避免可能的过量或不良相互作用。
+
+• 遵循年龄和体重限制建议。如果说明书上说不要给低于某个年龄或体重的孩子使用该药，那么就不要使用。
+
+• 每次使用后都要使用儿童安全盖，并重新锁紧。同时，要将所有药物放在儿童触及不到的地方。
+
+• 如果有任何疑问，请咨询医护人员或药师。
+
+食品和药物管理局
+
+MeSH：药物治疗
+相关主题：
+  - 抗生素 (https://medlineplus.gov/antibiotics.html)
+  - 感冒和咳嗽药物 (https://medlineplus.gov/coldandcoughmedicines.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 非处方药 (https://medlineplus.gov/overthecountermedicines.html)
+  - 止痛药 (https://medlineplus.gov/painrelievers.html)
+参见：儿童与药物
+
+参考文献：
+  - 对于儿童，为什么剂量很重要：对乙酰氨基酚: https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/acetaminophen/art-20046721?p=1
+  - 儿童对乙酰氨基酚剂量: https://medlineplus.gov/ency/patientinstructions/000783.htm
+  - 对乙酰氨基酚水平: https://medlineplus.gov/lab-tests/acetaminophen-level/
+  - 对乙酰氨基酚过量: https://medlineplus.gov/ency/article/002598.htm
+  - 他们成长时：教孩子如何安全使用药物: https://www.fda.gov/drugs/information-consumers-and-patients-drugs/they-grow-teaching-your-children-how-use-medicines-safely
+  - 感冒药物与儿童: https://medlineplus.gov/ency/patientinstructions/000942.htm
+  - 抗生素滥用的危险（给家长）: https://kidshealth.org/en/parents/antibiotic-overuse.html
+  - 食品和药物管理局: https://www.fda.gov/
+  - 帮助孩子服药: https://kidshealth.org/en/parents/take-medicine.html
+  - 如何给儿童服药: https://familydoctor.org/how-to-give-your-child-medicine/
+  - 如何安全给药对乙酰氨基酚: https://kidshealth.org/en/parents/acetaminophen.html
+  - 如何安全给药布洛芬: https://kidshealth.org/en/parents/ibuprofen.html
+  - 儿童布洛芬剂量: https://medlineplus.gov/ency/patientinstructions/000772.htm
+  - 儿童健康: https://kidshealth.org/
+  - 药物安全与儿童: https://medlineplus.gov/ency/patientinstructions/000619.htm
+  - 注意缺陷多动障碍药物: https://medlineplus.gov/ency/article/007592.htm
+  - 安全用药（针对家长）: https://kidshealth.org/en/parents/medication-safety.html
+  - 药物与儿童: https://pubmed.ncbi.nlm.nih.gov/?term=%22Drug+Therapy%22%5Bmajr%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 给孩子服用咳嗽和感冒药是否合适？: https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds
+  - 儿童流感的治疗: https://www.cdc.gov/flu/treatment/children-antiviral.html
+  - 什么是药物及其作用（为孩子解释）: https://kidshealth.org/en/kids/kidmedic.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicinesandchildren.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

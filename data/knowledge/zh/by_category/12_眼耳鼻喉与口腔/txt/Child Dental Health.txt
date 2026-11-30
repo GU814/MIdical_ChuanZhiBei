@@ -1,0 +1,71 @@
+儿童口腔健康
+======
+
+分类：儿童与青少年；口腔与牙齿
+概要：健康的牙齿和牙龈对孩子的整体健康至关重要。良好的口腔卫生习惯和正确的口腔护理可以预防蛀牙
+
+健康的牙齿对孩子的整体健康很重要。从孩子出生起，你就可以采取一些措施来促进牙齿健康并预防蛀牙。对于婴儿，你应该用柔软干净的布或婴儿牙刷清洁牙齿。不要让孩子含着奶瓶睡觉，并要定期检查牙齿是否有斑点或污渍。
+
+对于所有儿童，你应该：
+
+• 两岁开始使用豌豆大小的含氟牙膏。如果牙医或医生建议提前使用，你可以早点开始。
+
+• 提供健康食物并限制甜食和饮料
+
+• 安排定期看牙医
+
+从小养成好习惯可以帮助孩子一生拥有健康的牙齿。
+
+NIH：美国国家牙科与颅面研究所
+
+MeSH：儿童口腔护理
+相关主题：
+  - 口腔健康 (https://medlineplus.gov/dentalhealth.html)
+  - 牙周病 (https://medlineplus.gov/gumdisease.html)
+  - 正畸学 (https://medlineplus.gov/orthodontia.html)
+  - 龋齿 (https://medlineplus.gov/toothdecay.html)
+参见：儿童口腔健康；牙齿窝沟封闭剂
+
+参考文献：
+  - 关于氟斑牙: https://www.cdc.gov/oral-health/about/about-dental-fluorosis.html
+  - 关于孩子的牙齿: https://www.2min2x.org/about-kids-teeth/
+  - 儿童牙齿清洁: https://medlineplus.gov/ency/patientinstructions/000769.htm
+  - ClinicalTrials.gov: 儿童牙科健康: https://clinicaltrials.gov/search?cond=dental&aggFilters=ages:child,status:not%20rec
+  - ClinicalTrials.gov: 点隙裂沟封填: https://clinicaltrials.gov/search?intr=%22Pit+and+Fissure+Sealants%22&aggFilters=status:not%20rec
+  - 儿童牙科护理: https://medlineplus.gov/ency/article/002213.htm
+  - 牙科检查: https://medlineplus.gov/lab-tests/dental-exam/
+  - 牙科健康与正畸问题: https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Dental-Health-and-Orthodontic-Problems.aspx
+  - 口腔和牙科健康概览数据: https://www.cdc.gov/nchs/fastats/dental.htm
+  - 寻找儿科牙医: https://www.aapd.org/publications/find-a-pd/
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 饮食中的氟化物: https://medlineplus.gov/ency/article/002420.htm
+  - 为孩子打造健康口腔：早期保护牙齿健康: https://newsinhealth.nih.gov/2023/02/healthy-mouth-kids
+  - 婴儿的健康口腔: https://www.nidcr.nih.gov/sites/default/files/2024-10/healthy-mouth-for-baby-en.pdf
+  - 幼儿的健康微笑：保持孩子健康的建议: https://www.mchoralhealth.org/PDFs/childbrochure.pdf
+  - 如何预防婴儿蛀牙: https://www.healthychildren.org/english/ages-stages/baby/teething-tooth-care/pages/how-to-prevent-tooth-decay-in-your-baby.aspx
+  - 如何护理您的牙齿: https://kidshealth.org/en/kids/teeth-care.html
+  - 保持儿童牙齿健康: https://kidshealth.org/en/parents/healthy.html
+  - 刷牙游戏开始吧: https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Let-the-Brushing-Games-Begin.aspx
+  - 口腔和牙齿（针对家长）: https://kidshealth.org/en/parents/mouth-teeth.html
+  - 出生牙: https://medlineplus.gov/ency/article/003268.htm
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 儿童口腔保健小贴士: https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 儿童口腔健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dental+Care+for+Children%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 安全缓解婴儿和儿童出牙疼痛的方法: https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children
+  - 阻断蛀牙: https://www.nidcr.nih.gov/sites/default/files/2024-10/seal-out-tooth-decay-en.pdf
+  - 关心您的孩子牙齿: https://odphp.health.gov/myhealthfinder/doctor-visits/regular-checkups/take-care-your-childs-teeth
+  - 关心您的牙齿: https://kidshealth.org/en/teens/teeth.html
+  - 出牙: https://medlineplus.gov/ency/article/002045.htm
+  - 婴儿出牙与口腔卫生: https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Teething-and-Dental-Hygiene.aspx
+  - 龋齿: https://www.nidcr.nih.gov/health-info/tooth-decay
+  - 幼童早期龋齿: https://medlineplus.gov/ency/patientinstructions/000721.htm
+  - 牙痛：急救措施: https://www.mayoclinic.org/first-aid/first-aid-toothache/basics/art-20056628?p=1
+  - 什么是唾液？: https://kidshealth.org/en/kids/spit.html
+  - 我可以在哪里找到经济实惠的牙科护理？: https://www.hhs.gov/answers/health-insurance-reform/where-can-i-find-low-cost-dental-care/index.html
+  - 你的牙齿: https://kidshealth.org/en/kids/teeth.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childdentalhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

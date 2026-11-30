@@ -1,0 +1,52 @@
+助听器
+===
+
+分类：耳鼻喉
+概要：听力辅助设备有不同的类型。它们在大小、放置位置以及放大声音的程度上有所不同。了解哪种最适合你
+
+助听器是一种小型电子装置，你可以佩戴在耳内或耳后。它能使某些声音变大。助听器可以帮助你在安静和嘈杂的环境中更好地听到声音。
+
+助听器有助于改善因内耳小型感觉细胞受损而导致的听力损失。这种损伤可能是由疾病、衰老或噪音或某些药物引起的。
+
+助听器有不同的类型。它们在大小、放置位置以及放大声音的程度上有所不同。最适合你的助听器取决于你所患的听力损失类型及其严重程度。
+
+如果你认为自己需要佩戴助听器，你可以有以下两种选择：
+
+• 非处方药（OTC）助听器，你可以直接购买。你不需要先进行听力检查。非处方药助听器适用于轻度到中度听力损失的成年人。
+
+• 处方助听器，你需要从听力学家（专门研究听力和平衡障碍的健康专业人员）那里获取。听力学家会根据你的听力损失程度来编程设置助听器。如果你有严重的或复杂的听力损失，你可能需要处方助听器或其他装置。
+
+NIH：美国国家聋病与交流障碍研究所
+
+MeSH：助听器
+相关主题：
+  - 耳蜗植入物 (https://medlineplus.gov/cochlearimplants.html)
+  - 听力障碍和耳聋 (https://medlineplus.gov/hearingdisordersanddeafness.html)
+
+参考文献：
+  - 购买助听器: https://www.enthealth.org/be_ent_smart/how-to-find-the-right-hearing-aid-for-you/
+  - ClinicalTrials.gov: 助听器: https://clinicaltrials.gov/search?cond=%22Hearing+Aids%22&aggFilters=status:not%20rec
+  - 听力损失设备: https://medlineplus.gov/ency/patientinstructions/000359.htm
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 寻找耳鼻喉科医生: https://members.audiology.org/cvweb/cgi-bin/memberdll.dll/info?wrp=find-an-audiologist.htm
+  - 前往听力学家处就诊: https://kidshealth.org/en/kids/hearing-test.html
+  - 助听器: https://www.nidcd.nih.gov/health/hearing-aids
+  - 助听器: https://www.fda.gov/medical-devices/consumer-products/hearing-aids
+  - 助听器（为父母）: https://kidshealth.org/en/parents/hearing-aids.html
+  - 助听器（为青少年）: https://kidshealth.org/en/teens/hearing-aids.html
+  - 助听器和个人声音放大产品：你需要了解什么: https://www.fda.gov/consumers/consumer-updates/hearing-aids-and-personal-sound-amplification-products-what-know
+  - 如何选择合适的助听器: https://www.mayoclinic.org/diseases-conditions/hearing-loss/in-depth/hearing-aids/art-20044116?p=1
+  - 如何获得助听器: https://www.fda.gov/medical-devices/hearing-aids/how-get-hearing-aids
+  - 咪咕：你需要了解的听力损失信息: https://magazine.medlineplus.gov/article/loud-and-clear-what-to-know-about-hearing-loss
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 非处方助听器：你应该知道什么: https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know
+  - 其他听力设备与产品: https://www.fda.gov/medical-devices/hearing-aids/other-hearing-devices-and-products
+  - 非处方助听器: https://www.nidcd.nih.gov/health/over-counter-hearing-aids
+  - 助听器: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hearing+Aids%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 努力听清？小巧装置助你保持联系: https://newsinhealth.nih.gov/2018/05/struggling-hear
+  - 听力辅助设备类型: https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hearingaids.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,76 @@
+胆管癌
+===
+
+又称：胆管癌
+分类：癌症；消化系统
+概要：胆管癌可能由肝病或结肠炎引起。了解胆管癌的检查、诊断、治疗及生存率
+
+你的肝脏会制造一种消化液，叫做胆汁。胆囊在餐间储存胆汁。当你进食时，胆囊会将胆汁推入称为胆管的管道中。胆汁会被输送到小肠。胆汁有助于分解脂肪，还能帮助肝脏排除毒素和废物。
+
+胆管癌较为罕见，可能发生在肝脏内外的胆管部分。发生在肝脏外的胆管癌更为常见。危险因素包括胆管炎症、溃疡性结肠炎以及某些肝脏疾病。
+
+症状可能包括：
+
+• 黄疸
+
+• 皮肤瘙痒
+
+• 发热
+
+• 腹痛
+
+诊断胆管癌的检查可能包括体格检查、肝脏和胆管的影像学检查、血液检查以及活检。
+
+治疗方法可能包括手术、放射治疗和化疗。
+
+NIH：美国国家癌症研究所
+
+MeSH：胆管新生物
+相关主题：
+  - 胆管疾病 (https://medlineplus.gov/bileductdiseases.html)
+  - 胆囊癌 (https://medlineplus.gov/gallbladdercancer.html)
+参见：胆管癌
+
+参考文献：
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 碱性磷酸酶: https://medlineplus.gov/lab-tests/alkaline-phosphatase/
+  - 美国癌症协会: https://www.cancer.org/
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 胆管癌病因及风险因素: https://www.cancer.gov/types/liver/bile-duct-cancer/causes-risk-factors
+  - 胆管癌诊断: https://www.cancer.gov/types/liver/bile-duct-cancer/diagnosis
+  - 胆管癌分期: https://www.cancer.gov/types/liver/bile-duct-cancer/stages
+  - 胆管癌治疗: https://www.cancer.gov/types/liver/bile-duct-cancer/treatment
+  - 胆管癌风险因素: https://www.cancer.org/cancer/types/bile-duct-cancer/causes-risks-prevention/risk-factors.html
+  - 胆管狭窄: https://medlineplus.gov/ency/article/000220.htm
+  - 血清胆红素检测: https://medlineplus.gov/lab-tests/bilirubin-blood-test/
+  - 胆道活检: https://medlineplus.gov/ency/article/003894.htm
+  - 肝内胆管癌统计数据事实: https://seer.cancer.gov/statfacts/html/livibd.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 胆管癌: https://medlineplus.gov/ency/article/000291.htm
+  - 胆管癌：梅林多基因: https://medlineplus.gov/genetics/condition/cholangiocarcinoma
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验.gov: 胆管肿瘤: https://clinicaltrials.gov/search?cond=%22Bile+Duct+Neoplasms%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 胆管癌: https://clinicaltrials.gov/search?cond=%22Cholangiocarcinoma%22&aggFilters=status:not%20rec
+  - 内镜逆行胰胆管造影（ERCP）系列: https://medlineplus.gov/ency/presentations/100180_1.htm
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 胆囊核素扫描: https://medlineplus.gov/ency/article/003826.htm
+  - 胆管癌关键统计数据: https://www.cancer.org/cancer/types/bile-duct-cancer/about/key-statistics.html
+  - 胆管癌幸存者的生活: https://www.cancer.org/cancer/types/bile-duct-cancer/after-treatment/follow-up.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 经皮肝穿胆道造影: https://medlineplus.gov/ency/article/003820.htm
+  - 胆管癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bile+Duct+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胆管癌的放射治疗: https://www.cancer.org/cancer/types/bile-duct-cancer/treating/radiation.html
+  - 胆管癌的手术治疗: https://www.cancer.org/cancer/types/bile-duct-cancer/treating/surgery.html
+  - 胆管癌的检查: https://www.cancer.org/cancer/types/bile-duct-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 胆管癌的病因: https://www.cancer.org/cancer/types/bile-duct-cancer/causes-risks-prevention/what-causes.html
+  - 胆管癌（胆管细胞癌）: https://www.cancer.gov/types/liver/bile-duct-cancer
+  - 胆管癌: https://www.cancer.org/cancer/types/bile-duct-cancer/about/what-is-bile-duct-cancer.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bileductcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

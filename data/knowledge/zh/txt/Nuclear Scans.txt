@@ -1,0 +1,118 @@
+核素扫描
+====
+
+又称：放射性核素扫描
+分类：诊断检查
+概要：核素扫描使用放射性物质来观察体内结构与功能。了解该测试的用途及预期情况
+
+核素扫描是什么？
+
+核素扫描是一种医疗影像测试，使用少量放射性物质，称为放射性示踪剂。这种扫描显示器官和组织的功能，而不仅仅是它们的外观。
+
+注射放射性示踪剂后，一种特殊的相机会检测来自体内的辐射。这使医护人员能够看到器官功能、血流或组织活动，有助于诊断疾病并检查治疗效果。
+
+谁需要进行核素扫描？
+
+核素扫描可用于寻找疾病、靶向特定细胞以及监测对治疗的反应。它们通常用于：
+
+• 检查心脏、肺或肾脏等器官的功能
+
+• 早期发现疾病，有时在其他影像学检查显示变化之前就能发现
+
+• 进行骨扫描
+
+• 评估甲状腺
+
+• 检查癌症治疗的效果
+
+如何准备核素扫描？
+
+在进行扫描前，您会接受少量放射性示踪剂。这可能是通过以下方式给予：
+
+• 注射
+
+• 吞咽药片或液体
+
+• 呼吸吸入气体
+
+示踪剂会到达被检查的身体部位。吸收的示踪剂数量可以帮助显示器官或组织的功能状况。
+
+如果怀孕、可能怀孕或正在母乳喂养，请务必告知医护人员。
+
+核素扫描是如何进行的？
+
+您可能需要更换衣物并移除可能干扰扫描的首饰或其他物品。询问医护人员您的扫描前是否有特殊指示。
+
+根据核素扫描的类型，您可能需要：
+
+• 平躺在检查台上
+
+• 坐在椅子上
+
+• 站立
+
+• 在跑步机上行走或骑固定自行车（某些心脏扫描）
+
+您会被要求尽可能保持静止，除非移动是测试的一部分。
+
+一种特殊的成像设备，如伽马相机、单光子发射计算机断层扫描（SPECT）扫描仪或正电子发射断层扫描（PET）扫描仪，会检测示踪剂发出的辐射并生成图像。
+
+扫描的时间取决于检查类型和被检查的区域。一些扫描只需几分钟。其他扫描可能包括等待期或需要您当天晚些时候或几天后再回来进行检查。
+
+核素扫描后你应该期待什么？
+
+大多数人可以立即恢复正常活动。多喝水可能有助于身体排出放射性示踪剂。
+
+一名称为放射科医生的专科医生会审核影像，并将结果告知你的医护人员。
+
+MeSH：放射性核素成像
+相关主题：
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+参见：PET 检查；放射性核素扫描
+
+参考文献：
+  - 骨扫描: https://medlineplus.gov/ency/article/003833.htm
+  - 骨扫描: https://www.radiologyinfo.org/en/info/bone-scan
+  - 脑PET扫描: https://medlineplus.gov/ency/article/007341.htm
+  - 心脏核医学: https://www.radiologyinfo.org/en/info/cardinuclear
+  - ClinicalTrials.gov：正电子发射断层扫描: https://clinicaltrials.gov/search?intr=%22Positron-Emission%20Tomography%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：放射性核素成像: https://clinicaltrials.gov/search?intr=%22Radionuclide+Imaging%22&aggFilters=status:not%20rec
+  - 食品和药物管理局: https://www.fda.gov/
+  - 胆囊核素扫描: https://medlineplus.gov/ency/article/003826.htm
+  - 镓扫描: https://medlineplus.gov/ency/article/003450.htm
+  - 核医学总论: https://www.radiologyinfo.org/en/info/gennuclear
+  - 心脏PET扫描: https://medlineplus.gov/ency/article/007343.htm
+  - 肝胆核医学: https://www.radiologyinfo.org/en/info/hepatobiliary
+  - 肝脏扫描: https://medlineplus.gov/ency/article/003825.htm
+  - 肺镓扫描: https://medlineplus.gov/ency/article/003824.htm
+  - 淋巴显像: https://www.radiologyinfo.org/en/info/lympho
+  - MIBG显像扫描: https://medlineplus.gov/ency/article/003830.htm
+  - 核医学: https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine
+  - 核医学检查用于癌症诊断: https://www.cancer.org/cancer/diagnosis-staging/tests/imaging-tests/nuclear-medicine-scans-for-cancer.html
+  - 核素心肌灌注显像: https://medlineplus.gov/ency/article/007201.htm
+  - 核素心室造影: https://medlineplus.gov/ency/article/003822.htm
+  - 儿科核医学: https://www.radiologyinfo.org/en/info/nuclear-pdi
+  - PET 扫描: https://medlineplus.gov/lab-tests/pet-scan/
+  - PET 扫描: https://medlineplus.gov/ency/article/003827.htm
+  - PET扫描用于乳腺癌: https://medlineplus.gov/ency/article/007469.htm
+  - 核素扫描: https://pubmed.ncbi.nlm.nih.gov/?term=%22Radionuclide+Imaging%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺通气/灌注扫描: https://medlineplus.gov/ency/article/003828.htm
+  - 放射性照射与妊娠: https://hps.org/wp-content/uploads/2024/12/pregnancy_fact_sheet.pdf
+  - 医学检查和程序中的辐射暴露: https://hps.org/wp-content/uploads/2024/12/Medical_Exposures_Fact_Sheet.pdf
+  - RadiologyInfo: https://www.radiologyinfo.org/
+  - RadiologyInfo: 术语表: https://www.radiologyinfo.org/en/glossary-index
+  - 放射性核素脑室造影: https://medlineplus.gov/ency/article/003823.htm
+  - 放射性核素膀胱造影: https://medlineplus.gov/ency/article/003832.htm
+  - 红细胞核素扫描: https://medlineplus.gov/ency/article/003835.htm
+  - 肾脏显像: https://www.radiologyinfo.org/en/info/Renal
+  - 肾脏灌注显像扫描: https://medlineplus.gov/ency/article/003831.htm
+  - 单光子发射计算机断层扫描（SPECT）扫描: https://www.mayoclinic.org/tests-procedures/spect-scan/about/pac-20384925?p=1
+  - 压力测试: https://medlineplus.gov/lab-tests/stress-tests/
+  - 甲状腺扫描: https://medlineplus.gov/ency/article/003829.htm
+  - 甲状腺扫描和摄取: https://www.radiologyinfo.org/en/info/thyroiduptake
+  - 关于儿科核医学和辐射安全你应该了解的内容: https://www.imagegently.org/Portals/6/Nuclear%20Medicine/Parent%20Brochure%208th%20Grade.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/nuclearscans.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

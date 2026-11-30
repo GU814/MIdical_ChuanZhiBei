@@ -1,0 +1,57 @@
+雷特综合征
+=====
+
+分类：脑与神经；遗传与出生缺陷
+概要：Rett综合征是一种罕见的遗传性疾病。它主要导致女孩在发育和神经系统方面出现问题。了解症状和治疗方法
+
+雷特综合征是一种罕见的遗传性疾病，会导致发育和神经系统问题，主要发生在女孩身上。它与自闭症谱系障碍有关。患有雷特综合征的婴儿最初似乎生长和发育正常。然而，在3个月到3岁之间，他们会停止发育并失去一些技能。症状包括：
+
+• 语言丧失
+
+• 手部动作如抓握能力丧失
+
+• 强迫性动作如拧手
+
+• 平衡障碍
+
+• 呼吸问题
+
+• 行为问题
+
+• 学习困难或智力残疾
+
+目前雷特综合征尚无根治方法。可以通过药物、手术以及物理和语言疗法来治疗一些症状。大多数患有雷特综合征的人可以活到中年甚至更久，他们通常需要终身护理。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：雷特综合征
+相关主题：
+  - 孤独症谱系障碍（自闭症） (https://medlineplus.gov/autismspectrumdisorder.html)
+  - 退行性神经疾病 (https://medlineplus.gov/degenerativenervediseases.html)
+  - 发育障碍 (https://medlineplus.gov/developmentaldisabilities.html)
+
+参考文献：
+  - 换气暂停发作: https://medlineplus.gov/ency/article/000967.htm
+  - 临床试验.gov：雷特综合征: https://clinicaltrials.gov/search?cond=%22Rett+Syndrome%22&aggFilters=status:not%20rec
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 诊所访问指南: https://www.rettsyndrome.org/wp-content/uploads/2024/12/Guide-to-Clinic-Visits.pdf
+  - 健康提供者如何诊断雷特综合征？: https://www.nichd.nih.gov/health/topics/rett/conditioninfo/diagnosed
+  - 管理雷特综合症护理: https://www.rettsyndrome.org/about-rett-syndrome/managing-rett-care/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 雷特综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rett+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 雷特综合征: https://medlineplus.gov/ency/article/001536.htm
+  - 雷特综合征: https://www.nichd.nih.gov/health/topics/rett
+  - 雷特综合征: https://www.mayoclinic.org/diseases-conditions/rett-syndrome/symptoms-causes/syc-20377227?p=1
+  - 雷特综合征: https://www.ninds.nih.gov/health-information/disorders/rett-syndrome
+  - 雷特综合征：一种罕见的遗传性疾病概述: https://magazine.medlineplus.gov/article/rett-syndrome-an-overview-of-this-rare-genetic-disorder
+  - 雷特综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/rett-syndrome/
+  - 应对儿童罕见疾病的挑战: https://magazine.medlineplus.gov/article/weathering-a-rare-childhood-disorder
+  - 雷特综合征的症状是什么？: https://www.nichd.nih.gov/health/topics/rett/conditioninfo/symptoms
+  - 雷特综合征的治疗方法有哪些？: https://www.nichd.nih.gov/health/topics/rett/conditioninfo/treatments
+  - 雷特综合征的类型和阶段是什么？: https://www.nichd.nih.gov/health/topics/rett/conditioninfo/types
+  - 雷特综合征的原因是什么？: https://www.nichd.nih.gov/health/topics/rett/conditioninfo/causes
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/rettsyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

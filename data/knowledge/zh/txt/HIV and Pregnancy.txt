@@ -1,0 +1,69 @@
+HIV 和妊娠
+=======
+
+分类：女性；妊娠与生殖；免疫系统；女性生殖系统
+概要：HIV阳性且怀孕或考虑怀孕？了解通过早期检测和用药可以显著降低将HIV传给婴儿的风险
+
+如果你怀孕了或计划怀孕，尽早进行HIV检测非常重要。如果检测结果为阳性，可以立即开始治疗以保护你自己的健康和宝宝的健康。
+
+如果我感染了HIV，我会不会把病毒传给我的宝宝？
+
+如果你怀孕并且感染了HIV，存在将HIV传给宝宝的风险。这种风险有三种途径：
+
+• 在怀孕期间
+
+• 分娩时，尤其是顺产时
+
+• 母乳喂养
+
+但感染HIV并不意味着你不能生孩子。通过联合使用抗HIV药物进行治疗可以帮助预防将HIV传给宝宝，并保护你的健康。
+
+如果我感染了HIV，如何防止传给宝宝？
+
+你可以采取以下几种步骤来帮助预防将HIV传给宝宝：
+
+• 服用抗HIV药物。抗HIV药物可以降低体内的病毒载量（viral load）到非常低的水平。目标是将你的病毒载量降到标准实验室检测无法检测到的程度。这被称为“不可检测的病毒载量”。拥有不可检测的病毒载量是你保持健康并防止宝宝感染HIV的最佳方式。
+
+这些药物也可以帮助保护你的健康。大多数抗HIV药物在怀孕期间使用是安全的，通常不会增加出生缺陷的风险。但重要的是要与医护人员讨论不同药物的风险和益处。你们可以一起决定哪种药物适合你。然后你需要确保按时服用药物。
+
+• 如有必要，进行剖宫产。如果药物未能将病毒载量降低到足够低的水平，进行剖宫产（C-Section）可以帮助预防将HIV传给宝宝。
+
+• 给宝宝服用抗HIV药物。宝宝出生后会尽快开始服用抗HIV药物。这些药物可以保护宝宝免受分娩过程中可能传给他的HIV感染。宝宝服用哪种药物取决于多种因素，包括你分娩前的病毒载量。宝宝需要连续服药4到6周，并在最初的几个月内接受几次HIV检测。
+
+• 不母乳喂养。母乳中可能含有HIV。在美国，婴儿配方奶是安全且容易获取的。因此，美国疾病控制与预防中心和美国儿科学会建议，如果你感染了HIV，应给你的宝宝喂配方奶而不是母乳。
+
+如果我想怀孕而我的伴侣感染了HIV怎么办？
+
+如果你打算怀孕，你的伴侣也需要进行HIV检测。
+
+如果你的伴侣感染了HIV而你没有感染，可以和医护人员讨论服用PrEP。PrEP是暴露前预防的意思。这意味着通过服药来预防HIV。PrEP有助于保护你和你的宝宝免受HIV的感染。
+
+MeSH：HIV 感染；妊娠
+相关主题：
+  - HIV (https://medlineplus.gov/hiv.html)
+  - HIV 与合并感染 (https://medlineplus.gov/hivandinfections.html)
+  - HIV 药物 (https://medlineplus.gov/hivmedicines.html)
+  - HIV：暴露前预防和暴露后治疗 (https://medlineplus.gov/hivprepandpep.html)
+  - 携带HIV的生活 (https://medlineplus.gov/livingwithhiv.html)
+参见：艾滋病与妊娠；妊娠与艾滋病；妊娠与HIV
+
+参考文献：
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床信息：HIV/AIDS治疗、预防与研究信息: https://clinicalinfo.hiv.gov/en
+  - ClinicalTrials.gov：艾滋病/AIDS与妊娠: https://clinicaltrials.gov/search?cond=HIV+AND+%28pregnancy+OR+perinatal%29&aggFilters=status:not%20rec
+  - 艾滋病毒与母乳喂养: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/hiv.html
+  - HIV 和妊娠: https://www.acog.org/womens-health/faqs/hiv-and-pregnancy
+  - 妊娠及分娩期间的艾滋病药物治疗: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-medicines-during-pregnancy-and-childbirth
+  - HIV.gov: https://www.hiv.gov/
+  - HIV/AIDS术语表: https://clinicalinfo.hiv.gov/en/glossary
+  - 妊娠妇女和婴儿中的艾滋病/AIDS: https://medlineplus.gov/ency/article/007689.htm
+  - HIVinfo: https://hivinfo.nih.gov/
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 阻止母婴传播艾滋病: https://www.hiv.gov/hiv-basics/hiv-prevention/reducing-mother-to-child-risk/preventing-mother-to-child-transmission-of-hiv/
+  - 出生后阻止母婴传播艾滋病: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/preventing-perinatal-transmission-hiv-after-birth
+  - HIV 和妊娠: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pregnancy%22%5Bmajr%5D+AND+%22HIV+Infections%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hivandpregnancy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

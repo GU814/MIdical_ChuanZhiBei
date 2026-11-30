@@ -1,0 +1,65 @@
+婴儿和新生儿发育
+========
+
+分类：儿童与青少年
+概要：婴儿发育速度各不相同。然而，有5个生长领域对婴儿和新生儿的发育至关重要。了解这些生长领域
+
+我的宝宝什么时候迈出第一步或说出第一个词呢？在第一年里，宝宝开始发展他们一生都将使用的技能。宝宝的正常成长可以分为以下几个方面：
+
+• 大运动 - 控制头部、坐立、爬行，甚至开始学走路
+
+• 细小动作 - 拿勺子、用拇指和食指夹起一小块麦片
+
+• 感觉 - 看、听、尝、触、闻
+
+• 语言 - 开始发出声音、学习一些词汇、理解别人说的话
+
+• 社交 - 与家人和其他孩子一起玩耍的能力
+
+宝宝们的发育速度各不相同。被认为是“正常”的范围很广。你的宝宝可能在某些方面领先，在其他方面稍有滞后。如果你担心可能存在发育迟缓，可以和宝宝的医护人员谈谈。
+
+MeSH：婴儿行为；儿童发展
+相关主题：
+  - 儿童发展 (https://medlineplus.gov/childdevelopment.html)
+  - 幼儿发育 (https://medlineplus.gov/toddlerdevelopment.html)
+
+参考文献：
+  - 中心疾病控制与预防中心的发展里程碑: https://www.cdc.gov/act-early/milestones/
+  - 发育与行为筛查测试: https://medlineplus.gov/lab-tests/developmental-and-behavioral-screening-tests/
+  - 早期读写能力发展里程碑: https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-of-Early-Literacy.aspx
+  - 发育里程碑记录 - 12个月: https://medlineplus.gov/ency/article/002005.htm
+  - 发育里程碑记录 - 2个月: https://medlineplus.gov/ency/article/002006.htm
+  - 发育里程碑记录 - 4个月: https://medlineplus.gov/ency/article/002007.htm
+  - 发育里程碑记录 - 6个月: https://medlineplus.gov/ency/article/002008.htm
+  - 发育里程碑记录 - 9个月: https://medlineplus.gov/ency/article/002009.htm
+  - 发育监测与筛查: https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html
+  - 情绪和社会发展：4到7个月: https://www.healthychildren.org/English/ages-stages/baby/pages/Emotional-and-Social-Development-4-7-Months.aspx
+  - 情绪和社会发展：8到12个月: https://www.healthychildren.org/English/ages-stages/baby/pages/Emotional-and-Social-Development-8-12-Months.aspx
+  - 情绪和社会发展：出生至3个月: https://www.healthychildren.org/English/ages-stages/baby/pages/Emotional-and-Social-Development-Birth-to-3-Months.aspx
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 生长曲线（For Parents）: https://kidshealth.org/en/parents/growth-charts.html
+  - 新生儿发育: https://medlineplus.gov/ency/article/002004.htm
+  - 儿童健康: https://kidshealth.org/
+  - 正常生长与发育: https://medlineplus.gov/ency/article/002456.htm
+  - 早期干预概述: https://www.parentcenterhub.org/ei-overview/
+  - 物理治疗（For Parents）: https://kidshealth.org/en/parents/phys-therapy.html
+  - 婴儿和新生儿发育: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infant+Behavior%22%5Bmajr%3Anoexp%5D+AND+infant+%5Bmh%5D+OR+%22Child+Development%22%5Bmajr%3Anoexp%5D+AND+infant+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 分离焦虑: https://kidshealth.org/en/parents/sep-anxiety.html
+  - 儿童分离焦虑: https://medlineplus.gov/ency/article/001542.htm
+  - 语言和语言发展里程碑: https://www.nidcd.nih.gov/health/speech-and-language
+  - 语言治疗（给家长的）: https://kidshealth.org/en/parents/speech-therapy.html
+  - 停止使用奶瓶: https://kidshealth.org/en/parents/no-bottles.html
+  - 胸腹时间：对健康婴儿的好处: https://safetosleep.nichd.nih.gov/reduce-risk/tummy-time
+  - 发育行为儿科医生是什么: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/pages/What-is-a-Developmental-Behavioral-Pediatrician.aspx
+  - 随着成长，您的孩子需要接种疫苗！: https://www.cdc.gov/vaccines/imz-schedules/child-easyread.html
+  - 您的孩子的发展：1个月: https://kidshealth.org/en/parents/development-1mo.html
+  - 您的孩子的发展：2个月: https://kidshealth.org/en/parents/development-2mos.html
+  - 您的孩子的发展：3-5天: https://kidshealth.org/en/parents/development-3to5d.html
+  - 您的孩子的发展：6个月: https://kidshealth.org/en/parents/development-6mos.html
+  - 您的孩子的发展：9个月: https://kidshealth.org/en/parents/development-9mos.html
+  - 您的孩子的发展：新生儿: https://kidshealth.org/en/parents/development-newborn.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infantandnewborndevelopment.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

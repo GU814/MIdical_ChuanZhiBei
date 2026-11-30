@@ -1,0 +1,52 @@
+男性乳腺癌
+=====
+
+分类：癌症；男性
+概要：你知道男性也会患乳腺癌吗？尽管乳腺癌在女性中更为常见，但男性也可能患病。了解更多相关信息
+
+虽然乳腺癌在女性中更为常见，但男性也可能患上。这种疾病最常发生在60至70岁的男性身上。
+
+乳腺肿块通常不是癌症。然而，大多数患有乳腺癌的男性都有肿块。其他乳腺症状包括：
+
+• 皮肤凹陷或起皱
+
+• 红色、鳞状乳头或皮肤
+
+• 分泌物
+
+男性乳腺癌的危险因素包括辐射暴露、家族乳腺癌史以及高雌激素水平，后者可能因肝硬化或克兰费尔特综合征等疾病引起。
+
+男性乳腺癌的治疗通常包括乳房切除术，即移除整个乳房的手术。其他治疗方法还包括放疗、化疗和/或激素疗法。
+
+NIH：美国国家癌症研究所
+
+MeSH：男性乳腺肿瘤
+参见：男性乳腺癌
+
+参考文献：
+  - 乳腺癌研究进展: https://www.cancer.gov/types/breast/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 乳腺活检: https://medlineplus.gov/lab-tests/breast-biopsy/
+  - 男性乳腺癌: https://www.komen.org/breast-cancer/facts-statistics/male-breast-cancer/
+  - 男性乳腺癌: https://www.cancer.gov/types/breast/male-breast-cancer#_69
+  - 男性乳腺癌: https://medlineplus.gov/ency/article/007653.htm
+  - 男性乳腺癌: https://www.cancer.org/cancer/types/breast-cancer-in-men.html
+  - 乳腺癌：梅林戴尔基因: https://medlineplus.gov/genetics/condition/breast-cancer
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 胸部放射治疗 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000057.htm
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：男性恶性肿瘤: https://clinicaltrials.gov/search?cond=%22Breast+Neoplasms,+Male%22&aggFilters=status:not%20rec
+  - 男性乳腺癌的早期发现、诊断和分期: https://www.cancer.org/cancer/types/breast-cancer-in-men/detection-diagnosis-staging.html
+  - HER2 肿瘤标志物检测: https://medlineplus.gov/lab-tests/her2-tumor-marker-test/
+  - 男性乳腺癌: https://www.mayoclinic.org/diseases-conditions/male-breast-cancer/symptoms-causes/syc-20374740?p=1
+  - 男性乳腺癌患者需要更多的治疗选择和遗传咨询: https://www.fda.gov/consumers/consumer-updates/men-breast-cancer-need-more-treatment-options-and-access-genetic-counseling
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 男性乳腺癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Breast+Neoplasms%2C+Male%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/malebreastcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

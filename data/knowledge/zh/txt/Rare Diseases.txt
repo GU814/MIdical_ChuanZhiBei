@@ -1,0 +1,45 @@
+罕见疾病
+====
+
+分类：遗传与出生缺陷；症状
+概要：罕见疾病是指在美国影响少于20万人的疾病。几乎有7000种罕见病，影响超过2500万美国人
+
+罕见疾病是指在美国影响人数少于20万人的疾病。目前已知有近7000种罕见疾病。超过2500万美国人患有罕见疾病。
+
+罕见疾病：
+
+• 可能涉及慢性疾病、残疾，常伴有过早死亡
+
+• 往往没有治疗方法或治疗效果不佳
+
+• 通常诊断不准确
+
+• 往往非常复杂
+
+• 往往由基因变化引起
+
+找到擅长治疗你罕见疾病的专科医生可能很难。疾病倡导组织、罕见疾病组织和遗传学诊所可能会帮助你找到合适的医生。
+
+NIH：美国国立卫生研究院（NIH）
+
+MeSH：罕见疾病
+
+参考文献：
+  - 临床试验.gov：罕见疾病: https://clinicaltrials.gov/search?cond=%22Rare+Diseases%22&aggFilters=status:not%20rec
+  - 联系我们: https://rarediseases.info.nih.gov/contact/
+  - 基因疗法为治疗罕见病带来希望: https://magazine.medlineplus.gov/article/gene-therapies-are-a-promising-path-to-treating-rare-diseases
+  - 遗传与罕见疾病信息中心: https://rarediseases.info.nih.gov/
+  - 遗传学：梅林普斯遗传学: https://medlineplus.gov/genetics/
+  - 未确诊医疗状况患者的帮助: https://rarediseases.org/understanding-rare-disease/undiagnosed-diseases/
+  - 人类基因组计划: https://www.genome.gov/human-genome-project
+  - 罕见疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rare+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - FDA中的罕见疾病: https://www.fda.gov/patients/rare-diseases-fda
+  - 罕见疾病的常见问题: https://www.genome.gov/FAQ/Rare-Diseases
+  - 罕见 Dx 为家长：导航罕见疾病诊断指南: https://rarediseases.org/pediatric-rare-diagnosis-for-caregivers/
+  - 应对儿童罕见疾病的挑战: https://magazine.medlineplus.gov/article/weathering-a-rare-childhood-disorder
+  - 有研究就有希望: https://magazine.medlineplus.gov/article/when-theres-research-theres-hope
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/rarediseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

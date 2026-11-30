@@ -1,0 +1,59 @@
+儿童锻炼
+====
+
+分类：儿童与青少年；健康与生活方式；体能与运动
+概要：你的孩子需要足够的锻炼才能保持健康。了解适合你孩子的运动量、安全运动及其他相关信息
+
+就像成人一样，孩子也需要运动。大多数孩子每天至少需要一小时的身体活动。规律的运动对孩子们有很多好处。它可以：
+
+• 减轻压力
+
+• 更加自信
+
+• 更好地准备在学校学习
+
+• 保持健康体重
+
+• 建立和保持健康的骨、肌肉和关节
+
+• 晚上睡得更好
+
+随着孩子们花更多时间看电视，他们花在奔跑和玩耍上的时间减少了。父母应该限制孩子看电视、玩视频游戏和使用电脑的时间。父母可以通过自己积极起来为孩子树立好榜样。一起运动可以全家人都觉得有趣。竞争性运动可以帮助孩子们保持健康。步行或骑车上学、跳舞、保龄球和瑜伽都是孩子们获取运动的其他方式。
+
+MeSH：青少年体育；运动
+相关主题：
+  - 锻炼的好处 (https://medlineplus.gov/benefitsofexercise.html)
+  - 锻炼与体能 (https://medlineplus.gov/exerciseandphysicalfitness.html)
+  - 运动健身 (https://medlineplus.gov/sportsfitness.html)
+参见：体适能
+
+参考文献：
+  - ClinicalTrials.gov：儿童运动: https://clinicaltrials.gov/search?intr=exercise&aggFilters=ages:child,status:not%20rec
+  - ClinicalTrials.gov：青少年体育: https://clinicaltrials.gov/search?cond=%22Youth+Sports%22&aggFilters=status:not%20rec
+  - 强迫性锻炼: https://kidshealth.org/en/parents/compulsive-exercise.html
+  - 强迫性锻炼: https://kidshealth.org/en/teens/compulsive-exercise.html
+  - 健康术语定义：体适能: https://medlineplus.gov/definitions/fitnessdefinitions.html
+  - 青少年简易锻炼: https://kidshealth.org/en/teens/easy-exercises.html
+  - 运动与13至18岁青少年: https://kidshealth.org/en/parents/fitness-13-18.html
+  - 3至5岁儿童的健身: https://kidshealth.org/en/parents/fitness-4-5.html
+  - 6至12岁儿童的健身: https://kidshealth.org/en/parents/fitness-6-12.html
+  - 不喜欢运动的儿童如何健身: https://kidshealth.org/en/parents/hate-sports.html
+  - 儿童的心脏健康生活: https://www.nhlbi.nih.gov/health/heart-healthy-living/children
+  - 帮助孩子：给父母和其他照护者的建议: https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/helping-your-child-tips-for-parents
+  - 我如何帮助孩子更积极地参与体育活动？: https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/aha-recs-for-physical-activity-in-children
+  - 儿童与锻炼: https://kidshealth.org/en/parents/exercise.html
+  - 激励孩子积极参与: https://kidshealth.org/en/parents/active-kids.html
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 儿童的身体活动综述: https://www.cdc.gov/physical-activity-basics/guidelines/children.html
+  - 美国成年人体力活动指南：第2版: https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+  - 总统体育健身与营养委员会: https://odphp.health.gov/pcsfn
+  - 儿童锻炼: https://pubmed.ncbi.nlm.nih.gov/?term=%22Youth+Sports%22%5Bmajr%3Anoexp%5D+AND+adolescence+%5Bmh%3Anoexp%5D+OR+%22Exercise%22%5Bmajr%3Anoexp%5D+AND+adolescence+%5Bmh%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 运动与锻炼的安全性: https://kidshealth.org/en/teens/sport-safety.html
+  - 掌控健康：青少年指南: https://www.niddk.nih.gov/health-information/weight-management/take-charge-health-guide-teenagers
+  - 锻炼为什么酷: https://kidshealth.org/en/kids/work-it-out.html
+  - 锻炼为什么明智: https://kidshealth.org/en/teens/exercise-wise.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/exerciseforchildren.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <clipPath id="circle"><circle cx="60" cy="60" r="60"/></clipPath>
+    <linearGradient id="coat" x1="0.15" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#fdfeff"/>
+      <stop offset="1" stop-color="#dee9f8"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#c7dbf7"/>
+      <stop offset="1" stop-color="#a2c0e6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0.3" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffddbf"/>
+      <stop offset="1" stop-color="#efb894"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#circle)">
+    <g transform="translate(60 64) scale(1.12) translate(-60 -64)">
+    <!-- 内搭:浅蓝刷手服。顶边只比领口线高一点点,不会从肩上"探出去" -->
+    <path d="M 48 83.9 L 60 92 L 72 83.9 C 69 85.4 64.5 86.4 60 86.4 C 55.5 86.4 51 85.4 48 83.9 Z" fill="url(#shirt)"/>
+    <!-- 脖子:短而细。宽度只有 12(头的 23%),再宽就会像柱子 -->
+    <path d="M 54 66 L 66 66 L 66 82 C 66 86 54 86 54 82 Z" fill="url(#skin)"/>
+    <!-- 下颌投影:只留在脖子露出来的那一段,否则会被头盖掉 -->
+    <path d="M 54 71 L 66 71 L 66 82 C 66 86 54 86 54 82 Z" fill="#dda07c" opacity="0.42"/>
+    <!-- 白大褂:领口收在脖子两侧(48/72),肩线再向外落下。
+         领口开得越窄,肩颈交界处那块"空"就越小,越不容易看出破绽。 -->
+    <path d="M 8 120 L 8 112 C 8 96 24 86.4 48 83.8 L 60 92 L 72 83.8 C 96 86.4 112 96 112 112 L 112 120 Z" fill="url(#coat)"/>
+    <!-- 肩上的一道柔光:只提亮,不画线。画线在白色上会变成"脏痕" -->
+    <path d="M 26 106 C 33 94 41 88.5 47 85.4" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.55" stroke-linecap="round"/>
+    </g>
+</g>
+</svg>

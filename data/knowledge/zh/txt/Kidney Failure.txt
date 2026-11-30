@@ -1,0 +1,81 @@
+肾衰竭
+===
+
+又称：ESRD；终末期肾病；肾衰竭
+分类：肾脏与泌尿系统
+概要：健康的肾脏通过清除体内的多余物质来净化血液。但如果肾脏受损，它们将无法正常工作。了解更多治疗方法
+
+健康的肾脏通过清除多余的血液、矿物质和废物来净化你的血液。它们还会产生激素，使骨骼保持强壮，血液保持健康。但如果肾脏受损，它们就不能正常工作。有害的废物会在你的体内积累。你的血压可能会升高。你的身体可能会保留过多的液体，并且不能制造足够的红细胞。这被称为肾衰竭。
+
+如果你的肾脏衰竭，你需要接受治疗来替代它们通常所做的工作。可供选择的治疗方法是透析或肾脏移植。每种治疗方法都有其利弊。无论你选择哪种治疗方法，你都需要在生活中做出一些改变，包括你的饮食和活动计划。但在医护人员、家人和朋友的帮助下，大多数肾衰竭患者仍可以过上充实而活跃的生活。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：慢性肾功能衰竭
+相关主题：
+  - 慢性肾病 (https://medlineplus.gov/chronickidneydisease.html)
+  - 糖尿病肾病 (https://medlineplus.gov/diabetickidneyproblems.html)
+  - 透析 (https://medlineplus.gov/dialysis.html)
+  - 肾癌 (https://medlineplus.gov/kidneycancer.html)
+  - 肾囊肿 (https://medlineplus.gov/kidneycysts.html)
+  - 肾脏疾病 (https://medlineplus.gov/kidneydiseases.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 肾移植 (https://medlineplus.gov/kidneytransplantation.html)
+参见：ESRD；终末期肾病；肾衰竭
+
+参考文献：
+  - 急性肾衰竭: https://medlineplus.gov/ency/article/000501.htm
+  - 急性肾损伤: https://www.mayoclinic.org/diseases-conditions/kidney-failure/symptoms-causes/syc-20369048?p=1
+  - 急性肾小管坏死: https://medlineplus.gov/ency/article/000512.htm
+  - 阿尔波特综合症：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/alport-syndrome/
+  - 淀粉样变与肾病: https://www.niddk.nih.gov/health-information/kidney-disease/amyloidosis
+  - 慢性肾病引起的贫血: https://www.niddk.nih.gov/health-information/kidney-disease/anemia
+  - 你是否处于发展肾病的风险中？：一分钟测验: https://www.kidney.org/kidney-quiz/
+  - 自主显性肾小管间质性疾病--UMOD：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-tubulointerstitial-kidney-disease-umod/
+  - 尿钙: https://medlineplus.gov/ency/article/003603.htm
+  - 选择治疗肾衰竭的方法: https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/choosing-treatment
+  - 选择治疗肾衰竭的方法: https://www.kidney.org/sites/default/files/11-10-0352_choosing_treatment_kidney_failure.pdf
+  - ClinicalTrials.gov：肾衰竭: https://clinicaltrials.gov/search?cond=%22Kidney+Failure%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：慢性肾衰竭: https://clinicaltrials.gov/search?cond=%22Kidney+Failure,+Chronic%22&aggFilters=status:not%20rec
+  - 有效应对：患者及其家属指南: https://www.kidney.org/kidney-topics/coping-effectively-guide-patients-and-their-families
+  - 创伤试验: https://medlineplus.gov/lab-tests/creatinine-test/
+  - 腹膜透析: https://medlineplus.gov/ency/article/007434.htm
+  - 血液透析：MedlinePlus 健康主题: https://medlineplus.gov/dialysis.html
+  - 终末期肾病: https://medlineplus.gov/ency/article/000500.htm
+  - 肽链蛋白尿病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/fibronectin-glomerulopathy/
+  - 肾小球滤过率: https://medlineplus.gov/ency/article/007305.htm
+  - 肝肾综合征: https://medlineplus.gov/ency/article/000489.htm
+  - 医护人员如何治疗儿童肾衰竭？: https://www.niddk.nih.gov/health-information/kidney-disease/children#kidney
+  - 保护肾脏：明智选择药物: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
+  - 美国肾脏疾病统计数据: https://www.niddk.nih.gov/health-information/health-statistics/kidney-disease
+  - 肾衰竭: https://www.radiologyinfo.org/en/info/kidneyfailure
+  - 肾衰竭: https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure
+  - 肾衰竭（ESRD）的症状、病因及治疗: https://www.kidneyfund.org/all-about-kidneys/kidney-failure-symptoms-and-causes
+  - 肾脏检查：MedlinePlus 健康主题: https://medlineplus.gov/kidneytests.html
+  - 肾移植：梅德琳普斯健康主题: https://medlineplus.gov/kidneytransplantation.html
+  - 乳酸酸中毒: https://medlineplus.gov/ency/article/000391.htm
+  - 慢性肾脏疾病与矿物质及骨病: https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder
+  - MRI：肾功能不全患者使用钆的安全性: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/expert-answers/gadolinium/faq-20057772?p=1
+  - 我的肾脏生活工具包: https://lifeoptions.org/kidney-life/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 全国肾脏基金会: https://www.kidney.org/
+  - 肾小管间质性肾病：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/nephronophthisis/
+  - secondary 腹膜炎: https://medlineplus.gov/ency/article/000651.htm
+  - spontaneous bacterial 腹膜炎 - 自发性细菌性: https://medlineplus.gov/ency/article/000648.htm
+  - 波特综合征: https://medlineplus.gov/ency/article/001268.htm
+  - 低灌注性氮质血症: https://medlineplus.gov/ency/article/000508.htm
+  - 肾衰竭: https://pubmed.ncbi.nlm.nih.gov/?term=%22Kidney+Failure%2C+Chronic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾动脉造影: https://medlineplus.gov/ency/article/003781.htm
+  - 素食者的肾脏饮食：蛋白质问题？: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/expert-answers/renal-diet/faq-20058205?p=1
+  - 肾脏扫描: https://medlineplus.gov/ency/article/003790.htm
+  - 尿24小时排出量: https://medlineplus.gov/ency/article/003425.htm
+  - 慢性肾病成人疫苗接种: https://www.kidney.org/kidney-topics/vaccines-adults-chronic-kidney-disease
+  - 肾脏疾病儿童疫苗接种: https://www.kidney.org/kidney-topics/vaccines-children-kidney-disease
+  - 肾衰竭的姑息治疗是什么？: https://www.kidney.org/news-stories/what-hospice-kidney-failure
+  - 当你无法做到一切——终末期肾病的生活方式: https://www.kidney.org/news-stories/when-you-can-t-do-it-all-living-end-stage-kidney-disease
+  - 你的肾脏及其工作原理: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kidneyfailure.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

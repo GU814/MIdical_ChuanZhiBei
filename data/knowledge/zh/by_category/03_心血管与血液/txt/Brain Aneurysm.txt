@@ -1,0 +1,69 @@
+脑动脉瘤
+====
+
+又称：瓣膜动脉瘤；脑动脉瘤；颅内动脉瘤
+分类：血液、心脏与循环；脑与神经
+概要：脑动脉瘤是大脑血管中出现的膨出或膨胀。如果破裂会危及生命。了解其症状和体征
+
+脑动脉瘤是脑动脉壁上的异常膨出或“气球状”突起。有时它们被称为浆果状动脉瘤，因为它们通常大小如小浆果。大多数脑动脉瘤在变大、开始出血或破裂前不会产生症状。
+
+如果脑动脉瘤压迫大脑中的神经，可能会出现体征和症状。这些可能包括：
+
+• 眼睑下垂
+
+• 双重视力或其他视力变化
+
+• 眼睛上方或后方的疼痛
+
+• 瞳孔扩大
+
+• 半边脸部或身体麻木或无力
+
+治疗取决于动脉瘤的大小和位置、是否感染以及是否破裂。如果脑动脉瘤破裂，症状可能包括突然出现的剧烈头痛、恶心呕吐、颈部僵硬、意识丧失以及卒中体征。任何这些症状都需要立即就医。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：颅内动脉瘤
+相关主题：
+  - 动脉瘤 (https://medlineplus.gov/aneurysms.html)
+  - 出血性卒中 (https://medlineplus.gov/hemorrhagicstroke.html)
+参见：梅毒性动脉瘤；脑动脉瘤；颅内动脉瘤
+
+参考文献：
+  - 脑动脉瘤: https://medlineplus.gov/ency/article/001414.htm
+  - 脑动脉瘤: https://www.mayoclinic.org/diseases-conditions/brain-aneurysm/symptoms-causes/syc-20361483?p=1
+  - 脑动脉瘤修复: https://medlineplus.gov/ency/article/007372.htm
+  - 脑动脉瘤修复 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000123.htm
+  - 脑动脉瘤：恢复: https://www.bafound.org/treatment-recovery/recovery/
+  - 脑动脉瘤：治疗选择: https://www.bafound.org/treatment-recovery/treatment-options/
+  - 脑动脉瘤：警告信号和症状: https://www.bafound.org/understanding-brain-aneurysms/warning-signs-symptoms/
+  - 脑外科手术: https://medlineplus.gov/ency/article/003018.htm
+  - 脑外科手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000124.htm
+  - 导管血管造影: https://www.radiologyinfo.org/en/info/angiocath
+  - 脑动脉瘤: https://medlineplus.gov/ency/anatomyvideos/000026.htm
+  - 脑动脉瘤: https://www.ninds.nih.gov/health-information/disorders/cerebral-aneurysms
+  - 脑血管造影: https://medlineplus.gov/ency/article/003799.htm
+  - 脑脊液（CSF）分析: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/
+  - ClinicalTrials.gov: 颅内动脉瘤: https://clinicaltrials.gov/search?cond=%22Intracranial+Aneurysm%22&aggFilters=status:not%20rec
+  - 开颅术 - 系列: https://medlineplus.gov/ency/presentations/100048_1.htm
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - 诊断和筛查: https://www.bafound.org/understanding-brain-aneurysms/diagnosis-and-screening/
+  - 脑动脉瘤和动静脉畸形/瘘栓塞: https://www.radiologyinfo.org/en/info/dc-embol
+  - 经血管内栓塞: https://medlineplus.gov/ency/article/007277.htm
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 颅内血管治疗: https://www.radiologyinfo.org/en/info/IntracranialVasc
+  - 磁共振血管成像: https://medlineplus.gov/ency/article/007269.htm
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 假性动脉瘤：是什么引起的？: https://www.mayoclinic.org/tests-procedures/cardiac-catheterization/expert-answers/pseudoaneurysm/faq-20058420?p=1
+  - 脑动脉瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Intracranial+Aneurysm%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 统计数据和事实: https://www.bafound.org/understanding-brain-aneurysms/statistics-and-facts/
+  - Subarachnoid Hemorrhage. 蛛网膜下腔出血: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage?query=subarachnoid%20hemorrhage%20(sah)
+  - 蛛网膜下腔出血: https://medlineplus.gov/ency/article/000701.htm
+  - 突发性头痛: https://www.mayoclinic.org/diseases-conditions/thunderclap-headaches/symptoms-causes/syc-20378361?p=1
+  - 关于脑动脉瘤您应该了解的内容: https://www.stroke.org/en/about-stroke/types-of-stroke/hemorrhagic-strokes-bleeds/what-you-should-know-about-cerebral-aneurysms
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/brainaneurysm.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,52 @@
+幽门螺杆菌感染
+=======
+
+又称：幽门螺杆菌感染
+分类：消化系统；感染
+概要：H. Pylori 是一种可以感染胃部的细菌。感染这种细菌会增加患消化性溃疡的风险。了解更多
+
+幽门螺杆菌（H. pylori）是一种引起胃部感染的细菌。它是消化性溃疡的主要病因，也可能导致胃炎和胃癌。
+
+约30%至40%的美国人感染了幽门螺杆菌。大多数人是在儿童时期感染的。幽门螺杆菌通常不会引起症状，但可能会在某些人的胃内分解内层保护膜并引发炎症。这可能导致胃炎或消化性溃疡。
+
+研究人员不确定幽门螺杆菌是如何传播的。他们认为它可能通过不洁的食物和水传播，或者通过接触感染者的唾液和其他体液。
+
+消化性溃疡会引起胃部钝痛或烧灼感，尤其是在空腹时。疼痛可能会持续几分钟到几小时，并可能连续几天或几周反复出现。还可能出现其他症状，如胀气、恶心和体重减轻。如果你有消化性溃疡的症状，医护人员会检查你是否感染了幽门螺杆菌。可以进行血液、呼气和粪便检查来检测幽门螺杆菌。在某些情况下，可能需要进行上消化道内镜检查，并可能取活检。
+
+如果你确实患有消化性溃疡，治疗需要使用抗生素和抑酸药的组合。治疗后你需要再做一次检查，以确保感染已经消除。
+
+目前没有针对幽门螺杆菌（H. pylori）的疫苗。由于幽门螺杆菌可能通过不洁的食物和水传播，你可能可以通过以下方式预防感染：
+
+• 使用卫生间后和进食前要洗手。
+
+• 吃妥善处理的食物
+
+• 从清洁安全的水源喝水
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：幽门螺杆菌感染
+相关主题：
+  - 消化性溃疡 (https://medlineplus.gov/pepticulcer.html)
+  - 胃癌 (https://medlineplus.gov/stomachcancer.html)
+参见：幽门螺杆菌感染
+
+参考文献：
+  - ClinicalTrials.gov: 溶组织阿米巴感染: https://clinicaltrials.gov/search?cond=%22Helicobacter%22%20OR%20%22H.%20pylori%22&aggFilters=status:not%20rec
+  - 胃溃疡（胃或十二指肠溃疡）的定义与事实: https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts
+  - 胃炎与胃病: https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy
+  - 溶组织阿米巴（H. pylori）与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet
+  - 溶组织阿米巴（H. pylori）感染：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/h-pylori/diagnosis-treatment/drc-20356177?p=1
+  - 溶组织阿米巴（H. pylori）感染: https://www.healthychildren.org/English/health-issues/conditions/abdominal/pages/Helicobacter-Pylori-Infections.aspx
+  - 溶组织阿米巴（H. pylori）检测: https://medlineplus.gov/lab-tests/helicobacter-pylori-h-pylori-tests/
+  - 溶组织阿米巴感染: https://medlineplus.gov/ency/article/007715.htm
+  - 溶组织阿米巴感染: https://kidshealth.org/en/parents/h-pylori.html
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 幽门螺杆菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Helicobacter+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 粪便试验：H. pylori 抗原: https://kidshealth.org/en/parents/test-pylori-antigen.html
+  - H pylori 检测: https://medlineplus.gov/ency/article/007501.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/helicobacterpyloriinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

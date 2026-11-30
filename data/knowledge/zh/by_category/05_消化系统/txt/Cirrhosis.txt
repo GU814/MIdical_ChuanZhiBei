@@ -1,0 +1,98 @@
+肝硬化
+===
+
+又称：肝纤维化
+分类：消化系统
+概要：肝硬化是由慢性损伤导致肝脏内健康组织被瘢痕组织替代引起的。了解肝硬化的诊断和治疗方法
+
+肝硬化是肝脏瘢痕化的结果。瘢痕组织的形成是因为损伤或长期疾病。瘢痕组织无法完成健康肝脏组织的功能——合成蛋白质、帮助抵抗感染、净化血液、帮助消化食物和储存能量。肝硬化可能导致：
+
+• 出血或淤青，或者鼻出血
+
+• 腹部或腿部肿胀
+
+• 对药物的额外敏感性
+
+• 进入肝脏的静脉高压
+
+• 称为食管和胃静脉增大的静脉。静脉可能突然出血。
+
+• 肾脏衰竭
+
+• 黄疸
+
+• 严重瘙痒
+
+• 胆结石
+
+一小部分肝硬化患者可能会发展成肝癌。
+
+医生会通过血液检查、影像学检查或活检来诊断肝硬化。
+
+肝硬化的病因很多。在美国，最常见的病因是慢性酒精中毒和肝炎。目前没有方法使瘢痕组织消失，但治疗病因可以防止病情恶化。如果形成过多的瘢痕组织，你可能需要考虑肝脏移植。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肝硬化
+相关主题：
+  - 胆囊疾病 (https://medlineplus.gov/gallbladderdiseases.html)
+  - 肝癌 (https://medlineplus.gov/livercancer.html)
+  - 肝脏疾病 (https://medlineplus.gov/liverdiseases.html)
+  - 肝移植 (https://medlineplus.gov/livertransplantation.html)
+参见：肝硬化
+
+参考文献：
+  - 腹部和骨盆CT: https://www.radiologyinfo.org/en/info/abdominct
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 酒精与肝硬化: https://www.hepatitis.va.gov/alcohol/patient/cirrhosis.asp
+  - 甲胎蛋白: https://medlineplus.gov/ency/article/003573.htm
+  - alpha-1 胰蛋白酶抑制物血液检测: https://medlineplus.gov/ency/article/003715.htm
+  - alpha-1 胰蛋白酶抑制物缺乏症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/alpha-1-antitrypsin-deficiency
+  - 美国肝脏基金会: https://liverfoundation.org/
+  - 平滑肌抗体: https://medlineplus.gov/ency/article/003531.htm
+  - 抗线粒体抗体: https://medlineplus.gov/ency/article/003529.htm
+  - 积液: https://medlineplus.gov/ency/article/000286.htm
+  - 肝硬化患者常见的积液问题: https://gi.org/topics/ascites/
+  - 食管静脉曲张出血: https://medlineplus.gov/ency/article/000268.htm
+  - 身体MRI: https://www.radiologyinfo.org/en/info/bodymr
+  - 肝硬化: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis
+  - 肝硬化: https://medlineplus.gov/ency/article/000255.htm
+  - 肝硬化出院指导: https://medlineplus.gov/ency/patientinstructions/000290.htm
+  - 肝硬化与门脉高压: https://familydoctor.org/condition/cirrhosis-and-portal-hypertension/
+  - 肝硬化患者指南: https://www.hepatitis.va.gov/cirrhosis/patient/index.asp
+  - ClinicalTrials.gov: 肝硬化: https://clinicaltrials.gov/search?cond=%22Liver+Cirrhosis%22&aggFilters=status:not%20rec
+  - 原因不明性肝硬化：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cryptogenic-cirrhosis
+  - 肝硬化患者的饮食建议: https://www.hepatitis.va.gov/cirrhosis/patient/diet.asp
+  - 弹性成像: https://medlineplus.gov/lab-tests/elastography/
+  - 食管静脉曲张: https://www.mayoclinic.org/diseases-conditions/esophageal-varices/symptoms-causes/syc-20351538?p=1
+  - 慢性肝病和肝硬化的快速统计数据: https://www.cdc.gov/nchs/fastats/liver-disease.htm
+  - γ-谷氨酰转移酶（GGT）血液检测: https://medlineplus.gov/ency/article/003458.htm
+  - 肝肾综合征: https://medlineplus.gov/ency/article/000489.htm
+  - 尿液亮氨酸氨基肽酶 - Leucine Aminopeptidase - urine: https://medlineplus.gov/ency/article/003617.htm
+  - 肝脏活检: https://www.niddk.nih.gov/health-information/diagnostic-tests/liver-biopsy
+  - 肝脏活检: https://medlineplus.gov/ency/article/003895.htm
+  - 肝功能测试: https://medlineplus.gov/lab-tests/liver-function-tests/
+  - 肝病所致脑功能丧失: https://medlineplus.gov/ency/article/000302.htm
+  - 门静脉肠系膜血管造影: https://medlineplus.gov/ency/article/003819.htm
+  - 甘草酸: https://www.nccih.nih.gov/health/milk-thistle
+  - MRCP（磁共振胰胆管成像）: https://www.radiologyinfo.org/en/info/mrcp
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 非酒精性脂肪肝病（NAFLD）和非酒精性脂肪性肝炎（NASH）: https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash
+  - 胸腔积液分析: https://medlineplus.gov/ency/article/003624.htm
+  - 门体分流术: https://medlineplus.gov/ency/article/007336.htm
+  - 原发性胆汁性胆管炎: https://www.mayoclinic.org/diseases-conditions/primary-biliary-cholangitis/symptoms-causes/syc-20376874?p=1
+  - 原发性胆管炎（原发性胆汁性肝硬化）: https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis
+  - 原发性胆汁性肝硬化: https://medlineplus.gov/ency/article/000282.htm
+  - 血清蛋白质电泳: https://medlineplus.gov/ency/article/003540.htm
+  - 肝硬化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Liver+Cirrhosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 平滑肌抗体（SMA）试验: https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/
+  - 总铁结合力: https://medlineplus.gov/ency/article/003489.htm
+  - 经颈静脉肝内门体分流术（TIPS）: https://medlineplus.gov/ency/article/007210.htm
+  - 经颈静脉肝内门体分流术（TIPS）: https://www.radiologyinfo.org/en/info/tips
+  - 什么是失代偿性肝硬化？: https://www.hepatitis.va.gov/cirrhosis/patient/decompensated.asp
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cirrhosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

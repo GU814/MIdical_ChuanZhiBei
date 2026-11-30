@@ -1,0 +1,66 @@
+儿童发展
+====
+
+分类：儿童与青少年
+概要：你对孩子有什么样的“正常”期待吗？儿童发展包括身体、智力、社交和情感变化。了解更多
+
+随着孩子逐渐长大，他们的成长和发展涉及多个方面。儿童发展包括身体、智力、社交和情绪的变化。
+
+孩子的生长和成熟速度各不相同。很难说什么是“正常”。健康的孩子在身高、体重和体型上可能存在很大差异。饮食、运动和基因都是影响因素。有些孩子在成为青少年之前就已经开始进入青春期或接近青春期。
+
+孩子们开始从父母那里获得更多的独立性，可能会叛逆。他们也开始向外看，通常会与同性别的朋友交往。同伴的认可变得非常重要。你的孩子可能会尝试新的行为以融入“群体”。这也是家长或老师可能发现孩子学习障碍或行为问题的时间。这些问题可能会随着时间的推移而恶化，因此及早寻求帮助非常重要。
+
+MeSH：儿童发展
+相关主题：
+  - 儿童行为障碍 (https://medlineplus.gov/childbehaviordisorders.html)
+  - 发育障碍 (https://medlineplus.gov/developmentaldisabilities.html)
+  - 生长障碍 (https://medlineplus.gov/growthdisorders.html)
+  - 婴儿和新生儿发育 (https://medlineplus.gov/infantandnewborndevelopment.html)
+  - 青春期 (https://medlineplus.gov/puberty.html)
+  - 青春期发育 (https://medlineplus.gov/teendevelopment.html)
+  - 幼儿发育 (https://medlineplus.gov/toddlerdevelopment.html)
+
+参考文献：
+  - 5种促进孩子积极体像的方法: https://www.eatright.org/health/wellness/weight-and-body-positivity/5-ways-to-promote-a-positive-body-image-for-kids
+  - 美国儿童和青少年精神病学院: https://www.aacap.org/
+  - 夜尿症: https://medlineplus.gov/ency/patientinstructions/000703.htm
+  - 儿童遗尿症（For Parents）: https://kidshealth.org/en/parents/enuresis.html
+  - 夜尿症：3个常见原因及家庭应对措施: https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx
+  - 儿童膀胱控制问题与夜尿症: https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children
+  - 儿童发展: https://www.cdc.gov/child-development/
+  - ClinicalTrials.gov：儿童发展: https://clinicaltrials.gov/search?cond=%22Child+Development%22&aggFilters=status:not%20rec
+  - 发育与行为筛查测试: https://medlineplus.gov/lab-tests/developmental-and-behavioral-screening-tests/
+  - 发育里程碑记录: https://medlineplus.gov/ency/article/002002.htm
+  - 4岁儿童发育里程碑记录: https://medlineplus.gov/ency/article/002015.htm
+  - 5岁儿童发育里程碑记录: https://medlineplus.gov/ency/article/002016.htm
+  - 发育监测与筛查: https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html
+  - 情绪与行为: https://kidshealth.org/en/parents/emotions/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 关于自己的良好感觉（自尊）: https://kidshealth.org/en/kids/self-esteem.html
+  - 生长与发展: https://kidshealth.org/en/parents/growth/
+  - 生长曲线: https://medlineplus.gov/ency/article/001910.htm
+  - 生长曲线（For Parents）: https://kidshealth.org/en/parents/growth-charts.html
+  - 如何应对同伴压力: https://kidshealth.org/en/kids/peer-pressure.html
+  - 如何解读生长曲线：百分位数解释: https://www.healthychildren.org/English/health-issues/conditions/Glands-Growth-Disorders/Pages/growth-charts-by-the-numbers.aspx
+  - 儿童健康: https://kidshealth.org/
+  - 玩耍的魔力：如何激发和促进早期发展: https://kidshealth.org/en/parents/play-magic.html
+  - 治疗夜尿症的药物: https://www.kidney.org/medications-to-treat-bed-wetting
+  - 正常生长与发育: https://medlineplus.gov/ency/article/002456.htm
+  - 物理治疗（For Parents）: https://kidshealth.org/en/parents/phys-therapy.html
+  - 积极育儿技巧：学龄前儿童（3-5岁）: https://www.cdc.gov/child-development/positive-parenting-tips/preschooler-3-5-years.html
+  - 学龄前儿童发展: https://medlineplus.gov/ency/article/002013.htm
+  - 儿童发展: https://pubmed.ncbi.nlm.nih.gov/?term=%22Child+Development%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 学龄儿童发展: https://medlineplus.gov/ency/article/002017.htm
+  - 儿童的害羞: https://www.healthychildren.org/english/ages-stages/gradeschool/Pages/Shyness-in-Children.aspx
+  - 语言治疗（给家长的）: https://kidshealth.org/en/parents/speech-therapy.html
+  - 告诉孩子家庭成员患有严重疾病: https://kidshealth.org/en/parents/serious-illness.html
+  - 暴怒发作: https://medlineplus.gov/ency/article/001922.htm
+  - 了解孩子的气质：为什么很重要: https://www.healthychildren.org/english/ages-stages/gradeschool/Pages/How-to-Understand-Your-Childs-Temperament.aspx
+  - 来自国家儿童健康与人类发展研究所（NICHD）的视频: https://www.nichd.nih.gov/newsroom/digital-media/videos
+  - 发育行为儿科医生是什么: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/pages/What-is-a-Developmental-Behavioral-Pediatrician.aspx
+  - 您孩子的成长: https://kidshealth.org/en/parents/childs-growth.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childdevelopment.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,146 @@
+肺栓塞
+===
+
+又称：肺血栓栓塞
+分类：肺与呼吸
+概要：肺栓塞是肺动脉突然被阻塞的情况。通常原因是腿部深静脉血栓。了解更多
+
+肺栓塞（PE）是什么？
+
+肺栓塞（PE）是一种突然发生在肺动脉的阻塞。通常是因为血栓从其他部位脱落，随血液流动到达肺部。PE是一种严重的状况，可能导致：
+
+• 肺部永久性损伤
+
+• 血液中的低氧水平
+
+• 因缺氧而影响其他器官的损伤
+
+肺栓塞（PE）可能危及生命，尤其是当血栓较大或数量较多时。
+
+肺栓塞（PE）的原因是什么？
+
+通常是因为血栓从其他部位脱落并随血液流动到达肺部。血栓通常是深静脉血栓（DVT），即腿部的血栓。在极少数情况下，空气泡、脂肪团或肿瘤碎片也可能阻塞肺动脉，导致PE。
+
+哪些人更容易发生肺栓塞（PE）？
+
+任何人都可能患肺栓塞（PE），但某些因素会增加你的风险：
+
+• 有手术史，尤其是关节置换手术。
+
+• 某些医疗状况，包括
+
+• 癌症
+
+• 心脏病
+
+• 肺部疾病
+
+• 髋骨或腿部骨折或其他创伤
+
+• 基于激素的药物，如避孕药或绝经激素治疗。
+
+• 怀孕和分娩。风险在分娩后六周内最高。
+
+• 长时间不动，比如卧床休息、石膏固定或长途飞行。
+
+• 年龄。随着年龄增长，尤其是40岁以后，风险增加。
+
+• 家族史和遗传因素。某些可能导致血栓和PE的遗传变化。
+
+• 肥胖。
+
+肺栓塞（PE）的症状是什么？
+
+PE的症状包括：
+
+• 呼吸急促
+
+• 呼吸加快
+
+• 胸痛或不适，通常在咳嗽或深呼吸时加重
+
+• 心跳加速
+
+• 咯血
+
+• 严重低血压、头晕或昏厥
+
+有时PE患者直到出现严重并发症，如肺动脉高压（肺部动脉高压），才开始出现症状。
+
+如何诊断肺栓塞（PE）？
+
+诊断PE可能很困难。为了确定你是否患有PE，医护人员会：
+
+• 询问你的病史，包括症状和肺栓塞（PE）的风险因素
+
+• 进行体格检查
+
+• 可能会安排一些检查，包括影像学和血液检查
+
+肺栓塞（PE）的治疗方法有哪些？
+
+如果你患有肺栓塞，需要立即接受医疗治疗。治疗的目标是溶解血栓并防止新的血栓形成。治疗选项包括药物和手术。
+
+• 药物：
+
+• 抗凝药或抗凝血药可以防止血栓变大，并阻止新血栓的形成。你可能会通过注射、口服或静脉注射的方式获得这些药物。它们可能会引起出血，特别是如果你同时服用其他也会使血液稀释的药物，如阿司匹林。
+
+• 溶栓药是用来溶解血栓的药物。如果血栓较大且导致严重症状或其他严重并发症，你可能会接受溶栓药治疗。溶栓药可能导致突然出血，因此只会在你的肺栓塞严重到可能危及生命的情况下使用。
+
+手术：
+
+• 导管辅助血栓清除术是通过一根柔软的管子到达肺部血栓。医护人员可以将工具插入管子中以破碎血栓或通过管子输送药物。通常，你会接受麻醉以进行此手术。
+
+• 对于不能使用抗凝药的人，可能需要植入下腔静脉滤器。医护人员会在名为下腔静脉的大静脉内植入一个滤器。该滤器可以捕捉血液中的血栓，防止其到达肺部，从而预防肺栓塞。但滤器并不能阻止新的血栓形成。
+
+肺栓塞（PE）可以预防吗？
+
+预防新的血栓可以预防肺栓塞。预防措施可能包括：
+
+• 继续服用抗凝药。定期与医护人员进行检查也很重要，以确保药物剂量既能有效预防血栓形成又不会导致出血。
+
+• 保持心脏健康的改变，如心脏健康的饮食、锻炼，如果你吸烟，戒烟。
+穿着压力袜以预防深静脉血栓（DVT）。
+
+• 长时间坐着时（例如长途旅行），定期活动双腿。
+
+• 尽可能早地在手术后活动或长时间卧床。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：肺栓塞
+相关主题：
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+  - 深静脉血栓形成 (https://medlineplus.gov/deepveinthrombosis.html)
+  - 血管疾病 (https://medlineplus.gov/vasculardiseases.html)
+参见：肺血栓栓塞症
+
+参考文献：
+  - 静脉血栓栓塞症（血栓）简介: https://www.cdc.gov/blood-clots/about/
+  - 血栓基础：你需要了解的内容: https://magazine.medlineplus.gov/article/the-basics-of-blood-clots-what-you-need-to-know
+  - 抗凝药物：梅林PLUS健康主题: https://medlineplus.gov/bloodthinners.html
+  - 导管导向溶栓治疗: https://www.radiologyinfo.org/en/info/thrombo
+  - 胸部CT: https://medlineplus.gov/ency/article/003788.htm
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - ClinicalTrials.gov：肺栓塞: https://clinicaltrials.gov/search?cond=%22Pulmonary+Embolism%22&aggFilters=status:not%20rec
+  - 咳血（家长版）: https://medlineplus.gov/ency/article/003073.htm
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - D-二聚体试验: https://medlineplus.gov/lab-tests/d-dimer-test/
+  - D-二聚体检测: https://medlineplus.gov/ency/article/007620.htm
+  - 静脉血栓栓塞症数据与统计: https://www.cdc.gov/blood-clots/data-research/facts-stats/
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 乳酸脱氢酶同工酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-isoenzymes-test/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 肺栓塞: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pulmonary+Embolism%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺栓塞: https://medlineplus.gov/ency/article/000132.htm
+  - 肺通气/灌注扫描: https://medlineplus.gov/ency/article/003828.htm
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 了解旅行对血栓风险的认识: https://www.cdc.gov/blood-clots/risk-factors/travel.html
+  - V/Q 扫描: https://medlineplus.gov/lab-tests/vq-scan/
+  - 静脉血栓栓塞与马拉松运动员: https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.113.004586
+  - 什么是静脉血栓栓塞？: https://www.nhlbi.nih.gov/health/venous-thromboembolism
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pulmonaryembolism.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

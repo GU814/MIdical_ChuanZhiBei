@@ -1,0 +1,53 @@
+一氧化碳中毒
+======
+
+又称：CO中毒
+分类：中毒、毒理与环境健康
+概要：一氧化碳被称为沉默的杀手。这是一种致命气体，无色无味。通过了解更多知识来保护你和你的家人
+
+一氧化碳（CO）是一种无色无味的气体，但非常危险。它可能导致突然发病甚至死亡。一氧化碳存在于燃烧废气中，如汽车和卡车排放、油灯、炉灶、煤气灶和供暖系统产生的废气。这些废气中的CO如果在没有良好通风的地方积聚，你吸入后可能会中毒。一氧化碳中毒的常见症状包括：
+
+• 头痛
+
+• 头晕
+
+• 乏力
+
+• 恶心
+
+• 呕吐
+
+• 胸痛
+
+• 混乱
+
+一氧化碳中毒的症状往往难以与其他疾病的症状区分，因此很难判断某人是否中毒。睡眠或醉酒的人可能在出现症状前就已经因一氧化碳中毒而死亡。家中安装一氧化碳报警器可以提醒你一氧化碳水平过高。
+
+疾病控制与预防中心（CDC）
+
+MeSH：一氧化碳中毒
+参见：CO 中毒
+
+参考文献：
+  - 隐形杀手: https://www.cpsc.gov/s3fs-public/464.pdf
+  - 异常血红蛋白检测: https://medlineplus.gov/ency/article/003371.htm
+  - 一氧化碳信息中心: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center
+  - 一氧化碳中毒: https://www.redcross.org/content/dam/redcross/atg/PDF_s/Preparedness___Disaster_Recovery/Disaster_Preparedness/Home_Fire/FireCOFactSheet.pdf
+  - 一氧化碳中毒: https://medlineplus.gov/ency/article/002804.htm
+  - 一氧化碳中毒基础知识: https://www.cdc.gov/carbon-monoxide/about/index.html
+  - 一氧化碳中毒预防: https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/
+  - 一氧化碳对室内空气质量的影响: https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality
+  - ClinicalTrials.gov: 一氧化碳中毒: https://clinicaltrials.gov/search?cond=%22Carbon+Monoxide+Poisoning%22&aggFilters=status:not%20rec
+  - CPSC 警告：露营设备可能导致一氧化碳中毒: https://www.cpsc.gov/s3fs-public/CampingEquipmentPortableHeaterSafetyAlert.pdf
+  - 环境保护署: https://www.epa.gov/
+  - 如何保护家人免受一氧化碳中毒: https://www.healthychildren.org/English/safety-prevention/all-around/Pages/How-to-Prevent-Carbon-Monoxide-Poisoning.aspx
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 一氧化碳中毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22Carbon+Monoxide+Poisoning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 当您的暖气启动时，请确保没有毒气排出: https://www.cdc.gov/carbon-monoxide/media/pdfs/Furnace.pdf
+  - 工作场所的一氧化碳危害: https://www.cdc.gov/niosh/carbon-monoxide/about/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/carbonmonoxidepoisoning.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

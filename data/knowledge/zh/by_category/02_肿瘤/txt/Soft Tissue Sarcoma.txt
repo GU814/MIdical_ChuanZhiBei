@@ -1,0 +1,67 @@
+软组织肉瘤
+=====
+
+分类：癌症
+概要：软组织肉瘤是指起源于肌肉、脂肪、血管或肌腱的癌症。它可能导致肿块或肿胀。了解可用的治疗方案
+
+你的软组织连接、支持或包围其他组织。例如，你的肌肉、肌腱、脂肪和血管。软组织肉瘤是这些软组织的癌症。它们根据起始的组织类型可以分为许多种类。软组织肉瘤可能会在软组织中形成肿块或肿胀。有时它们会扩散并压迫神经和器官，导致疼痛或其他呼吸困难等问题。
+
+没有人确切知道这些癌症的病因。虽然不常见，但如果你接触过某些化学物质、接受过放射治疗或患有某些遗传性疾病，你的患病风险会更高。
+
+医生通过活检诊断软组织肉瘤。治疗方法包括手术切除肿瘤、放射治疗、化疗或上述方法的组合。
+
+NIH：美国国家癌症研究所
+
+MeSH：横纹肌肉瘤
+相关主题：
+  - 卡波西肉瘤 (https://medlineplus.gov/kaposisarcoma.html)
+参见：横纹肌肉瘤；软组织肉瘤
+
+参考文献：
+  - 软组织肉瘤: https://medlineplus.gov/ency/article/007654.htm
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 软组织肉瘤治疗后: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 软组织肉瘤的病因、风险因素与预防: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/causes-risks-prevention.html
+  - 软组织肉瘤的化疗: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/treating/chemotherapy.html
+  - 儿童软组织肉瘤: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：横纹肌肉瘤: https://clinicaltrials.gov/search?cond=%22Rhabdomyosarcoma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：肉瘤: https://clinicaltrials.gov/search?cond=%22Sarcoma%22&aggFilters=status:not%20rec
+  - 表皮纤维肉瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dermatofibrosarcoma-protuberans/
+  - 批准用于横纹肌肉瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/rhabdomyosarcoma
+  - 软组织肉瘤获批药物: https://www.cancer.gov/about-cancer/treatment/drugs/soft-tissue-sarcoma
+  - 儿童横纹肌肉瘤的早期检测、诊断与分期: https://www.cancer.org/cancer/types/rhabdomyosarcoma/detection-diagnosis-staging.html
+  - 软组织肉瘤的早期检测、诊断与分期: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/detection-diagnosis-staging.html
+  - 尤因肉瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ewing-sarcoma/
+  - 成人软组织肉瘤概要信息: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq#_1
+  - 儿童横纹肌肉瘤概要信息: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/rhabdomyosarcoma-treatment-pdq#_1
+  - 软组织肉瘤关键统计数据: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/key-statistics.html
+  - 李-弗拉门尼综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/li-fraumeni-syndrome/
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 软组织肉瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sarcoma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 软组织肉瘤的放射治疗: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/treating/radiation-therapy.html
+  - 横纹肌肉瘤: https://www.cancer.org/cancer/types/rhabdomyosarcoma.html
+  - 横纹肌肉瘤: https://medlineplus.gov/ency/article/001429.htm
+  - 肉瘤亚型: https://curesarcoma.org/sarcoma-education/sarcoma-subtypes/
+  - 软组织肉瘤: https://www.mayoclinic.org/diseases-conditions/soft-tissue-sarcoma/symptoms-causes/syc-20377725?p=1
+  - 软组织肉瘤: https://www.cancer.org/cancer/types/soft-tissue-sarcoma.html
+  - 软组织肉瘤与越江剂: https://www.publichealth.va.gov/exposures/agentorange/conditions/soft-tissue-sarcoma.asp
+  - 儿童横纹肌肉瘤分期: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/rhabdomyosarcoma-treatment-pdq#_26
+  - 软组织肉瘤分期: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq#_26
+  - 软组织肉瘤手术治疗: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/treating/surgery.html
+  - 软组织肉瘤生存率: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/detection-diagnosis-staging/survival-rates.html
+  - 关节滑膜活检: https://medlineplus.gov/ency/article/003922.htm
+  - 横纹肌肉瘤检测方法: https://www.cancer.org/cancer/types/rhabdomyosarcoma/detection-diagnosis-staging/how-diagnosed.html
+  - 软组织肉瘤检测方法: https://www.cancer.org/cancer/types/soft-tissue-sarcoma/detection-diagnosis-staging/how-diagnosed.html
+  - TP53基因检测: https://medlineplus.gov/lab-tests/tp53-genetic-test/
+  - 儿童横纹肌肉瘤治疗概览: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/rhabdomyosarcoma-treatment-pdq#_50
+  - 软组织肉瘤治疗概览: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq#_50
+  - 儿童软组织肉瘤的治疗方法类型: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq#_147
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/softtissuesarcoma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

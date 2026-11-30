@@ -1,0 +1,92 @@
+组织胞浆菌病
+======
+
+分类：感染
+概要：组织胞浆菌病是由一种名为组织胞浆菌的真菌（或霉菌）引起的疾病。了解症状和治疗方法
+
+什么是组织胞浆菌病？
+
+组织胞浆菌病是由一种名为组织胞浆菌的真菌引起的感染。这种真菌在美国中东部地区较为常见，尤其是在俄亥俄河和密西西比河流域附近。它还存在于中美洲、南美洲、非洲、亚洲和澳大利亚的部分地区。这种真菌生活在环境中，特别是在含有大量蝙蝠或鸟类粪便（排泄物）的土壤中。
+
+你如何感染组织胞浆菌病？
+
+你通过吸入空气中的组织胞浆菌孢子而感染此病。通常是在进行可能扰动土壤的活动后，比如农耕、建筑和园林绿化时发生。组织胞浆菌病不是传染病，也就是说，你不会从其他人或动物那里感染这种疾病。
+
+组织胞浆菌病的症状有哪些？
+
+大多数吸入孢子的人从未出现任何症状。如果你有症状，通常会在吸入孢子后的3到17天内开始出现。这些症状可能包括：
+
+• 发热
+
+• 咳嗽
+
+• 疲劳
+
+• 寒战
+
+• 头痛
+
+• 胸痛
+
+• 肌肉疼痛
+
+对于大多数人来说，组织胞浆菌病的症状会在几周到一个月内自行消失。然而，有些人可能会有持续更长时间的症状，尤其是当感染变得严重时。某些人更容易发生严重感染：
+
+• 免疫系统较弱的人，例如：
+
+• 患有艾滋病
+
+• 进行过器官移植
+
+• 服用减弱免疫系统的药物，如化疗和激素
+
+• 婴儿
+
+• 55岁及以上的成年人
+
+严重的组织胞浆菌病可能会发展为长期肺部感染，并可能从肺部扩散到身体其他部位，例如中枢神经系统（大脑和脊髓）。这种情况被称为播散性组织胞浆菌病。
+
+如何诊断组织胞浆菌病？
+
+为了确定你是否患有组织胞浆菌病，医护人员会：
+
+• 询问你的症状及医疗和旅行史
+
+• 进行体格检查
+
+• 很可能要求进行血液、尿液或组织测试以寻找真菌的迹象
+
+• 可能会要求进行胸部X光或肺部CT扫描
+
+组织胞浆菌病的治疗方法有哪些？
+
+对于一些人来说，组织胞浆菌病的症状可能无需治疗就会消失。但如果肺部出现严重感染、慢性组织胞浆菌病或感染已扩散至身体其他部位，你就需要接受治疗。这种治疗通常会使用处方抗真菌药物。在某些情况下，你可能需要连续服用这些药物3个月到1年。
+
+疾病控制与预防中心（CDC）
+
+MeSH：组织胞浆菌病
+相关主题：
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 霉菌 (https://medlineplus.gov/molds.html)
+
+参考文献：
+  - 关于组织胞浆菌病: https://www.cdc.gov/histoplasmosis/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 组织胞浆菌病: https://clinicaltrials.gov/search?cond=%22Histoplasmosis%22&aggFilters=status:not%20rec
+  - 组织胞浆菌病的事实与数据: https://www.cdc.gov/histoplasmosis/php/statistics/
+  - 真菌培养试验: https://medlineplus.gov/lab-tests/fungal-culture-test/
+  - 组织胞浆菌补体结合试验: https://medlineplus.gov/ency/article/003527.htm
+  - 组织胞浆菌皮肤试验: https://medlineplus.gov/ency/article/003838.htm
+  - 组织胞浆菌病: https://medlineplus.gov/ency/article/001082.htm
+  - 组织胞浆菌病: https://www.mayoclinic.org/diseases-conditions/histoplasmosis/symptoms-causes/syc-20373495?p=1
+  - 急性（原发性）肺组织胞浆菌病: https://medlineplus.gov/ency/article/000098.htm
+  - 组织胞浆菌病与工作: https://www.cdc.gov/niosh/histoplasmosis/about/index.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 组织胞浆菌病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Histoplasmosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 减少组织胞浆菌病的风险: https://www.cdc.gov/histoplasmosis/prevention/
+  - 什么是组织胞浆菌病？: https://www.aao.org/eye-health/diseases/what-is-histoplasmosis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/histoplasmosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

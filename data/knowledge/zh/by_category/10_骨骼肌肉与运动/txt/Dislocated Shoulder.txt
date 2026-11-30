@@ -1,0 +1,92 @@
+肩关节脱位
+=====
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：肩关节脱位是一种发生在肱骨上端从肩胛骨关节窝中弹出的伤害。它很疼痛且严重，应立即治疗。了解更多相关信息
+
+肩关节脱位是什么？
+
+你的肩关节由三块骨头组成：锁骨、肩胛骨和上臂骨。上臂骨的顶部呈球状，这个球状部分嵌入肩胛骨内的杯状凹槽中。肩关节脱位是指球状部分从凹槽中弹出的一种损伤。脱位可以是部分性的，即球状部分只部分脱离凹槽；也可以是完全性的，即球状部分完全脱离凹槽。
+
+肩关节脱位的病因是什么？
+
+你的肩关节是人体中最灵活的关节，也是最容易脱位的关节。
+
+导致肩关节脱位最常见的原因包括：
+
+• 运动损伤
+
+• 事故，包括交通事故
+
+• 跌倒时肩膀或伸展的手臂着地
+
+• 癫痫发作和电击，这些情况可能导致肌肉收缩，从而将手臂拉出位置
+
+哪些人容易发生肩关节脱位？
+
+任何人可能都会发生肩关节脱位，但年轻人男性更为常见，因为他们更常参与体育和其他体力活动。老年人，尤其是女性，由于更容易跌倒而风险更高。
+
+肩关节脱位的症状是什么？
+
+肩关节脱位的症状包括：
+
+• 严重的肩部疼痛
+
+• 肩部或上臂的肿胀和淤青
+
+• 手臂、颈部、手或手指麻木和/或无力
+
+• 难以移动手臂
+
+• 手臂看起来位置不正常
+
+• 肩部肌肉痉挛
+
+如果你有这些症状，应立即就医。
+
+如何诊断肩关节脱位？
+
+为了做出诊断，医护人员会询问你的病史并检查你的肩部。他们还可能会要求你做X线检查以确认诊断。
+
+肩关节脱位的治疗方法是什么？
+
+治疗肩关节脱位通常包括三个步骤：
+
+• 第一步是闭合复位，即医护人员将上臂骨的球状部分重新放入凹槽中。你可能会先接受止痛药以缓解疼痛并放松肩部肌肉。一旦关节回到正确位置，剧烈的疼痛应该会消失。
+
+• 第二步是佩戴吊带或其他装置来固定肩膀。你需要佩戴几天到几周不等。
+
+• 第三步是在疼痛和肿胀减轻后进行康复。你将进行一些运动以提高肩关节的活动范围并增强肌肉力量。
+
+如果你损伤了肩部周围的组织或神经，或者反复发生脱位，可能需要手术治疗。
+
+脱位会使肩膀变得不稳定。一旦发生这种情况，再次脱位所需的力会更小，这意味着再次脱位的风险更高。医护人员可能会要求你继续做一些运动以防止再次脱位。
+
+MeSH：肩关节脱位
+相关主题：
+  - 脱位 (https://medlineplus.gov/dislocations.html)
+  - 肩部损伤和疾病 (https://medlineplus.gov/shoulderinjuriesanddisorders.html)
+  - 运动损伤 (https://medlineplus.gov/sportsinjuries.html)
+参见：肩关节脱位
+
+参考文献：
+  - 慢性肩关节不稳定: https://www.orthoinfo.org/diseases--conditions/chronic-shoulder-instability
+  - 肩关节脱位临床试验信息：ClinicalTrials.gov: https://clinicaltrials.gov/search?cond=%22Shoulder+Dislocation%22&aggFilters=status:not%20rec
+  - 骨折闭合复位: https://medlineplus.gov/ency/patientinstructions/000521.htm
+  - 骨折闭合复位后的护理: https://medlineplus.gov/ency/patientinstructions/000522.htm
+  - 肩关节脱位后的护理: https://medlineplus.gov/ency/patientinstructions/000524.htm
+  - 肩关节脱位：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/dislocated-shoulder/diagnosis-treatment/drc-20371720?p=1
+  - 肩关节脱位：症状与原因: https://www.mayoclinic.org/diseases-conditions/dislocated-shoulder/symptoms-causes/syc-20371715?p=1
+  - 肩关节脱位: https://pubmed.ncbi.nlm.nih.gov/?term=%22Shoulder+Dislocation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肩关节 CT 扫描: https://medlineplus.gov/ency/article/007346.htm
+  - 肩关节脱位: https://www.orthoinfo.org/diseases--conditions/dislocated-shoulder
+  - 肩关节脱位: https://medlineplus.gov/ency/anatomyvideos/000111.htm
+  - 肩关节MRI: https://www.radiologyinfo.org/en/info/shouldermr
+  - 肩关节MRI扫描: https://medlineplus.gov/ency/article/007359.htm
+  - 肩关节分离：幻灯片演示: https://medlineplus.gov/ency/presentations/100140_1.htm
+  - 肩部创伤（骨折和脱位）: https://www.orthoinfo.org/diseases--conditions/shoulder-trauma-fractures-and-dislocations
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dislocatedshoulder.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

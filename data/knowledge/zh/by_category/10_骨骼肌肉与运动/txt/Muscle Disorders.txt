@@ -1,0 +1,126 @@
+肌肉疾病
+====
+
+又称：肌病
+分类：骨骼、关节与肌肉
+概要：肌肉帮助你移动并使你的身体运作。肌肉疾病可导致无力、疼痛甚至瘫痪。了解更多关于肌肉疾病的信息
+
+你的肌肉帮助你移动，让身体正常运作。不同类型的肌肉有不同的功能。肌肉问题有很多，肌营养不良症等疾病会导致肌肉无力、疼痛甚至瘫痪。
+
+肌肉问题的病因包括：
+
+• 损伤或过度使用，如扭伤或拉伤、抽筋或肌腱炎
+
+• 遗传性疾病，如肌营养不良症
+
+• 某些癌症
+
+• 炎症，如肌炎
+
+• 影响肌肉的神经疾病
+
+• 感染
+
+• 某些药物
+
+有时肌肉问题的具体病因不明。
+
+MeSH：肌肉疾病
+相关主题：
+  - 纤维肌痛 (https://medlineplus.gov/fibromyalgia.html)
+  - 运动障碍 (https://medlineplus.gov/movementdisorders.html)
+  - 多发性硬化 (https://medlineplus.gov/multiplesclerosis.html)
+  - 肌肉痉挛 (https://medlineplus.gov/musclecramps.html)
+  - 肌营养不良症 (https://medlineplus.gov/musculardystrophy.html)
+  - 重症肌无力 (https://medlineplus.gov/myastheniagravis.html)
+  - 肌炎 (https://medlineplus.gov/myositis.html)
+  - 神经肌肉疾病 (https://medlineplus.gov/neuromusculardisorders.html)
+  - 软组织肉瘤 (https://medlineplus.gov/softtissuesarcoma.html)
+  - 扭伤和拉伤 (https://medlineplus.gov/sprainsandstrains.html)
+  - 肌腱炎 (https://medlineplus.gov/tendinitis.html)
+参见：肌病；坏死性肌炎
+
+参考文献：
+  - 行动积累肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/actin-accumulation-myopathy
+  - 腺苷单磷酸脱氨酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/adenosine-monophosphate-deaminase-deficiency
+  - 骨骼、肌肉和关节的衰老变化: https://medlineplus.gov/ency/article/004015.htm
+  - 血清醛缩酶检测: https://medlineplus.gov/ency/article/003566.htm
+  - 骨骼、肌肉和关节: https://kidshealth.org/en/teens/bones-muscles-joints.html
+  - 布罗迪肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/brody-myopathy
+  - 封闭肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cap-myopathy
+  - 照顾肌肉痉挛或抽搐: https://medlineplus.gov/ency/patientinstructions/000063.htm
+  - 中枢核心病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/central-core-disease
+  - 中心核肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/centronuclear-myopathy
+  - ClinicalTrials.gov：肌肉疾病: https://clinicaltrials.gov/search?cond=%22Muscular+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：横纹肌溶解症: https://clinicaltrials.gov/search?cond=%22Rhabdomyolysis%22&aggFilters=status:not%20rec
+  - 胶原蛋白 VI 相关肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/collagen-vi-related-myopathy
+  - 宫室综合征: https://medlineplus.gov/ency/article/001224.htm
+  - 先天纤维类型不均一症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-fiber-type-disproportion
+  - 先天性肌病: https://www.ninds.nih.gov/health-information/disorders/congenital-myopathy
+  - 畸形收缩: https://medlineplus.gov/ency/article/003185.htm
+  - 肌酸激酶: https://medlineplus.gov/lab-tests/creatine-kinase/
+  - 肌酸磷酸激酶检测: https://medlineplus.gov/ency/article/003503.htm
+  - 丹农病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/danon-disease
+  - 早发性肌病伴致命性心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/early-onset-myopathy-with-fatal-cardiomyopathy
+  - 电生理图检查: https://medlineplus.gov/ency/article/003929.htm
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 肌电图（EMG）（给父母）: https://kidshealth.org/en/parents/emg.html
+  - 腹外纤维肉瘤（侵袭性纤维瘤病）: https://www.orthoinfo.org/diseases--conditions/extra-abdominal-desmoid-tumors
+  - 眼睑抽搐: https://medlineplus.gov/ency/article/000756.htm
+  - 渐进性肌纤维成骨发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/fibrodysplasia-ossificans-progressiva
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 足下垂综合征: https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome
+  - 糖原贮存病III型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glycogen-storage-disease-type-iii
+  - 糖原贮存病VII型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glycogen-storage-disease-type-vii
+  - 健康课：了解肌肉: https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-muscles
+  - 伴有早期呼吸衰竭的遗传性肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-myopathy-with-early-respiratory-failure
+  - 高钾型周期性瘫痪：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperkalemic-periodic-paralysis/
+  - 低钾型周期性瘫痪：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypokalemic-periodic-paralysis/
+  - 肌张力低下: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#hypotonia
+  - 肌张力低下: https://medlineplus.gov/ency/article/003298.htm
+  - 肌萎缩性侧索硬化伴早期发病佩吉特病和前颞叶痴呆：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/inclusion-body-myopathy-with-early-onset-paget-disease-and-frontotemporal-dementia
+  - 单纯高 CK 血症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isolated-hyperckemia
+  - KCNK9 印迹基因综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kcnk9-imprinting-syndrome
+  - 乳酸脱氢酶检测: https://medlineplus.gov/ency/article/003471.htm
+  - 恶性高热：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/malignant-hyperthermia
+  - 线粒体疾病: https://www.ninds.nih.gov/health-information/disorders/mitochondrial-disorders
+  - 米约希肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/miyoshi-myopathy
+  - 多小核心病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/multiminicore-disease
+  - 肌肉疼痛: https://medlineplus.gov/ency/article/003178.htm
+  - 肌肉萎缩: https://medlineplus.gov/ency/article/003188.htm
+  - 肌肉活检: https://medlineplus.gov/ency/article/003924.htm
+  - 肌肉疾病: https://medlineplus.gov/ency/article/001220.htm
+  - 肌肉功能丧失: https://medlineplus.gov/ency/article/003190.htm
+  - 肌肉抽搐: https://medlineplus.gov/ency/article/003296.htm
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 铁硫簇组装酶缺乏引起的肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/myopathy-with-deficiency-of-iron-sulfur-cluster-assembly-enzyme
+  - 肌球蛋白储存肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/myosin-storage-myopathy
+  - 肌生成素相关的肌肉肥大：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/myostatin-related-muscle-hypertrophy
+  - 肌强直: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#myotonia
+  - 先天性肌强直: https://medlineplus.gov/ency/article/001424.htm
+  - 先天性肌强直：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/myotonia-congenita
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 针吸活检: https://www.mayoclinic.org/tests-procedures/needle-biopsy/about/pac-20394749?p=1
+  - 纳米线肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/nemaline-myopathy
+  - 中性脂质贮积病伴肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/neutral-lipid-storage-disease-with-myopathy
+  - 骨科服务: https://medlineplus.gov/ency/article/007455.htm
+  - 先天性管状肌强直：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/paramyotonia-congenita
+  - 磷酸甘油酸激酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/phosphoglycerate-kinase-deficiency/
+  - 磷酸二羟丙酮酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/phosphoglycerate-mutase-deficiency
+  - 钾加重肌强直：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/potassium-aggravated-myotonia
+  - 肌肉疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Muscular+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 坏死性肌炎: https://medlineplus.gov/ency/article/000473.htm
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 摇摆肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/rippling-muscle-disease
+  - STAC3 病变：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/stac3-disorder
+  - 骨骼肌结构: https://training.seer.cancer.gov/anatomy/muscular/structure.html
+  - 管状聚集肌病：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/tubular-aggregate-myopathy
+  - 沃尔夫-帕金森-怀特综合征: https://medlineplus.gov/ency/article/001221.htm
+  - 肌无力: https://medlineplus.gov/ency/article/003174.htm
+  - 你的肌肉: https://kidshealth.org/en/kids/muscles.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/muscledisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,109 @@
+放射暴露
+====
+
+分类：损伤与创伤；中毒、毒理与环境健康
+概要：即使长时间内接受少量辐射，也会增加患癌风险。短时间内接受大量辐射会导致烧伤或放射病
+
+辐射是什么？
+
+辐射是能量。它以能量波或高速粒子的形式传播。辐射可以自然产生，也可以人为制造。主要有两种类型：
+
+• 非电离辐射，包括无线电波、手机、微波、红外线和可见光
+
+• 电离辐射，包括紫外线、氡、X 线和伽马射线
+
+辐射暴露的来源有哪些？
+
+背景辐射一直存在于我们周围。大部分来自地壳中的放射性矿物质。这些矿物质存在于地面、土壤、水中，甚至我们的身体里。背景辐射还可以来自外太空和太阳。其他来源是人为制造的，例如X 线、用于治疗癌症的放射疗法以及电力线路。
+
+辐射暴露对健康的影响是什么？
+
+辐射伴随我们整个进化过程。因此，我们的身体被设计成能够应对日常接触到的低剂量辐射。但过量的辐射会通过改变细胞结构和损伤DNA来损害组织。这可能导致严重的健康问题，包括癌症。
+
+辐射暴露可能造成伤害的程度取决于多个因素，包括：
+
+• 辐射类型
+
+• 辐射剂量（数量）
+
+• 暴露方式，例如通过皮肤接触、吞咽或吸入，或者让射线穿透身体
+
+• 辐射在体内的集中部位以及停留时间
+
+• 你对辐射的敏感性。胎儿对辐射的影响最为脆弱。婴儿、儿童、老年人、孕妇以及免疫系统受损的人比健康成年人更容易受到健康影响。
+
+短时间内暴露在大量辐射下，比如核事故应急情况下，可能会导致皮肤烧伤。还可能引发急性放射病综合征（ARS，或“辐射病”）。ARS的症状包括头痛和腹泻。这些症状通常会在几小时内开始出现。之后，症状会暂时缓解，患者看起来会好一些。但随后他们又会再次生病。他们何时再次生病、出现哪些症状以及病情严重程度取决于接受的辐射剂量。在某些情况下，ARS会在接下来的几天或几周内导致死亡。
+
+环境中的低水平辐射不会立即引起健康问题。但它会略微增加你患癌症的整体风险。
+
+急性放射病综合征的治疗方法有哪些？
+
+在开始治疗前，医护人员需要确定你的身体吸收了多少辐射。他们会询问你的症状、进行血液检查，并可能使用测量辐射的设备。他们还会尽力获取更多关于暴露的信息，例如辐射类型、你离辐射源的距离以及暴露时间。
+
+治疗主要集中在减少和治疗感染、预防脱水以及处理受伤和烧伤。有些人可能需要帮助骨髓恢复功能的治疗。如果你接触了某些类型的辐射，医护人员可能会给你一种限制或去除体内污染的治疗方法。你也可以接受针对症状的治疗。
+
+如何预防辐射暴露？
+
+你可以采取一些步骤来预防或减少辐射暴露：
+
+• 如果你的医护人员建议进行使用辐射的检查，请询问其风险和益处。在某些情况下，你可能可以进行一种不使用辐射的替代检查。但如果你确实需要进行使用辐射的检查，可以对当地的成像设施做一些研究。选择一个监测并采用减少患者接受剂量技术的设施。
+
+• 减少手机电磁辐射的暴露。目前科学证据尚未发现使用手机与人类健康问题之间存在联系。但为了确保安全，如果仍有顾虑，可以减少使用手机的时间，或者使用免提模式或耳机来增加头部与手机之间的距离。
+
+• 如果你住在房子里，检测一下氡气水平，如有需要，安装一个氡气减少系统。
+
+• 在辐射紧急情况下，进入建筑物内避难。待在室内，所有门窗都要关闭。密切关注并遵循应急响应人员和官员的建议。
+
+环境保护署
+
+MeSH：环境暴露；放射线；放射暴露
+相关主题：
+  - 电磁场 (https://medlineplus.gov/electromagneticfields.html)
+  - 放射紧急情况 (https://medlineplus.gov/radiationemergencies.html)
+  - 放射治疗 (https://medlineplus.gov/radiationtherapy.html)
+  - 氡气 (https://medlineplus.gov/radon.html)
+  - 日光暴露 (https://medlineplus.gov/sunexposure.html)
+
+参考文献：
+  - 核电站事故与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/nuclear-accidents-fact-sheet
+  - 急性放射综合征: https://www.cdc.gov/radiation-emergencies/signs-symptoms/acute-radiation-syndrome.html
+  - 警惕发出不安全水平紫外线的紫外线手电筒: https://www.fda.gov/consumers/consumer-updates/beware-ultraviolet-wands-give-unsafe-levels-uv-radiation
+  - 手机与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/cell-phones-fact-sheet
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：辐射暴露: https://clinicaltrials.gov/search?cond=%22Radiation+Exposure%22&aggFilters=status:not%20rec
+  - 该产品是否发射辐射？: https://www.fda.gov/medical-devices/classify-your-medical-device/does-product-emit-radiation
+  - 手机与健康相关事实: https://www.cdc.gov/radiation-health/data-research/facts-stats/cell-phones.html
+  - 食品辐照：您需要了解的事项: https://www.fda.gov/food/buy-store-serve-safe-food/food-irradiation-what-you-need-know
+  - 常见问题：碘化钾（KI）: https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki
+  - 人们如何接触X射线和伽马射线？: https://www.cancer.org/cancer/risk-prevention/radiation-exposure/x-rays-gamma-rays/how-are-people-exposed.html
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 微波炉中使用的非电离辐射: https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens
+  - 核辐射与甲状腺: https://www.thyroid.org/wp-content/uploads/patients/brochures/NuclearRadiation_brochure.pdf
+  - 碘化钾（KI）：核紧急情况期间使用碘化钾溶液的使用说明（液体制剂）: https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/potassium-iodide-ki
+  - 碘化钾（KI）: https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html
+  - 电离辐射: https://pubmed.ncbi.nlm.nih.gov/?term=%22Radiation+Exposure%22%5Bmajr%5D+OR+%22Environmental+Exposure%22%5Bmajr%5D+AND+%22Radiation%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 辐射基础知识: https://www.epa.gov/radiation/radiation-basics
+  - X线和CT检查的辐射剂量: https://www.radiologyinfo.org/en/info/safety-xray
+  - 辐射暴露与癌症风险: https://www.cancer.org/cancer/risk-prevention/radiation-exposure.html
+  - 放射性照射与妊娠: https://hps.org/wp-content/uploads/2024/12/pregnancy_fact_sheet.pdf
+  - 医学检查和程序中的辐射暴露: https://hps.org/wp-content/uploads/2024/12/Medical_Exposures_Fact_Sheet.pdf
+  - 心脏成像检查的辐射: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.112.146043
+  - 辐射防护: https://www.epa.gov/radiation
+  - 儿童放射安全: https://www.radiologyinfo.org/en/info/safety-rad-children
+  - 辐射病: https://medlineplus.gov/ency/article/000026.htm
+  - 放射性核素基础：碘: https://www.epa.gov/radiation/radionuclide-basics-iodine
+  - 放射性核素基础：钚: https://www.epa.gov/radiation/radionuclide-basics-plutonium
+  - 辐射城镇: https://www.epa.gov/radtown
+  - 技术增强型天然放射性材料（TENORM）: https://www.epa.gov/radiation/technologically-enhanced-naturally-occurring-radioactive-materials-tenorm
+  - 用DTPA治疗辐射暴露: https://www.cdc.gov/radiation-emergencies/treatment/dtpa.html
+  - 用粒细胞集落刺激因子治疗辐射暴露: https://www.cdc.gov/radiation-emergencies/treatment/neupogen.html
+  - 用普鲁士蓝治疗辐射暴露: https://www.cdc.gov/radiation-emergencies/treatment/prussian-blue.html
+  - 污染与暴露的区别: https://www.cdc.gov/radiation-emergencies/causes/
+  - 关于儿科核医学和辐射安全你应该了解的内容: https://www.imagegently.org/Portals/6/Nuclear%20Medicine/Parent%20Brochure%208th%20Grade.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/radiationexposure.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,60 @@
+支气管疾病
+=====
+
+分类：肺与呼吸
+概要：支气管是将空气输送到肺部的两条管道。支气管相关问题包括支气管炎、支气管扩张症和支气管炎。了解更多相关信息
+
+当你呼吸时，空气会通过气管（trachea）进入体内。然后通过两条管道到达肺部，这些管道称为支气管。支气管障碍可能会使你的呼吸变得困难。
+
+支气管最常见的问题是支气管炎，这是一种支气管管腔的炎症，可以是急性或慢性。其他问题包括：
+
+• 支气管扩张症 - 由于气道受损导致气道变宽、松弛和瘢痕化的一种状况
+
+• 运动诱发的支气管痉挛 - 在运动时，由于气道收缩引起的一种呼吸问题
+
+• 支气管炎 - 小气道（从支气管分支出来的细小气道）的炎症
+
+• 支气管肺发育不良 - 一种主要发生在早产儿中的慢性肺部障碍
+
+MeSH：支气管疾病
+相关主题：
+  - 急性支气管炎 (https://medlineplus.gov/acutebronchitis.html)
+  - 哮喘 (https://medlineplus.gov/asthma.html)
+  - 慢性支气管炎 (https://medlineplus.gov/chronicbronchitis.html)
+参见：支气管扩张症；支气管炎
+
+参考文献：
+  - 关于香料相关肺病: https://www.cdc.gov/niosh/flavoring-related-lung-disease/about/
+  - 美国肺协会: https://www.lung.org/
+  - 支气管、支气管树与肺: https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html
+  - 支气管扩张症: https://medlineplus.gov/ency/article/000144.htm
+  - 支气管扩张症: https://www.lung.org/lung-health-diseases/lung-disease-lookup/bronchiectasis
+  - 支气管炎: https://www.mayoclinic.org/diseases-conditions/bronchiolitis/symptoms-causes/syc-20351565?p=1
+  - 支气管炎: https://medlineplus.gov/ency/article/000975.htm
+  - 呼吸道合胞病毒性支气管炎（给父母的）: https://kidshealth.org/en/parents/bronchiolitis.html
+  - 呼吸道合胞病毒性支气管炎-出院指导: https://medlineplus.gov/ency/patientinstructions/000007.htm
+  - 呼吸道闭锁（爆米花肺）: https://www.lung.org/lung-health-diseases/lung-disease-lookup/popcorn-lung
+  - 呼吸道合胞病毒性支气管炎：父母要知道的内容: https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/bronchiolitis.aspx
+  - 支气管肺发育不良: https://medlineplus.gov/ency/article/001088.htm
+  - 支气管肺发育不良（BPD）: https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia
+  - 支气管镜检查: https://medlineplus.gov/ency/article/003857.htm
+  - 支气管镜检查和支气管肺泡灌洗（BAL）: https://medlineplus.gov/lab-tests/bronchoscopy-and-bronchoalveolar-lavage-bal/
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - ClinicalTrials.gov：支气管疾病: https://clinicaltrials.gov/search?cond=%22Bronchial+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：支气管扩张症: https://clinicaltrials.gov/search?cond=%22Bronchiectasis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：毛细支气管炎: https://clinicaltrials.gov/search?cond=%22Bronchiolitis%22&aggFilters=status:not%20rec
+  - 运动诱发支气管痉挛: https://familydoctor.org/condition/exercise-induced-bronchospasm/
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 肺功能测试: https://medlineplus.gov/lab-tests/lung-function-tests/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 体位引流: https://medlineplus.gov/ency/patientinstructions/000051.htm
+  - 支气管疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bronchial+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 气管破裂: https://medlineplus.gov/ency/article/001092.htm
+  - 新生儿呼吸问题有哪些？: https://www.nhlbi.nih.gov/health/newborn-breathing-conditions
+  - 什么是支气管扩张症？: https://www.nhlbi.nih.gov/health/bronchiectasis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bronchialdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,63 @@
+骨髓移植
+====
+
+分类：免疫系统；移植与捐献
+概要：骨髓移植用健康的供体骨髓替换有缺陷的骨髓。了解可能的风险和移植过程
+
+骨髓是某些骨头，如髋骨和大腿骨内的多孔组织。它包含未成熟的细胞，称为干细胞。这些干细胞可以发育成红血球，负责将氧气输送到全身；白血球，负责对抗感染；以及血小板，帮助血液凝固。
+
+骨髓移植是一种程序，用于替换人体内有缺陷的骨髓干细胞。医生会使用这种移植方法来治疗某些疾病患者，如：
+
+• 白血病
+
+• 严重的血液疾病，如地中海贫血、再生障碍性贫血和镰状细胞贫血
+
+• 多发性骨髓瘤
+
+• 某些免疫缺陷疾病
+
+在进行移植前，你需要接受高剂量的化疗，有时还会接受放疗。这会破坏你骨髓内的有缺陷干细胞，并抑制你的免疫系统，以防止移植后你的身体攻击新的干细胞。
+
+在某些情况下，你可以提前捐献自己的骨髓干细胞。这些细胞会被保存下来，以后再使用。或者你可以从捐赠者那里获得细胞。捐赠者可能是家人或不相关的人。
+
+骨髓移植存在严重的风险。一些并发症可能会危及生命。但对于某些人来说，它可能是治愈或延长生命的最好希望。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：骨髓移植
+相关主题：
+  - 骨髓疾病 (https://medlineplus.gov/bonemarrowdiseases.html)
+  - 干细胞 (https://medlineplus.gov/stemcells.html)
+
+参考文献：
+  - 关于移植——血液干细胞: https://bloodstemcell.hrsa.gov/transplant-basics/about-transplantation
+  - 成为血液干细胞捐赠者: https://www.youtube.com/watch?v=mnTnkR7I0zk
+  - 骨髓（干细胞）捐赠: https://medlineplus.gov/ency/patientinstructions/000839.htm
+  - 骨髓和血液干细胞捐赠常见问题: https://www.nmdp.org/get-involved/join-the-registry/donate-pbsc/donor-requirements-faqs
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植: https://www.mayoclinic.org/tests-procedures/bone-marrow-transplant/about/pac-20384854?p=1
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 儿童骨髓移植-出院须知: https://medlineplus.gov/ency/patientinstructions/000938.htm
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - ClinicalTrials.gov: 骨髓移植: https://clinicaltrials.gov/search?intr=bone+marrow+transplantation&aggFilters=status:not%20rec
+  - 捐赠和移植统计数据: https://bloodstemcell.hrsa.gov/data/donation-and-transplantation-statistics
+  - 寻找血液干细胞捐赠者: https://www.nmdp.org/patients/understanding-transplant/finding-a-donor
+  - 进行血液干细胞或骨髓移植: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/process.html
+  - 移植物抗宿主病: https://medlineplus.gov/ency/article/001309.htm
+  - 骨髓或血液干细胞移植后的生活: https://www.nmdp.org/patients/transplant-support/life-after-transplant
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 更多骨髓捐赠者的需求: https://bloodstemcell.hrsa.gov/donor-information/donate-bone-marrow/need-more-marrow-donors
+  - 移植计划——血液干细胞: https://bloodstemcell.hrsa.gov/transplant-basics/planning-transplant
+  - 骨髓移植: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bone+Marrow+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血液干细胞或骨髓移植的副作用: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/transplant-side-effects.html
+  - 血液干细胞移植在癌症治疗中的应用: https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant
+  - 造血干细胞移植前的治疗步骤: https://www.nmdp.org/patients/transplant-support/preparing-for-transplant/treatment-before-transplant
+  - 美国移植中心目录: https://www.nmdp.org/what-we-do/partnerships/global-transplant-network/transplant-center-directory
+  - 什么是骨髓或血液干细胞移植: https://www.nmdp.org/patients/understanding-transplant
+  - 移植物抗宿主病（GVHD）是什么？: https://www.nmdp.org/patients/transplant-support/life-after-transplant/physical-recovery/graft-versus-host-disease
+  - 什么是捐献干细胞或骨髓的感受？: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/donors.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bonemarrowtransplantation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

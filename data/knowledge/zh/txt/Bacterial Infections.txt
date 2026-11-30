@@ -1,0 +1,169 @@
+细菌感染
+====
+
+分类：感染
+概要：细菌感染有很多种。了解哪些细菌感染会使人患病以及如何治疗它们
+
+什么是细菌？
+
+细菌是一类只有一个细胞的微小生物，在显微镜下，它们看起来像球形、杆状或螺旋形。地球上几乎到处都可以找到细菌。你身体内外都有大量的细菌。事实上，你体内的细菌细胞数量大约是你人体细胞的十倍。
+
+细菌有很多不同的种类。大多数种类不会让你生病。有些种类是有益的。例如，在你的消化系统中的“好”细菌可以帮助你的身体消化食物和吸收维生素及矿物质。它们还能帮助保护你免受疾病侵袭。细菌也被用来制作酸奶和奶酪等食品。
+
+但是一些细菌种类可以引起感染并让你生病。这些细菌被称为传染性细菌。它们可以在你的体内迅速繁殖。许多细菌会释放毒素（毒物），这些毒素可以损害你的细胞并让你生病。其他种类的细菌可以进入并损害你的组织。导致感染的一些例子包括链球菌、葡萄球菌和大肠杆菌。
+
+细菌感染是如何传播的？
+
+细菌感染可能通过不同的方式传播：
+
+• 通过感染者呼出的飞沫和颗粒。你可能会吸入这些飞沫或颗粒，或者它们可能会落在你的口、鼻或眼睛上。
+
+• 通过接触带有细菌的表面或物体，然后触摸你的口、鼻或眼睛。
+
+• 通过伤口、擦伤以及与感染者进行皮肤接触。
+
+• 从怀孕的母亲传给胎儿。
+
+• 通过受污染的食物或水。
+
+• 被感染的昆虫或动物叮咬。
+
+• 通过性接触（通常为阴道、肛门和口腔性行为）与感染者进行接触。
+
+细菌感染的治疗方法是什么？
+
+有时你的免疫系统可能能够对抗细菌感染。但当你确实需要治疗时，会使用抗生素。
+
+当你服用抗生素时，请仔细遵循医嘱。每次服药都有可能使细菌对抗生素产生抗药性，这称为抗生素耐药性。一旦发生这种情况，细菌不会被杀死，会继续生长。它们可能会导致耐药感染，这些感染有时难以治疗，甚至无法治疗。
+
+细菌性感染可以预防吗？
+
+你可以通过以下方式帮助预防某些细菌性感染：
+
+• 接种预防细菌性感染的疫苗。
+
+• 保持良好的个人卫生习惯。包括经常洗手，并在咳嗽或打喷嚏时遮住口鼻。
+
+• 注意食品安全。
+
+• 清洁并消毒你经常触摸的表面。
+
+• 使用美国环境保护署（EPA）注册的驱虫剂防止蚊虫叮咬。当你外出时，请使用驱虫剂。如果你前往高风险地区，也可能因蚊虫叮咬而感染疾病，此时应穿着长裤、长袖衫和袜子。
+
+• 实行安全性行为。这意味着每次进行肛交、阴道交或口交时都使用乳胶避孕套。如果你或你的伴侣对乳胶过敏，可以使用聚氨酯避孕套。
+
+• 尽量避免与生病的人密切接触。
+
+MeSH：细菌感染
+相关主题：
+  - 抗生素 (https://medlineplus.gov/antibiotics.html)
+  - 肉毒杆菌中毒 (https://medlineplus.gov/botulism.html)
+  - 艰难梭菌感染 (https://medlineplus.gov/cdiffinfections.html)
+  - 弯曲菌感染 (https://medlineplus.gov/campylobacterinfections.html)
+  - 蜂窝织炎 (https://medlineplus.gov/cellulitis.html)
+  - 衣原体感染 (https://medlineplus.gov/chlamydiainfections.html)
+  - 大肠杆菌感染 (https://medlineplus.gov/ecoliinfections.html)
+  - 流感嗜血杆菌感染 (https://medlineplus.gov/haemophilusinfections.html)
+  - 感染控制 (https://medlineplus.gov/infectioncontrol.html)
+  - 莱姆病 (https://medlineplus.gov/lymedisease.html)
+  - 脑膜炎球菌病 (https://medlineplus.gov/meningococcaldisease.html)
+  - 分枝杆菌感染 (https://medlineplus.gov/mycobacterialinfections.html)
+  - 肺炎链球菌感染 (https://medlineplus.gov/pneumococcalinfections.html)
+  - 沙门氏菌感染 (https://medlineplus.gov/salmonellainfections.html)
+  - 金黄色葡萄球菌感染 (https://medlineplus.gov/staphylococcalinfections.html)
+  - 链球菌感染 (https://medlineplus.gov/streptococcalinfections.html)
+  - 破伤风 (https://medlineplus.gov/tetanus.html)
+  - 蜱咬伤 (https://medlineplus.gov/tickbites.html)
+  - 旅行健康 (https://medlineplus.gov/travelershealth.html)
+  - 肺结核 (https://medlineplus.gov/tuberculosis.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+  - 百日咳 (https://medlineplus.gov/whoopingcough.html)
+参见：肉毒杆菌感染；细菌感染；坏死性筋膜炎；Q热
+
+参考文献：
+  - 关于布鲁氏菌病: https://www.cdc.gov/brucellosis/about/
+  - 关于伊丽莎白城菌: https://www.cdc.gov/elizabethkingia/about/
+  - 关于钩端螺旋体病: https://www.cdc.gov/leptospirosis/about/
+  - 关于败血性肉芽肿病: https://www.cdc.gov/melioidosis/about/
+  - 关于坏死性筋膜炎: https://www.cdc.gov/group-a-strep/about/necrotizing-fasciitis.html
+  - 关于铜绿假单胞菌: https://www.cdc.gov/pseudomonas-aeruginosa/about/
+  - 关于Q热: https://www.cdc.gov/q-fever/about/
+  - 关于副溶血性弧菌感染: https://www.cdc.gov/vibrio/about/
+  - 抗酸杆菌（AFB）检测: https://medlineplus.gov/lab-tests/acid-fast-bacillus-afb-tests/
+  - 放线菌病: https://medlineplus.gov/ency/article/000599.htm
+  - 厌氧菌感染: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Anaerobic-Infections.aspx
+  - 抗生素耐药性 - MedlinePlus 健康主题: https://medlineplus.gov/antibioticresistance.html
+  - 抗生素：梅林达普斯健康专题: https://medlineplus.gov/antibiotics.html
+  - 海氏链球菌感染: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Arcanobacterium-Haemolyticum-Infections.aspx
+  - 动脉穿刺: https://medlineplus.gov/ency/article/003422.htm
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 滴虫性阴道炎的护理: https://medlineplus.gov/ency/patientinstructions/000687.htm
+  - 细菌与病毒感染：它们有何不同？: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/expert-answers/infectious-disease/faq-20058098?p=1
+  - 血液培养: https://medlineplus.gov/ency/article/003744.htm
+  - 为父母解释血液培养: https://kidshealth.org/en/parents/labtest3.html
+  - 布鲁氏菌病: https://medlineplus.gov/ency/article/000597.htm
+  - 肠道黏膜钙卫蛋白检测: https://medlineplus.gov/lab-tests/calprotectin-stool-test/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料库：细菌感染: https://clinicaltrials.gov/search?cond=%22Bacterial+Infections%22&aggFilters=status:not%20rec
+  - 临床试验资料库：坏死性筋膜炎: https://clinicaltrials.gov/search?cond=%22Fasciitis,+Necrotizing%22&aggFilters=status:not%20rec
+  - 检测烧伤伯氏菌的补体结合试验: https://medlineplus.gov/ency/article/003520.htm
+  - 十二指肠组织培养: https://medlineplus.gov/ency/article/003730.htm
+  - 赛尔西皮洛病: https://medlineplus.gov/ency/article/000632.htm
+  - 微生物与卫生：梅林达普斯健康专题: https://medlineplus.gov/germsandhygiene.html
+  - 微生物：了解并防范细菌、病毒和感染: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/in-depth/germs/art-20045289?p=1
+  - 革兰氏染色: https://medlineplus.gov/lab-tests/gram-stain/
+  - 革兰氏染色: https://medlineplus.gov/ency/article/007621.htm
+  - 皮肤病变的革兰氏染色: https://medlineplus.gov/ency/article/003760.htm
+  - 组织活检的革兰氏染色: https://medlineplus.gov/ency/article/003453.htm
+  - 淋浴后毛囊炎: https://medlineplus.gov/ency/article/001460.htm
+  - 温泉 Rash（假单胞菌性毛囊炎）: https://skinsight.com/skin-conditions/pseudomonas-folliculitis-hot-tub-folliculitis/?Imiw9cApl=1
+  - 免疫球蛋白血液检测: https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/
+  - 感染控制基础: https://www.cdc.gov/infection-control/about/
+  - 感染控制：梅林达普健康主题: https://medlineplus.gov/infectioncontrol.html
+  - 结核菌素皮肤试验: https://medlineplus.gov/ency/article/003383.htm
+  - 波浪热: https://medlineplus.gov/ency/article/001376.htm
+  - 淋巴结培养: https://medlineplus.gov/ency/article/003737.htm
+  - 淋巴管炎: https://medlineplus.gov/ency/article/007296.htm
+  - 脑膜炎球菌病检测: https://medlineplus.gov/lab-tests/meningococcal-disease-tests/
+  - 嗜血杆菌引起的儿童疾病: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Moraxella-Catarrhalis-A-Common-Cause-of-Childhood-Illnesses.aspx
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections?query=necrotizing-skin-infections%20wingfield
+  - 坏死性软组织感染: https://medlineplus.gov/ency/article/001443.htm
+  - 难辨梭状芽孢杆菌感染: https://medlineplus.gov/ency/article/000679.htm
+  - 奈瑟菌病: https://medlineplus.gov/ency/article/001342.htm
+  - PCR 检测: https://medlineplus.gov/lab-tests/pcr-tests
+  - 胸腔积液革兰染色: https://medlineplus.gov/ency/article/003722.htm
+  - 益生菌：功效与安全性: https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety
+  - 降钙素原检测: https://medlineplus.gov/lab-tests/procalcitonin-test/
+  - 免疫固定电泳血清蛋白电泳检测: https://medlineplus.gov/lab-tests/immunofixation-ife-blood-test/
+  - 鹦鹉热: https://medlineplus.gov/ency/article/000088.htm
+  - 细菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bacterial+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺放线菌病: https://medlineplus.gov/ency/article/000074.htm
+  - 肺部诺卡菌病: https://medlineplus.gov/ency/article/000083.htm
+  - Q 热: https://medlineplus.gov/ency/article/000611.htm
+  - 快速检测: https://medlineplus.gov/lab-tests/rapid-tests/
+  - 老鼠咬伤热: https://medlineplus.gov/ency/article/001348.htm
+  - 呼吸道病原体组合检测: https://medlineplus.gov/lab-tests/respiratory-pathogens-panel/
+  - 斑疹伤寒: https://medlineplus.gov/ency/article/001351.htm
+  - 霍乱血清学检测: https://medlineplus.gov/ency/article/003536.htm
+  - 痢疾（志贺菌感染）: https://kidshealth.org/en/parents/shigella.html
+  - 痢疾: https://medlineplus.gov/ency/article/000295.htm
+  - 咳痰培养: https://medlineplus.gov/lab-tests/sputum-culture/
+  - 粪便革兰染色: https://medlineplus.gov/ency/article/003757.htm
+  - 游泳池肉芽肿: https://medlineplus.gov/ency/article/001357.htm
+  - 都塔里亚病: https://medlineplus.gov/ency/article/000856.htm
+  - 伤腿血清学检测: https://medlineplus.gov/ency/article/003523.htm
+  - 斑疹伤寒: https://medlineplus.gov/ency/article/001363.htm
+  - 沙门氏菌: https://mothertobaby.org/fact-sheets/vibrio-pregnancy/
+  - 什么是微生物？: https://kidshealth.org/en/kids/germs.html
+  - 什么是败血症？: https://www.nigms.nih.gov/education/fact-sheets/Pages/sepsis
+  - 粪便中的白细胞（WBC）: https://medlineplus.gov/lab-tests/white-blood-cell-wbc-in-stool/
+  - 奎淋病: https://www.who.int/en/news-room/fact-sheets/detail/yaws
+  - 奎淋病: https://medlineplus.gov/ency/article/001341.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bacterialinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

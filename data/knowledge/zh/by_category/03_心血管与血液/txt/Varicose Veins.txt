@@ -1,0 +1,61 @@
+静脉曲张
+====
+
+分类：血液、心脏与循环
+概要：痔疮（或蜘蛛痣）是可见于皮肤下的膨胀扭曲的静脉。了解如何防止它们恶化
+
+静脉扩张扭曲，可以在皮肤下看到。它们通常出现在腿部，但也可能在身体的其他部位形成。痔疮就是一种静脉扩张。
+
+你的静脉中有单向瓣膜，帮助血液流向心脏。如果瓣膜较弱或受损，血液可能会逆流并在静脉中积聚。这会导致静脉肿胀，从而引发静脉扩张。
+
+静脉扩张非常常见。如果你年龄较大、女性、肥胖、缺乏运动或有静脉扩张的家族史，风险会更高。在妊娠期间，这种情况也可能更为常见。
+
+医生通常通过体格检查来诊断静脉扩张。有时你可能需要进行额外的检查。
+
+进行锻炼、减肥、休息时抬高双腿、坐着时不交叉双腿可以防止静脉扩张恶化。穿着宽松的衣服并避免长时间站立也有帮助。如果静脉扩张引起疼痛或你不喜欢它们的样子，医生可能会建议进行去除它们的手术。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：静脉曲张
+参见：蜘蛛痣；静脉
+
+参考文献：
+  - 门诊静脉剥脱术: https://www.asds.net/skin-experts/skin-treatments/ambulatory-phlebectomy
+  - 美国皮肤科外科医师学会: https://www.asds.net
+  - 隆起的静脉：如何处理静脉曲张: https://newsinhealth.nih.gov/2019/08/bulging-veins
+  - 慢性静脉功能不全: https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-venous-insufficiency
+  - 临床试验.gov：毛细血管扩张症: https://clinicaltrials.gov/search?cond=%22Telangiectasis%22&aggFilters=status:not%20rec
+  - 临床试验.gov：静脉曲张: https://clinicaltrials.gov/search?cond=%22Varicose+Veins%22&aggFilters=status:not%20rec
+  - 医生查找器（介入放射科医师数据库）: https://www.sirweb.org/doctor-finder/
+  - 寻找皮肤外科医生: https://www.asds.net/find-a-dermatologic-surgeon/advanced/true
+  - 银杏: https://www.nccih.nih.gov/health/horse-chestnut
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 静脉曲张: https://pubmed.ncbi.nlm.nih.gov/?term=%22Varicose+Veins%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 静脉曲张和其他静脉问题-自我护理: https://www.radiologyinfo.org/en/info/Sclerotherapy
+  - 蜘蛛痣: https://www.asds.net/skin-experts/skin-conditions/spider-veins
+  - 毛细血管扩张症: https://medlineplus.gov/ency/article/003284.htm
+  - 毛细血管扩张症（蜘蛛静脉）: https://skinsight.com/skin-conditions/telangiectasia/?Imiw9cApl=1
+  - 精索静脉曲张: https://www.mayoclinic.org/diseases-conditions/varicocele/symptoms-causes/syc-20378771?p=1
+  - 精索静脉曲张: https://medlineplus.gov/ency/article/001284.htm
+  - 精索静脉曲张（给青少年）: https://kidshealth.org/en/teens/varicocele.html
+  - 精索静脉曲张栓塞: https://www.radiologyinfo.org/en/info/Varicocele
+  - 静脉曲张和其他静脉问题-自我护理: https://medlineplus.gov/ency/patientinstructions/000615.htm
+  - 静脉曲张 - 无创治疗: https://medlineplus.gov/ency/article/007395.htm
+  - 静脉剥离术: https://medlineplus.gov/ency/article/002952.htm
+  - 静脉曲张治疗（静脉内消融术）: https://www.radiologyinfo.org/en/info/varicoseabl
+  - 静脉曲张: https://www.nhlbi.nih.gov/health/varicose-veins
+  - 静脉曲张: https://medlineplus.gov/ency/article/001109.htm
+  - 静脉曲张（静脉曲张症）: https://skinsight.com/skin-conditions/varicosities/?Imiw9cApl=1
+  - 静脉曲张 - 您应向医生询问的问题: https://medlineplus.gov/ency/patientinstructions/000256.htm
+  - 静脉曲张与蜘蛛痣: https://womenshealth.gov/a-z-topics/varicose-veins-and-spider-veins
+  - 静脉曲张：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/varicose-veins/diagnosis-treatment/drc-20350649?p=1
+  - 静脉造影 -- 静脉血流检查: https://www.radiologyinfo.org/en/info/venography
+  - 静脉功能不全: https://medlineplus.gov/ency/article/000203.htm
+  - 静脉超声: https://www.radiologyinfo.org/en/info/venousus
+  - 什么是静脉曲张？（供儿童使用）: https://kidshealth.org/en/kids/varicose-veins.html
+  - 为什么一些孕妇会出现静脉曲张？: https://kidshealth.org/en/parents/veins.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/varicoseveins.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

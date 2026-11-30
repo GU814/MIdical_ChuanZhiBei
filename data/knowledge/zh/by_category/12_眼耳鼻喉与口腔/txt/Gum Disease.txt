@@ -1,0 +1,55 @@
+牙周病
+===
+
+又称：牙周病
+分类：口腔与牙齿
+概要：很多成年人患有某种形式的牙周病（也称为牙周炎）。了解最常见的牙龈炎症，即牙龈炎
+
+如果你患有牙龈疾病，你并不孤单。许多美国成年人目前都患有某种形式的牙龈疾病。这种疾病从轻微的牙龈炎症（称为牙龈炎）到牙齿支持组织和骨质严重受损都有可能。在最严重的情况下，可能会导致牙齿脱落。
+
+在牙龈炎中，牙龈会变得红肿，并且容易出血。牙龈炎是一种轻微的牙龈疾病。你通常可以通过每天刷牙和使用牙线以及定期看牙医或牙科卫生师进行清洁来逆转它。未经治疗的牙龈炎可能会发展为牙周炎。如果你患有牙周炎，牙龈会从牙齿上退缩并形成容易感染的空隙。如果不加以治疗，支持牙齿的骨骼、牙龈和结缔组织会被破坏。
+
+NIH：美国国家牙科与颅面研究所
+
+MeSH：牙龈疾病
+参见：牙周病；牙菌斑
+
+参考文献：
+  - 牙龈出血: https://medlineplus.gov/ency/article/003062.htm
+  - ClinicalTrials.gov：牙菌斑: https://clinicaltrials.gov/search?cond=%22Dental+Plaque%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：牙龈疾病: https://clinicaltrials.gov/search?cond=%22Gingival+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：牙周疾病: https://clinicaltrials.gov/search?cond=%22Periodontal+Diseases%22&aggFilters=status:not%20rec
+  - 牙科检查: https://medlineplus.gov/lab-tests/dental-exam/
+  - 糖尿病、牙周病及其他口腔问题: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems
+  - 口腔和牙科健康概览数据: https://www.cdc.gov/nchs/fastats/dental.htm
+  - 查找 AAP 牙周病专科医生: https://www.perio.org/for-patients/find-a-periodontist/
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 牙龈炎: https://www.mayoclinic.org/diseases-conditions/gingivitis/symptoms-causes/syc-20354453?p=1
+  - 牙龈炎: https://medlineplus.gov/ency/article/001056.htm
+  - 牙龈-口腔炎: https://medlineplus.gov/ency/article/001052.htm
+  - 牙龈活检: https://medlineplus.gov/ency/article/003852.htm
+  - 牙周病: https://kidshealth.org/en/teens/gum-disease.html
+  - 牙周病与男性: https://www.perio.org/for-patients/gum-disease-information/gum-disease-and-men/
+  - 牙周病与老年人: https://www.perio.org/for-patients/gum-disease-information/gum-disease-and-older-adults/
+  - 牙周病与其他疾病: https://www.perio.org/for-patients/gum-disease-information/gum-disease-and-other-diseases/
+  - 牙周病与女性: https://www.perio.org/for-patients/gum-disease-information/gum-disease-and-women/
+  - 牙周病事实: https://www.cdc.gov/oral-health/data-research/facts-stats/fast-facts-gum-disease.html
+  - 牙周病信息: https://www.perio.org/for-patients/gum-disease-information/
+  - 牙龈肿胀: https://medlineplus.gov/ency/article/003066.htm
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 种植体周围疾病: https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/peri-implant-diseases/
+  - 牙周（牙龈）疾病: https://www.nidcr.nih.gov/health-info/gum-disease
+  - 牙周（牙龈）疾病: https://www.youtube.com/watch?v=Jcd2sCgFhh4
+  - 牙周治疗和程序: https://www.perio.org/for-patients/periodontal-treatments-and-procedures/
+  - 牙周炎: https://medlineplus.gov/ency/article/001059.htm
+  - 预防感染性心内膜炎小册子: https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf
+  - 牙周病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gingival+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 吸烟、牙周病与牙齿丧失: https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html
+  - 手术牙周程序: https://www.perio.org/for-patients/periodontal-treatments-and-procedures/surgical-procedures/
+  - 战壕口炎: https://medlineplus.gov/ency/article/001044.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gumdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,37 @@
+家族史
+===
+
+分类：遗传与出生缺陷；健康与生活方式
+概要：你的家族史不仅包括绘制家谱，还应了解家族的健康状况。了解更多
+
+你的家族史包括你和近亲的健康信息。家庭成员之间有许多共同因素，包括基因、环境和生活方式。查看这些因素可以帮助你了解自己是否有较高的患病风险，比如心脏病、卒中和癌症。
+
+有家族病史会增加你的患病风险，但这并不意味着你一定会得这种疾病。了解自己有患病风险后，你可以通过采取更健康的生活方式并根据需要进行检查来降低风险。
+
+你可以从与亲戚讨论他们的健康状况开始。绘制家系图并添加相关信息。拥有医疗记录和死亡证明的复印件也很有帮助。
+
+疾病控制与预防中心（CDC）
+
+MeSH：问诊
+相关主题：
+  - 遗传咨询 (https://medlineplus.gov/geneticcounseling.html)
+  - 基因检测 (https://medlineplus.gov/genetictesting.html)
+  - 健康生活 (https://medlineplus.gov/healthyliving.html)
+  - 个人健康记录 (https://medlineplus.gov/personalhealthrecords.html)
+
+参考文献：
+  - 家族健康史简介: https://www.cdc.gov/family-health-history/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：家族史: https://clinicaltrials.gov/search?intr=%22family+history%22&aggFilters=status:not%20rec
+  - 创建家族健康史: https://medlineplus.gov/ency/patientinstructions/000947.htm
+  - 你了解你的家族健康史吗？: https://magazine.medlineplus.gov/article/do-you-know-your-family-health-history
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 遗传、疾病预防和治疗常见问题解答: https://www.genome.gov/FAQ/Genetics-Disease-Prevention-and-Treatment
+  - 美国国家人类基因组研究所: https://www.genome.gov/
+  - 家族史: https://pubmed.ncbi.nlm.nih.gov/?term=%22Medical+History+Taking%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 为什么要知道我的家族病史？：梅林PLUS遗传学: https://medlineplus.gov/genetics/understanding/inheritance/familyhistory
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/familyhistory.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

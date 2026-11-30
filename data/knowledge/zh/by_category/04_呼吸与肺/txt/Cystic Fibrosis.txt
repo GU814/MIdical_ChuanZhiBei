@@ -1,0 +1,80 @@
+囊性纤维化
+=====
+
+又称：CF
+分类：肺与呼吸；遗传与出生缺陷
+概要：胰腺囊性纤维化（CF）是一种遗传性疾病，影响黏液和汗腺。CF的症状和严重程度各异。了解相关事实
+
+囊性纤维化（CF）是一种遗传性疾病，影响黏液和汗腺。它主要影响你的肺、胰腺、肝脏、肠、鼻窦以及生殖器官。CF会导致你的黏液变得浓稠且黏滞。黏液堵塞了肺部，引起呼吸困难，并为细菌生长提供了条件。这可能导致反复的肺部感染和肺部损伤。
+
+CF的症状和严重程度各不相同。有些人从出生起就面临严重的健康问题。其他人则可能有较轻的疾病表现，直到青少年或成年早期才显现出来。有时你可能症状较少，但后来可能会出现更多症状。
+
+CF通过基因、血液和汗液检查等多种检查手段进行诊断。目前尚无治愈CF的方法，但近年来治疗方法有了显著改善。过去，大多数CF患者的死亡发生在儿童和青少年时期。如今，随着治疗的进步，一些患者可以活到四十岁、五十岁甚至更老。治疗方法可能包括胸部物理治疗、营养和呼吸疗法、药物以及运动。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：囊性纤维化
+相关主题：
+  - 肺移植 (https://medlineplus.gov/lungtransplantation.html)
+  - 氧疗 (https://medlineplus.gov/oxygentherapy.html)
+  - 肺康复 (https://medlineplus.gov/pulmonaryrehabilitation.html)
+
+参考文献：
+  - 一种囊性纤维化疗法？基因编辑带来希望: https://www.nhlbi.nih.gov/news/2024/cystic-fibrosis-cure-all-gene-editing-shows-promise
+  - 教师指导：囊性纤维化: https://www.cff.org/intro-cf/teachers-guide-cystic-fibrosis
+  - 关于囊性纤维化: https://www.cff.org/intro-cf/about-cystic-fibrosis
+  - 大学学习辅助措施: https://www.cff.org/support/accommodations-college
+  - 气道清除技术（ACTs）: https://www.cff.org/managing-cf/airway-clearance-techniques-acts
+  - 隐球菌与过敏性支气管肺隐球菌病: https://www.cff.org/managing-cf/aspergillus-and-allergic-bronchopulmonary-aspergillosis
+  - 胸部物理治疗: https://www.cff.org/managing-cf/chest-physical-therapy
+  - 粪便中胰凝乳蛋白酶: https://medlineplus.gov/lab-tests/chymotrypsin-in-stool/
+  - 临床试验.gov：囊性纤维化: https://clinicaltrials.gov/search?cond=%22Cystic+Fibrosis%22&aggFilters=status:not%20rec
+  - 考虑使用鼻饲管喂养: https://www.cff.org/managing-cf/consider-tube-feeding
+  - 囊性纤维化: https://medlineplus.gov/ency/article/000107.htm
+  - 囊性纤维化（CF）: https://www.lung.org/lung-health-diseases/lung-disease-lookup/cystic-fibrosis
+  - 囊性纤维化（CF）呼吸筛查：痰液: https://kidshealth.org/en/parents/cf-screen.html
+  - 囊性纤维化（为家长而设）: https://kidshealth.org/en/parents/cf.html
+  - 囊性纤维化 - 营养: https://medlineplus.gov/ency/article/002437.htm
+  - 囊性纤维化与营养: https://kidshealth.org/en/parents/cf-nutrition.html
+  - 囊性纤维化与妊娠: https://www.marchofdimes.org/find-support/topics/pregnancy/cystic-fibrosis-and-pregnancy
+  - 囊性纤维化与季节性呼吸道疾病：流感、COVID-19 和 RSV: https://www.cff.org/managing-cf/cystic-fibrosis-and-seasonal-respiratory-illnesses-flu-covid-19-and-rsv
+  - 囊性纤维化基金会: https://www.cff.org/
+  - 囊性纤维化研究: https://www.nhlbi.nih.gov/research/cystic-fibrosis
+  - 囊性纤维化相关糖尿病: https://www.cff.org/managing-cf/cystic-fibrosis-related-diabetes
+  - 囊性纤维化：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cystic-fibrosis
+  - 囊性纤维化：产前筛查与诊断: https://www.acog.org/womens-health/faqs/cystic-fibrosis-prenatal-screening-and-diagnosis
+  - 为囊性纤维化患儿提供饮食建议: https://kidshealth.org/en/parents/cystic-fibrosis-dietary-tips.html
+  - 药物研发管线: https://apps.cff.org/trials/pipeline/
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 体适能: https://www.cff.org/managing-cf/fitness
+  - 呼吸困难时如何呼吸: https://medlineplus.gov/ency/patientinstructions/000053.htm
+  - 感染: https://www.cff.org/managing-cf/infections
+  - 管理囊性纤维化: https://www.cff.org/managing-cf
+  - 粘液和痰液的奇迹：保持你健康的黏液: https://newsinhealth.nih.gov/2020/08/marvels-mucus-phlegm
+  - 甲氧西林耐药金黄色葡萄球菌（MRSA）: https://www.cff.org/managing-cf/methicillin-resistant-staphylococcus-aureus-mrsa
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 新生儿囊性纤维化筛查试验: https://medlineplus.gov/ency/article/003409.htm
+  - 新生儿囊性纤维化筛查: https://www.cff.org/intro-cf/newborn-screening-cf
+  - 氧气安全: https://medlineplus.gov/ency/patientinstructions/000049.htm
+  - 体位引流: https://medlineplus.gov/ency/patientinstructions/000051.htm
+  - 囊性纤维化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cystic+Fibrosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺康复：梅林德普健康专题: https://medlineplus.gov/pulmonaryrehabilitation.html
+  - 囊性纤维化患者及其家庭的学校过渡: https://www.cff.org/managing-cf/school-transitions-people-cf-and-their-families
+  - 胰泌素刺激试验: https://medlineplus.gov/ency/article/003892.htm
+  - 粪便弹性蛋白酶: https://medlineplus.gov/lab-tests/stool-elastase/
+  - 汗液电解质检测: https://medlineplus.gov/ency/article/003630.htm
+  - 肺纤维化症汗液测试: https://medlineplus.gov/lab-tests/sweat-test-for-cystic-fibrosis/
+  - 肺纤维化症检测: https://www.cff.org/intro-cf/testing-cf
+  - 带呼吸问题旅行: https://medlineplus.gov/ency/patientinstructions/000066.htm
+  - 粪便中的胰蛋白酶和中性肽酶: https://medlineplus.gov/ency/article/003594.htm
+  - 胰蛋白酶原检测: https://medlineplus.gov/ency/article/003560.htm
+  - 家中使用氧气: https://medlineplus.gov/ency/patientinstructions/000048.htm
+  - 家中使用氧气 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000251.htm
+  - 什么是支气管扩张症？: https://www.nhlbi.nih.gov/health/bronchiectasis
+  - 什么是肺纤维化症？: https://www.nhlbi.nih.gov/health/cystic-fibrosis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cysticfibrosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

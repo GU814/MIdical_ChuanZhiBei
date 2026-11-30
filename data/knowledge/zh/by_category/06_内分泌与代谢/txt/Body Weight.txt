@@ -1,0 +1,134 @@
+体重
+===
+
+分类：食品与营养；代谢问题
+概要：体重是你身体总质量。跟踪体重是检查健康变化的一种方法，但不能告诉你全部情况
+
+体重是什么？
+
+体重是你身体总质量。监测体重可以检查健康状况的变化，但不能告诉你全部的故事。因为你的体重包括肌肉、骨骼、脂肪和水分。此外，日常因素也可能影响你的体重，比如：
+
+• 饮食
+
+• 活动水平
+
+• 压力水平
+
+• 睡眠习惯
+
+• 家族史和遗传学
+
+• 年龄
+
+哪些因素有助于确定健康的体重？
+
+健康的体重不仅仅是体重秤上的数字。它关乎感觉良好、充满活力，并降低患病风险。医护人员可以根据多个因素帮助你确定健康的体重。这些因素包括：
+
+• 体质指数（BMI）。BMI 是衡量你的体重与身高比例的指标。BMI 越高，患某些疾病的风险越高。BMI 不能区分脂肪、肌肉和骨量。它也可能在运动员或肌肉发达的人身上高估体脂，在老年人或肌肉减少的人身上低估体脂。
+
+• 腰围。如果你的大部分体脂集中在腹部（肚脐周围）而不是臀部，你可能有更高的心脏病和2型糖尿病风险。
+
+• 健康史。医护人员在确定你的健康体重时，可能会考虑你患疾病和健康状况的风险因素，例如高胆固醇。
+
+体重范围有哪些？
+
+拥有健康的体重可以降低患某些健康问题的风险。体重过多或过少都会影响健康。体重范围包括：
+
+• 体重过轻。你的体重低于健康标准。
+
+• 正常。你的体重处于健康范围内。
+
+• 超重。你的体重高于健康标准。
+
+• 肥胖。你的体脂高于健康标准。
+
+不同年龄段的体重需求可能不同。对于儿童，体重和生长会根据年龄进行跟踪监测。而对于老年人，保持肌肉和力量至关重要，突然的体重下降应始终由医护人员检查。
+
+如果我突然增重或减重怎么办？
+
+如果未经努力就开始减肥或增重，请咨询医护人员。突然、意外的体重变化可能是某种健康问题的体征。
+
+突然减肥的原因可能包括：
+
+• 甲状腺问题
+
+• 癌症
+
+• 传染性疾病
+
+• 消化系统疾病
+
+• 某些药物
+
+突然增重的原因可能包括：
+
+• 某些药物
+
+• 甲状腺问题
+
+• 心力衰竭
+
+• 肾脏疾病
+
+• 肝脏疾病
+
+我如何维持健康的体重？
+
+维持健康的体重可以改善体能、睡眠和整体健康。请咨询医护人员，了解适合您的健康体重是多少。如果他们建议您增重或减重，可能会将您转介给营养师提供支持。营养师是具有特殊训练的专业人士，可以帮助您学习最佳的饮食方式。
+
+良好的营养和运动有助于减肥。即使是轻微的体重变化也能降低患某些疾病的风险。
+
+在均衡饮食中额外摄入热量并治疗任何潜在的健康问题，可以帮助您增重。
+
+关注您的健康，而不仅仅是秤上的数字。通过日常健康的习惯和自我同情，您可以支持整体健康状况的持久改善。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：体重变化；体重
+相关主题：
+  - 营养不良 (https://medlineplus.gov/malnutrition.html)
+  - 肥胖症 (https://medlineplus.gov/obesity.html)
+  - 儿童肥胖症 (https://medlineplus.gov/obesityinchildren.html)
+  - 体重管理 (https://medlineplus.gov/weightcontrol.html)
+参见：体质指数；超重；体重过轻
+
+参考文献：
+  - 关于身体质量指数（BMI）: https://www.cdc.gov/bmi/about/
+  - 成人体重指数计算器: https://www.cdc.gov/bmi/adult-calculator/index.html
+  - 抗抑郁药与体重增加：是什么原因？: https://www.mayoclinic.org/diseases-conditions/depression/expert-answers/antidepressants-and-weight-gain/faq-20058127?p=1
+  - β阻滞剂是否会导致体重增加？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/beta-blockers/faq-20058385?p=1
+  - 出生体重 - MedlinePlus 健康主题: https://medlineplus.gov/birthweight.html
+  - 体重相关常见问题: https://www.cdc.gov/bmi/faq/
+  - 身体形象与心理健康: https://womenshealth.gov/mental-health/body-image-and-mental-health
+  - 体重指数: https://medlineplus.gov/ency/article/007196.htm
+  - 计算您的BMI: https://www.nhlbi.nih.gov/calculate-your-bmi
+  - 儿童和青少年体重指数类别: https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html
+  - ClinicalTrials.gov: 体重指数: https://clinicaltrials.gov/search?cond=%22Body+Mass+Index%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 体重: https://clinicaltrials.gov/search?cond=%22Body+Weight%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 体重变化: https://clinicaltrials.gov/search?cond=%22Body+Weight+Changes%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 超重: https://clinicaltrials.gov/search?cond=%22Overweight%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肌瘦: https://clinicaltrials.gov/search?cond=%22Thinness%22&aggFilters=status:not%20rec
+  - 快速统计：肥胖与超重: https://www.cdc.gov/nchs/fastats/obesity-overweight.htm
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 生长曲线: https://medlineplus.gov/ency/article/001910.htm
+  - 肥胖与超重的健康风险: https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/health-risks
+  - 健康生活方式促进老年人健康: https://www.eatright.org/health/wellness/healthful-habits/healthy-weights-for-healthy-older-adults
+  - 心脏健康生活 - 争取健康体重: https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-weight
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 超重: https://medlineplus.gov/ency/article/003101.htm
+  - 肥胖与超重: https://kidshealth.org/en/parents/overweight-obesity.html?ref=
+  - 肥胖与超重统计数据: https://www.niddk.nih.gov/health-information/health-statistics/overweight-obesity
+  - 体重: https://pubmed.ncbi.nlm.nih.gov/?term=%22Body+Weight%22%5Bmajr%3Anoexp%5D+OR+%22Body+Weight+Changes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 保持健康体重（针对青少年）: https://kidshealth.org/en/teens/healthy-weight.html
+  - 甲状腺与体重: https://www.thyroid.org/thyroid-and-weight/
+  - 保持健康体重的小贴士: https://www.cdc.gov/healthy-weight-growth/about/tips-for-balancing-food-activity.html
+  - 无法解释的体重减轻: https://www.mayoclinic.org/symptoms/unexplained-weight-loss/basics/definition/SYM-20050700?p=1
+  - 无意中的体重增加: https://medlineplus.gov/ency/article/003084.htm
+  - 无意中的体重减轻: https://medlineplus.gov/ency/article/003107.htm
+  - 超重意味着什么: https://kidshealth.org/en/kids/overweight.html
+  - 我的身高适合什么体重？（针对青少年）: https://kidshealth.org/en/teens/weight-height.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bodyweight.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

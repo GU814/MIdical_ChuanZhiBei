@@ -1,0 +1,120 @@
+化疗
+===
+
+分类：癌症；药物治疗
+概要：化疗可以帮助你对抗癌症的扩散。了解不同类型的化疗及副作用
+
+化疗是什么？
+
+化疗是一种癌症治疗方法。它使用药物来破坏癌细胞。
+
+通常，你的身体会根据需要形成新细胞，替换死亡的旧细胞。癌细胞则不受控制地不断生长。即使不需要，也会生成新的细胞；旧细胞也不按时候死亡。这些多余的细胞可以形成一个称为肿瘤的肿块。化疗通过杀死癌细胞、阻止它们扩散或减缓其生长来起作用。
+
+化疗用于：
+
+• 治疗癌症，治愈癌症，减少复发的机会，或者阻止或减缓其生长。
+
+• 缓解癌症症状，缩小导致疼痛和其他问题的肿瘤。
+
+化疗有哪些副作用？
+
+化疗不仅会破坏癌细胞，还会伤害一些健康细胞，从而引起副作用。
+
+你可能会有很多副作用、一些副作用或完全没有副作用。这取决于你接受的化疗类型和剂量以及你的身体反应。
+
+一些常见的副作用包括：
+
+• 口腔溃疡
+
+• 疲劳
+
+• 恶心和呕吐
+
+• 疼痛
+
+• 脱发
+
+有一些方法可以预防或控制一些副作用。与你的医护人员讨论如何管理它们。化疗结束后，健康细胞通常会恢复，所以大多数副作用会随着时间的推移而消失。
+
+接受化疗时我能期待什么？
+
+你可能在医院、家中、提供者的办公室或医疗诊所接受化疗。你可能会通过口服、注射、外用膏剂、导管（细管）或静脉注射（IV）来获得药物。
+
+你的治疗计划将取决于你患有的癌症类型、使用的化疗药物、治疗目标以及你的身体对药物的反应。
+
+化疗可能单独使用或与其他治疗方法结合使用。你可能会每天、每周或每月接受一次治疗。你可能会在两次治疗之间休息，以便身体有机会生成新的健康细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：抗肿瘤药物 / 治疗用途；肿瘤/药物治疗
+相关主题：
+  - 癌症 (https://medlineplus.gov/cancer.html)
+  - 癌症替代疗法 (https://medlineplus.gov/canceralternativetherapies.html)
+参见：化疗
+
+参考文献：
+  - 癌症药物A-Z列表: https://www.cancer.gov/about-cancer/treatment/drugs
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 贫血：癌症治疗副作用: https://www.cancer.gov/about-cancer/treatment/side-effects/anemia
+  - 出血与瘀伤（血小板减少）和癌症治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising
+  - 癌症疲劳: https://www.cancer.gov/about-cancer/treatment/side-effects/fatigue
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 食物与营养补充剂对癌症治疗的相互作用: https://www.cancer.gov/about-cancer/treatment/cam/patient/dietary-interactions-pdq
+  - 化疗与口腔健康: https://www.nidcr.nih.gov/health-info/cancer-treatments
+  - 中心静脉导管: https://kidshealth.org/en/parents/central-lines.html
+  - 中心静脉导管敷料更换: https://medlineplus.gov/ency/patientinstructions/000156.htm
+  - 中心静脉导管冲洗: https://medlineplus.gov/ency/patientinstructions/000157.htm
+  - 中心静脉导管 - 鞘: https://medlineplus.gov/ency/patientinstructions/000491.htm
+  - 化疗脑病: https://www.mayoclinic.org/diseases-conditions/chemo-brain/symptoms-causes/syc-20351060?p=1
+  - 化疗: https://kidshealth.org/en/kids/chemo.html
+  - 化疗: https://www.cancer.org/cancer/treatment-types/chemotherapy.html
+  - 化疗: https://medlineplus.gov/ency/article/002324.htm
+  - 化疗 - 您应向医生询问什么: https://medlineplus.gov/ency/patientinstructions/000185.htm
+  - 化疗与脱发：治疗期间的预期情况: https://www.mayoclinic.org/tests-procedures/chemotherapy/in-depth/hair-loss/art-20046920?p=1
+  - 化疗与性生活：治疗期间可以进行性活动吗？: https://www.mayoclinic.org/tests-procedures/chemotherapy/expert-answers/chemotherapy-and-sex/faq-20058287?p=1
+  - 化疗与您：癌症患者的支援: https://www.cancer.gov/publications/patient-education/chemo-and-you
+  - 化疗副作用：是否会导致心脏病？: https://www.mayoclinic.org/diseases-conditions/cancer/expert-answers/chemotherapy-side-effects/faq-20058319?p=1
+  - 用于治疗癌症的化疗: https://www.cancer.gov/about-cancer/treatment/types/chemotherapy
+  - 降胆固醇药物可能帮助保护淋巴瘤化疗期间的心脏: https://www.cancer.gov/news-events/cancer-currents-blog/2023/lymphoma-statin-reduces-chemo-heart-damage
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：癌症化疗: https://clinicaltrials.gov/search?cond=cancer&intr=chemotherapy&aggFilters=status:not%20rec
+  - 治疗期间的便秘: https://www.cancer.gov/about-cancer/treatment/side-effects/constipation
+  - 治疗期间的腹泻: https://www.cancer.gov/about-cancer/treatment/side-effects/diarrhea
+  - 治疗期间的饮食建议：癌症治疗前、中、后: https://www.cancer.gov/publications/patient-education/eating-hints
+  - 治疗期间的水肿: https://www.cancer.gov/about-cancer/treatment/side-effects/edema
+  - 口服化疗的获取: https://www.cancer.org/cancer/treatment-types/chemotherapy/oral-chemotherapy.html
+  - 局部化疗的获取: https://www.cancer.org/cancer/treatment-types/chemotherapy/topical-chemotherapy.html
+  - 脱发（脱发）和癌症治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/hair-loss
+  - 植入式鞘: https://kidshealth.org/en/parents/implanted-ports.html
+  - 癌症治疗期间的感染与中性粒细胞减少: https://www.cancer.gov/about-cancer/treatment/side-effects/infection
+  - 血细胞计数低：癌症治疗的副作用: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-treatment/art-20046192?p=1
+  - 白细胞计数低与癌症: https://medlineplus.gov/ency/patientinstructions/000675.htm
+  - 管理癌症相关副作用: https://www.cancer.org/cancer/side-effects.html
+  - 记忆或集中力问题与癌症治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/memory
+  - 中线静脉导管 - 婴儿: https://medlineplus.gov/ency/article/007744.htm
+  - 口腔和咽喉问题：癌症治疗的副作用: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 恶心和呕吐与癌症治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/nausea-vomiting
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 神经问题（周围神经病变）与癌症治疗: https://www.cancer.gov/about-cancer/treatment/side-effects/nerve-problems
+  - 癌症治疗中的非标签药物使用: https://www.cancer.gov/about-cancer/treatment/drugs/off-label
+  - 化疗引起的口腔并发症: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq
+  - 口腔黏膜炎 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000047.htm
+  - 疼痛与癌症: https://www.cancer.gov/about-cancer/treatment/side-effects/pain
+  - 周围插入中心静脉导管（PICC线）: https://kidshealth.org/en/parents/picc-lines.html
+  - 周围插入中心静脉导管 - 冲管: https://medlineplus.gov/ency/patientinstructions/000159.htm
+  - 化疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Antineoplastic+Agents%2Ftherapeutic+use%22%5Bmajr%3Anoexp%5D+OR+%22Neoplasms%2Fdrug+therapy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 化疗和放疗的副作用（供家长参考）: https://kidshealth.org/en/parents/side-effects.html
+  - 癌症治疗期间的皮肤和指甲变化: https://www.cancer.gov/about-cancer/treatment/side-effects/skin-nail-changes
+  - TACE肿瘤治疗: https://www.radiologyinfo.org/en/info/chemoembol
+  - 试一试你的化疗知识: https://medlineplus.gov/ency/quiz/002324_10.htm
+  - 隧道式中心静脉导管: https://kidshealth.org/en/parents/cv-catheters.html
+  - 化疗类型: https://medlineplus.gov/ency/patientinstructions/000910.htm
+  - 尿路和膀胱问题: https://www.cancer.gov/about-cancer/treatment/side-effects/urination-changes
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cancerchemotherapy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

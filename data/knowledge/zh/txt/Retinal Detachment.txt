@@ -1,0 +1,52 @@
+视网膜脱离
+=====
+
+分类：眼与视觉
+概要：视网膜位于眼睛后部。它感知光线并将图像发送到大脑。视网膜脱离是一种紧急情况。了解症状
+
+视网膜是眼睛后部的一层组织，能感知光线并将图像传递给大脑。它提供了阅读、驾驶和看清细节所需的锐利的中央视力。视网膜脱离会将视网膜从正常位置抬起或拉起。这种情况可能发生在任何年龄，但40岁以上的人较为常见。男性比女性更容易发生视网膜脱离，而白种人比非洲裔美国人更易患病。视网膜脱离还可能发生在以下人群中：
+
+• 极度近视
+
+• 在另一只眼睛发生过视网膜脱离
+
+• 有视网膜脱离的家族史
+
+• 进行过白内障手术
+
+• 患有其他眼病或障碍
+
+• 曾受过眼部损伤
+
+症状包括飞蚊症增多，即视野中出现许多“蜘蛛丝”或小点状物，以及/或眼睛中的闪光。还可能感觉视野中有一块“窗帘”遮挡。
+
+视网膜脱离是一种需要立即就医的医疗紧急情况。如果不及时治疗，可能会导致永久性视力丧失。如果你有任何症状，请立即看眼科医生。治疗包括不同类型的手术。
+
+NIH：美国国家眼科研究所
+
+MeSH：视网膜脱离
+相关主题：
+  - 视网膜疾病 (https://medlineplus.gov/retinaldisorders.html)
+
+参考文献：
+  - ClinicalTrials.gov: 视网膜脱离: https://clinicaltrials.gov/search?cond=%22Retinal+Detachment%22&aggFilters=status:not%20rec
+  - 复杂视网膜脱离: https://www.asrs.org/patients/retinal-diseases/34/complex-retinal-detachment
+  - 视网膜脱离: https://www.aao.org/eye-health/diseases/detached-torn-retina
+  - 散瞳滴眼液: https://www.aapos.org/glossary/dilating-eye-drops
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 寻找眼科医师: https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor
+  - 视网膜飞蚊症: https://skinsight.com/skin-conditions/flashes-and-floaters/?Imiw9cApl=1
+  - 眼内漂浮物: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 视网膜脱离: https://pubmed.ncbi.nlm.nih.gov/?term=%22Retinal+Detachment%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 视网膜脱离: https://medlineplus.gov/ency/article/001027.htm
+  - 视网膜脱离: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment
+  - 视网膜脱离修复: https://medlineplus.gov/ency/article/002960.htm
+  - 视网膜脱离修复系列: https://medlineplus.gov/ency/presentations/100132_1.htm
+  - 玻璃体脱离: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/vitreous-detachment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/retinaldetachment.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

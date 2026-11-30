@@ -1,0 +1,61 @@
+医学研究的理解
+=======
+
+分类：社会与家庭问题；个人健康问题
+概要：似乎每天都有关于新医学研究结果的报道。了解如何评估医学发现
+
+几乎每天，医学研究的新发现都会发表在科学期刊上。这些期刊文章常常成为新闻报道的来源。它们可以是帮助你管理健康的重要工具。但理解它们并知道它们对你生活意味着什么并不总是那么容易。例如：
+
+• 你听到的研究可能无法解释它在整个大图景中的位置。
+
+• 有时一项研究的结果似乎与另一项研究的结果相矛盾。那可能是因为这些研究的设计不同，提出的问题也不同。新闻报道通常不会解释这一点。
+
+• 有时研究规模很小，研究人员需要进行更多的研究来确认结果。但关于这些小型研究的新闻报道可能不会突出这一点。
+
+因此，在阅读或听取新医学发现报告时仔细思考是很重要的。这里有一些问题可以帮助你评估这些信息：
+
+• 研究是在动物身上还是人类身上进行的？在动物身上获得某些结果并不意味着你在人类身上也会得到同样的结果。
+
+• 研究对象是否与你相似，例如年龄、种族或性别？
+
+• 研究规模有多大？较大的研究可能会比小型研究获得更可靠的结果。
+
+• 研究持续了多久？例如，测试药物的研究需要足够长的时间来显示长期的益处或风险。
+
+• 这是什么类型的研究所？尤其是随机对照试验的临床试验能最清楚地表明某种治疗方法在人类中的有效性和安全性。在随机对照试验中，研究对象会被随机分配到接受不同治疗的不同组别，这有助于防止结果的偏见。
+
+• 研究是在哪里进行的？
+
+• 如果正在测试一种新疗法，它的副作用是什么？它们有多常见？
+
+• 研究结果与之前的研究相比如何？如果新研究的结果不同，那么需要更多的研究来确认这些结果。
+
+• 谁资助了这项研究？有时资助研究的人如果研究得到某些结果可能会从中获得经济利益。
+
+• 谁在报告结果？他们是否有某种偏见？
+
+了解新的医学发现是有帮助的，但保持一些怀疑态度也是好的。下次当你听到有关重大医学突破的消息时，不妨考虑以下几个问题。
+
+MeSH：医学研究；健康知识、态度与行为
+相关主题：
+  - 评估健康信息 (https://medlineplus.gov/evaluatinghealthinformation.html)
+参见：医学研究
+
+参考文献：
+  - 成为公民科学家：帮助研究人员解决令人困惑的问题: https://newsinhealth.nih.gov/2023/11/be-citizen-scientist
+  - 临床研究: https://www.nichd.nih.gov/health/clinical-research
+  - 临床研究常见问题解答: https://www.genome.gov/FAQ/Clinical-Research
+  - ClinicalTrials.gov 术语表: https://clinicaltrials.gov/ct2/about-studies/glossary
+  - 基础科学发现：一个完美而又不完美的过程: https://newsinhealth.nih.gov/2020/10/discoveries-basic-science
+  - 了解科学：如何理解科学期刊文章: https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/overview
+  - 美国国家人类基因组研究所: https://www.genome.gov/
+  - 美国国家医学图书馆: https://www.nlm.nih.gov/
+  - 医学研究的理解: https://pubmed.ncbi.nlm.nih.gov/?term=Biomedical+Research%5Bmajr%5D+AND+Health+Knowledge%2C+Attitudes%2C+Practice%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+5+years%22+%5Bedat%5D&sort=date
+  - 一些常见缩写: https://medlineplus.gov/appendixb.html
+  - 医学词汇理解教程：来自国家医学图书馆: https://medlineplus.gov/medwords/medicalwords.html
+  - 词根和它们的含义: https://medlineplus.gov/appendixa.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/understandingmedicalresearch.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

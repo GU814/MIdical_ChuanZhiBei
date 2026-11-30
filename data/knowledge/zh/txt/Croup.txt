@@ -1,0 +1,31 @@
+急性喉气管支气管炎（哮吼）
+=============
+
+又称：Spasmodic croup 喉痉挛；Viral croup 病毒性喉炎
+分类：儿童与青少年；肺与呼吸
+概要：喉炎症状包括呼吸困难、犬吠样咳嗽和声音嘶哑。儿童风险最高。了解更多关于喉炎的信息
+
+急性喉气管支气管炎（哮吼）是声带（喉）和气管的炎症，会导致呼吸困难、犬吠样咳嗽和声音嘶哑。病因通常是病毒，常见为副流感病毒。其他原因包括过敏和胃酸反流。
+
+哮吼通常开始时像普通感冒一样。但随后声带和气管会肿胀，导致声音嘶哑和咳嗽。还可能出现发热以及呼吸时发出高音调的声音。症状通常在夜间加重，持续约三到五天。6个月至3岁之间的儿童患哮吼的风险最高，他们也可能出现更严重的症状。哮吼在秋季和冬季更为常见。
+
+大多数病毒性哮吼病例较轻，可以在家治疗。但偶尔哮吼会变得严重，影响孩子的呼吸。如果你担心孩子的呼吸情况，请立即联系医护人员。
+
+MeSH：急性喉气管支气管炎（哮吼）
+
+参考文献：
+  - 呼吸道合胞病毒（HPIVs）简介: https://www.cdc.gov/parainfluenza/about/
+  - ClinicalTrials.gov：喉炎: https://clinicaltrials.gov/search?cond=%22Croup%22&aggFilters=status:not%20rec
+  - 急性喉气管支气管炎（哮吼）: https://medlineplus.gov/ency/article/000959.htm
+  - 急性喉气管支气管炎（哮吼）: https://www.mayoclinic.org/diseases-conditions/croup/symptoms-causes/syc-20350348?p=1
+  - 喉炎（犬吠样咳嗽）: https://kidshealth.org/en/parents/croup.html
+  - 喉炎出院指导: https://medlineplus.gov/ency/patientinstructions/000994.htm
+  - 幼儿喉炎: https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Croup-Treatment.aspx
+  - 喉炎: https://medlineplus.gov/ency/article/001385.htm
+  - 呼吸道合胞病毒感染: https://medlineplus.gov/ency/article/001370.htm
+  - 急性喉气管支气管炎（哮吼）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Croup%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/croup.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

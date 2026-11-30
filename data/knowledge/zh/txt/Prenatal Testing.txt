@@ -1,0 +1,90 @@
+产前检查
+====
+
+分类：妊娠与生殖；遗传与出生缺陷；诊断检查；女性生殖系统
+概要：了解孕期检测如何在怀孕期间检查你和宝宝的健康状况。有些测试是常规的，有些则是针对高风险女性的
+
+什么是产前检查？
+
+产前检查在宝宝出生前提供关于胎儿健康的信息。孕期的一些常规检查也会检查你的健康状况。产前检查可能会使用你的血液、尿液或阴道、宫颈、直肠的液体样本。
+
+有些健康问题可以在宝宝出生前得到治疗，因此及早发现它们很重要。即使无法治疗，提前了解这些问题也有帮助。这样你就有时间了解这些情况并为宝宝出生后可能面临的挑战做好准备。
+
+产前检查用来诊断什么？
+
+在你的第一次产检时，医护人员会检测多种状况，包括血液问题、感染迹象以及是否对风疹（德国麻疹）和水痘有免疫力。
+
+在整个孕期中，你的医护人员可能会建议进行其他检查。有些检查适用于所有孕妇，例如妊娠糖尿病、唐氏综合征和HIV的筛查。
+
+你的医护人员可能会根据以下因素提供其他检查：
+
+• 年龄
+
+• 个人或家族病史
+
+• 民族背景
+
+• 常规检查的结果
+
+产前检查有哪两种类型？
+
+有两种类型的检查：
+
+• 筛查检查用来判断你或你的胎儿是否可能患有某些健康问题。它们会评估风险但不诊断问题。如果你的筛查检查结果异常，并不意味着有问题，只是需要更多信息。医护人员会解释检查结果的意义及可能的下一步行动。你可能需要进一步的诊断检查。
+
+• 诊断检查有助于确定你或你的胎儿是否患有某种健康问题。
+
+是否进行产前检查由你自己决定。你可以与医护人员讨论检查的风险和益处，以及它们能提供哪些信息。然后你可以决定哪些检查适合你。
+
+全国妇女健康信息中心
+
+MeSH：妊娠诊断
+相关主题：
+  - 胎儿健康和发育 (https://medlineplus.gov/fetalhealthanddevelopment.html)
+  - 基因检测 (https://medlineplus.gov/genetictesting.html)
+  - 产前护理 (https://medlineplus.gov/prenatalcare.html)
+参见：羊水穿刺；胎盘绒毛取样；胎儿超声检查
+
+参考文献：
+  - 甲胎蛋白: https://medlineplus.gov/ency/article/003573.htm
+  - 甲胎蛋白（AFP）检测: https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-test/
+  - 羊水穿刺: https://medlineplus.gov/ency/article/003921.htm
+  - 羊水穿刺（羊水检查）: https://medlineplus.gov/lab-tests/amniocentesis-amniotic-fluid-test/
+  - 羊水穿刺系列: https://medlineplus.gov/ency/presentations/100192_1.htm
+  - 血糖测试: https://medlineplus.gov/lab-tests/blood-glucose-test/
+  - 绒毛取样: https://medlineplus.gov/ency/article/003406.htm
+  - 绒毛取样（CVS）: https://medlineplus.gov/lab-tests/chorionic-villus-sampling-cvs/
+  - 绒毛取样系列——正常解剖: https://medlineplus.gov/ency/presentations/100194_1.htm
+  - ClinicalTrials.gov：羊水穿刺: https://clinicaltrials.gov/search?intr=amniocentesis&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：绒毛取样: https://clinicaltrials.gov/search?intr=chorionic+villi+sampling&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：产前超声检查: https://clinicaltrials.gov/search?intr=ultrasound&term=prenatal&aggFilters=status:not%20rec
+  - 囊性纤维化：产前筛查与诊断: https://www.acog.org/womens-health/faqs/cystic-fibrosis-prenatal-screening-and-diagnosis
+  - 21-三体综合征检测: https://medlineplus.gov/lab-tests/down-syndrome-tests/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 胎儿超声心动图: https://medlineplus.gov/ency/article/007340.htm
+  - 胎儿-母体红细胞分布血液检测: https://medlineplus.gov/ency/article/003407.htm
+  - 尿糖测试: https://medlineplus.gov/lab-tests/glucose-in-urine-test/
+  - 核型基因检测: https://medlineplus.gov/lab-tests/karyotype-genetic-test/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 分娩前监测宝宝: https://medlineplus.gov/ency/patientinstructions/000485.htm
+  - 非压力测试: https://medlineplus.gov/lab-tests/nonstress-test/
+  - 颈项透明层测验: https://medlineplus.gov/ency/article/007561.htm
+  - 妇科超声检查: https://www.radiologyinfo.org/en/info/obstetricus
+  - 经皮脐带血采样 - 系列: https://medlineplus.gov/ency/presentations/100196_1.htm
+  - 孕期细胞-free DNA 筛查: https://medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/
+  - 孕期遗传筛查试验: https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests
+  - 孕期检测套餐: https://medlineplus.gov/lab-tests/prenatal-panel/
+  - 孕期检测常见问题: https://kidshealth.org/en/parents/prenatal-tests.html
+  - 妊娠超声 - 系列: https://medlineplus.gov/ency/presentations/100197_1.htm
+  - 产前检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Prenatal+Diagnosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 四联筛查试验: https://medlineplus.gov/ency/article/007311.htm
+  - 红细胞抗体筛查: https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/
+  - Rh 因子血液测试: https://www.mayoclinic.org/tests-procedures/rh-factor/about/pac-20394960?p=1
+  - B群链球菌检测: https://medlineplus.gov/lab-tests/strep-b-test/
+  - 超声妊娠: https://medlineplus.gov/ency/article/003778.htm
+  - 我在怀孕期间可能需要做哪些检查？: https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/tests-needed
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/prenataltesting.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

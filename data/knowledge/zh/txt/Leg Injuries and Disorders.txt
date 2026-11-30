@@ -1,0 +1,85 @@
+下肢损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：下肢损伤和下肢疾病可能影响整个下肢或仅影响其中一部分。了解常见的下肢损伤，如扭伤、拉伤和骨折
+
+你的腿由骨骼、血管、肌肉和其他结缔组织构成。它们对于运动和站立至关重要。运动、跑步、摔倒或事故都可能导致腿部受伤。常见的腿部损伤包括扭伤、拉伤、关节脱位和骨折（broken bones）。
+
+这些损伤可能影响整个腿部，也可能仅限于脚、踝关节、膝关节或髋关节。某些疾病也会导致腿部问题。例如，膝关节骨关节病（knee osteoarthritis），常见于老年人，会引起疼痛和活动受限。腿部血管的问题可能导致静脉曲张或深静脉血栓形成（deep vein thrombosis）。
+
+MeSH：下肢伤情；股骨骨折；下肢长度不等；胫骨骨折；下肢溃疡
+相关主题：
+  - 踝部损伤和疾病 (https://medlineplus.gov/ankleinjuriesanddisorders.html)
+  - 深静脉血栓形成 (https://medlineplus.gov/deepveinthrombosis.html)
+  - 足部损伤和疾病 (https://medlineplus.gov/footinjuriesanddisorders.html)
+  - 髋部损伤和疾病 (https://medlineplus.gov/hipinjuriesanddisorders.html)
+  - 膝关节损伤和疾病 (https://medlineplus.gov/kneeinjuriesanddisorders.html)
+  - 不安腿综合征 (https://medlineplus.gov/restlesslegs.html)
+  - 静脉曲张 (https://medlineplus.gov/varicoseveins.html)
+  - 血管疾病 (https://medlineplus.gov/vasculardiseases.html)
+  - 行走障碍 (https://medlineplus.gov/walkingproblems.html)
+参见：间歇性跛行；下肢抽筋；下肢溃疡
+
+参考文献：
+  - 踝跟腱断裂: https://www.mayoclinic.org/diseases-conditions/achilles-tendon-rupture/symptoms-causes/syc-20353234?p=1
+  - 踝臂指数: https://www.mayoclinic.org/tests-procedures/ankle-brachial-index/about/pac-20392934?p=1
+  - 布朗特病: https://kidshealth.org/en/parents/blount-disease.html
+  - 布朗特病: https://medlineplus.gov/ency/article/001584.htm
+  - O型腿: https://medlineplus.gov/ency/article/001585.htm
+  - O型腿和X型腿: https://www.healthychildren.org/English/health-issues/conditions/orthopedic/Pages/Bowlegs-and-Knock-Knees.aspx
+  - 腿部骨折: https://www.mayoclinic.org/diseases-conditions/broken-leg/symptoms-causes/syc-20370412?p=1
+  - 布尔格病: https://www.mayoclinic.org/diseases-conditions/buergers-disease/symptoms-causes/syc-20350658?p=1
+  - 腓肠肌痉挛: https://medlineplus.gov/ency/article/002066.htm
+  - 间歇性跛行: https://www.mayoclinic.org/diseases-conditions/claudication/symptoms-causes/syc-20370952?p=1
+  - 临床试验：间歇性跛行: https://clinicaltrials.gov/search?cond=%22Intermittent+Claudication%22&aggFilters=status:not%20rec
+  - 临床试验：腿部损伤: https://clinicaltrials.gov/search?cond=%22Leg+Injuries%22&aggFilters=status:not%20rec
+  - 临床试验：肢体长度不等: https://clinicaltrials.gov/search?cond=%22Leg+Length+Inequality%22&aggFilters=status:not%20rec
+  - 临床试验：腿部溃疡: https://clinicaltrials.gov/search?cond=%22Leg+Ulcer%22&aggFilters=status:not%20rec
+  - 临床试验：肌肉痉挛: https://clinicaltrials.gov/search?cond=%22Muscle+Cramp%22&aggFilters=status:not%20rec
+  - 共济外周神经功能障碍: https://medlineplus.gov/ency/article/000791.htm
+  - 股神经功能障碍: https://medlineplus.gov/ency/article/000687.htm
+  - 股骨骨折术后出院指导: https://medlineplus.gov/ency/patientinstructions/000166.htm
+  - 股骨干骨折（大腿骨骨折）: https://www.orthoinfo.org/diseases--conditions/femur-shaft-fractures-broken-thighbone/
+  - 股骨X线检查（给父母）: https://kidshealth.org/en/parents/xray-femur.html
+  - 足踝术语 glossary: https://medlineplus.gov/ency/article/003104.htm
+  - 长高痛（供家长参考）: https://kidshealth.org/en/parents/growing-pains.html
+  - 骺损伤: https://www.niams.nih.gov/health-topics/growth-plate-injuries
+  - 遗传性痉挛性截瘫: https://www.ninds.nih.gov/health-information/disorders/hereditary-spastic-paraplegia
+  - 腿部长度X线检查是如何工作的？（给父母）: https://kidshealth.org/en/parents/xray-leg-length.html
+  - 股外侧肌腱综合征-术后护理: https://medlineplus.gov/ency/patientinstructions/000683.htm
+  - 溃疡自我护理: https://medlineplus.gov/ency/patientinstructions/000742.htm
+  - X型腿: https://medlineplus.gov/ency/article/001263.htm
+  - O形腿（膝外翻）（给父母的）: https://kidshealth.org/en/parents/knock-knees.html
+  - 下肢 CT 扫描: https://medlineplus.gov/ency/article/007348.htm
+  - 腿部延长术系列: https://medlineplus.gov/ency/presentations/100127_1.htm
+  - 腿部长度调整与缩短: https://medlineplus.gov/ency/article/002965.htm
+  - 下肢MRI检查: https://medlineplus.gov/ency/article/007357.htm
+  - 腿或足部截肢: https://medlineplus.gov/ency/article/007365.htm
+  - 腿痛: https://medlineplus.gov/ency/article/003182.htm
+  - 腿部问题: https://familydoctor.org/symptom/leg-problems/
+  - 下肢肿胀: https://www.mayoclinic.org/symptoms/leg-swelling/basics/definition/SYM-20050910?p=1
+  - 淋巴水肿: https://www.mayoclinic.org/diseases-conditions/lymphedema/symptoms-causes/syc-20374682?p=1
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 夜间腿部抽筋: https://www.mayoclinic.org/symptoms/night-leg-cramps/basics/definition/SYM-20050813?p=1
+  - 周围神经病变: https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy
+  - 进行性塌陷足畸形（平足）: https://www.orthoinfo.org/diseases--conditions/posterior-tibial-tendon-dysfunction/
+  - 腿部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tibial+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Femoral+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Leg+Length+Inequality%22%5Bmajr%3Anoexp%5D+OR+%22Leg+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Leg+Ulcer%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胫骨疼痛: https://www.mayoclinic.org/diseases-conditions/shin-splints/symptoms-causes/syc-20354105?p=1
+  - O形腿（膝外翻）（给父母的）: https://kidshealth.org/en/parents/shin-splints.html
+  - 胫骨疼痛自我护理: https://medlineplus.gov/ency/patientinstructions/000654.htm
+  - 骨骼肢体异常: https://medlineplus.gov/ency/article/003170.htm
+  - 运动损伤: https://www.niams.nih.gov/health-topics/sports-injuries
+  - 静脉溃疡（瘀滞性溃疡）: https://skinsight.com/skin-conditions/stasis-ulcer-venous-ulcer/?Imiw9cApl=1
+  - 跟腱综合征: https://medlineplus.gov/ency/article/000792.htm
+  - 血栓静脉炎: https://www.mayoclinic.org/diseases-conditions/thrombophlebitis/symptoms-causes/syc-20354607?p=1
+  - 胫骨骨折: https://www.orthoinfo.org/diseases--conditions/tibia-shinbone-shaft-fractures/
+  - 静脉功能不全: https://medlineplus.gov/ency/article/000203.htm
+  - 静脉溃疡自我护理: https://medlineplus.gov/ency/patientinstructions/000744.htm
+  - X线检查：小腿（胫骨和腓骨）（给父母的）: https://kidshealth.org/en/parents/xray-lower-leg.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/leginjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

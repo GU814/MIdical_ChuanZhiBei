@@ -1,0 +1,56 @@
+贾第虫感染
+=====
+
+分类：感染
+概要：隐孢子虫病是由寄生虫引起的疾病。腹泻是隐孢子虫感染的主要症状。了解哪些人易患此病及治疗方法
+
+贾第虫感染是由贾第虫（Giardia intestinalis）引起的一种疾病。它生活在土壤、食物和水中，也可能存在于被污染的表面上。如果你吞下了这种寄生虫，就会感染。你还会通过与含有人类粪便（排泄物）的性接触而感染。
+
+旅行到贾第虫感染常见的国家、托儿所中的儿童以及饮用未经处理的水的人，感染的风险更高。
+
+腹泻是贾第虫感染的主要症状。其他症状包括：
+
+• 腹胀
+
+• 油腻的大便
+
+• 胃痛
+
+• 上吐下泻或恶心
+
+这些症状可能导致体重下降和体液丢失。有些人完全没有症状。感染的症状通常持续两周到六周。粪便样本检查可以诊断。你往往需要收集几个样本进行检测。医生会使用几种药物来治疗。
+
+预防贾第虫感染的最佳方法是保持良好的卫生习惯，包括经常洗手。你不应该饮用可能被污染的水。在食用前也应削皮或清洗新鲜的水果和蔬菜。
+
+疾病控制与预防中心（CDC）
+
+MeSH：隐孢子虫病
+相关主题：
+  - 饮水 (https://medlineplus.gov/drinkingwater.html)
+  - 寄生虫病 (https://medlineplus.gov/parasiticdiseases.html)
+
+参考文献：
+  - 关于贾第虫病: https://www.cdc.gov/giardia/about/
+  - 关于贾第虫病和宠物: https://www.cdc.gov/giardia/about/about-giardia-and-pets.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 贾第虫病: https://clinicaltrials.gov/search?cond=%22Giardiasis%22&aggFilters=status:not%20rec
+  - 寄生虫病的诊断: https://www.cdc.gov/parasites/testing-diagnosis/
+  - 可能污染自来水的病原体: https://www.cdc.gov/drinking-water/causes/germs-that-can-contaminate-tap-water.html
+  - 贾第虫感染（贾第虫病）: https://www.mayoclinic.org/diseases-conditions/giardia-infection/symptoms-causes/syc-20372786?p=1
+  - 贾第虫感染预防与控制: https://www.cdc.gov/giardia/prevention/
+  - 隐孢子虫病: https://familydoctor.org/condition/giardiasis/
+  - 隐孢子虫病: https://medlineplus.gov/ency/article/000288.htm
+  - 贾第虫病（给父母的）: https://kidshealth.org/en/parents/giardiasis.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 粪便和寄生虫检查: https://medlineplus.gov/lab-tests/ova-and-parasite-test/
+  - 贾第虫感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Giardiasis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 粪便中的虫卵和寄生虫检查: https://medlineplus.gov/ency/article/003756.htm
+  - 肠道寄生虫检验：绳子试验: https://medlineplus.gov/ency/article/003735.htm
+  - 贾第虫感染症状: https://www.cdc.gov/giardia/signs-symptoms/
+  - 贾第虫感染治疗: https://www.cdc.gov/giardia/treatment/
+  - 旅行者用水消毒: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/giardiainfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

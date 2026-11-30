@@ -1,0 +1,133 @@
+口腔癌
+===
+
+分类：癌症；口腔与牙齿
+概要：口腔癌可发生在口腔或咽喉部位，但通常始于舌头和口底。了解常见的口腔癌症状
+
+口腔癌是什么？
+
+口腔癌是指发生在口腔的癌症，属于头颈部癌症的一种。大多数口腔癌是鳞状细胞癌，起源于覆盖口腔、舌头和唇表面的扁平细胞。随着癌症的发展，癌细胞可能会扩散到更深层的组织。
+
+大多数口腔癌与吸烟、大量饮酒或人乳头瘤病毒感染有关。
+
+哪些人更容易患口腔癌？
+
+任何人都可能患上口腔癌，但如果你有以下情况之一，患病风险会更高：
+
+• 使用烟草或大量饮酒。如果你同时使用烟草和大量饮酒，患口腔癌的风险会更高。
+
+• 男性。
+
+• 年龄超过40岁。
+
+• 感染了HPV。
+
+• 有头颈部癌症病史。
+
+• 经常暴露于阳光下（唇癌）。
+
+口腔癌的症状有哪些？
+
+口腔癌的常见症状包括：
+
+• 口腔内的白色或红色斑块
+
+• 无法愈合的嘴唇或口腔溃疡
+
+• 嘴唇或口腔部位出血、疼痛或麻木
+
+• 牙齿松动或假牙不再合适
+
+• 吞咽困难或疼痛
+
+• 颈部肿块
+
+• 耳痛
+
+• 嘴唇或下颌活动受限
+
+• 下颌肿胀
+
+• 咽喉痛或感觉有异物卡在喉咙里
+
+如果你出现上述任何症状超过两周，应去看医护人员或牙医。口腔癌可能迅速扩散，早期发现非常重要。
+
+如何诊断口腔癌？
+
+为了确定是否患有口腔癌，医护人员可能会使用以下方法：
+
+• 对嘴唇和口腔进行体格检查。
+
+• 内窥镜检查。
+
+• 通过活检或其他程序从唇部或口腔收集细胞。这些细胞会在显微镜下观察以判断是否异常。
+
+• 影像学检查。
+
+口腔癌的治疗方法有哪些？
+
+口腔癌的治疗包括手术、放射治疗或两者结合。手术后，有些人还需要化疗来杀死残留的癌细胞。
+
+口腔癌可以预防吗？
+
+你可以采取以下措施来帮助预防口腔癌：
+
+• 不吸烟
+
+• 限制饮酒或完全不饮酒
+
+• 定期进行口腔检查
+
+NIH：美国国家癌症研究所
+
+MeSH：口腔恶性肿瘤
+相关主题：
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+  - 唾液腺癌 (https://medlineplus.gov/salivaryglandcancer.html)
+  - 咽喉癌 (https://medlineplus.gov/throatcancer.html)
+参见：口腔癌；舌头癌
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 癌症统计事实：口腔和咽部癌: https://seer.cancer.gov/statfacts/html/oralcav.html
+  - 儿童口腔癌: https://www.cancer.gov/types/head-and-neck/patient/child/oral-cavity-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：口咽肿瘤: https://clinicaltrials.gov/search?cond=%22Mouth+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：舌部肿瘤: https://clinicaltrials.gov/search?cond=%22Tongue+Neoplasms%22&aggFilters=status:not%20rec
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 口腔和唇部癌一般信息: https://www.cancer.gov/types/head-and-neck/patient/adult/lip-mouth-treatment-pdq#_1
+  - 牙龈活检: https://medlineplus.gov/ency/article/003852.htm
+  - 口腔癌和口咽癌主要统计数据: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/key-statistics.html
+  - 白色念珠病: https://medlineplus.gov/ency/article/001046.htm
+  - 口腔和颈部放疗后出院须知: https://medlineplus.gov/ency/patientinstructions/000058.htm
+  - 口腔癌: https://www.mayoclinic.org/diseases-conditions/mouth-cancer/symptoms-causes/syc-20350997?p=1
+  - 口腔干燥或浓稠唾液: https://www.cancer.org/cancer/side-effects/eating-problems/dry-mouth.html
+  - 口腔肿物: https://www.merckmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/mouth-growths
+  - 口腔溃疡和疼痛: https://www.cancer.org/cancer/side-effects/eating-problems/mouth-sores.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 口腔癌: https://www.nidcr.nih.gov/health-info/oral-cancer
+  - 口腔癌: https://medlineplus.gov/ency/article/001035.htm
+  - 口腔癌检查: https://www.nidcr.nih.gov/sites/default/files/2020-09/oral-cancer-exam.pdf
+  - 口腔癌事实: https://oralcancerfoundation.org/facts/
+  - 口腔（口）和口咽（喉）癌: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer.html
+  - 口腔和鼻咽癌筛查: https://www.cancer.gov/types/head-and-neck/patient/oral-screening-pdq#section/all
+  - 口腔癌和口咽癌病因、风险因素及预防: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/causes-risks-prevention.html
+  - 口腔、咽部、梨状窝和喉部癌预防: https://www.cancer.gov/types/head-and-neck/patient/oral-prevention-pdq#section/all
+  - 口腔、头颈部病理学: https://myoms.org/what-we-do/oral-head-and-neck-pathology/
+  - 口咽病变活检: https://medlineplus.gov/ency/article/003850.htm
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 口腔癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mouth+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 吞咽问题: https://www.cancer.org/cancer/side-effects/eating-problems/swallowing-problems.html
+  - 舌头活检: https://medlineplus.gov/ency/article/003849.htm
+  - 舌头癌: https://www.mayoclinic.org/diseases-conditions/tongue-cancer/symptoms-causes/syc-20378428?p=1
+  - 不同分期口腔癌的治疗选择: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/treating/oral-cavity-options-by-stage.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/oralcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

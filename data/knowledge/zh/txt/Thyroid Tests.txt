@@ -1,0 +1,66 @@
+甲状腺检查
+=====
+
+分类：内分泌系统；诊断检查
+概要：甲状腺是一个位于颈部的腺体，产生激素。了解医生用于诊断和监测甲状腺疾病的血液和影像学检查
+
+你的甲状腺位于颈部前方，形似蝴蝶。它会产生激素，控制身体使用能量的方式。这些激素几乎会影响你身体中的每一个器官，并调控许多重要的生理功能。例如，它们会影响你的呼吸、心率、体重、消化和情绪。
+
+甲状腺检查可以评估甲状腺的功能状况，也可以用于诊断和帮助找出甲状腺疾病的病因，如甲亢和甲减。甲状腺检查包括血液检查和影像学检查。
+
+甲状腺的血液检查包括：
+
+• TSH。它测量促甲状腺激素的水平。通常这是医生首先会要求做的检查。
+
+• T3 和 T4。它们分别测量血液中不同甲状腺激素的水平。
+
+• 甲状腺抗体检测。它测量血液中的特定甲状腺抗体（血液中的标记物）。这项测试有助于诊断自身免疫性甲状腺疾病。
+
+影像学检查包括：
+
+• CT 扫描
+
+• 超声检查
+
+• 核医学检查，包括：
+
+• 甲状腺扫描。它使用少量放射性物质来生成甲状腺的图像，显示其大小、形状和位置。可以帮助找出甲亢的原因，并检查甲状腺结节（甲状腺内的肿块）。
+
+• 放射性碘摄取试验或甲状腺摄取试验。它检查甲状腺的功能状况，有助于找出甲亢的原因。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：甲状腺功能检查
+参见：甲状腺功能检测
+
+参考文献：
+  - 抗甲状腺球蛋白抗体检测: https://medlineplus.gov/ency/article/003557.htm
+  - 降钙素试验: https://medlineplus.gov/lab-tests/calcitonin-test/
+  - ClinicalTrials.gov: 甲状腺检查: https://clinicaltrials.gov/search?intr=%22Thyroid+Tests%22&aggFilters=status:not%20rec
+  - 甲状腺细针穿刺抽吸: https://medlineplus.gov/ency/article/003899.htm
+  - 游离T4检测: https://medlineplus.gov/ency/article/003517.htm
+  - 甲状腺检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Thyroid+Function+Tests%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性碘摄取: https://medlineplus.gov/ency/article/003689.htm
+  - 游离T3检测: https://medlineplus.gov/ency/article/003687.htm
+  - T3结合率测试: https://medlineplus.gov/ency/article/003688.htm
+  - TBG血液检测: https://medlineplus.gov/ency/article/003374.htm
+  - 甲状腺抗体: https://medlineplus.gov/lab-tests/thyroid-antibodies/
+  - 甲状腺功能检查: https://www.thyroid.org/thyroid-function-tests/
+  - 甲状腺过氧化物酶抗体: https://medlineplus.gov/ency/article/003556.htm
+  - 甲状腺扫描: https://medlineplus.gov/ency/article/003829.htm
+  - 甲状腺扫描和摄取: https://www.radiologyinfo.org/en/info/thyroiduptake
+  - 甲状腺检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid
+  - 甲状腺检查（为家长提供）: https://kidshealth.org/en/parents/thyroid-tests.html
+  - 甲状腺超声: https://medlineplus.gov/ency/article/003776.htm
+  - 甲状腺素（T4）检测: https://medlineplus.gov/lab-tests/thyroxine-t4-test/
+  - 三碘甲状腺原氨酸（T3）检测: https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/
+  - 促甲状腺激素（TSH）检测: https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/
+  - TSH检测: https://medlineplus.gov/ency/article/003684.htm
+  - 抗甲状腺受体抗体（TSI）检测: https://medlineplus.gov/ency/article/003685.htm
+  - 甲状腺超声: https://www.radiologyinfo.org/en/info/us-thyroid
+  - 互联网不能诊断你的甲状腺问题: https://magazine.medlineplus.gov/article/why-the-internet-cant-diagnose-your-thyroid-problem
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/thyroidtests.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

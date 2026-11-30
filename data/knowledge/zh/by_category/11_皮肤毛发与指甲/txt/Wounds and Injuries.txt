@@ -1,0 +1,100 @@
+创伤和伤口
+=====
+
+又称：创伤性损伤
+分类：皮肤、毛发与指甲；损伤与创伤；安全问题
+概要：切割伤、擦伤、瘀伤和撕裂伤是皮肤或软组织损伤的类型。了解急救提示和应对事故的方法
+
+损伤是指身体受到损害，包括事故、跌倒、撞击、武器等造成的伤害。在美国，每年都有数百万人受伤。这些伤害从轻微到危及生命不等。它们可能发生在工作或玩耍中，室内或室外，开车或过马路时。
+
+伤口是指皮肤或其他组织破裂的损伤，包括割伤、擦伤、划伤和刺伤。它们通常是因为事故造成的，但手术、缝合和缝针也会导致伤口。轻微的伤口通常不严重，但需要清洁。严重的感染性伤口可能需要先进行急救，然后去看医生。如果你的伤口很深、你无法自行闭合、无法止血或清除污垢，或者伤口没有愈合，你也应该寻求帮助。
+
+其他常见的损伤类型包括：
+
+• 动物咬伤
+
+• 淤青
+
+• 烧伤
+
+• 脱位
+
+• 电击伤
+
+• 骨折 (bone)
+
+• 扭伤和拉伤
+
+MeSH：创伤和伤口
+相关主题：
+  - 淤青 (https://medlineplus.gov/bruises.html)
+  - 儿童安全 (https://medlineplus.gov/childsafety.html)
+  - 电击伤 (https://medlineplus.gov/electricalinjuries.html)
+  - 跌倒 (https://medlineplus.gov/falls.html)
+  - 急救 (https://medlineplus.gov/firstaid.html)
+  - 异物 (https://medlineplus.gov/foreignbodies.html)
+  - 安全 (https://medlineplus.gov/safety.html)
+  - 瘢痕 (https://medlineplus.gov/scars.html)
+  - 手术 (https://medlineplus.gov/surgery.html)
+参见：事故；伤害；切伤
+
+参考文献：
+  - 美国红十字会: https://www.redcross.org/
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 咬伤和抓伤（供家长参考）: https://kidshealth.org/en/parents/bites.html
+  - 出血: https://medlineplus.gov/ency/article/000045.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 创伤: https://clinicaltrials.gov/search?cond=%22Lacerations%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 损伤和伤口: https://clinicaltrials.gov/search?cond=%22Wounds+and+Injuries%22&aggFilters=status:not%20rec
+  - 带球囊的闭式引流管: https://medlineplus.gov/ency/patientinstructions/000039.htm
+  - 压迫性损伤: https://medlineplus.gov/ency/article/000024.htm
+  - 切割伤和刺穿伤: https://medlineplus.gov/ency/article/000043.htm
+  - 切割伤和擦伤：急救处理: https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711?p=1
+  - 处理割伤（家长版）: https://kidshealth.org/en/parents/bleeding.html
+  - 诊断性腹腔灌洗 - 系列: https://medlineplus.gov/ency/presentations/100159_1.htm
+  - 电击伤: https://medlineplus.gov/ency/article/000053.htm
+  - 快速统计：意外或非故意伤害: https://www.cdc.gov/nchs/fastats/accidental-injury.htm
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 生殖器损伤: https://medlineplus.gov/ency/article/000044.htm
+  - 枪伤的后续护理: https://medlineplus.gov/ency/patientinstructions/000737.htm
+  - Hemovac 引流管: https://medlineplus.gov/ency/patientinstructions/000038.htm
+  - 伤口愈合的过程: https://medlineplus.gov/ency/patientinstructions/000741.htm
+  - 人类咬伤：自我护理: https://medlineplus.gov/ency/patientinstructions/000736.htm
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 高压氧治疗: https://www.mayoclinic.org/tests-procedures/hyperbaric-oxygen-therapy/about/pac-20394380?p=1
+  - 术后切口护理: https://familydoctor.org/caring-for-your-incision-after-surgery/
+  - 旅行期间的伤害与死亡: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/injury-and-death-during-travel.html
+  - 内出血: https://www.merckmanuals.com/home/injuries-and-poisoning/first-aid/internal-bleeding
+  - 在家缝合或使用缝钉处理切割伤: https://medlineplus.gov/ency/patientinstructions/000498.htm
+  - 擦伤 - 液体敷料: https://medlineplus.gov/ency/patientinstructions/000497.htm
+  - 死亡和伤害的主要原因: https://www.cdc.gov/injury/wisqars/LeadingCauses.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 创伤和伤口: https://pubmed.ncbi.nlm.nih.gov/?term=%22Wounds+and+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 穿刺伤: https://www.foothealthfacts.org/conditions/puncture-wounds
+  - 刺穿伤：急救处理: https://www.mayoclinic.org/first-aid/first-aid-puncture-wounds/basics/art-20056665?p=1
+  - 问答：范斯博士关于抗生素耐药性: https://newsinhealth.nih.gov/2023/10/dr-vance-fowler-antibiotic-resistance
+  - 研究揭示为何某些伤口难以愈合的线索: https://www.niams.nih.gov/newsroom/spotlight-on-research/researchers-uncover-clues-why-some-wounds-dont-heal
+  - 疤痕与伤口: https://www.cancer.org/cancer/side-effects/hair-skin-nails/scars-and-wounds.html
+  - 严重出血：急救处理: https://www.mayoclinic.org/first-aid/first-aid-severe-bleeding/basics/art-20056661?p=1
+  - 皮瓣和植皮术-自我护理: https://medlineplus.gov/ency/patientinstructions/000743.htm
+  - 各州职业伤害、疾病和死亡情况: https://www.bls.gov/iif/state-data.htm
+  - 无菌技术: https://medlineplus.gov/ency/patientinstructions/000119.htm
+  - 胸骨探查或缝合: https://medlineplus.gov/ency/article/007626.htm
+  - 术后感染基础知识: https://www.cdc.gov/surgical-site-infections/about/
+  - 闭合切口伤口护理: https://medlineplus.gov/ency/patientinstructions/000738.htm
+  - 开放切口伤口护理: https://medlineplus.gov/ency/patientinstructions/000040.htm
+  - 手术伤口感染治疗: https://medlineplus.gov/ency/article/007645.htm
+  - 手术缝合线: https://skinsight.com/skin-conditions/surgical-suture/?Imiw9cApl=1
+  - 帮助皮肤自我修复以愈合伤口: https://newsinhealth.nih.gov/2023/10/heal-wound
+  - 在线伤害统计查询与报告系统 - WISQARS: https://wisqars.cdc.gov/
+  - 湿-干敷料更换: https://medlineplus.gov/ency/patientinstructions/000315.htm
+  - 我的急救包里需要什么？: https://familydoctor.org/what-do-i-need-in-my-first-aid-kit/
+  - 什么是痂？: https://kidshealth.org/en/kids/scab.html
+  - 疮口护理中心: https://medlineplus.gov/ency/patientinstructions/000739.htm
+  - 伤口引流培养（给家长）: https://kidshealth.org/en/parents/wound-culture.html
+  - 伤口愈合与护理: https://kidshealth.org/en/teens/wounds.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/woundsandinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

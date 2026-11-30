@@ -1,0 +1,45 @@
+防火安全
+====
+
+又称：防火
+分类：安全问题
+概要：家中火灾可能迅速蔓延。你知道如何在火灾发生时做好准备吗？了解防火安全
+
+预防火灾是消防安全的重要部分。在美国，烹饪是家庭火灾的主要原因。香烟也是一个很大的风险——它们是火灾死亡的首要原因。这里有一些防火建议：
+
+• 炉灶或烤箱开启时不要无人看管
+
+• 不要让儿童在无人监督的情况下使用厨房电器
+
+• 不要在床上吸烟
+
+• 确保您的电器和电线处于良好状态
+
+此外，在发生火灾时做好准备也很重要。确保每层楼和每个卧室都有工作的烟雾报警器。您还应该在每层楼和厨房配备灭火器。制定并练习逃生计划，以防主要出口被阻塞。
+
+MeSH：火灾；安全
+相关主题：
+  - 烧伤 (https://medlineplus.gov/burns.html)
+  - 山火 (https://medlineplus.gov/wildfires.html)
+
+参考文献：
+  - 选择和使用灭火器: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/
+  - 每秒都重要：两条逃生路线: https://www.usfa.fema.gov/downloads/pdf/publications/two_ways_out_infographic.pdf
+  - 火灾安全：保护家庭免受家庭火灾侵害: https://www.healthychildren.org/English/safety-prevention/all-around/pages/Fire-Safety.aspx
+  - 烟花: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks
+  - 烧伤急救: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/fireworkssafetytips.pdf
+  - 高层公寓和住宅楼火灾安全: https://www.usfa.fema.gov/downloads/pdf/publications/high-rise-fire-safety-infographic.pdf
+  - 储物过多与火灾：降低风险: https://content.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/hoardingsafetytips.pdf
+  - 家庭火灾准备检查表: https://www.redcross.org/content/dam/redcross/get-help/pdfs/home-fire/EN_Home-Fire-Safety-Checklist.pdf
+  - 家庭火灾: https://www.ready.gov/home-fires
+  - 氧疗：安全使用氧气: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/oxygen-therapy/using-oxygen-safely
+  - 应对野火: https://www.cdc.gov/wildfires/safety/index.html
+  - 预防家庭火灾: https://kidshealth.org/en/parents/fire.html
+  - 防火安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fires%22%5Bmajr%5D+AND+%22Safety%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 美国消防局: https://www.usfa.fema.gov/
+  - 工作场所火灾安全: https://www.usfa.fema.gov/downloads/pdf/publications/workplace-fire-safety-infographic.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/firesafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

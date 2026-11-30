@@ -1,0 +1,52 @@
+大肠杆菌感染
+======
+
+又称：大肠埃希菌
+分类：感染
+概要：大肠杆菌感染由细菌引起。大肠杆菌感染会让你感到不适。了解大肠杆菌的症状、治疗及其他信息
+
+大肠杆菌是一种生活在你肠道内的细菌。大多数大肠杆菌是无害的。然而，某些类型的大肠杆菌会导致疾病并引发腹泻。其中一种类型会引起旅行者腹泻。最危险的大肠杆菌会导致血便，并且有时会引发肾脏衰竭甚至死亡。这些问题最可能发生在儿童和免疫系统较弱的成人身上。
+
+你可能会通过食用含有大肠杆菌的食物而感染这种细菌。感染的症状包括：
+
+• 恶心或呕吐
+
+• 严重的腹部绞痛
+
+• 水样或非常血性的腹泻
+
+• 疲劳
+
+• 发热
+
+为了预防食物中毒和感染，要妥善处理食物。彻底煮熟肉类，在食用或烹饪水果和蔬菜前将其洗净，并避免饮用未经巴氏杀菌的牛奶和果汁。你也可以通过饮用受人类排泄物污染的游泳池中的水而感染这种疾病。
+
+大多数大肠杆菌感染病例在5到10天内无需治疗即可自行好转。
+
+MeSH：大肠埃希菌感染
+相关主题：
+  - 细菌感染 (https://medlineplus.gov/bacterialinfections.html)
+  - 腹泻 (https://medlineplus.gov/diarrhea.html)
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+
+参考文献：
+  - 大肠埃希菌感染简介: https://www.cdc.gov/ecoli/about/
+  - ClinicalTrials.gov：大肠埃希菌感染: https://clinicaltrials.gov/search?cond=%22Escherichia+coli+Infections%22&aggFilters=status:not%20rec
+  - 大肠埃希菌感染：不仅仅是食物传播: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/E-Coli-Infection-Not-Just-From-Food.aspx
+  - 大肠埃希菌（E. coli）: https://www.foodsafety.gov/print/pdf/node/14?id=e-coli-table
+  - 大肠埃希菌肠炎: https://medlineplus.gov/ency/article/000296.htm
+  - 大肠埃希菌感染：腹泻: https://kidshealth.org/en/parents/ecoli.html
+  - 大肠埃希菌（E. coli）与妊娠: https://mothertobaby.org/fact-sheets/e-coli-pregnancy/
+  - 农业动物: https://www.cdc.gov/healthy-pets/about/farm-animals.html
+  - 生牛肉和食品安全: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/ground-beef-and-food-safety
+  - 儿童溶血性尿毒综合征: https://www.niddk.nih.gov/health-information/kidney-disease/children/hemolytic-uremic-syndrome
+  - 溶血-尿毒综合征: https://medlineplus.gov/ency/article/000510.htm
+  - 如何预防大肠埃希菌感染: https://www.cdc.gov/ecoli/prevention/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 大肠埃希菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Escherichia+coli+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ecoliinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

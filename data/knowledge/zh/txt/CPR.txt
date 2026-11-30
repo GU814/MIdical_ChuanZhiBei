@@ -1,0 +1,92 @@
+心肺复苏术
+=====
+
+又称：Cardiopulmonary resuscitation 心肺复苏
+分类：血液、心脏与循环；损伤与创伤
+概要：心肺复苏（CPR）是在某人心跳或呼吸停止时使用的急救技术。学习它；你可能会挽救生命
+
+什么是CPR？
+
+心肺复苏（CPR）用于当一个人的心脏停止跳动，即心脏骤停，或呼吸停止时。CPR 是一种急救技术，在紧急医疗救助到达之前，它能保持血液和氧气在身体内的流动。
+
+当一个人的心脏停止跳动或呼吸停止时，每一秒都很关键。如果没有治疗，可能会迅速造成永久性脑损伤。如果你知道如何进行心肺复苏，你就能挽救一条生命。
+
+心肺复苏怎么做？
+
+下面的步骤为你提供了一个心肺复苏的一般概述。阅读关于心肺复苏的内容并不等同于实际操作训练。参加一个认证课程是做好应急准备的最佳方式。
+
+开始心肺复苏之前，请检查这个人。拍打他们的肩膀并喊道，“你还好吗？”观察他们是否在正常呼吸。喘息或咕噜声不是正常的呼吸。如果他们没有反应且没有正常呼吸，立即开始下面的步骤。
+
+拨打 911。如果有其他人就在附近，请让他们去打电话，而你开始进行心肺复苏。
+
+派人寻找自动体外除颤器（AED）。自动体外除颤器（AED）是一种可以电击心脏使其恢复正常节律的设备。它会提供逐步的语音指令。在突发性心脏骤停时，AED 尤其有用，即由于电气问题导致心脏意外停止跳动。许多公共场所都有自动体外除颤器。
+
+摆放好这个人。确保他们仰面躺在地上。立即开始心肺复苏。不要等待将他们移到其他表面。
+
+开始胸外按压：
+
+• 将一只手的掌根放在胸部中央，另一只手放在上面。
+
+• 让你的肩膀在双手上方，锁住肘部。
+
+• 直接向下按压，用力且快速，深度约为 2 英寸。
+
+• 以每分钟约 100 到 120 次的节奏按压。
+
+• 在每次按压后让胸部完全回弹。
+
+如果你没有接受过任何心肺复苏培训，你可以对心脏停止跳动的青少年或成人进行仅胸外按压的心肺复苏。仅胸外按压的心肺复苏只使用胸外按压而没有呼吸，以保持血液循环。继续按压直到帮助到达或这个人开始正常呼吸。
+
+如果你接受过心肺复苏（CPR）培训，可以在进行胸外按压的同时给予人工呼吸。每做30次胸外按压后：
+
+• 将头部向后倾斜并抬起下巴以打开气道。
+
+• 按住对方的鼻孔，给予2次呼吸，每次大约1秒。
+
+• 观察胸部是否上升。
+
+一旦AED可用，立即使用。开启AED并遵循语音指示。它会告诉你何时停止胸外按压以及何时给予电击。在停止胸外按压后继续进行CPR。
+
+儿童需要同时进行胸外按压和人工呼吸。单独进行仅手掌按压的心肺复苏不推荐用于儿童。按压深度约为儿童胸部厚度的三分之一。如果AED配有儿童电极片，请使用它们；如果没有，可以使用成人电极片。
+
+以上步骤仅为概要。为了真正做好准备，应参加经认证的心肺复苏课程，并每两年刷新一次培训。许多社区组织、医院、美国心脏协会和美国红十字会都提供此类课程。
+
+MeSH：心肺复苏
+相关主题：
+  - 急救 (https://medlineplus.gov/firstaid.html)
+  - 心脏骤停 (https://medlineplus.gov/suddencardiacarrest.html)
+参见：心肺复苏
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 美国红十字会: https://www.redcross.org/
+  - 呼吸困难急救: https://medlineplus.gov/ency/article/000007.htm
+  - 心肺复苏术（CPR）：急救: https://www.mayoclinic.org/first-aid/first-aid-cpr/basics/art-20056600?p=1
+  - ClinicalTrials.gov：心肺复苏: https://clinicaltrials.gov/search?intr=cardiopulmonary+resuscitation&aggFilters=status:not%20rec
+  - 心肺复苏术: https://medlineplus.gov/ency/article/000010.htm
+  - 心肺复苏（CPR）（给父母的）: https://kidshealth.org/en/parents/cpr.html
+  - CPR - 成人 - 系列: https://medlineplus.gov/ency/presentations/100219_1.htm
+  - CPR - 成人及青春期后儿童: https://medlineplus.gov/ency/article/000013.htm
+  - CPR - 1至8岁儿童 - 系列 -- 检查反应性: https://medlineplus.gov/ency/presentations/100215_1.htm
+  - CPR - 婴儿: https://medlineplus.gov/ency/article/000011.htm
+  - CPR - 婴儿 - 系列: https://medlineplus.gov/ency/presentations/100216_1.htm
+  - CPR - 幼童（1岁至青春期）: https://medlineplus.gov/ency/article/000012.htm
+  - CPR 事实与数据: https://cpr.heart.org/en/resources/cpr-facts-and-stats
+  - 掌握节拍：仅胸外按压CPR: https://www.empoweredtoserve.org/en/community-resources/health-lessons/hands-only-cpr
+  - 仅胸外按压CPR: https://cpr.heart.org/en/cpr-courses-and-kits/hands-only-cpr
+  - 如何进行仅胸外按压CPR: https://www.youtube.com/watch?v=VZqG-tcZvfE
+  - 如何对儿童进行CPR: https://www.youtube.com/watch?v=lXK7IjyhbL0
+  - 如何进行仅胸外按压CPR: https://www.youtube.com/watch?v=6eRwgM2Pa4o
+  - 如何在成人身上使用AED: https://www.youtube.com/watch?v=in8j2Q2z3HE
+  - 如何在儿童和婴儿身上使用AED: https://www.youtube.com/watch?v=yp5gjJa2FxA
+  - 心肌挫伤: https://medlineplus.gov/ency/article/000202.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 心肺复苏术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cardiopulmonary+Resuscitation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 在孕妇身上使用AED: https://www.youtube.com/watch?v=YCEywOo6Wbg
+  - 什么是CPR？: https://cpr.heart.org/en/resources/what-is-cpr
+  - 给予CPR前应采取的措施: https://www.youtube.com/watch?v=ytMPHjwfcrI
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cpr.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

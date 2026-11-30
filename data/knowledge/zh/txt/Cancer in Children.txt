@@ -1,0 +1,103 @@
+儿童癌症
+====
+
+分类：癌症；儿童与青少年
+概要：如果你的孩子被诊断出患有癌症，你将有很多问题需要回答。许多儿童癌症是可以治疗的。了解儿童癌症的相关信息
+
+癌症是一组相关疾病。在所有类型的癌症中，身体的一些细胞开始无限制地分裂并扩散到周围组织。
+
+通常情况下，新细胞会根据需要生成，替代死亡的旧细胞。有时这个过程会出错。当不需要新细胞时它们仍然生成，而旧细胞也不按预期死亡。多余的细胞可以形成肿瘤。肿瘤可以是良性或恶性。良性肿瘤不是癌症。恶性肿瘤是癌症，癌细胞可以扩散到附近组织。它们也可能脱离并扩散到身体的其他部位。
+
+儿童可以在与成人相同的部位患癌症，但也有不同之处。儿童癌症可能突然发生，没有早期症状。某些类型可以经常治愈。最常见的儿童癌症是白血病。其他较为常见的儿童癌症类型包括脑瘤、淋巴瘤和软组织肉瘤。
+
+症状和治疗方法取决于癌症的类型及其发展程度。治疗方法可能包括：
+
+• 手术
+
+• 放射治疗
+
+• 化疗
+
+• 移植，如干细胞移植
+
+• 靶向治疗，即使用药物或其他物质攻击特定癌细胞，同时较少伤害正常细胞
+
+NIH：美国国家癌症研究所
+
+MeSH：新生物
+相关主题：
+  - 儿童脑肿瘤 (https://medlineplus.gov/childhoodbraintumors.html)
+  - 儿童白血病 (https://medlineplus.gov/childhoodleukemia.html)
+  - 神经母细胞瘤 (https://medlineplus.gov/neuroblastoma.html)
+  - 肾母细胞瘤 (https://medlineplus.gov/wilmstumor.html)
+参见：儿童癌症
+
+参考文献：
+  - 帮助儿童理解癌症的指南: https://medlineplus.gov/ency/patientinstructions/000921.htm
+  - 癌症患者中的青少年和年轻成人: https://www.cancer.gov/types/aya
+  - 儿童癌症进展：让个性化治疗成为现实: https://newsinhealth.nih.gov/2023/02/advances-childhood-cancer
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 癌症治疗后的骨骼健康: https://kidshealth.org/en/parents/bones-after-cancer.html
+  - 基础癌症知识: https://kidshealth.org/en/teens/cancer.html
+  - 儿童和青少年癌症: https://www.cancer.gov/types/childhood-cancers/child-adolescent-cancers-fact-sheet
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 儿童癌症幸存者护理: https://www.cancer.gov/about-cancer/coping/survivorship/child-care
+  - 化疗: https://kidshealth.org/en/kids/chemo.html
+  - 儿童肾上腺皮质癌: https://www.cancer.gov/types/adrenocortical/childhood
+  - 儿童癌症: https://www.cancer.org/cancer/childhood-cancer.html
+  - 儿童癌症: https://kidshealth.org/en/parents/cancer.html
+  - 儿童癌症幸存者研究概览: https://www.cancer.gov/types/childhood-cancers/ccss
+  - 未知原发部位儿童恶性肿瘤治疗: https://www.cancer.gov/types/unknown-primary/patient/child-unknown-primary-treatment-pdq
+  - 儿童心脏肿瘤: https://www.cancer.gov/types/cardiac/patient-child-cardiac-treatment-pdq
+  - NUT基因改变的中线结构癌治疗: https://www.cancer.gov/types/midline/patient-child-midline-tract-carcinoma-treatment-pdq
+  - 儿童甲状腺癌治疗: https://www.cancer.gov/types/thyroid/patient/child-thyroid-treatment-pdq
+  - 患有癌症的儿童：父母指南: https://www.cancer.gov/publications/patient-education/guide-for-parents
+  - 儿童临床试验参与知情同意: https://www.cancer.gov/research/participate/clinical-trials/safety#childrens-assent
+  - 儿童癌症中心: https://medlineplus.gov/ency/patientinstructions/000841.htm
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：儿童癌症: https://clinicaltrials.gov/search?cond=neoplasms&aggFilters=ages:child,status:not%20rec
+  - COG成员机构: https://childrensoncologygroup.org/patients-families/member-institutions/
+  - 应对癌症治疗的美容效果: https://kidshealth.org/en/parents/cosmetic-effects.html
+  - 治愈后生育能力的影响（给父母）: https://kidshealth.org/en/teens/deal-with-cancer.html
+  - 批准用于儿童癌症的药物: https://www.cancer.gov/about-cancer/treatment/drugs/childhood-cancer-fda-approved-drugs
+  - 批准用于横纹肌肉瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/rhabdomyosarcoma
+  - 生病时增加热量摄入 - 儿童: https://medlineplus.gov/ency/patientinstructions/000034.htm
+  - 癌症治疗对生育能力的影响（给父母）: https://kidshealth.org/en/parents/cancer-fertility.html
+  - 发现和诊断儿童癌症: https://www.cancer.org/cancer/childhood-cancer/signs-symptoms-diagnosis.html
+  - 儿童非颅内生殖细胞肿瘤概述: https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq#_1
+  - 孩子患癌时寻求支持: https://medlineplus.gov/ency/patientinstructions/000843.htm
+  - 治疗期间及治疗后上学: https://www.cancer.org/cancer/childhood-cancer/going-to-school-during-and-after-cancer-treatment.html
+  - 帮助孩子理解癌症诊断: https://medlineplus.gov/ency/patientinstructions/000844.htm
+  - 儿童癌症与成人癌症的区别: https://medlineplus.gov/ency/patientinstructions/000845.htm
+  - 免疫治疗治疗儿童癌症（给家长）: https://kidshealth.org/en/parents/immunotherapy.html
+  - 儿童癌症治疗的长期效应: https://www.cancer.gov/types/childhood-cancers/late-effects-pdq
+  - 随体变异三体性综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mosaic-variegated-aneuploidy-syndrome
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 儿童其他罕见癌症: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq#_67
+  - 儿童癌症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neoplasms%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问孩子医生关于癌症的问题: https://medlineplus.gov/ency/patientinstructions/000922.htm
+  - 放射治疗: https://kidshealth.org/en/teens/radiation.html
+  - 儿童罕见癌症治疗: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq
+  - 腹部罕见癌症: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq#_61
+  - 胸部罕见癌症: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq#_58
+  - 头颈部罕见癌症: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq#_55
+  - 生殖和泌尿系统罕见癌症: https://www.cancer.gov/types/childhood-cancers/patient/rare-childhood-cancers-pdq#_64
+  - 横纹肌肉瘤: https://medlineplus.gov/ency/article/001429.htm
+  - 化疗和放疗的副作用（供家长参考）: https://kidshealth.org/en/parents/side-effects.html
+  - 儿童颅外生殖细胞瘤分期: https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq#_26
+  - 治疗癌症的类固醇（给家长）: https://kidshealth.org/en/parents/steroid-treatment.html
+  - 家庭支持：孩子患癌症时: https://www.cancer.gov/about-cancer/coping/caregiver-support/parents
+  - 甲状腺癌（给家长）: https://kidshealth.org/en/parents/thyroid-cancer.html
+  - 儿童癌症治疗的长期风险: https://medlineplus.gov/ency/patientinstructions/000849.htm
+  - 颅外生殖细胞瘤治疗概览: https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq#_50
+  - 什么是癌症？: https://kidshealth.org/en/kids/cancer.html
+  - 孩子被诊断为癌症时: https://www.youtube.com/watch?v=vrlyRdierRo&list=PLYKy4VbxNln5V3x2SaWnWG36LKlkFFP8q
+  - 当孩子癌症治疗不再有效时: https://medlineplus.gov/ency/patientinstructions/000852.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cancerinchildren.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

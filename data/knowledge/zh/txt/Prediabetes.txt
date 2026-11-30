@@ -1,0 +1,133 @@
+糖尿病前期
+=====
+
+分类：内分泌系统；糖尿病
+概要：糖尿病前期是指你的血糖水平高于正常但还未达到糖尿病的程度
+
+什么是糖尿病前期？
+
+糖尿病前期意味着你的血糖水平高于正常值，但还没有高到可以被诊断为糖尿病。葡萄糖来自你吃的食物。血液中的过多葡萄糖会随着时间损害你的身体。
+
+如果你有糖尿病前期，你更容易发展成2型糖尿病、心脏病和卒中。但如果你现在做出一些生活方式的改变，你可能能够延缓或预防2型糖尿病的发生。
+
+糖尿病前期的病因是什么？
+
+糖尿病前期通常发生在你的身体对胰岛素有问题时。胰岛素是一种帮助葡萄糖进入细胞提供能量的激素。胰岛素的问题可能是：
+
+• 胰岛素抵抗，一种身体不能有效使用其胰岛素的情况。这使得你的细胞难以从血液中获取葡萄糖，从而导致血糖水平上升。
+
+• 你身体不能产生足够的胰岛素来保持血糖在健康水平
+
+研究人员认为，超重和缺乏规律的身体活动是导致糖尿病前期的主要因素。
+
+谁容易患糖尿病前期？
+
+大约每三个成年人中就有一个患有糖尿病前期。以下人群更容易患病：
+
+• 超重或肥胖
+
+• 年龄在45岁及以上
+
+• 有糖尿病的父母、兄弟或姐妹
+
+• 是非裔美国人、阿拉斯加原住民、美洲原住民、亚裔美国人、西班牙裔/拉丁美洲人、夏威夷原住民或太平洋岛民美国人
+
+• 缺乏体育活动
+
+• 患有高血压和高胆固醇等健康状况
+
+• 有过妊娠糖尿病（妊娠期间的糖尿病）
+
+• 有心脏病或卒中的病史
+
+• 有代谢综合征
+
+• 患有多囊卵巢综合征（PCOS）
+
+糖尿病前期的症状是什么？
+
+大多数患有糖尿病前期的人通常没有症状。
+
+一些患有糖尿病前期的人可能会在腋下或颈部后侧和两侧出现皮肤变暗。他们还可能在这些区域有多个小的皮肤生长物。
+
+如何诊断糖尿病前期？
+
+有几个不同的血液检查可以诊断糖尿病前期。最常见的检查包括：
+
+• 空腹血糖（FPG）测试，在测试时测量你的血糖水平。你需在测试前至少禁食8小时（不进食或饮水）。测试结果以mg/dL（毫克/分升）表示：
+
+• 正常水平为99毫克/分升或以下
+
+• 糖尿病前期为100至125毫克/分升
+
+• 2型糖尿病为126毫克/分升及以上
+
+• 糖化血红蛋白（A1C）测试，在过去三个月内测量你的平均血糖水平。A1C测试结果以百分比表示，百分比越高，说明你的血糖水平越高。
+
+• 正常水平为低于5.7%
+
+• 糖尿病前期为5.7%至6.4%
+
+• 2 型糖尿病的 A1C 超过 6.5%
+
+如果我有糖尿病前期，我会得糖尿病吗？
+
+如果你有糖尿病前期，通过生活方式的改变可能能够延缓或预防2型糖尿病的发生：
+
+• 如果你超重，减轻体重
+
+• 定期进行身体活动
+
+• 遵循健康、低热量饮食计划
+
+在某些情况下，你的医护人员也可能建议使用糖尿病药物。
+
+糖尿病前期可以预防吗？
+
+如果你有患糖尿病前期的风险，通过同样的生活方式改变（减轻体重、规律的身体活动和健康的饮食计划）可能能够防止你患上这种疾病。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：糖尿病前期状态
+相关主题：
+  - A1C（糖化血红蛋白） (https://medlineplus.gov/a1c.html)
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+  - 儿童和青少年糖尿病 (https://medlineplus.gov/diabetesinchildrenandteens.html)
+  - 2型糖尿病 (https://medlineplus.gov/diabetestype2.html)
+  - 如何预防糖尿病 (https://medlineplus.gov/howtopreventdiabetes.html)
+  - 代谢综合征 (https://medlineplus.gov/metabolicsyndrome.html)
+参见：胰岛素抵抗
+
+参考文献：
+  - A1C：MedlinePlus健康主题: https://medlineplus.gov/a1c.html
+  - 关于妊娠前期糖尿病: https://www.heart.org/en/health-topics/diabetes/about-diabetes/about-prediabetes
+  - 了解胰岛素抵抗: https://professional.diabetes.org/sites/default/files/media/All_about_Insulin_Resistance.pdf
+  - 美国糖尿病协会: https://diabetes.org/
+  - 血糖测试: https://medlineplus.gov/lab-tests/blood-glucose-test/
+  - 血糖测试: https://medlineplus.gov/ency/article/003482.htm
+  - ClinicalTrials.gov: 胰岛素抵抗: https://clinicaltrials.gov/search?cond=%22Insulin+Resistance%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：妊娠前期糖尿病状态: https://clinicaltrials.gov/search?cond=%22Prediabetic+State%22&aggFilters=status:not%20rec
+  - 糖尿病并发症和风险: https://www.heart.org/en/health-topics/diabetes/diabetes-complications-and-risks
+  - 糖尿病诊断和检查: https://diabetes.org/about-diabetes/diagnosis
+  - 糖尿病危险因素: https://www.heart.org/en/health-topics/diabetes/understand-your-risk-for-diabetes
+  - 糖尿病检测: https://medlineplus.gov/lab-tests/diabetes-tests/
+  - 糖尿病检测与诊断: https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis
+  - 糖尿病、心脏病及中风: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke
+  - 我患有糖尿病前期吗？: https://doihaveprediabetes.org/take-the-risk-test#/
+  - 非孕期葡萄糖耐量试验: https://medlineplus.gov/ency/article/003466.htm
+  - 如何预防糖尿病：梅林德普健康专题: https://medlineplus.gov/howtopreventdiabetes.html
+  - 胰岛素抵抗与空腹血糖受损: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 糖尿病前期: https://familydoctor.org/condition/prediabetes/
+  - 糖尿病前期: https://medlineplus.gov/ency/patientinstructions/000778.htm
+  - 糖尿病前期——预防2型糖尿病的机会: https://www.cdc.gov/diabetes/prevention-type-2/prediabetes-prevent-type-2.html
+  - 糖尿病前期饮食: https://www.hopkinsmedicine.org/health/wellness-and-prevention/prediabetes-diet
+  - 美国青少年糖尿病前期: https://usdss.cdc.gov/diabetes/spotlight.html
+  - 糖尿病前期: https://pubmed.ncbi.nlm.nih.gov/?term=%22Prediabetic+State%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 前糖尿病的惊人真相: https://www.cdc.gov/diabetes/prevention-type-2/truth-about-prediabetes.html
+  - 控制体重以预防或逆转糖尿病前期: https://doihaveprediabetes.org/reverse-prediabetes/manage-weight
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/prediabetes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

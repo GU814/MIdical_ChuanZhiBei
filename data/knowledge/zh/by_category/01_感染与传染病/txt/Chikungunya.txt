@@ -1,0 +1,42 @@
+基孔肯雅热
+=====
+
+分类：感染
+概要：蚊子传播登革病毒。了解登革热的预防、症状、治疗及其他信息
+
+基孔肯雅热是一种病毒，由传播登革热和寨卡病毒的同一种蚊子传播。偶尔，这种病毒会从怀孕的母亲传给新生儿，通常是在分娩前后。病毒也可能通过接触感染者的血液传播。基孔肯雅热病毒曾在非洲、亚洲、欧洲、印度洋和太平洋、加勒比海以及中南美洲爆发过。
+
+大多数感染基孔肯雅热的人会出现症状，这些症状可能很严重。通常在被感染蚊子叮咬后的3-7天内开始出现症状。最常见的症状是发热和关节疼痛。其他症状可能包括头痛、肌肉疼痛、关节肿胀和皮疹。
+
+大多数人一周左右会感觉好转。然而，在某些情况下，关节疼痛可能会持续数月。更严重疾病的高风险人群包括新生儿、老年人以及患有高血压、糖尿病或心脏病等疾病的人。
+
+血液检查可以确定你是否感染了基孔肯雅热病毒。目前没有治疗这种病毒的药物。多喝水、休息和服用非阿司匹林止痛药可能会让你感觉好些。
+
+在美国，有一种针对高风险成年人的基孔肯雅热疫苗。你也可以通过避免蚊虫叮咬来预防感染或传播该病毒：
+
+• 当你外出时，使用美国环境保护署（EPA）注册的驱蚊剂。请务必按照说明书正确使用驱蚊剂。
+
+• 穿着能够覆盖手臂、腿部和脚部的衣服。
+
+• 待在有空调（门窗关闭）或装有纱窗纱门的地方。
+
+疾病控制与预防中心（CDC）
+
+MeSH：希贡雅热；希贡雅病毒
+相关主题：
+  - 蚊虫叮咬 (https://medlineplus.gov/mosquitobites.html)
+
+参考文献：
+  - About Chikungunya: 关于基孔肯雅热: https://www.cdc.gov/chikungunya/about/
+  - Chikingunya Virus in the United States: 基孔肯雅病毒在美国: https://www.cdc.gov/chikungunya/data-maps/chikungunya-us.html
+  - 基孔肯雅热: https://kidshealth.org/en/parents/chikungunya.html
+  - 基孔肯雅热: https://www.paho.org/en/topics/chikungunya
+  - 希贡雅病毒: https://medlineplus.gov/ency/patientinstructions/000821.htm
+  - ClinicalTrials.gov: Chikungunya Fever: ClinicalTrials.gov：基孔肯雅热: https://clinicaltrials.gov/search?cond=%22Chikungunya+Fever%22&aggFilters=status:not%20rec
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 基孔肯雅热: https://pubmed.ncbi.nlm.nih.gov/?term=%22Chikungunya+virus%22%5Bmajr%3Anoexp%5D+OR+%22Chikungunya+Fever%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chikungunya.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

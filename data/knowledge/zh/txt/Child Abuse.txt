@@ -1,0 +1,48 @@
+儿童虐待
+====
+
+分类：儿童与青少年；损伤与创伤；社会与家庭问题
+概要：儿童虐待可以有多种形式。它可能会造成持久的情感影响。了解儿童虐待
+
+儿童虐待是指对儿童造成伤害的行为或未能保护儿童免受伤害。儿童虐待可以是身体、性或情感上的。忽视，即未能满足儿童的需求，也是一种虐待。
+
+大多数遭受虐待的儿童受到的情感伤害比身体伤害更大。一个被虐待的孩子可能会感到抑郁。他或她可能会退缩、产生自杀念头或变得暴力。年长的孩子可能会吸毒或饮酒、试图逃跑或虐待他人。
+
+儿童虐待是一个严重的问题。如果你怀疑某个孩子正在遭受虐待或被忽视，请拨打警方电话或当地儿童福利机构的电话。
+
+MeSH：儿童虐待
+相关主题：
+  - 儿童性虐待 (https://medlineplus.gov/childsexualabuse.html)
+参见：胁迫；抱摔婴儿综合征；暴力
+
+参考文献：
+  - About Adverse Childhood Experiences: 关于不良童年经历: https://www.cdc.gov/aces/about/
+  - 儿童和青少年暴力相关调查简介: https://www.cdc.gov/violence-against-children/about/
+  - 暴力：如果我现在需要帮助怎么办？: https://kidshealth.org/en/kids/abuse-help.html
+  - 暴力：孩子们需要知道什么: https://kidshealth.org/en/kids/handle-abuse.html
+  - 暴力：你需要了解什么: https://kidshealth.org/en/teens/family-abuse.html
+  - 暴力性头部损伤（摇婴综合征）: https://kidshealth.org/en/parents/shaken.html
+  - 儿童与家庭管理局: https://acf.gov/
+  - 美国儿童和青少年精神病学院: https://www.aacap.org/
+  - 中心疾病控制与预防中心：童年创伤经历（ACEs）: https://www.cdc.gov/vitalsigns/ACEs/
+  - 儿童虐待：隐藏的淤青: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Child-Abuse-The-Hidden-Bruises-005.aspx
+  - 儿童忽视和情感虐待: https://medlineplus.gov/ency/article/007225.htm
+  - 儿童身体虐待: https://medlineplus.gov/ency/article/001552.htm
+  - 儿童创伤: https://www.samhsa.gov/mental-health/trauma-violence/child-trauma
+  - 临床试验网：儿童虐待: https://clinicaltrials.gov/search?cond=%22Child+Abuse%22&aggFilters=status:not%20rec
+  - 儿童虐待和忽视定义: https://www.childwelfare.gov/topics/safety-and-risk/definitions-child-abuse-and-neglect/?top=86
+  - 就诊心理治疗师: https://kidshealth.org/en/teens/therapist.html
+  - 就诊心理治疗师: https://kidshealth.org/en/kids/going-to-therapist.html
+  - 代理梅努舍恩综合征: https://medlineplus.gov/ency/article/001555.htm
+  - 全国儿童虐待与忽视数据系统词汇表: https://acf.gov/sites/default/files/documents/cb/ncands_glossary.pdf
+  - 预防: https://www.childwelfare.gov/topics/prevention/
+  - 儿童虐待: https://pubmed.ncbi.nlm.nih.gov/?term=%22Child+Abuse%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 摇婴综合征: https://medlineplus.gov/ency/article/007578.htm
+  - 什么是儿童虐待和忽视？识别迹象和症状: https://cwlibrary.childwelfare.gov/discovery/delivery/01CWIG_INST:01CWIG/1218592060007651
+  - 什么是摇婴综合征？: https://www.aapos.org/glossary/shaken-baby-syndrome
+  - 青少年页面: https://www.1800runaway.org/youth-teens
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childabuse.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

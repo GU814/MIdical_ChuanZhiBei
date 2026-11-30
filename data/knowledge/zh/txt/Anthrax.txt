@@ -1,0 +1,39 @@
+炭疽
+===
+
+分类：感染
+概要：你不必担心感染炭疽病。我们提供有关炭疽症状、病因、疫苗和治疗方法的信息
+
+炭疽是由炭疽芽孢杆菌引起的一种疾病，这种细菌生活在土壤中。许多人从2001年的生物恐怖袭击中了解到了它。在那次袭击中，有人故意通过美国邮件传播炭疽，导致五人死亡，二十二人患病。
+
+炭疽较为罕见，主要影响牛、羊和山羊等动物，而人类较少受到感染。人们可能通过接触受感染的动物、羊毛、肉类或皮毛而感染炭疽。它可以在人体内引起三种形式的疾病：
+
+• 皮肤型，影响皮肤。如果皮肤有伤口或破损，接触到细菌就会感染。
+
+• 吸入型，影响肺部。吸入细菌孢子后可能会感染。
+
+• 胃肠道型，影响消化系统。食用受感染的肉类后可能会感染。
+
+如果早期诊断，抗生素通常可以治愈炭疽。但许多人直到病情严重才意识到自己感染了炭疽，错过了治疗的最佳时机。预防炭疽的疫苗可用于军人和其他高风险人群。
+
+MeSH：炭疽疫苗；炭疽
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+
+参考文献：
+  - 关于炭疽: https://www.cdc.gov/anthrax/about/index.html
+  - 关于炭疽预防: https://www.cdc.gov/anthrax/prevention/
+  - 炭疽: https://medlineplus.gov/ency/article/001325.htm
+  - 炭疽: https://www.merckmanuals.com/home/infections/bacterial-infections-gram-positive-bacteria/anthrax
+  - 炭疽血液检测: https://medlineplus.gov/ency/article/003534.htm
+  - 炭疽疫苗：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/anthrax.pdf
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：炭疽: https://clinicaltrials.gov/search?cond=%22Anthrax%22&aggFilters=status:not%20rec
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 某些职业中防止炭疽暴露的方法: https://www.cdc.gov/anthrax/prevention/occupational-exposure.html
+  - 炭疽: https://pubmed.ncbi.nlm.nih.gov/?term=%22Anthrax%22%5Bmajr%3Anoexp%5D+OR+%22Anthrax+Vaccines%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/anthrax.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

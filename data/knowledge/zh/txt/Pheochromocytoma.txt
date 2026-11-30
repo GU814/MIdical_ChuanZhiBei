@@ -1,0 +1,60 @@
+嗜铬细胞瘤
+=====
+
+分类：癌症；内分泌系统
+概要：嗜铬细胞瘤是一种罕见的肿瘤。嗜铬细胞瘤通常会导致肾上腺分泌过多激素。这可能导致高血压
+
+嗜铬细胞瘤是一种罕见的肿瘤，通常起源于你的一侧肾上腺的细胞。虽然它们通常是良性的，但嗜铬细胞瘤常导致肾上腺分泌过多激素。这可能会引起高血压，并出现诸如：
+
+• 头痛
+
+• 出汗
+
+• 心跳加速
+
+• 手脚发抖
+
+• 极度苍白
+
+有时嗜铬细胞瘤是另一种称为多发性内分泌腺瘤综合征（MEN）的疾病的组成部分。患有MEN的人常常会有其他类型的癌症和其他激素相关的问题。
+
+医生会通过实验室检查和影像学检查来诊断它。手术是最常见的治疗方法。其他选择包括放射治疗、化疗和靶向疗法。靶向疗法使用药物或其他物质攻击特定的癌细胞，同时较少伤害正常细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：嗜铬细胞瘤
+相关主题：
+  - 肾上腺疾病 (https://medlineplus.gov/adrenalglanddisorders.html)
+
+参考文献：
+  - 关于副神经节瘤和嗜铬细胞瘤: https://www.nichd.nih.gov/health/topics/pheochrom/conditioninfo
+  - 肾上腺切除术: https://medlineplus.gov/ency/article/007437.htm
+  - 肾上腺切除术（腺叶切除）: https://www.sages.org/publications/patient-information/adrenal-gland-removal-adrenalectomy-patient-information-from-sages/
+  - 美国癌症协会: https://www.cancer.org/
+  - 儿茶酚胺血液检测: https://medlineplus.gov/ency/article/003561.htm
+  - 儿茶酚胺检测: https://medlineplus.gov/lab-tests/catecholamine-tests/
+  - 尿液中儿茶酚胺: https://medlineplus.gov/ency/article/003613.htm
+  - 儿童副神经节瘤和嗜铬细胞瘤治疗: https://www.cancer.gov/types/pheochromocytoma/patient/child-pheochromocytoma-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov：嗜铬细胞瘤: https://clinicaltrials.gov/search?cond=%22Pheochromocytoma%22&aggFilters=status:not%20rec
+  - 批准用于治疗嗜铬细胞瘤和副神经节瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/pheochromocytoma-paraganglioma
+  - 寻找内分泌科医生: https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory
+  - 嗜铬细胞瘤和副神经节瘤的一般信息: https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq
+  - 遗传性副神经节瘤-嗜铬细胞瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-paraganglioma-pheochromocytoma
+  - 健康提供者如何诊断嗜铬细胞瘤: https://www.nichd.nih.gov/health/topics/pheochrom/conditioninfo/diagnosed
+  - MIBG显像扫描: https://medlineplus.gov/ency/article/003830.htm
+  - 原发性内分泌肿瘤I型: https://www.niddk.nih.gov/health-information/endocrine-diseases/multiple-endocrine-neoplasia-type-1
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 非综合征型副神经节瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/nonsyndromic-paraganglioma
+  - 嗜铬细胞瘤: https://medlineplus.gov/ency/article/000340.htm
+  - 嗜铬细胞瘤: https://www.mayoclinic.org/diseases-conditions/pheochromocytoma/symptoms-causes/syc-20355367?p=1
+  - 嫌色细胞瘤和副神经节瘤: https://www.nichd.nih.gov/health/topics/pheochrom
+  - 嗜铬细胞瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pheochromocytoma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 嫌色细胞瘤和副神经节瘤的分期: https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq#_26
+  - 嫌色细胞瘤和副神经节瘤的治疗概览: https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq#_50
+  - 嫌色细胞瘤的常见症状是什么？: https://www.nichd.nih.gov/health/topics/pheochrom/conditioninfo/symptoms
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pheochromocytoma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

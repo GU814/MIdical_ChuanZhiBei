@@ -1,0 +1,67 @@
+维生素
+===
+
+分类：食品与营养
+概要：维生素是人体生长发育所必需的物质。人体需要13种维生素；每种都有特定的功能
+
+维生素是人体生长发育所必需的物质。人体需要13种维生素，它们是：
+
+• 维生素 A
+
+• B族维生素（硫胺素、核黄素、烟酸、泛酸、生物素、维生素B-6、维生素B-12和叶酸）
+
+• 维生素 C
+
+• 维生素D
+
+• 维生素 E
+
+• 维生素K
+
+你通常可以从日常饮食中摄取足够的维生素。你的身体还可以自行合成维生素D和维生素K。素食者可能需要补充维生素B12。
+
+每种维生素都有特定的功能。如果你缺乏某些维生素，可能会出现健康问题。例如，如果摄入不足的维生素C，可能会导致贫血。一些维生素可能有助于预防疾病。维生素A可以防止夜盲症。
+
+摄取足够维生素的最佳方式是均衡饮食，多样化食物种类。在某些情况下，你可能需要服用维生素补充剂。最好先咨询医护人员。过量摄入某些维生素可能会引起问题。
+
+MeSH：维生素 / 治疗性使用；微量元素 / 治疗应用
+相关主题：
+  - 抗氧化剂 (https://medlineplus.gov/antioxidants.html)
+  - B族维生素 (https://medlineplus.gov/bvitamins.html)
+  - 钙 (https://medlineplus.gov/calcium.html)
+  - 膳食补充剂 (https://medlineplus.gov/dietarysupplements.html)
+  - 叶酸 (https://medlineplus.gov/folicacid.html)
+  - 中草药 (https://medlineplus.gov/herbalmedicine.html)
+  - 矿物质 (https://medlineplus.gov/minerals.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+  - 维生素A (https://medlineplus.gov/vitamina.html)
+  - 维生素C (https://medlineplus.gov/vitaminc.html)
+  - 维生素D (https://medlineplus.gov/vitamind.html)
+  - 维生素E (https://medlineplus.gov/vitamine.html)
+  - 维生素K (https://medlineplus.gov/vitamink.html)
+
+参考文献：
+  - 维生素能预防心脏病发作吗？: https://www.mayoclinic.org/diseases-conditions/heart-disease/expert-answers/prevent-heart-attack/faq-20058253?p=1
+  - ClinicalTrials.gov：微量营养素: https://clinicaltrials.gov/search?intr=micronutrients&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：维生素: https://clinicaltrials.gov/search?intr=vitamins&aggFilters=status:not%20rec
+  - 健康术语定义：维生素: https://medlineplus.gov/definitions/vitaminsdefinitions.html
+  - 膳食补充剂标签数据库（DSLD）: https://dsld.od.nih.gov/
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 对眼睛有益的食物: https://www.eatright.org/health/wellness/healthful-habits/5-top-foods-for-eye-health
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 非孕妇是否可以服用孕期维生素？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/prenatal-vitamins/faq-20057922?p=1
+  - 孕期维生素为何重要，如何选择: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/prenatal-vitamins/art-20046945?p=1
+  - 维生素: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vitamins%2Ftherapeutic+use%22%5Bmajr%3Anoexp%5D+OR+%22Micronutrients%2Ftherapeutic+use%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 维生素和矿物质补充剂事实单: https://ods.od.nih.gov/factsheets/list-VitaminsMinerals/
+  - 维生素缺乏性贫血: https://www.mayoclinic.org/diseases-conditions/vitamin-deficiency-anemia/symptoms-causes/syc-20355025?p=1
+  - 维生素: https://kidshealth.org/en/kids/vitamin.html
+  - 维生素: https://medlineplus.gov/ency/article/002399.htm
+  - 维生素与矿物质: https://kidshealth.org/en/teens/vitamins-minerals.html
+  - 维生素与矿物质：如何获取所需: https://familydoctor.org/vitamins-and-minerals-how-to-get-what-you-need/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vitamins.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,84 @@
+背痛
+===
+
+又称：背痛；腰痛
+分类：骨骼、关节与肌肉；脑与神经
+概要：下腰痛是指腰部下部疼痛。背痛非常常见，治疗方法根据病因和疼痛类型不同，可能从药物治疗到手术不等
+
+如果你曾经抱怨过“哎呀，背好疼啊！”，你并不孤单。背部疼痛是常见的医学问题之一，每十个人中就有八个人在生命中的某个阶段会经历它。背部疼痛的程度可以从轻微的持续性酸痛到突然的尖锐疼痛不等。
+急性背部疼痛来得突然，通常持续几天到几周。如果背部疼痛持续超过三个月，则称为慢性疼痛。
+
+大多数背部疼痛会自行缓解，尽管这可能需要一段时间。服用非处方止痛药和适当休息可以帮助缓解症状。然而，超过一两天卧床休息可能会使情况变得更糟。
+
+如果你的背部疼痛非常严重或在三天后仍未见好转，你应该联系医护人员。如果你在受伤后出现背部疼痛，也应寻求医疗帮助。
+
+治疗背部疼痛的方法取决于疼痛的类型及其原因，可能包括热敷或冷敷、运动、药物、注射、补充疗法，有时甚至需要手术。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：背痛
+相关主题：
+  - 背部损伤 (https://medlineplus.gov/backinjuries.html)
+  - 保持良好姿势指南 (https://medlineplus.gov/guidetogoodposture.html)
+  - 椎间盘突出 (https://medlineplus.gov/herniateddisk.html)
+  - 疼痛 (https://medlineplus.gov/pain.html)
+  - 坐骨神经痛 (https://medlineplus.gov/sciatica.html)
+  - 椎管狭窄 (https://medlineplus.gov/spinalstenosis.html)
+  - 脊柱损伤和疾病 (https://medlineplus.gov/spineinjuriesanddisorders.html)
+参见：腰痛；背痛
+
+参考文献：
+  - 办公室里可以做的6项锻炼: https://magazine.medlineplus.gov/article/6-exercises-you-can-do-in-your-office
+  - 关于保健目的的按摩疗法，你需要知道的6件事: https://www.nccih.nih.gov/health/tips/things-to-know-about-massage-therapy-for-health-purposes
+  - 你需要了解的关于慢性下背痛和替代疗法的9件事: https://www.nccih.nih.gov/health/tips/things-to-know-about-chronic-low-back-pain-and-complementary-health-approaches
+  - 背痛: https://www.mayoclinic.org/diseases-conditions/back-pain/symptoms-causes/syc-20369906?p=1
+  - 背痛: https://www.niams.nih.gov/health-topics/back-pain
+  - 背痛 - 返回工作: https://medlineplus.gov/ency/patientinstructions/000517.htm
+  - 背痛 - 何时就医: https://medlineplus.gov/ency/article/007494.htm
+  - 背痛与运动: https://medlineplus.gov/ency/patientinstructions/000519.htm
+  - 妊娠期间的背痛: https://www.acog.org/womens-health/faqs/back%20pain%20during%20pregnancy
+  - 妊娠期间的背痛：7个缓解小贴士: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20046080?p=1
+  - 背部手术：何时是个好主意？: https://www.mayoclinic.org/diseases-conditions/back-pain/in-depth/back-surgery/art-20048274?p=1
+  - 一位女性如何通过骑行、普拉提和瑜伽保持活跃: https://magazine.medlineplus.gov/article/biking-pilates-and-yoga-how-one-woman-stays-active
+  - 背痛的脊椎疗法护理: https://medlineplus.gov/ency/patientinstructions/000416.htm
+  - 脊椎疗法：MedlinePlus 健康主题: https://medlineplus.gov/chiropractic.html
+  - ClinicalTrials.gov: 下背痛: https://clinicaltrials.gov/search?cond=%22Low+Back+Pain%22&aggFilters=status:not%20rec
+  - 背痛的认知行为疗法: https://medlineplus.gov/ency/patientinstructions/000415.htm
+  - 硬膜造影（discogram）: https://www.radiologyinfo.org/en/info/discography
+  - 椎体炎: https://medlineplus.gov/ency/article/000993.htm
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 寻找您附近的物理治疗师: https://www.choosept.com/find-a-pt
+  - 改善姿势，为健康加分: https://newsinhealth.nih.gov/2017/08/getting-it-straight
+  - 如何在背痛恶化前进行管理: https://magazine.medlineplus.gov/article/how-to-manage-low-back-pain-before-it-gets-worse
+  - 急性下背痛: https://medlineplus.gov/ency/article/007425.htm
+  - 慢性下背痛: https://medlineplus.gov/ency/article/007422.htm
+  - 下背痛（症状检查流程图）: https://familydoctor.org/symptom/lower-back-pain/
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 腰骶椎X线检查: https://medlineplus.gov/ency/article/003807.htm
+  - MRI与腰痛: https://medlineplus.gov/ency/article/007493.htm
+  - 神经造影术: https://medlineplus.gov/lab-tests/myelography/
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 办公室人体工程学：您的操作指南: https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/office-ergonomics/art-20046169?p=1
+  - 预防腰痛: https://odphp.health.gov/myhealthfinder/healthy-living/safety/prevent-back-pain
+  - 预防：增强体能: https://www.spine.org/KnowYourBack/Prevention/Exercise/Strengthening
+  - 预防：腰痛的最佳治疗方法: https://doctorsthatdo.osteopathic.org/prevention-treatment-pain
+  - 背痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Back+Pain%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 射频神经阻断术: https://www.mayoclinic.org/tests-procedures/radiofrequency-neurotomy/about/pac-20394931?p=1
+  - 腰痛的影像学评估: https://www.spine.org/KnowYourBack/Treatments/Assessment-Tools/Radiographic-Assessment-Back-Pain
+  - 重新训练大脑治疗慢性腰痛: https://newsinhealth.nih.gov/2022/01/retraining-brain-treat-chronic-back-pain
+  - 背部受伤后重返运动: https://medlineplus.gov/ency/patientinstructions/000518.htm
+  - 骶髂关节疼痛-术后护理: https://medlineplus.gov/ency/patientinstructions/000610.htm
+  - 脊髓刺激: https://medlineplus.gov/ency/article/007560.htm
+  - 脊柱注射: https://www.orthoinfo.org/treatment/spinal-injections
+  - 脊柱整复：您需要了解的内容: https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know
+  - 如何在家照顾您的背部: https://medlineplus.gov/ency/article/002119.htm
+  - 用止痛药治疗腰痛: https://medlineplus.gov/ency/patientinstructions/000413.htm
+  - 检验您的腰痛知识: https://medlineplus.gov/ency/quiz/007422_52.htm
+  - 腰部疼痛可能与您的脚有关: https://www.foothealthfacts.org/article/that-pain-in-your-back-could-be-linked-to-your-fee
+  - 压力之下？缓解腰背痛（针灸自我护理）: https://news.va.gov/127174/live-whole-health-200-under-pressure-find-relief-for-low-back-pain/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/backpain.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

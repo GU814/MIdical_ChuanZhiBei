@@ -1,0 +1,100 @@
+骨密度
+===
+
+又称：骨密度
+分类：骨骼、关节与肌肉
+概要：骨密度或骨矿物质密度（BMD）是指你骨骼中的骨矿物质含量。BMD 测试可以衡量骨健康并评估骨折风险
+
+骨密度是什么？
+
+你的骨骼是由活组织构成的。为了保持骨骼强壮，身体会分解旧骨并用新骨替换。但当分解的旧骨多于新骨时，就会导致骨密度下降，也称为骨量减少。骨密度是指骨骼中钙和其他矿物质含量的测量值。含有更多矿物质的骨骼更密集，通常更坚固且骨折的可能性较小。
+
+骨密度下降会使骨骼变弱。在某些情况下，这可能导致骨质疏松症。这是一种疾病，会增加你骨折的风险。如果骨密度不够低，不足以诊断为骨质疏松症，则有时称为骨量减少。
+
+什么因素会导致骨密度下降？
+
+随着年龄增长，你的骨骼会变得不那么密集。其他因素也可能使你更容易失去骨量，例如：
+
+• 有骨质疏松症或低骨量的家族史
+
+• 年轻时没有形成良好的骨量
+
+• 患有某些疾病，如：
+
+• 内分泌疾病
+
+• 某些消化系统疾病
+
+• 类风湿性关节炎
+
+• 某些类型的癌症
+
+• 艾滋病
+
+• 神经性厌食症，一种进食障碍
+
+• 服用某些药物，如：
+
+• 类固醇（激素）
+
+• 抑酸药（治疗胃食管反流病GERD）
+
+• 治疗癫痫的药物
+
+• 吸烟
+
+• 长期大量饮酒
+
+• 缺乏身体活动或长时间卧床休息
+
+并非所有骨量减少的人都会发展成骨质疏松症，但他们患此病的风险更高。
+
+有没有检查可以测量我的骨骼健康？
+
+骨密度扫描是衡量骨骼健康的最佳方法。它将你的骨密度或骨量与同你年龄和性别的健康人的骨密度进行比较。它可以显示：
+
+• 你是否有低骨密度
+
+• 你是否患有骨质疏松症，这是一种使骨骼变弱的疾病
+
+• 你骨折的风险
+
+• 你的骨质疏松症治疗是否有效
+
+我如何保持骨骼强壮？
+
+为了帮助保持骨骼强壮并预防骨质疏松症，最好的方法是摄入富含钙和维生素D的健康饮食。定期进行身体活动、限制饮酒和不吸烟也有帮助。在某些情况下，医护人员可能会开处方药物来预防骨质疏松症。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：骨密度
+相关主题：
+  - 骨折 (https://medlineplus.gov/fractures.html)
+  - 骨质疏松症 (https://medlineplus.gov/osteoporosis.html)
+参见：骨质疏松；低骨量
+
+参考文献：
+  - 骨密度扫描: https://medlineplus.gov/lab-tests/bone-density-scan/
+  - 骨矿物质密度测试: https://medlineplus.gov/ency/article/007197.htm
+  - 骨矿物质密度测试：数字含义: https://www.niams.nih.gov/health-topics/bone-mineral-density-tests-what-numbers-mean
+  - 乳腺癌与骨质疏松: https://www.endocrine.org/patient-engagement/endocrine-library/breast-cancer-and-bone-loss
+  - 卡穆里-恩格尔曼病：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/camurati-engelmann-disease
+  - ClinicalTrials.gov：骨密度: https://clinicaltrials.gov/search?cond=%22Bone+Density%22&aggFilters=status:not%20rec
+  - 促进骨骼健康的运动: https://www.niams.nih.gov/health-topics/exercise-your-bone-health
+  - HIV与骨质疏松: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-osteoporosis
+  - 儿童与他们的骨骼: https://www.niams.nih.gov/health-topics/kids-and-their-bones
+  - 骨质减少: https://www.bonehealthandosteoporosis.org/patients/diagnosis-information/bone-density-examtesting/low-bone-density/
+  - 更年期与骨质流失: https://www.endocrine.org/patient-engagement/endocrine-library/menopause-and-bone-loss
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 低骨量: https://familydoctor.org/condition/osteopenia/
+  - 早产儿骨质疏松 - 轻度: https://medlineplus.gov/ency/article/007231.htm
+  - 骨质疏松症: https://www.niams.nih.gov/health-topics/osteopetrosis
+  - 骨质疏松症: https://www.endocrine.org/patient-engagement/endocrine-library/osteoporosis
+  - 骨密度: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bone+Density%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是骨丢失的原因？: https://medlineplus.gov/ency/patientinstructions/000506.htm
+  - 您的骨质疏松风险是什么？: https://medlineplus.gov/ency/quiz/000506_1.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bonedensity.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

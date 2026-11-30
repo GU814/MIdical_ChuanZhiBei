@@ -1,0 +1,309 @@
+.page {
+  min-height: 100vh;
+  background: #f7f4ef;
+  display: flex;
+  flex-direction: column;
+  padding: 24rpx 28rpx calc(40rpx + env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8rpx 4rpx 20rpx;
+}
+
+.statusWrap {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+}
+
+.dotLive {
+  background: #2ea36b;
+  box-shadow: 0 0 0 6rpx rgba(46, 163, 107, 0.12);
+}
+
+.dotIdle {
+  background: #b7b0a6;
+}
+
+.statusText {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #2c2a28;
+}
+
+.timer {
+  font-size: 24rpx;
+  color: #8a8279;
+  font-variant-numeric: tabular-nums;
+}
+
+.turns {
+  font-size: 24rpx;
+  color: #8a8279;
+}
+
+.aiBadge {
+  background: rgba(42, 93, 124, 0.08);
+  border-radius: 12rpx;
+  padding: 14rpx 20rpx;
+  margin-bottom: 20rpx;
+}
+
+.aiBadgeText {
+  font-size: 23rpx;
+  color: #2a5d7c;
+  line-height: 1.5;
+}
+
+.transcript {
+  flex: 1;
+  min-height: 320rpx;
+  max-height: 62vh;
+  overflow: hidden;
+}
+
+.empty {
+  padding: 60rpx 24rpx;
+  text-align: center;
+}
+
+.emptyTitle {
+  display: block;
+  font-size: 30rpx;
+  color: #4a4641;
+  margin-bottom: 16rpx;
+}
+
+.emptyDesc {
+  display: block;
+  font-size: 25rpx;
+  color: #8a8279;
+  line-height: 1.7;
+}
+
+.bubble {
+  max-width: 86%;
+  border-radius: 20rpx;
+  padding: 20rpx 24rpx;
+  margin-bottom: 22rpx;
+}
+
+.mine {
+  margin-left: auto;
+  background: #2a5d7c;
+}
+
+.theirs {
+  margin-right: auto;
+  background: #fff;
+  border: 1rpx solid #ece7df;
+}
+
+.role {
+  display: block;
+  font-size: 22rpx;
+  margin-bottom: 8rpx;
+  opacity: 0.75;
+  color: inherit;
+}
+
+.mine .role {
+  color: #dbe9f2;
+}
+
+.theirs .role {
+  color: #6d8ba1;
+}
+
+.content {
+  display: block;
+  font-size: 29rpx;
+  line-height: 1.7;
+  color: #fff;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.theirs .content {
+  color: #2c2a28;
+}
+
+.anchor {
+  height: 2rpx;
+}
+
+.warn {
+  margin: 16rpx 0;
+  padding: 16rpx 20rpx;
+  background: rgba(178, 58, 52, 0.07);
+  border-left: 6rpx solid #b23a34;
+  border-radius: 8rpx;
+}
+
+.warnText {
+  font-size: 23rpx;
+  color: #8f2f2a;
+  line-height: 1.6;
+}
+
+// 录音态提示条:圆点闪烁表示正在收音,文字区实时显示转写结果
+.listeningBar {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  background: #fff4f1;
+  border: 1rpx solid #f0d6d0;
+  border-radius: 12rpx;
+  padding: 16rpx 20rpx;
+  margin-bottom: 14rpx;
+}
+
+.pulseDot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background: #b23a34;
+  flex-shrink: 0;
+  animation: dotBlink 1s ease-in-out infinite;
+}
+
+.listeningBarText {
+  flex: 1;
+  font-size: 27rpx;
+  color: #8f2f2a;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+@keyframes dotBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+.errorBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff1ee;
+  border-radius: 10rpx;
+  padding: 14rpx 20rpx;
+  margin-bottom: 12rpx;
+}
+
+.errorText {
+  flex: 1;
+  font-size: 24rpx;
+  color: #a33a30;
+  line-height: 1.5;
+}
+
+.retry {
+  font-size: 24rpx;
+  color: #2a5d7c;
+  padding-left: 16rpx;
+}
+
+.textRow {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+  align-items: stretch;
+}
+
+.input {
+  flex: 1;
+  min-height: 96rpx;
+  background: #fff;
+  border: 2rpx solid #dcd5ca;
+  border-radius: 14rpx;
+  padding: 20rpx 24rpx;
+  font-size: 31rpx;
+  line-height: 52rpx;
+  color: #2c2a28;
+}
+
+.placeholder {
+  color: #a49c92;
+  font-size: 30rpx;
+}
+
+.sendBtn {
+  background: #2a5d7c;
+  border-radius: 14rpx;
+  padding: 0 30rpx;
+  min-height: 96rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sendText {
+  font-size: 29rpx;
+  color: #fff;
+}
+
+.controls {
+  margin-top: 12rpx;
+}
+
+.mainBtn,
+.mainBtnDisabled {
+  border-radius: 999rpx;
+  background: #2a5d7c;
+  padding: 30rpx 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainBtnDisabled {
+  background: #a9b6bf;
+}
+
+// 正在聆听:红色 + 呼吸光圈,和空闲态的深蓝形成强对比,一眼看出已进入录音
+.mainBtnListening {
+  background: #b23a34;
+  animation: voicePulse 1.3s ease-in-out infinite;
+}
+
+// 按下瞬间反馈:即使 start 还在异步等权限,手指也能感到"点到了"
+.mainBtnHover {
+  opacity: 0.78;
+  transform: scale(0.985);
+}
+
+@keyframes voicePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(178, 58, 52, 0.45); }
+  50% { box-shadow: 0 0 0 16rpx rgba(178, 58, 52, 0); }
+}
+
+.mainBtnText {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: 2rpx;
+}
+
+.endBtn {
+  margin-top: 16rpx;
+  padding: 20rpx 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.endBtnText {
+  font-size: 26rpx;
+  color: #8a8279;
+  text-decoration: underline;
+}

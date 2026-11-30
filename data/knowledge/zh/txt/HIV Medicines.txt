@@ -1,0 +1,49 @@
+HIV 药物
+======
+
+又称：ART；抗逆转录病毒治疗
+分类：免疫系统；药物治疗
+概要：有几种不同类型的HIV药物。它们不能治愈HIV，但可以对抗感染。了解更多这些药物
+
+MeSH：HIV 感染/药物治疗；高效抗逆转录病毒治疗；抗 HIV 药物
+相关主题：
+  - HIV (https://medlineplus.gov/hiv.html)
+  - HIV：暴露前预防和暴露后治疗 (https://medlineplus.gov/hivprepandpep.html)
+  - 携带HIV的生活 (https://medlineplus.gov/livingwithhiv.html)
+参见：艾滋病药物；ART；抗逆转录病毒治疗
+
+参考文献：
+  - 临床信息：HIV/AIDS治疗、预防与研究信息: https://clinicalinfo.hiv.gov/en
+  - ClinicalTrials.gov：高效抗逆转录病毒疗法（HAART）: https://clinicaltrials.gov/search?intr=%22Antiretroviral+Therapy,+Highly+Active%22+OR+HAART&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：HIV药物: https://clinicaltrials.gov/search?cond=HIV&intr=%28%28anti-hiv+OR+antiretroviral%29+AND+medicines%29&aggFilters=status:not%20rec
+  - 药物数据库: https://clinicalinfo.hiv.gov/en/drugs
+  - 耐药性: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/drug-resistance
+  - 抗HIV药物: https://www.niaid.nih.gov/sites/default/files/hivpillbrochure.pdf
+  - FDA批准的HIV药物: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/fda-approved-hiv-medicines
+  - 遵循HIV治疗方案：开始和停止HIV药物前后的步骤: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/following-hiv-treatment-regimen-steps-take-and-after-starting-hiv
+  - 了解HIV药物: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_Medicines_508c.pdf
+  - HIV与糖尿病: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-diabetes
+  - HIV与肝毒性: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-hepatotoxicity
+  - HIV与乳酸酸中毒: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-lactic-acidosis
+  - HIV与脂肪代谢异常: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-lipodystrophy
+  - HIV与骨质疏松: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-osteoporosis
+  - HIV与皮疹: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-rash
+  - HIV药物的副作用: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-medicines-and-side-effects
+  - HIV治疗依从性: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-treatment-adherence
+  - HIV治疗：什么是药物相互作用？: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-drug-interaction
+  - HIV.gov: https://www.hiv.gov/
+  - HIV/AIDS术语表: https://clinicalinfo.hiv.gov/en/glossary
+  - 艾滋病/AIDS治疗指南: https://clinicalinfo.hiv.gov/en/guidelines
+  - HIV：暴露前预防和暴露后预防：梅德琳普勒健康主题: https://medlineplus.gov/hivprepandpep.html
+  - HIVinfo: https://hivinfo.nih.gov/
+  - 使获取HIV治疗更简便: https://magazine.medlineplus.gov/article/making-it-easier-to-get-hiv-treatment
+  - 药物基因检测: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+  - HIV 药物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Anti-HIV+Agents%22%5Bmajr%3Anoexp%5D+OR+%22HIV+Infections%2Fdrug+therapy%22%5Bmajr%3Anoexp%5D+OR+%22Antiretroviral+Therapy%2C+Highly+Active%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 试验性HIV药物是什么？: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-investigational-hiv-drug
+  - 如何开始：选择HIV治疗方案: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-start-choosing-hiv-treatment-regimen
+  - 何时开始HIV药物: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/when-start-hiv-medicines
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hivmedicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,40 @@
+风湿性多肌痛
+======
+
+分类：骨骼、关节与肌肉；皮肤、毛发与指甲
+概要：多发性肌痛性风湿病（PMR）是一种导致颈部、肩部和髋部肌肉疼痛和僵硬的疾病。了解诊断和治疗
+
+风湿性多肌痛是一种障碍，会导致颈部、肩部和髋部的肌肉疼痛和僵硬。它在女性中更为常见，并且几乎总是发生在50岁以上的人群中。主要症状是在休息后出现的僵硬。其他症状包括发热、乏力和体重减轻。在某些情况下，风湿性多肌痛可能一夜之间发生，在其他情况下则会逐渐发展。
+
+风湿性多肌痛的具体病因尚不清楚，没有特定的检查方法。医生会根据你的病史、症状以及体格检查来做出诊断。血液检查中炎症标志物的检测可能有助于确诊。
+
+风湿性多肌痛有时会与巨细胞动脉炎并发，这是一种导致头部动脉肿胀的疾病。症状包括头痛和视力模糊。医生通常会为这两种情况开具泼尼松（一种皮质类固醇药物）。经过治疗，风湿性多肌痛通常会在一两天内消失。如果不进行治疗，它通常会在一年或更长时间后自行缓解。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：风湿性多肌痛
+相关主题：
+  - 巨细胞动脉炎 (https://medlineplus.gov/giantcellarteritis.html)
+  - 血管炎 (https://medlineplus.gov/vasculitis.html)
+
+参考文献：
+  - 美国风湿病学院: https://rheumatology.org/
+  - C-反应蛋白（CRP）检测: https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/
+  - 临床试验.gov：多发性肌痛: https://clinicaltrials.gov/search?cond=%22Polymyalgia+Rheumatica%22&aggFilters=status:not%20rec
+  - 红细胞沉降率（ESR）: https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/
+  - 红细胞沉降率（ESR）: https://medlineplus.gov/ency/article/003638.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 风湿性多肌痛: https://www.mayoclinic.org/diseases-conditions/polymyalgia-rheumatica/symptoms-causes/syc-20376539?p=1
+  - 多发性肌痛: https://medlineplus.gov/ency/article/000415.htm
+  - 风湿性多肌痛: https://rheumatology.org/patients/polymyalgia-rheumatica
+  - 风湿性多肌痛与巨细胞动脉炎: https://www.niams.nih.gov/health-topics/polymyalgia-rheumatica-giant-cell-arteritis
+  - 泼尼松: https://www.hopkinsvasculitis.org/vasculitis-treatments/prednisone/
+  - 泼尼松和其他皮质类固醇：权衡风险和益处: https://www.mayoclinic.org/tests-procedures/cortisone-shots/in-depth/steroids/art-20045692?p=1
+  - 多发性肌痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Polymyalgia+Rheumatica%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 什么是血管炎？: https://www.nhlbi.nih.gov/health/vasculitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/polymyalgiarheumatica.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

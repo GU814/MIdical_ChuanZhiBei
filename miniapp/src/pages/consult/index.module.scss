@@ -1,0 +1,381 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  // 输入区固定在底部的前提:页面容器高度锁死为一屏,内部消息列表独立滚动。
+  // 这样页面本身永远不会滚动,输入框也就不会随消息上下滑动而跑掉。
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background: $color-bg-page;
+}
+
+// ==================== 顶部操作栏(历史会话 / 新建对话) ====================
+// 五段流程指示条移除后,这两个入口从「悬浮遮挡的小胶囊」升级为
+// 文档流内的常驻操作栏:双按钮等宽平铺,主次分明,不再与任何内容重叠。
+.actionBar {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: $spacing-sm $spacing-md;
+  background: $color-bg-card;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+// 两枚按钮共用的基础规格:等宽、76rpx 高、圆角矩形、小字号 + 宽字距
+// 字号从 28 收到 24：顶部操作栏是"工具条"，不该和对话正文同级抢注意力；
+// 圆角从 20 收到 14，与全站按钮统一。
+.actionBtn {
+  @include button-reset;
+  flex: 1;
+  height: 76rpx;
+  border-radius: $radius-button;
+  flex-direction: row;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  letter-spacing: $tracking-wide;
+  transition: background $transition-base, border-color $transition-base;
+
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.actionBtnIcon {
+  margin-right: $spacing-xs;
+  font-size: $font-size-md;
+  line-height: 1;
+}
+
+.actionBtnText {
+  line-height: 1;
+}
+
+// 「新建对话」主按钮:主色实底 + 白字。
+// 去掉了渐变和重投影——一个 76rpx 高的小按钮上叠渐变，会显得"发光"，
+// 与旁边留白很多的气泡区不协调；实底 + 1rpx 内高光更安静。
+.resetBtn {
+  margin-left: $spacing-sm;
+  background: $color-primary;
+  color: $color-text-white;
+  box-shadow: inset 0 1rpx 0 rgba(255, 255, 255, 0.16);
+
+  &:active {
+    background: $color-primary-dark;
+  }
+}
+
+// 「历史会话」次按钮:白底 + 细描边 + 主色字。
+// 描边从 2rpx 40% 降到 1rpx 实色边框：细线更"贵"，粗描边会像未选中的标签。
+.historyBtn {
+  background: $color-bg-card;
+  border: 1rpx solid $color-border-strong;
+  color: $color-primary;
+
+  &:active {
+    background: $color-bg-subtle;
+  }
+}
+
+.scrollArea {
+  flex: 1;
+  // scroll-view 必须有确定高度才能滚动。它是 flex 子项，默认 min-height:auto，
+  // 消息一多就会被撑到内容全高：父容器 overflow:hidden 把溢出裁掉后，
+  // 可滚动距离变成 0 →「手指怎么滑都不动」，底部输入区同时被推出 100vh 之外。
+  // height:0 + min-height:0 让 flex-grow 决定实际高度（微信官方推荐写法）。
+  height: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+// scroll-view 在 webview 模式下不支持 padding,改用内层 View 承载内边距
+.scrollInner {
+  padding: $spacing-md $spacing-lg;
+  box-sizing: border-box;
+}
+
+// ==================== 个人资料自动带入提示 ====================
+.profileTip {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: $spacing-md;
+  padding: $spacing-sm $spacing-md;
+  background: rgba($color-primary, 0.06);
+  border: 1rpx solid rgba($color-primary, 0.18);
+  border-radius: $radius-md;
+}
+
+.profileTipIcon {
+  font-size: $font-size-sm;
+  margin-right: $spacing-xs;
+}
+
+.profileTipText {
+  flex: 1;
+  font-size: $font-size-xs;
+  line-height: $line-height-normal;
+  color: $color-text-secondary;
+  word-break: break-word;
+}
+
+.profileTipLink {
+  flex-shrink: 0;
+  margin-left: $spacing-xs;
+  font-size: $font-size-xs;
+  color: $color-primary;
+}
+
+// ==================== 推理过程整体缺失提示 ====================
+.stepsNotice {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: $spacing-md;
+  padding: $spacing-sm $spacing-md;
+  background: rgba($color-warning, 0.07);
+  border: 1rpx solid rgba($color-warning, 0.25);
+  border-radius: $radius-md;
+}
+
+.stepsNoticeIcon {
+  font-size: $font-size-sm;
+  margin-right: $spacing-xs;
+}
+
+.stepsNoticeText {
+  flex: 1;
+  font-size: $font-size-xs;
+  line-height: $line-height-normal;
+  color: $color-text-secondary;
+  word-break: break-word;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-xl 0;
+}
+
+.emptyIcon {
+  font-size: 80rpx;
+  margin-bottom: $spacing-md;
+}
+
+.emptyText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  text-align: center;
+  line-height: $line-height-loose;
+  padding: 0 $spacing-xl;
+}
+
+// ==================== 聆听中(准实时识别)面板 ====================
+.listeningPanel {
+  flex-shrink: 0;
+  margin: 0 $spacing-md $spacing-sm;
+  padding: $spacing-sm $spacing-md;
+  background: rgba($color-primary, 0.06);
+  border: 1rpx solid rgba($color-primary, 0.2);
+  border-radius: $radius-md;
+}
+
+.listeningHead {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: $spacing-xs;
+}
+
+// 呼吸小圆点:告诉用户"正在采集声音",而不是界面卡住了
+.waveDot {
+  width: 14rpx;
+  height: 14rpx;
+  margin-right: $spacing-xs;
+  border-radius: 50%;
+  background: $color-error;
+  animation: blink 1.2s infinite both;
+}
+
+.listeningTitle {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.listeningTimer {
+  margin-left: auto;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.listeningText {
+  display: block;
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  color: $color-text-primary;
+  word-break: break-word;
+}
+
+// 上滑进入取消区:面板底色转红,明确告知"松手会丢弃"
+.listeningPanelCancel {
+  background: rgba($color-error, 0.08);
+  border-color: rgba($color-error, 0.35);
+}
+
+.listeningHint {
+  display: block;
+  margin-top: $spacing-xs;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+// ==================== 底部输入区(始终固定在可视区域) ====================
+.inputBar {
+  // flex-shrink:0 = 永远不被消息列表挤压,配合容器 overflow:hidden 实现"冻结"
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  padding: $spacing-sm $spacing-md;
+  // 全面屏底部安全区,避免输入框被手势条盖住
+  padding-bottom: calc(#{$spacing-sm} + constant(safe-area-inset-bottom));
+  padding-bottom: calc(#{$spacing-sm} + env(safe-area-inset-bottom));
+  background: $color-bg-card;
+  border-top: 1rpx solid $color-divider;
+}
+
+// 语音 / 图片入口按钮:大色块 + 大图标 + 文字标签,老人小孩一眼可辨
+.mediaBtn {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 104rpx;
+  height: 100rpx;
+  margin-right: $spacing-sm;
+  padding: 0;
+  border: none;
+  border-radius: $radius-md;
+  background: $color-primary;
+  transition: all $transition-base;
+
+  &::after {
+    border: none;
+  }
+  &:active {
+    opacity: 0.86;
+    transform: scale(0.97);
+  }
+}
+
+.mediaBtnRecording {
+  // 录音中用红色底色按钮本身已是 .mediaBtn 的行内渐变,这里只加呼吸动效
+  animation: mediaPulse 1.4s ease-in-out infinite;
+}
+
+// 上滑到取消区:呼吸动效变红,配合文案"松开取消"给出双重反馈
+.mediaBtnCancel {
+  background-image: none !important;
+  background: $color-error;
+}
+
+.mediaBtnLabel {
+  margin-top: 2rpx;
+  font-size: 20rpx;
+  line-height: 1.2;
+  color: $color-text-white;
+  // 按钮上的小字加一点字距，四个字才不会挤成一块
+  letter-spacing: 0.6rpx;
+}
+
+.iconGlyph {
+  line-height: 1;
+}
+
+.iconImg {
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.input {
+  flex: 1;
+  min-height: 100rpx;
+  max-height: 240rpx;
+  padding: $spacing-sm $spacing-md;
+  background: $color-bg-subtle;
+  border: 1rpx solid $color-border;
+  border-radius: $radius-md;
+  font-size: $font-size-lg; // 面向老人小孩:输入文字放大一档
+  color: $color-text-primary;
+  margin-right: $spacing-sm;
+  line-height: $line-height-normal;
+  box-sizing: border-box;
+}
+
+.sendBtn {
+  flex-shrink: 0;
+  width: 108rpx;
+  height: 100rpx;
+  padding: 0;
+  border: none;
+  border-radius: $radius-md;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-base;
+
+  &::after {
+    border: none;
+  }
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.sendText {
+  font-size: $font-size-md;
+  color: $color-text-white;
+}
+
+.sendBtnDisabled {
+  background: $color-text-disabled;
+}
+
+.loadingDot {
+  display: inline-block;
+  width: 8rpx;
+  height: 8rpx;
+  margin: 0 4rpx;
+  background: $color-text-tertiary;
+  border-radius: 50%;
+  animation: blink 1.4s infinite both;
+}
+
+@keyframes blink {
+  0%, 80%, 100% {
+    opacity: 0.3;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+// 录音中按钮呼吸效果:让"正在聆听"这件事在余光里也能被注意到
+@keyframes mediaPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba($color-error, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 12rpx rgba($color-error, 0);
+  }
+}

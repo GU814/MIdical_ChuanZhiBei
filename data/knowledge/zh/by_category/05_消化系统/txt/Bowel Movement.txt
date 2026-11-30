@@ -1,0 +1,57 @@
+排便
+===
+
+又称：BM；粪便；大便
+分类：消化系统
+概要：大便次数有多种说法，但都是指排便。每个人都有大便。有些是正常的，有些是不规律的。了解更多
+
+排便是食物通过消化道的最后一站。你的大便通过直肠和肛门排出体外。大便的另一个名称是粪便，它是由你的消化系统（胃、小肠和结肠）从你吃的食物和喝的饮料中吸收营养和水分后剩下的。
+
+有时排便并不正常。腹泻发生在大肠蠕动过快，导致大便快速通过时；便秘则是大肠蠕动过慢，使大便通过缓慢。排便失禁是控制排便困难的问题。其他排便异常可能是消化系统疾病的体征。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：排便；粪便
+相关主题：
+  - 肛门疾病 (https://medlineplus.gov/analdisorders.html)
+  - 大便失禁 (https://medlineplus.gov/bowelincontinence.html)
+  - 便秘 (https://medlineplus.gov/constipation.html)
+  - 腹泻 (https://medlineplus.gov/diarrhea.html)
+参见：大便；粪便
+
+参考文献：
+  - 美国胃肠病学院: https://gi.org
+  - 肛门直肠测压: https://medlineplus.gov/ency/article/007846.htm
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 生物反馈与肠道疾病：自我教学以摆脱问题: https://aboutconstipation.org/treatment/biofeedback/
+  - 黑色或柏油样大便: https://medlineplus.gov/ency/article/003130.htm
+  - 大便控制问题（粪便失禁）: https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence
+  - 大便重训练: https://medlineplus.gov/ency/article/003971.htm
+  - 大便重训练：建立大便控制的策略: https://aboutconstipation.org/treatment/bowel-retraining/
+  - ClinicalTrials.gov: 排便: https://clinicaltrials.gov/search?cond=%22Defecation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 粪便: https://clinicaltrials.gov/search?cond=%22Feces%22&aggFilters=status:not%20rec
+  - 便秘与粪便失禁: https://gikids.org/wp-content/uploads/2020/02/Constipation_and_Fecal_Soiling.pdf
+  - 每日肠道护理计划: https://medlineplus.gov/ency/patientinstructions/000133.htm
+  - 排粪造影 MRI: https://www.radiologyinfo.org/en/info/defecography-mri
+  - 排泄问题或便秘: https://familydoctor.org/symptom/elimination-problems-or-constipation/
+  - 婴儿和儿童的排泄问题或便秘: https://familydoctor.org/symptom/elimination-problems-or-constipation-in-infants-and-children/
+  - 外用防漏装置: https://medlineplus.gov/ency/article/003974.htm
+  - 粪便培养: https://medlineplus.gov/ency/article/003758.htm
+  - 粪便涂片: https://medlineplus.gov/ency/article/003755.htm
+  - 频繁排便: https://www.mayoclinic.org/symptoms/frequent-bowel-movements/basics/definition/SYM-20050720?p=1
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 结肠的正常功能: https://aboutconstipation.org/what-is-constipation/normal-function/
+  - 排便: https://pubmed.ncbi.nlm.nih.gov/?term=%22Feces%22%5Bmajr%3Anoexp%5D+OR+%22Defecation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮肤护理与失禁: https://medlineplus.gov/ency/article/003976.htm
+  - 粪便颜色：何时担忧: https://www.mayoclinic.org/diseases-conditions/diarrhea/expert-answers/stool-color/faq-20058080?p=1
+  - 慢性亚急性联合变性: https://medlineplus.gov/ency/article/003393.htm
+  - 粪便中的虫卵和寄生虫检查: https://medlineplus.gov/ency/article/003756.htm
+  - 肠鸣音 - 浮音: https://medlineplus.gov/ency/article/003128.htm
+  - 肠鸣音 - 臭味: https://medlineplus.gov/ency/article/003132.htm
+  - 肠鸣音 - 淡色或陶土色: https://medlineplus.gov/ency/article/003129.htm
+  - 里急后重: https://medlineplus.gov/ency/article/003131.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bowelmovement.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

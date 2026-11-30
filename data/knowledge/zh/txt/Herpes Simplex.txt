@@ -1,0 +1,50 @@
+单纯疱疹
+====
+
+又称：HSV 疱疹病毒
+分类：感染；口腔与牙齿；性健康问题；女性生殖系统；男性生殖系统
+概要：了解单纯疱疹，这是一种由单纯疱疹病毒（HSV）引起的传染性感染。口唇疱疹影响口腔。生殖器疱疹影响生殖器
+
+疱疹是由单纯疱疹病毒（HSV）引起的感染。口唇疱疹会导致口腔或面部出现冷疮。生殖器疱疹则影响生殖器、臀部或肛门区域。生殖器疱疹是一种性传播感染（STI）。其他疱疹感染还可能影响眼睛、皮肤或其他身体部位。该病毒在新生儿或免疫系统较弱的人群中可能非常危险。
+
+单纯疱疹病毒有两种类型：
+
+• HSV 1 常见于导致口唇冷疮。它也可能引起生殖器疱疹。
+
+• HSV 2 是导致生殖器疱疹的常见原因，但它也可能感染口腔。
+
+HSV 主要通过直接接触传播。有些人没有任何症状，而另一些人则会在病毒进入身体的部位附近出现水疱，这些水疱会发痒、疼痛并最终愈合。
+
+大多数人一年内会多次出现症状发作。随着时间的推移，发作次数会逐渐减少。帮助身体对抗病毒的药物可以减轻症状并减少发作频率。
+
+MeSH：单纯疱疹
+相关主题：
+  - 唇疱疹 (https://medlineplus.gov/coldsores.html)
+  - 生殖器疱疹 (https://medlineplus.gov/genitalherpes.html)
+  - 性传播感染 (https://medlineplus.gov/sexuallytransmittedinfections.html)
+  - 带状疱疹 (https://medlineplus.gov/shingles.html)
+
+参考文献：
+  - ClinicalTrials.gov：单纯疱疹: https://clinicaltrials.gov/search?cond=%22Herpes+Simplex%22&aggFilters=status:not%20rec
+  - 儿童的冷疮：关于单纯疱疹病毒: https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/Herpes-Simplex-Virus-Cold-Sores.aspx
+  - 多形红斑: https://medlineplus.gov/ency/article/000851.htm
+  - 生殖器疱疹（HSV）检测: https://medlineplus.gov/lab-tests/herpes-hsv-test/
+  - 疱疹可以发生在任何人身上：分享事实，不恐慌: https://newsinhealth.nih.gov/2018/06/herpes-can-happen-anyone
+  - 疱疹眼部疾病: https://www.aapos.org/glossary/herpes-eye-disease
+  - 疱疹性眼部感染：什么是疱疹性角膜炎？: https://www.aao.org/eye-health/diseases/herpes-keratitis
+  - 单纯疱疹病毒（HSV）: https://skinsight.com/skin-conditions/herpes-simplex-virus-hsv/?Imiw9cApl=1
+  - 婴儿单纯疱疹病毒感染: https://skinsight.com/skin-conditions/herpes-simplex-virus-hsv/infant/?Imiw9cApl=1
+  - 单纯疱疹：概览: https://www.aad.org/public/diseases/a-z/herpes-simplex-overview?NoAds
+  - 病毒培养：皮损: https://medlineplus.gov/ency/article/003739.htm
+  - 疱疹性指头溃疡: https://skinsight.com/skin-conditions/herpetic-whitlow/?Imiw9cApl=1
+  - 感染性食管炎: https://medlineplus.gov/ency/article/000646.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 妊娠合并疱疹: https://medlineplus.gov/ency/article/001368.htm
+  - 单纯疱疹: https://pubmed.ncbi.nlm.nih.gov/?term=%22Herpes+Simplex%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 骶部疱疹: https://skinsight.com/skin-conditions/sacral-herpes-simplex-virus-hsv/?Imiw9cApl=1
+  - 血清单纯疱疹抗体检测: https://medlineplus.gov/ency/article/003352.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/herpessimplex.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

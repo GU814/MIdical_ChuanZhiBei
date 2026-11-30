@@ -1,0 +1,49 @@
+肉毒杆菌中毒
+======
+
+分类：感染
+概要：肉毒杆菌中毒是由细菌引起。可能很严重。了解症状、原因及预防方法
+
+肉毒杆菌病是一种罕见但严重的疾病。病因是由一种名为肉毒梭菌的细菌产生的毒素。这种疾病在土壤中自然存在。
+
+肉毒杆菌病有几种类型。食物中毒型肉毒杆菌病是由于摄入了含有毒素的食物所致。伤口肉毒杆菌病发生在感染了该细菌的伤口产生毒素时，常见于海洛因使用者。婴儿肉毒杆菌病是婴儿摄入了土壤或蜂蜜中的肉毒梭菌孢子所致。所有类型的肉毒杆菌病都可能致命，需要立即就医。
+
+症状包括视力模糊、眼睑下垂、说话含糊不清、吞咽困难、口干和肌肉无力。治疗可能包括抗毒素、重症监护或感染伤口的手术。
+
+预防肉毒杆菌病：
+
+• 家庭自制罐头食品时要特别小心
+
+• 不要让婴儿吃蜂蜜
+
+• 受感染伤口要及时就医
+
+疾病控制与预防中心（CDC）
+
+MeSH：肉毒杆菌中毒
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+  - 肉毒毒素（Botox） (https://medlineplus.gov/botox.html)
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+参见：破伤风毒素
+
+参考文献：
+  - 关于肉毒杆菌中毒: https://www.cdc.gov/botulism/about/
+  - 肉毒杆菌中毒: https://www.mayoclinic.org/diseases-conditions/botulism/symptoms-causes/syc-20370262?p=1
+  - 肉毒杆菌中毒: https://medlineplus.gov/ency/article/000598.htm
+  - 肉毒杆菌中毒：病因、症状和治疗: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Botulism.aspx
+  - ClinicalTrials.gov：肉毒杆菌中毒: https://clinicaltrials.gov/search?cond=%22Botulism%22&aggFilters=status:not%20rec
+  - 食品和药物管理局: https://www.fda.gov/
+  - 家庭罐装食品: https://www.cdc.gov/botulism/prevention/home-canned-foods.html
+  - 婴儿肉毒杆菌中毒: https://medlineplus.gov/ency/article/001384.htm
+  - 婴儿肉毒杆菌中毒: https://kidshealth.org/en/parents/botulism.html
+  - 全国肉毒杆菌监测: https://www.cdc.gov/botulism/php/national-botulism-surveillance/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 肉毒杆菌中毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22Botulism%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肉毒杆菌中毒的症状: https://www.cdc.gov/botulism/signs-symptoms/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/botulism.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,74 @@
+schema_version: "1.0"
+id: weather.local
+name: 查询当地天气（离线演示）
+version: 1.0.0
+description: 根据用户给出的地点返回当前天气，用于离线演示 skill 声明/发现/调用/结果处理全链路。
+triggers:
+  - 天气
+  - 气温
+  - 下雨
+  - 温度
+permissions:
+  network: false
+  user_data: false
+  side_effect: false
+input_schema:
+  type: object
+  additionalProperties: false
+  properties:
+    location:
+      type: string
+      description: 城市或地区名，例如“北京”
+    unit:
+      type: string
+      enum: [c, f]
+      default: c
+      description: 温度单位，默认摄氏度
+  required: [location]
+output_schema:
+  type: object
+  additionalProperties: false
+  properties:
+    location:
+      type: string
+    condition:
+      type: string
+    temperature_c:
+      type: number
+    humidity:
+      type: integer
+    observed_at:
+      type: string
+      format: date-time
+    source:
+      type: string
+  required: [location, condition, temperature_c, observed_at]
+invoke:
+  kind: static
+  values:
+    "北京":
+      condition: 晴
+      temperature_c: 26
+      humidity: 40
+      observed_at: "2026-11-24T15:00:00+08:00"
+      source: demo
+    "上海":
+      condition: 多云
+      temperature_c: 22
+      humidity: 55
+      observed_at: "2026-11-24T15:00:00+08:00"
+      source: demo
+    "*":
+      condition: 多云
+      temperature_c: 22
+      humidity: 55
+      observed_at: "2026-11-24T15:00:00+08:00"
+      source: demo-default
+render:
+  template: "{{location}}当前{{condition}}，气温 {{temperature_c}}℃。"
+  fallback: 暂时查不到{{location}}的天气。
+enabled: true
+tags: [weather, demo, offline]
+source:
+  kind: local
+  path: skills/manifests/weather.local.skill

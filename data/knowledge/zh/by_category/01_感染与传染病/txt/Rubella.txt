@@ -1,0 +1,53 @@
+风疹
+===
+
+又称：风疹；三日麻疹
+分类：儿童与青少年；感染；皮肤、毛发与指甲
+概要：风疹（德国麻疹）是一种病毒性感染。通常较轻，但如果孕妇患病则可能对未出生的婴儿造成危险。了解预防措施
+
+风疹是由病毒引起的感染，通常症状较轻，伴有发热和皮疹。约有一半的患者没有症状。如果你有症状，可能包括：
+
+• 皮疹从脸部开始，然后蔓延至全身
+
+• 轻微发热
+
+• 关节疼痛，尤其是在年轻女性中更为常见
+
+• 淋巴结肿大
+
+风疹对怀孕女性的胎儿最为危险。它可能导致流产或出生缺陷。
+
+风疹通过感染者咳嗽或打喷嚏传播。无症状者也可能传播病毒。目前尚无治疗方法，但麻疹-腮腺炎-风疹（MMR）疫苗可以预防风疹。
+
+疾病控制与预防中心（CDC）
+
+MeSH：风疹
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+参见：麻疹；三天疹
+
+参考文献：
+  - 拟红斑疹病（德国麻疹，三日麻疹）: https://www.cdc.gov/rubella/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 红斑疹病: https://clinicaltrials.gov/search?cond=%22Rubella%22&aggFilters=status:not%20rec
+  - 先天性红斑疹病: https://medlineplus.gov/ency/article/001658.htm
+  - 孕妇和哺乳期妇女的麻疹、风疹和腮腺炎疫苗: https://mothertobaby.org/fact-sheets/measles-mumps-and-rubella-mmr-vaccine/
+  - 麻疹、腮腺炎和风疹（MMR）疫苗安全性: https://www.cdc.gov/vaccine-safety/vaccines/mmr.html
+  - 麻疹、腮腺炎和风疹（MMR）疫苗——你需要了解的: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmr.pdf
+  - MMRV Vaccine (Measles, Mumps, Rubella, and Varicella): What You Need to Know: 关于麻疹、腮腺炎、风疹和水痘联合疫苗（MMRV）您需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmrv.pdf
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 妊娠与红斑疹病: https://www.cdc.gov/rubella/pregnancy/index.html
+  - 风疹: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rubella%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 风疹: https://www.who.int/en/news-room/fact-sheets/detail/rubella
+  - 风疹: https://medlineplus.gov/ency/article/001574.htm
+  - 红斑疹病（德国麻疹）: https://kidshealth.org/en/parents/german-measles.html
+  - 风疹症状与并发症: https://www.cdc.gov/rubella/signs-symptoms/index.html
+  - 风疹疫苗接种: https://www.cdc.gov/rubella/vaccines/index.html
+  - 风疹：常见问题解答: https://www.immunize.org/wp-content/uploads/catg.d/p4218.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/rubella.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

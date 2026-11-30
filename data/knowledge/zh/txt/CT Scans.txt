@@ -1,0 +1,132 @@
+CT 扫描
+=====
+
+又称：CT 扫描
+分类：诊断检查
+概要：医生使用CT扫描（或CAT扫描）来查找骨折、癌症、血栓等。了解CT扫描及其预期情况
+
+CT 扫描是什么？
+
+计算机断层扫描（CT）是一种医学影像测试，使用特殊的 X 线设备来生成身体内部的详细图像。
+
+CT 扫描产生横截面图像，就像身体的切片。这些图像显示器官、骨头和其他组织的大小和结构。CT 图像还可以组合成三维（3D）视图。
+
+医护人员使用 CT 扫描来诊断、治疗和监测许多健康状况。
+
+谁需要进行 CT 扫描？
+
+你的医护人员可能会建议你进行 CT 扫描，原因包括：
+
+• 骨折 (bone)
+
+• 癌症
+
+• 肿瘤或肿块
+
+• 血栓
+
+• 心脏病的体征
+
+• 脊柱状况
+
+• 肺部疾病
+
+CT 扫描也可能用于确定进行活检的最佳位置，或帮助引导某些治疗。它们也可能用于在创伤后检查内出血或损伤，或者评估脑部的某些状况。
+
+如何准备 CT 扫描？
+
+你可能需要在扫描前几个小时内不吃不喝。询问你的医护人员是否有特殊的指示要遵循。
+
+对于一些 CT 扫描，你可能会接受对比剂。对比剂有助于身体某些部分在图像上更清晰地显示。根据检查的区域不同，对比剂可能会以以下方式给予：
+
+• 饮用液体
+
+• 注射（注射）
+
+• 灌肠（放置在直肠内）
+
+CT 扫描使用比标准 X 线更高的电离辐射，但剂量尽可能保持最低。如果你怀孕或可能怀孕，请务必告知你的医护人员。
+
+如何进行 CT 扫描？
+
+你可能需要更换衣物并去除首饰或其他可能干扰扫描的物品。
+
+在扫描过程中，你需要躺在一张桌子上保持静止。桌子会缓慢通过大型甜甜圈形状机器的中心。X 线管围绕你的身体旋转以生成图像。
+
+在扫描过程中，你可能会听到嗡嗡声。你可能需要在短时间内屏住呼吸。这个测试是无痛的。
+
+扫描通常只需几分钟，但根据要检查的区域不同，一些扫描可能持续长达 30 分钟。
+
+CT 扫描后你应该期待什么？
+
+大多数人可以立即恢复正常活动。如果你接受了对比剂，多喝水可以帮助身体将其排出。
+
+一名称为放射科医生的专科医生会审核影像，并将结果告知你的医护人员。
+
+NIH：美国国家癌症研究所
+
+MeSH：X线计算机断层扫描成像
+相关主题：
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+  - X线检查 (https://medlineplus.gov/xrays.html)
+参见：CT 扫描
+
+参考文献：
+  - 腹部和骨盆CT: https://www.radiologyinfo.org/en/info/abdominct
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 了解您的放射学报告：要知道什么: https://www.radiologyinfo.org/en/info/all-about-your-radiology-report
+  - 上臂CT扫描: https://medlineplus.gov/ency/article/007347.htm
+  - 利弊: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct#3
+  - 体部CT: https://www.radiologyinfo.org/en/info/bodyct
+  - 头部CT扫描: https://www.mayoclinic.org/tests-procedures/brain-ct-scan/about/pac-20587837?p=1
+  - 颈椎CT扫描: https://medlineplus.gov/ency/article/007351.htm
+  - 胸部CT: https://medlineplus.gov/ency/article/003788.htm
+  - ClinicalTrials.gov：计算机断层摄影（CT）成像: https://clinicaltrials.gov/search?intr=%22Tomography,+X-Ray+Computed%22&aggFilters=status:not%20rec
+  - 计算机断层摄影（CT）: https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct
+  - 计算机断层扫描（CT）小肠成像: https://www.radiologyinfo.org/en/info/CTenterography
+  - 计算机断层扫描（CT）检查与癌症: https://www.cancer.gov/about-cancer/diagnosis-staging/ct-scans-fact-sheet
+  - 冠状动脉CTA（计算机断层血管成像）: https://www.radiologyinfo.org/en/info/angiocoroct
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - CT 血管成像 - 腹部和骨盆: https://medlineplus.gov/ency/article/007674.htm
+  - CT 血管成像 - 上肢和下肢: https://medlineplus.gov/ency/article/007675.htm
+  - CT 血管成像 - 胸部: https://medlineplus.gov/ency/article/007676.htm
+  - CT 血管成像 - 头颈部: https://medlineplus.gov/ency/article/007677.htm
+  - 鼻窦 CT 扫描: https://www.radiologyinfo.org/en/info/sinusct
+  - 头部灌注 CT 成像: https://www.radiologyinfo.org/en/info/perfusionheadct
+  - CT 扫描: https://www.mayoclinic.org/tests-procedures/ct-scan/about/pac-20393675?p=1
+  - CT 扫描: https://medlineplus.gov/ency/article/003330.htm
+  - 脊柱 CT 扫描: https://www.radiologyinfo.org/en/info/spinect
+  - 电子医疗设备、X 线成像和放射治疗：了解和预防损伤: https://www.fda.gov/radiation-emitting-products/radiation-safety/electronic-medical-devices-x-ray-imaging-and-radiation-therapy-what-know-and-how-prevent-damage
+  - 食品和药物管理局: https://www.fda.gov/
+  - 全身 CT 扫描：你需要了解的: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/full-body-ct-scans-what-you-need-know
+  - 做 CT 扫描（给儿童）: https://kidshealth.org/en/kids/video-ctscan.html
+  - 头部CT（计算机断层扫描，CT 扫描）: https://www.radiologyinfo.org/en/info/headct
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 心脏 CT 扫描: https://medlineplus.gov/ency/article/007344.htm
+  - 心脏检查: https://www.nhlbi.nih.gov/health/heart-tests
+  - 膝关节 CT 扫描: https://medlineplus.gov/ency/article/007345.htm
+  - 下肢 CT 扫描: https://medlineplus.gov/ency/article/007348.htm
+  - 腰椎 CT 扫描: https://medlineplus.gov/ency/article/007350.htm
+  - 腰骶椎 CT 扫描: https://medlineplus.gov/ency/article/003787.htm
+  - 神经造影术: https://medlineplus.gov/lab-tests/myelography/
+  - 眼眶 CT 扫描: https://medlineplus.gov/ency/article/003785.htm
+  - 诊疗安全 -- 对比剂: https://www.radiologyinfo.org/en/info/safety-contrast
+  - 儿童 CT: https://www.radiologyinfo.org/en/info/pedia-ct
+  - 盆腔CT扫描: https://medlineplus.gov/ency/article/007362.htm
+  - PET/CT -- 正电子发射断层扫描/计算机断层扫描: https://www.radiologyinfo.org/en/info/pet
+  - CT 扫描: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tomography%2C+X-Ray+Computed%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性照射与妊娠: https://hps.org/wp-content/uploads/2024/12/pregnancy_fact_sheet.pdf
+  - RadiologyInfo: https://www.radiologyinfo.org/
+  - RadiologyInfo: 术语表: https://www.radiologyinfo.org/en/glossary-index
+  - 肾脏扫描: https://medlineplus.gov/ency/article/003790.htm
+  - 肩关节 CT 扫描: https://medlineplus.gov/ency/article/007346.htm
+  - 筛窦CT扫描: https://medlineplus.gov/ency/article/007349.htm
+  - 单光子发射计算机断层扫描（SPECT）扫描: https://www.mayoclinic.org/tests-procedures/spect-scan/about/pac-20384925?p=1
+  - 胸椎CT扫描: https://medlineplus.gov/ency/article/007442.htm
+  - 肾盂造影: https://www.radiologyinfo.org/en/info/urography
+  - 虚拟结肠镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/virtual-colonoscopy
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ctscans.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,57 @@
+个人健康记录
+======
+
+又称：电子健康记录；患者健康记录
+分类：社会与家庭问题；卫生体系；个人健康问题
+概要：你的医疗机构保管着你的个人健康记录，但你也应该为自己创建一份。了解你应该在其中包含哪些内容
+
+你可能在医生办公室看过你的病历。实际上，你可能在几个医生的办公室都有病历。如果你住院过，医院里也有你的病历。这些病历就是你的医疗记录。它们可能是纸质的，也可能是电子的。为了跟踪所有这些信息，自己保留一份个人健康记录是个好主意。
+
+个人健康记录中应该包含哪些信息呢？你可以从以下几点开始：
+
+• 你的姓名、出生日期、血型以及紧急联系信息
+
+• 最近一次体检的日期
+
+• 各项检查和筛查的日期及结果
+
+• 重大疾病和手术，以及相应的日期
+
+• 你正在服用的所有药物和补充剂、剂量以及服用时间
+
+• 任何过敏情况
+
+• 任何慢性疾病
+
+• 你的家族病史
+
+MeSH：个人健康记录；有意义的使用
+相关主题：
+  - 家族史 (https://medlineplus.gov/familyhistory.html)
+  - 患者安全 (https://medlineplus.gov/patientsafety.html)
+参见：保密性；电子健康记录；HIPAA；患者门户；患者病历；隐私
+
+参考文献：
+  - 了解您的放射学报告：要知道什么: https://www.radiologyinfo.org/en/info/all-about-your-radiology-report
+  - ClinicalTrials.gov：电子健康记录: https://clinicaltrials.gov/search?intr=%22Electronic+Health+Records%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：个人健康记录: https://clinicaltrials.gov/search?intr=%22Personal+Health+Records%22&aggFilters=status:not%20rec
+  - 创建个人健康日记: https://familydoctor.org/creating-a-personal-health-journal-health-diary/
+  - 健康与人类服务部，民权办公室: https://www.hhs.gov/ocr/index.html
+  - HIPAA隐私规则是否允许父母查看其子女的医疗记录？: https://www.hhs.gov/hipaa/for-professionals/faq/227/can-i-access-medical-record-if-i-have-power-of-attorney/index.html
+  - 快速统计：电子健康记录（EHRs）: https://www.cdc.gov/nchs/fastats/electronic-health-records.htm
+  - 健康信息隐私：HIPAA对个人的规定: https://www.hhs.gov/hipaa/for-individuals/index.html
+  - 健康信息隐私：研究: https://www.hhs.gov/hipaa/for-professionals/special-topics/research/index.html
+  - 如何保护您的健康信息并确保其安全: https://healthit.gov/wp-content/uploads/2025/06/ASTP_Health_information_private_and_secure_Fact-sheet-508.pdf
+  - 个人使用技术追踪医疗费用和成本: https://healthit.gov/data/quickstats/individuals-use-technology-track-health-care-charges-and-costs/
+  - 办公室医师电子健康记录的采用: https://healthit.gov/data/quickstats/office-based-physician-electronic-health-record-adoption/
+  - 患者门户——您的健康在线工具: https://medlineplus.gov/ency/patientinstructions/000880.htm
+  - 个人健康记录: https://pubmed.ncbi.nlm.nih.gov/?term=%22Health+Records%2C+Personal%22%5Bmajr%3Anoexp%5D+OR+%22Meaningful+Use%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 获取和使用您健康记录的指南: https://healthit.gov/get-it-check-it-use-it/
+  - 在您孩子的电子病历中查看临床笔记: https://kidshealth.org/en/parents/clinical-notes.html
+  - 您的健康信息隐私: https://healthit.gov/privacy-security/your-health-information-privacy/
+  - 您的医疗记录: https://kidshealth.org/en/teens/medical-records.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/personalhealthrecords.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

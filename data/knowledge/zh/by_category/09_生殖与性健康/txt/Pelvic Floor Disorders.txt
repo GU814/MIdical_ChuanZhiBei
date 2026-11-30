@@ -1,0 +1,80 @@
+盆底功能障碍
+======
+
+又称：膀胱膨出；Enterocele. 肠膨出；盆腔脱垂；直肠膨出
+分类：女性；女性生殖系统
+概要：盆底障碍发生在盆底肌肉变弱或受伤时。常见原因包括怀孕和分娩。了解治疗方法
+
+骨盆底是由肌肉和其他组织构成的一组结构，形成一个横跨骨盆的吊带或网兜。在女性中，它支撑子宫、膀胱、肠道及其他盆腔器官，使它们能够正常工作。骨盆底可能会变得松弛或受损。主要病因是妊娠和分娩。其他病因包括超重、放射治疗、手术以及年龄增长。
+
+常见症状包括：
+
+• 阴道有沉重感、胀满感、牵拉感或疼痛感。这些感觉在一天结束时或排便时会加重。
+
+• 见到或感觉到阴道内有“肿块”或“东西突出”
+
+• 尿尿困难，或未能完全排空膀胱
+
+• 经常发生泌尿道感染
+
+• 咳嗽、大笑或运动时漏尿
+
+• 有急迫性或频繁需要排尿的感觉
+
+• 排尿时感到疼痛
+
+• 漏便或难以控制胀气
+
+• 大便干燥
+
+• 难以及时赶到厕所
+
+医护人员通过体格检查、盆腔检查或特殊检查来诊断问题。治疗方法包括被称为凯格尔运动的特殊骨盆肌肉锻炼。一种称为支撑器的机械支持装置有助于部分女性。手术和药物也是治疗手段。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：盆底功能障碍；盆腔器官脱垂；直肠脱垂；直肠膨出；压力性尿失禁；子宫脱垂
+相关主题：
+  - 尿失禁 (https://medlineplus.gov/urinaryincontinence.html)
+  - 子宫疾病 (https://medlineplus.gov/uterinediseases.html)
+参见：膀胱膨出；子宫脱垂
+
+参考文献：
+  - 盆底功能障碍（PFDs）简介: https://www.nichd.nih.gov/health/topics/pelvicfloor/conditioninfo
+  - 全美结肠直肠外科医师学会: https://fascrs.org/
+  - 前阴道壁修复术: https://medlineplus.gov/ency/article/003982.htm
+  - 前阴道壁修复术（尿失禁的外科治疗）- 系列: https://medlineplus.gov/ency/presentations/100110_1.htm
+  - ClinicalTrials.gov：膀胱膨出: https://clinicaltrials.gov/search?cond=%22Cystocele%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：盆底功能障碍: https://clinicaltrials.gov/search?cond=%22Pelvic+Floor%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直肠脱垂: https://clinicaltrials.gov/search?cond=%22Rectal+Prolapse%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直肠膨出: https://clinicaltrials.gov/search?cond=%22Rectocele%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：子宫脱垂: https://clinicaltrials.gov/search?cond=%22Uterine+Prolapse%22&aggFilters=status:not%20rec
+  - 膀胱膨出（膀胱脱垂）: https://www.niddk.nih.gov/health-information/urologic-diseases/cystocele
+  - 如何诊断盆底功能障碍（PFDs）: https://www.nichd.nih.gov/health/topics/pelvicfloor/conditioninfo/diagnosed
+  - 如何治疗盆底功能障碍（PFDs）: https://www.nichd.nih.gov/health/topics/pelvicfloor/conditioninfo/treatment
+  - 凯格尔运动: https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 盆底MRI: https://www.radiologyinfo.org/en/info/dynamic-pelvic-floor-mri
+  - 盆底肌肉训练锻炼: https://medlineplus.gov/ency/article/003975.htm
+  - 盆腔器官脱垂: https://www.fda.gov/medical-devices/urogynecologic-surgical-mesh-implants/pelvic-organ-prolapse-pop
+  - 盆腔器官脱垂的预防: https://www.voicesforpfd.org/pelvic-organ-prolapse/prevention/
+  - 盆腔器官脱垂 — 手术: https://www.voicesforpfd.org/pelvic-organ-prolapse/treatments/surgery/
+  - 腹部超声检查 - 盆腔: https://medlineplus.gov/ency/article/007667.htm
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 后阴道膨出（直肠膨出）: https://www.mayoclinic.org/diseases-conditions/rectocele/symptoms-causes/syc-20353414?p=1
+  - 力量在盆腔：强化您的盆底肌肉: https://newsinhealth.nih.gov/2018/03/power-pelvis
+  - 盆底功能障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pelvic+Organ+Prolapse%22%5Bmajr%3Anoexp%5D+OR+%22Uterine+Prolapse%22%5Bmajr%3Anoexp%5D+OR+%22Rectal+Prolapse%22%5Bmajr%3Anoexp%5D+OR+%22Rectocele%22%5Bmajr%3Anoexp%5D+OR+%22Urinary+Incontinence%2C+Stress%22%5Bmajr%3Anoexp%5D+OR+%22Pelvic+Floor+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 直肠脱垂: https://medlineplus.gov/ency/article/001132.htm
+  - 直肠脱垂: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectal-Prolapse.aspx
+  - 直肠膨出扩展信息: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectocele-Expanded-Information.aspx
+  - 压力性尿失禁: https://www.mayoclinic.org/diseases-conditions/stress-incontinence/symptoms-causes/syc-20355727?DSECTION=all&p=1
+  - 尿潴留: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention
+  - 尿失禁外科植入物: https://www.fda.gov/medical-devices/implants-and-prosthetics/urogynecologic-surgical-mesh-implants
+  - 子宫脱垂: https://www.mayoclinic.org/diseases-conditions/uterine-prolapse/symptoms-causes/syc-20353458?p=1
+  - 子宫脱垂: https://medlineplus.gov/ency/article/001508.htm
+  - 什么是尿失禁妇科医生？: https://www.voicesforpfd.org/about/what-is-a-urogynecologist/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pelvicfloordisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,45 @@
+双胞胎、三胞胎及其他多胎妊娠
+==============
+
+分类：儿童与青少年；妊娠与生殖
+概要：怀孕怀有多胞胎会增加妊娠和分娩问题的风险。了解如何保持健康、准备分娩及规划育儿
+
+如果你怀有多个胎儿，你并不孤单。在美国，多胞胎的出生率正在上升。越来越多的女性在30岁以后怀孕，并且越来越多的人使用促排卵药物。这些因素都增加了怀有多个胎儿的机会。家族中有多胞胎的历史也会增加这种可能性。
+
+过去，大多数双胞胎都是意外怀孕的结果。而现在，大多数女性会在早期得知自己是否怀有多胞胎。怀有多胞胎的女性应该比怀单胎的女性更频繁地去看医护人员。多胞胎宝宝早产和低出生体重的风险要高得多，还存在更高的残疾风险。有些女性可能需要卧床休息以推迟分娩。最后，她们可能需要通过剖宫产分娩，尤其是当有三个或更多胎儿时。
+
+养育多胞胎可能会面临挑战。寻求志愿者帮助和支持小组可以有所帮助。
+
+美国卫生与人类服务部妇女健康办公室
+
+MeSH：三胞胎妊娠；双胞胎妊娠；四胞胎妊娠；五胞胎妊娠
+相关主题：
+  - 孕期健康问题 (https://medlineplus.gov/healthproblemsinpregnancy.html)
+参见：多胞胎；三胞胎
+
+参考文献：
+  - 倍数妊娠中的孕妇: https://www.marchofdimes.org/find-support/topics/pregnancy/being-pregnant-twins-triplets-and-other-multiples
+  - 倍数育儿挑战: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/challenges-of-parenting-multiples/
+  - ClinicalTrials.gov: 妊娠，倍数: https://clinicaltrials.gov/search?cond=%22Pregnancy,+Multiple%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 双胞胎: https://clinicaltrials.gov/search?cond=%22Twins%22&aggFilters=status:not%20rec
+  - 同卵双胞胎与异卵双胞胎的区别: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/The-Difference-Between-Identical-and-Fraternal-Twins.aspx
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 生育药物与多胎妊娠风险: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/fertility-drugs-and-the-risk-of-multiple-births/
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 怀有双胞胎？如何保持健康: https://www.healthychildren.org/english/ages-stages/prenatal/pages/having-twins-how-to-stay-healthy.aspx
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 儿童健康: https://kidshealth.org/
+  - 多胎妊娠: https://www.acog.org/womens-health/faqs/multiple-pregnancy
+  - 倍数妊娠和倍数分娩：母亲和婴儿的风险理解: https://www.reproductivefacts.org/browse-resources/videos/sart-fyi-multiple-pregnancy-multiple-birth/
+  - 妇科超声检查: https://www.radiologyinfo.org/en/info/obstetricus
+  - 妊娠期检查：梅林德普健康主题: https://medlineplus.gov/prenataltesting.html
+  - 准备迎接倍数妊娠: https://kidshealth.org/en/parents/multiple-births.html
+  - 双胞胎、三胞胎及其他多胎妊娠: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pregnancy%2C+Twin%22%5Bmajr%3Anoexp%5D+OR+%22Pregnancy%2C+Triplet%22%5Bmajr%3Anoexp%5D+OR+%22Pregnancy%2C+Quadruplet%22%5Bmajr%3Anoexp%5D+OR+%22Pregnancy%2C+Quintuplet%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 双胎输血综合征: https://medlineplus.gov/ency/article/001595.htm
+  - 双胎输血综合征: https://medlineplus.gov/ency/anatomyvideos/000132.htm
+  - 双胞胎：两个独立个体: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Twins-Two-Distinct-Individuals.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/twinstripletsmultiplebirths.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

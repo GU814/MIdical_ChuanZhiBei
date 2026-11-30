@@ -1,0 +1,71 @@
+医疗欺诈
+====
+
+又称：卫生骗局；伪医学
+分类：卫生体系
+概要：如果听起来太好以至于难以置信，那很可能就是骗局。健康欺诈骗局承诺帮助、治疗或治愈，但尚未被证明有效。了解如何保护自己
+
+医疗欺诈骗局涉及销售未经证明有效的药物、补充剂、设备、食品或化妆品。最好的情况是这些骗局无效，最坏的情况则是危险的。它们还会浪费金钱，并可能让你无法获得真正需要的治疗。
+
+欺诈产品的潜在危害包括：
+
+• 可能在不干净的设施中生产或缺乏适当的质量控制而被污染
+
+• 包含未在标签上列出的有害成分
+
+• 与你正在服用的药物产生有害的相互作用
+
+• 导致严重的甚至危及生命的伤害
+
+医疗欺诈骗局无处不在，承诺解决许多常见健康问题，包括减肥、记忆力减退、性功能障碍和关节疼痛。它们针对癌症、糖尿病、心脏病、艾滋病和阿尔茨海默病等严重疾病患者。
+
+记住一点——如果听起来太好以至于难以置信，那很可能就是骗局。需要注意的红旗标志包括产品声明：
+
+• 有“真实”人士或演员扮演医生声称取得惊人效果的个人见证
+
+• 称该产品可以治疗或治愈多种不相关的疾病。没有一种产品能够治疗或治愈许多不同的疾病。
+
+• 提到阴谋论，如“这是政府和大药厂不想让你知道的治疗方法。”
+
+• 包括以下短语：
+
+• 古老疗法
+
+• 神奇疗法
+
+• 无风险退款保证
+
+• 天然疗法
+
+• 快速解决办法
+
+• 秘密成分
+
+• 科学突破
+
+• 使用听起来科学但对产品不合理的术语，例如“分子多重性”。
+
+• 提到声望很高的奖项，例如“诺贝尔奖获奖技术”。
+
+在服用未经验证或鲜为人知的产品之前，请咨询你的医护人员，特别是如果你正在服用任何处方药。
+
+食品和药物管理局
+
+MeSH：诈骗
+参见：伪医学
+
+参考文献：
+  - 防止上当：六大识别医疗欺诈提示: https://www.fda.gov/consumers/consumer-updates/6-tip-offs-rip-offs-dont-fall-health-fraud-scams
+  - BeSafeRx：您的在线药房信息来源: https://www.fda.gov/drugs/buying-using-medicine-safely/besaferx-your-source-online-pharmacy-information
+  - 常见的医疗骗局: https://consumer.ftc.gov/articles/common-health-scams
+  - 食品和药物管理局: https://www.fda.gov/
+  - 如何从在线药房安全购买药品: https://www.fda.gov/consumers/consumer-updates/how-buy-medicines-safely-online-pharmacy
+  - 如何识别健康欺诈: https://www.fda.gov/drugs/emergency-preparedness-drugs/how-spot-health-fraud
+  - 声称能“治愈”癌症的产品是一种残酷的欺骗: https://www.fda.gov/consumers/consumer-updates/products-claiming-cure-cancer-are-cruel-deception
+  - 保护自己免受癌症骗局: https://medlineplus.gov/ency/patientinstructions/000847.htm
+  - 医疗欺诈: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fraud%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthfraud.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

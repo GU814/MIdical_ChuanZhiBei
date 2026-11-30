@@ -1,0 +1,60 @@
+胰岛细胞移植
+======
+
+分类：消化系统；内分泌系统；移植与捐献
+概要：胰腺中的胰岛含有产生胰岛素的β细胞。胰岛移植是1型糖尿病的一种实验性治疗方法
+
+胰岛是什么？
+
+胰岛是一组位于你胰腺中的细胞。胰腺位于你的胃后方，它会产生控制血糖的激素，也称为血糖。
+
+胰岛由几种类型的细胞组成。其中一种是β细胞。β细胞产生一种名为胰岛素的激素。胰岛素帮助细胞吸收葡萄糖，并维持血糖在健康水平。
+
+1型糖尿病患者中，免疫系统会攻击并破坏β细胞。这意味着胰腺无法再产生胰岛素。没有胰岛素，血糖会升高到危险水平。你必须每天注射胰岛素才能生存。
+
+什么是胰岛细胞移植？
+
+胰岛细胞移植使用捐赠者的健康胰岛替换1型糖尿病患者体内被破坏的细胞。移植的β细胞可能会开始产生胰岛素。这可能减少或消除每日注射胰岛素的需求。
+
+美国食品药品监督管理局（FDA）于2023年批准了胰岛细胞移植。在此之前，它仅限于研究性使用。胰岛细胞移植不同于全胰腺移植。
+
+胰岛细胞移植是如何进行的？
+
+健康的β细胞从已故并同意捐献器官的人的胰腺中取出。然后将胰岛注射到你腹部（肚脐附近）的一条通往肝脏的大静脉中。一旦到达那里，这些胰岛开始产生和释放胰岛素。可能需要多次治疗才能获得足够数量的功能性β细胞。
+
+胰岛细胞移植能治疗什么？
+
+胰岛细胞移植仅被批准用于某些血糖难以控制的1型糖尿病成年患者。
+
+如果你符合条件，这可能会帮助你：
+
+• 更好的血糖控制
+
+• 减少或不再需要每日注射胰岛素
+
+• 更好地感知低血糖预警信号
+
+• 提高生活质量
+
+与你的医护人员讨论这种治疗是否适合你。他们会评估其利弊。
+
+一种风险是你必须终生服用免疫抑制剂类药物。这些药物会阻止你的免疫系统攻击新的细胞，但也会削弱你的免疫系统，从而增加感染和其他严重副作用的风险。
+
+并不是所有的一型糖尿病患者都适合这种治疗。如果你有某些健康状况、免疫系统较弱或正在服用某些药物，这种治疗可能不适合你。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：劳斯氏胰岛移植
+
+参考文献：
+  - ClinicalTrials.gov：胰岛移植: https://clinicaltrials.gov/search?intr=islet+transplantation&aggFilters=status:not%20rec
+  - 胰岛细胞移植入门: https://www.breakthrought1d.org/news-and-updates/deceased-donor-islet-cell-transplantation-101/
+  - 器官获取与移植网络：会员数据库: https://www.hrsa.gov/optn/about/membership/optn-membership-database
+  - 胰腺岛细胞移植: https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments/pancreatic-islet-transplantation
+  - 胰岛细胞移植: https://pubmed.ncbi.nlm.nih.gov/?term=%22Islets+of+Langerhans+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 供体胰腺或胰肾移植及胰岛分配给移植候选人的问答: https://www.hrsa.gov/optn/patients/resources/pancreas/questions-and-answers-for-transplant-candidates-about-pancreas-pancreas-kidney-islet-allocation
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/isletcelltransplantation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,54 @@
+受损状态下驾驶
+=======
+
+又称：分心驾驶；驱毒驾驶；醉驾
+分类：安全问题
+概要：醉驾影响每个人。原因包括疲劳、药物和酒精等。了解如何确保行车安全
+
+受损状态下驾驶很危险。它导致了超过一半的交通事故。这意味着在你受酒精、药物或疲劳等影响时操作机动车辆。
+
+• 酒精
+
+• 合法或非法药物
+
+• 睡眠过度
+
+• 分心，比如使用手机或发短信
+
+• 有影响驾驶的医疗状况
+
+为了你和他人的安全，请不要在受损状态下驾驶。如果你不能开车，请让其他人开车送你或者乘坐公共交通工具。如果需要接电话或发短信，请先停车。
+
+国家公路交通安全管理局
+
+MeSH：酒后驾车；分心驾驶
+相关主题：
+  - 机动车辆安全 (https://medlineplus.gov/motorvehiclesafety.html)
+参见：驾驶；驾车用药；醉驾
+
+参考文献：
+  - 酒精影响驾驶: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813713
+  - 血液酒精浓度: https://medlineplus.gov/lab-tests/blood-alcohol-level/
+  - 呼气酒精检测: https://medlineplus.gov/ency/article/003632.htm
+  - 临床试验网：酒后驾车: https://clinicaltrials.gov/search?cond=%22Driving+Under+the+Influence%22&aggFilters=status:not%20rec
+  - 分心驾驶的危害: https://www.fcc.gov/consumers/guides/dangers-texting-while-driving
+  - 阿尔茨海默病与驾驶: https://medlineplus.gov/ency/patientinstructions/000028.htm
+  - 分心驾驶: https://www.cdc.gov/distracted-driving/about/
+  - 分心驾驶: https://medlineplus.gov/ency/patientinstructions/000818.htm
+  - 2024年分心驾驶: https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813790
+  - 中风后的驾驶: https://www.stroke.org/en/life-after-stroke/recovery/daily-living/driving-after-stroke
+  - 阿尔茨海默病与驾驶安全: https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+  - 白内障时的驾驶: https://www.nhtsa.gov/sites/nhtsa.gov/files/10900b-drivewell-handout-cataracts.pdf
+  - 驾车用药: https://nida.nih.gov/publications/drugfacts/drugged-driving
+  - 酒精影响驾驶事实: https://www.cdc.gov/impaired-driving/facts/
+  - 美国国家酒精滥用与酒精中毒研究所: https://www.niaaa.nih.gov/
+  - 美国国家药物滥用研究所: https://nida.nih.gov/
+  - 受损状态下驾驶: https://pubmed.ncbi.nlm.nih.gov/?term=%22Distracted+Driving%22%5Bmajr%3Anoexp%5D+OR+%22Driving+Under+the+Influence%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老年人安全驾驶: https://www.nia.nih.gov/health/safety/safe-driving-older-adults
+  - 一些药物与驾驶不兼容: https://www.fda.gov/consumers/consumer-updates/some-medicines-and-driving-dont-mix
+  - 各州酒精影响驾驶估计: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813726
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/impaireddriving.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

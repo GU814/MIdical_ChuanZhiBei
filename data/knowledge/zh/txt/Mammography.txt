@@ -1,0 +1,68 @@
+乳房X线摄影
+======
+
+分类：女性；诊断检查；女性生殖系统
+概要：乳腺X线摄影是一种帮助早期检测包括癌症在内的问题的乳房X光检查。它快速且了解预期可以帮助缓解担忧
+
+什么是乳腺X线摄影？
+
+乳腺X线摄影是一种乳腺的X线影像。医护人员使用乳腺X线摄影来寻找在乳腺检查中无法触及的早期乳腺癌体征。乳腺X线摄影有两种类型：筛查乳腺X线摄影和诊断性乳腺X线摄影。
+
+什么是筛查乳腺X线摄影？
+
+筛查乳腺X线摄影通常是为那些没有乳腺癌症状或体征的女性进行的一种乳腺X线摄影。定期进行筛查乳腺X线摄影可以帮助减少40至74岁女性因乳腺癌死亡的数量，因为早期发现乳腺癌可以更早开始治疗，也许在它扩散之前。
+
+但筛查乳腺X线摄影也有风险。有时它可能会发现看起来异常但实际上不是癌症的东西，这会导致进一步的检查并引起焦虑。有时乳腺X线摄影也可能错过已经存在的癌症。它还会使你暴露在辐射之下。你应该与你的医护人员讨论乳腺X线摄影的利弊。你们可以一起决定何时开始以及多久进行一次乳腺X线摄影。
+
+什么是诊断性乳腺X线摄影？
+
+诊断性乳腺X线摄影比筛查乳腺X线摄影需要更长的时间。它用于那些有肿块或其他乳腺癌症状的人。这些症状可能包括乳房疼痛、乳房皮肤增厚、乳头溢液，或乳房大小和形状的变化。但这些症状也可能由良性（非癌症）的乳腺状况引起。如果存在乳腺植入物或其他难以观察到乳腺组织的原因，诊断性乳腺X线摄影也可能被使用。
+
+如何进行乳腺X线摄影？
+
+当你进行乳腺X线摄影时，你需要站在X线机前。拍摄X线片的人会将你的乳房放在两个塑料板之间。这些板会压住你的乳房并使其变平。这可能会让你感到不舒服，但有助于获得清晰的影像。
+
+你将从正面和侧面接受双侧乳房X线检查。之后，放射科医生（经过特殊培训的医生）会解读乳腺X光片。医生会查看X光片以寻找早期乳腺癌或其他问题的体征。通常你在几周内就能得到结果，但具体时间取决于你去的诊所或医疗机构。如果结果不正常，你应该会提前收到通知。询问你的医护人员何时以及如何获取结果。
+
+如果我的乳腺X线检查结果不正常会发生什么？
+
+不正常的乳腺X线检查结果并不总是意味着患有癌症。在你的医护人员能够确定之前，你可能需要进行额外的乳腺X线检查、检查或其他检测。你也可能被转介给乳腺专科医生或外科医生。但这并不一定意味着你患有癌症或需要手术。你会见到这些医生，因为他们是诊断乳腺问题方面的专家。
+
+MeSH：乳房X线摄影
+相关主题：
+  - 乳腺癌 (https://medlineplus.gov/breastcancer.html)
+  - 乳腺疾病 (https://medlineplus.gov/breastdiseases.html)
+
+参考文献：
+  - 关于乳腺X线摄影: https://www.cdc.gov/breast-cancer/about/mammograms.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 乳腺癌筛查：热图不能替代乳腺X线摄影: https://www.fda.gov/consumers/consumer-updates/breast-cancer-screening-thermogram-no-substitute-mammogram
+  - 乳腺癌筛查: https://medlineplus.gov/ency/patientinstructions/000837.htm
+  - 乳腺断层成像: https://www.radiologyinfo.org/en/info/tomosynthesis
+  - ClinicalTrials.gov：乳腺X线摄影: https://clinicaltrials.gov/search?intr=mammography&aggFilters=status:not%20rec
+  - 密集型乳房: https://www.radiologyinfo.org/en/info/dense-breasts
+  - 密集乳腺：常见问题解答: https://www.cancer.gov/types/breast/screening/dense-breasts
+  - 乳腺X线摄影快速统计数据: https://www.cdc.gov/nchs/fastats/mammography.htm
+  - 查找附近的筛查项目: https://www.cdc.gov/breast-cervical-cancer-screening/about/screenings.html
+  - 数字乳腺摄影常见问题: https://www.fda.gov/radiation-emitting-products/mammography-information-patients/frequently-asked-questions-about-digital-mammography
+  - 乳管造影（导管造影）: https://www.radiologyinfo.org/en/info/galactogram
+  - 乳腺X线摄影如何解读？: https://www.cancer.org/cancer/types/breast-cancer/screening-tests-and-early-detection/mammograms.html#how-are-mammograms-read?
+  - 乳腺X线摄影: https://medlineplus.gov/ency/article/003380.htm
+  - 乳腺X线摄影 - 钙化: https://medlineplus.gov/ency/article/002113.htm
+  - 乳腺X线摄影准确性: https://www.komen.org/breast-cancer/screening/mammography/accuracy/
+  - 乳腺X线摄影: https://womenshealth.gov/a-z-topics/mammograms
+  - 乳腺X线摄影: https://www.cancer.gov/types/breast/screening/mammograms
+  - 有乳房植入物女性的乳腺X线摄影: https://www.cancer.org/cancer/types/breast-cancer/screening-tests-and-early-detection/mammograms/mammograms-for-women-with-breast-implants.html
+  - 乳房X线摄影: https://www.radiologyinfo.org/en/info/mammo
+  - 乳腺X线摄影设施: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMQSA/mqsa.cfm
+  - 乳腺X线摄影：你需要了解什么: https://www.fda.gov/consumers/consumer-updates/mammography-what-you-need-know
+  - 我的乳腺X线摄影结果异常我下一步该怎么办？: https://magazine.medlineplus.gov/article/my-mammogram-was-abnormalwhat-do-i-do-next
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 新型和实验性乳腺影像学检查: https://www.cancer.org/cancer/types/breast-cancer/screening-tests-and-early-detection/experimental-breast-imaging.html
+  - 乳房X线摄影: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mammography%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 妇女残疾与乳腺癌筛查: https://www.cdc.gov/disability-and-health/conditions/breast-cancer-screening.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mammography.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

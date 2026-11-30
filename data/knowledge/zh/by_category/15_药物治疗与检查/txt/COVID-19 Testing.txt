@@ -1,0 +1,60 @@
+新冠肺炎检测
+======
+
+又称：COVID-19 Antibody Test SARS-CoV-2 抗体检测；COVID-19 Viral Test SARS-CoV-2 病毒检测；SARS-CoV-2 Testing SARS-CoV-2 检测
+分类：诊断检查
+概要：了解不同类型的 COVID-19 检测方法、谁需要检测以及如何和在哪里进行检测
+
+新型冠状病毒感染（COVID-19）是由一种名为SARS-CoV-2的病毒引起的疾病。这种病毒有两种检测方法：
+
+• 病毒检测可以告诉你是否当前有感染。病毒检测可以是快速检测或实验室检测：
+
+• 快速检测可以在几分钟内完成。它们通常是抗原检测，用于寻找病毒的特定蛋白质。一些快速检测是可以在家自行操作的自我检测。
+
+• 实验室检测可能需要几天时间才能完成，包括PCR检测。
+
+• 抗体（血清学）检测可能会告诉你是否曾经有过感染。
+
+如果你需要进行新型冠状病毒检测，可以：
+
+• 在网上或商店购买自我检测工具。确保你购买的检测工具已经获得美国食品药品监督管理局（FDA）授权。
+
+• 查看你所在州或地方卫生部门的网站获取当地检测信息。
+
+• 联系你的医护人员。
+
+即使你的新型冠状病毒病毒检测结果为阴性（检测未发现病毒），你也应该采取措施保护自己和他人。
+
+疾病控制与预防中心（CDC）
+
+MeSH：新冠肺炎检测
+相关主题：
+  - 新型冠状病毒感染（COVID-19） (https://medlineplus.gov/covid19coronavirusdisease2019.html)
+  - 新冠肺炎疫苗 (https://medlineplus.gov/covid19vaccines.html)
+  - 新冠感染后长期症状（长新冠） (https://medlineplus.gov/postcovidconditionslongcovid.html)
+
+参考文献：
+  - Antibody Serology Tests: 抗体血清学检测: https://medlineplus.gov/lab-tests/antibody-serology-tests/
+  - 家用医疗检测: https://medlineplus.gov/lab-tests/at-home-medical-tests/
+  - 在家使用非处方COVID-19诊断测试: https://www.fda.gov/medical-devices/coronavirus-covid-19-and-medical-devices/home-otc-covid-19-diagnostic-tests
+  - ClinicalTrials.gov: COVID-19抗体检测: https://clinicaltrials.gov/search?intr=SARS-CoV-2+%28+antibody+OR+serology%29+test&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: COVID-19病毒检测: https://clinicaltrials.gov/search?cond=COVID-19&intr=%28PCR+test%29+OR+%28antigen+test%29&aggFilters=status:not%20rec
+  - COVID-19抗体检测: https://medlineplus.gov/ency/article/007773.htm
+  - COVID-19抗体检测: https://www.mayoclinic.org/tests-procedures/covid-19-antibody-testing/about/pac-20489696?p=1
+  - COVID-19检测基础: https://www.fda.gov/consumers/consumer-updates/covid-19-test-basics
+  - COVID-19病毒检测: https://medlineplus.gov/ency/article/007769.htm
+  - 如何进行COVID-19检测: https://kidshealth.org/en/parents/coronavirus-tests.html
+  - 地方卫生部门目录: https://www.naccho.org/membership/lhd-directory
+  - 抗体测试与诊断测试有何不同？: https://www.mayoclinic.org/diseases-conditions/coronavirus/expert-answers/covid-antibody-tests/faq-20484429?p=1
+  - 我如何知道我家用COVID-19测试的过期日期是否延长了？: https://www.fda.gov/medical-devices/coronavirus-covid-19-and-medical-devices/home-covid-19-diagnostic-tests-frequently-asked-questions#updated-expiration
+  - 鼻咽拭子: https://medlineplus.gov/lab-tests/nasal-swab/
+  - PCR 检测: https://medlineplus.gov/lab-tests/pcr-tests
+  - 新冠肺炎检测: https://pubmed.ncbi.nlm.nih.gov/?term=%22COVID-19+Testing%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 快速检测: https://medlineplus.gov/lab-tests/rapid-tests/
+  - 自我进行COVID-19检测: https://medlineplus.gov/ency/patientinstructions/000986.htm
+  - COVID-19检测: https://www.cdc.gov/covid/testing/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/covid19testing.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

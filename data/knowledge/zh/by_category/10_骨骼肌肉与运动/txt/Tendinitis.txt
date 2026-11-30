@@ -1,0 +1,55 @@
+肌腱炎
+===
+
+又称：腱鞘炎
+分类：骨骼、关节与肌肉
+概要：你有关节周围疼痛和肿胀吗？可能是肌腱炎，即肌腱炎症。了解哪些人处于风险中及如何治疗
+
+肌腱是连接肌肉和骨骼的有弹性的结缔组织带。它们帮助你的肌肉移动骨骼。肌腱炎是指肌腱的严重肿胀。
+
+肌腱炎通常发生在手腕或踝关节等部位反复受伤后。它会引起关节周围的疼痛和肿胀。一些常见的肌腱炎类型以增加其风险的运动命名，包括网球肘、高尔夫球肘、投手肩、游泳者肩和跳跃者膝。
+
+医生会通过你的病史、体格检查和影像学检查来诊断肌腱炎。治疗的第一步是减轻疼痛和肿胀。休息、包扎或抬高受影响的部位以及药物可以帮助。对于近期的严重损伤，冰敷很有帮助。其他治疗方法包括超声检查、物理治疗、皮质类固醇注射和手术。
+
+MeSH：腱病
+相关主题：
+  - 肌肉疾病 (https://medlineplus.gov/muscledisorders.html)
+
+参考文献：
+  - 踝跟腱炎: https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/
+  - 踝跟腱炎: https://medlineplus.gov/ency/article/001072.htm
+  - 胫骨后肌腱炎: https://kidshealth.org/en/teens/achilles.html
+  - ClinicalTrials.gov: 肌腱炎: https://clinicaltrials.gov/search?cond=%22Tendinitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肌腱病: https://clinicaltrials.gov/search?cond=%22Tendinopathy%22&aggFilters=status:not%20rec
+  - 德奎尔凡肌腱炎: https://medlineplus.gov/ency/patientinstructions/000537.htm
+  - 德奎尔凡腱鞘炎: https://www.orthoinfo.org/diseases--conditions/de-quervains-tendinosis/
+  - 德奎尔凡腱鞘炎: https://familydoctor.org/condition/de-quervains-tenosynovitis/
+  - 腓骨肌腱炎运动计划: https://www.veteranshealthlibrary.va.gov/rehab/PhysicalTherapy/FootAnkle/3,16216
+  - 足跟痛和踝跟腱炎-术后护理: https://medlineplus.gov/ency/patientinstructions/000836.htm
+  - 关节注射（关节穿刺）: https://rheumatology.org/patients/joint-injections-joint-aspirations
+  - 盐酸膝腱炎（给家长）: https://kidshealth.org/en/parents/jumpers-knee.html
+  - 内侧epicondylitis - 高尔夫球肘: https://medlineplus.gov/ency/article/007638.htm
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 肌肉骨骼超声检查: https://www.radiologyinfo.org/en/info/musculous
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 膝盖肌腱炎: https://www.mayoclinic.org/diseases-conditions/patellar-tendinitis/symptoms-causes/syc-20376113?p=1
+  - 腓骨肌腱劳损: https://www.footcaremd.org/foot-and-ankle-conditions/ankle/peroneal-tendinosis
+  - 后胫骨肌腱功能障碍（PTTD）: https://www.foothealthfacts.org/conditions/posterior-tibial-tendon-dysfunction-(pttd)
+  - 肱二头肌近端肌腱炎: https://kidshealth.org/en/teens/biceps-tendonitis.html
+  - 肌腱炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tendinopathy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 肩袖问题: https://medlineplus.gov/ency/article/000438.htm
+  - 肩峰撞击/肩袖肌腱炎: https://www.orthoinfo.org/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis
+  - 肌腱炎: https://www.health.harvard.edu/diseases-and-conditions/tendonitis-a-to-z
+  - 肌腱炎: https://medlineplus.gov/ency/article/001229.htm
+  - 腱鞘炎（滑膜炎）: https://rheumatology.org/patients/tendinitis-bursitis
+  - 肌腱炎疼痛：我应该冷敷还是热敷？: https://www.mayoclinic.org/diseases-conditions/tendinitis/expert-answers/tendinitis/faq-20057872?p=1
+  - 网球肘: https://medlineplus.gov/ency/article/000449.htm
+  - 网球肘（外侧epicondylitis）: https://www.orthoinfo.org/diseases--conditions/tennis-elbow-lateral-epicondylitis/
+  - 腱鞘炎: https://medlineplus.gov/ency/article/001242.htm
+  - 弹响指—弹响拇指: https://www.orthoinfo.org/diseases--conditions/trigger-finger/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tendinitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

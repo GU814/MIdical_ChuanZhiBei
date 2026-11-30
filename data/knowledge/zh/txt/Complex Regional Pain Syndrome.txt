@@ -1,0 +1,44 @@
+复杂性区域疼痛综合征
+==========
+
+又称：CRPS 疼痛综合征；Causalgia 痛觉异常综合征；Reflex sympathetic dystrophy 反射性交感神经营养不良
+分类：脑与神经
+概要：复杂区域疼痛综合征，CRPS 或反射性交感神经营养不良，RSD 是慢性疼痛状况。会引起剧烈疼痛并可能扩散
+
+复杂性区域疼痛综合征（CRPS）是一种慢性疼痛障碍。它会导致剧烈疼痛，通常发生在手臂、手、腿或脚。它可能在受伤后发生，无论是神经损伤还是受影响区域的组织损伤。休息和时间可能只会让症状更糟。
+
+受影响区域的症状包括：
+
+• 皮肤温度、颜色或质地的剧烈变化
+
+• 剧烈的烧灼感疼痛
+
+• 极度的皮肤敏感性
+
+• 受影响关节的肿胀和僵硬
+
+• 运动受影响身体部位的能力下降
+
+CRPS 的病因尚不清楚。没有特定的诊断检查。医生会根据你的体征和症状来诊断 CRPS。
+
+目前没有根治方法。它可能会随着时间恶化，并可能扩散到身体其他部位。有时症状会自行消失，可能是暂时性的或永久性的。治疗主要集中在缓解疼痛上，可以包括药物、物理治疗和神经阻滞。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：复杂区域疼痛综合征
+参见：Causalgia 痛觉异常综合征；反射性交感神经营养不良
+
+参考文献：
+  - ClinicalTrials.gov：复杂区域疼痛综合征: https://clinicaltrials.gov/search?cond=%22Complex+Regional+Pain+Syndromes%22&aggFilters=status:not%20rec
+  - 复杂性区域疼痛综合征: https://www.mayoclinic.org/diseases-conditions/crps-complex-regional-pain-syndrome/symptoms-causes/syc-20371151?p=1
+  - 复杂区域疼痛综合征: https://medlineplus.gov/ency/article/007184.htm
+  - 复杂性区域疼痛综合征: https://www.ninds.nih.gov/health-information/disorders/complex-regional-pain-syndrome
+  - 复杂区域疼痛综合征（反射性交感神经营养不良）: https://www.orthoinfo.org/diseases--conditions/complex-regional-pain-syndrome-reflex-sympathetic-dystrophy/
+  - 复杂性区域疼痛综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Complex+Regional+Pain+Syndromes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - CRPS的症状: https://crps.org/living-with-crps/signs-symptoms/
+  - 脊髓刺激: https://medlineplus.gov/ency/article/007560.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/complexregionalpainsyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,58 @@
+希佩尔-林道病
+=======
+
+又称：VHL
+分类：遗传与出生缺陷
+概要：维尔内-林达乌病（VHL）是一种罕见的遗传性疾病，会导致体内肿瘤和囊肿生长
+
+希佩尔-林道病（VHL）是什么？
+
+希佩尔-林道病（VHL）是一种罕见的疾病，会导致身体内长出肿瘤和囊肿。这些肿瘤可能出现在脑部和脊髓、肾脏、胰腺、肾上腺以及生殖系统。大多数肿瘤通常是良性的（非癌性）。但有些肿瘤，如肾和胰腺部位的肿瘤，可能会变成癌症。
+
+希佩尔-林道病（VHL）的病因是什么？
+
+VHL 是一种遗传性疾病，是通过父母遗传给子女的。
+
+希佩尔-林道病（VHL）有哪些症状？
+
+VHL 的症状取决于肿瘤的大小和位置。可能包括：
+
+• 头痛
+
+• 平衡和行走问题
+
+• 头晕
+
+• 四肢无力
+
+• 视力问题
+
+• 血压升高
+
+希佩尔-林道病（VHL）如何诊断？
+
+早期检测和治疗 VHL 很重要。如果你有某些囊肿和肿瘤的模式，医护人员可能会怀疑你患有 VHL。有一种针对 VHL 的基因检测。如果检测结果呈阳性，你需要进行其他检查，包括影像学检查，以寻找肿瘤和囊肿。
+
+希佩尔-林道病（VHL）有哪些治疗方法？
+
+治疗方法会根据肿瘤和囊肿的位置及大小而有所不同，通常涉及手术。某些肿瘤可能会用放射治疗来治疗。目标是在肿瘤还小时就进行治疗，防止它们造成永久性损伤。你需要由熟悉该障碍的医生或医疗团队进行密切监测。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：韦尔-林达乌综合征
+参见：VHL
+
+参考文献：
+  - ClinicalTrials.gov:  von Hippel-Lindau病: https://clinicaltrials.gov/search?cond=%22von+Hippel-Lindau+Disease%22&aggFilters=status:not%20rec
+  - 寻找遗传咨询师: https://findageneticcounselor.nsgc.org
+  - 希佩尔-林道病: https://pubmed.ncbi.nlm.nih.gov/?term=%22von+Hippel-Lindau+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - VHL 资源: https://vhl.org/care-treatment/resources/
+  - 维尔海姆-林戴（Von Hippel-Lindau）综合症: https://www.ninds.nih.gov/health-information/disorders/von-hippel-lindau-vhl-syndrome
+  - 维尔海姆-林戴综合症: https://rarediseases.info.nih.gov/diseases/7855/von-hippel-lindau-syndrome
+  - 维尔海姆-林戴综合症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/von-hippel-lindau-syndrome
+  - 什么是 VHL？: https://vhl.org/care-treatment/what-is-vhl/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vonhippellindaudisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

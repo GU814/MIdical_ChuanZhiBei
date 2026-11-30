@@ -1,0 +1,67 @@
+术后
+===
+
+又称：术后护理；手术恢复
+分类：外科与康复
+概要：你是否担心手术后的副作用或术后护理？了解如何护理切口、控制疼痛等
+
+任何手术后，你可能会有一些副作用。通常手术会有疼痛。手术切口周围还可能出现肿胀和疼痛。你的外科医生可以告诉你术后可能遇到的副作用。
+
+也可能出现并发症。这些是与手术相关的未预见事件。一些并发症包括感染、出血过多、麻醉反应或意外损伤。由于其他健康状况，有些人出现并发症的风险更高。
+
+你的外科医生可以告诉你手术后最初的几天、几周或几个月里你可能会感觉如何，以及你可以做些什么或不能做些什么。还有一些其他问题可以询问：
+
+• 你在医院待多久
+
+• 你回家后可能需要哪些用品、设备和帮助
+
+• 你什么时候可以回去上班
+
+• 何时可以重新开始锻炼
+
+• 你的活动还有没有其他限制
+
+遵循外科医生的建议可以帮助你尽快恢复。
+
+健康研究与质量署
+
+MeSH：术后并发症；术后护理
+参见：术后护理
+
+参考文献：
+  - 软食: https://medlineplus.gov/ency/patientinstructions/000068.htm
+  - 清淡流质饮食: https://medlineplus.gov/ency/patientinstructions/000205.htm
+  - ClinicalTrials.gov：术后护理: https://clinicaltrials.gov/search?cond=%22Postoperative+Care%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：术后并发症: https://clinicaltrials.gov/search?cond=%22Postoperative+Complications%22&aggFilters=status:not%20rec
+  - 带球囊的闭式引流管: https://medlineplus.gov/ency/patientinstructions/000039.htm
+  - 术后深呼吸: https://medlineplus.gov/ency/patientinstructions/000440.htm
+  - 流质饮食: https://medlineplus.gov/ency/patientinstructions/000206.htm
+  - 术后出院回家准备: https://medlineplus.gov/ency/patientinstructions/000174.htm
+  - 术后下床活动: https://medlineplus.gov/ency/patientinstructions/000432.htm
+  - Hemovac 引流管: https://medlineplus.gov/ency/patientinstructions/000038.htm
+  - 术后切口护理: https://familydoctor.org/caring-for-your-incision-after-surgery/
+  - 留置导尿管护理: https://medlineplus.gov/ency/patientinstructions/000140.htm
+  - 瘢痕疙瘩（凸起的疤痕）: https://familydoctor.org/condition/keloids-raised-scars/
+  - 术后疼痛管理: https://familydoctor.org/pain-management-after-surgery/
+  - 术后止痛药: https://www.mayoclinic.org/tests-procedures/anesthesia/in-depth/pain-medications/art-20046452?p=1
+  - 成人术后疼痛治疗: https://medlineplus.gov/ency/patientinstructions/000406.htm
+  - 术后: https://pubmed.ncbi.nlm.nih.gov/?term=%22Postoperative+Complications%22%5Bmajr%3Anoexp%5D+OR+%22Postoperative+Care%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 女性自我导尿: https://medlineplus.gov/ency/patientinstructions/000144.htm
+  - 男性自我导尿: https://medlineplus.gov/ency/patientinstructions/000143.htm
+  - 腹股沟导尿管护理: https://medlineplus.gov/ency/patientinstructions/000145.htm
+  - 手术: https://www.merckmanuals.com/home/special-subjects/surgery/surgery
+  - 术后感染基础知识: https://www.cdc.gov/surgical-site-infections/about/
+  - 闭合切口伤口护理: https://medlineplus.gov/ency/patientinstructions/000738.htm
+  - 开放切口伤口护理: https://medlineplus.gov/ency/patientinstructions/000040.htm
+  - 手术伤口感染治疗: https://medlineplus.gov/ency/article/007645.htm
+  - 出院后自我护理：出院指南: https://www.ahrq.gov/sites/default/files/publications/files/goinghomeguide.pdf
+  - 您孩子的手术日: https://medlineplus.gov/ency/patientinstructions/000579.htm
+  - 您的手术日 - 成人: https://medlineplus.gov/ency/patientinstructions/000578.htm
+  - 导尿管: https://medlineplus.gov/ency/article/003981.htm
+  - 尿液引流袋: https://medlineplus.gov/ency/patientinstructions/000142.htm
+  - 使用激励型呼吸器: https://medlineplus.gov/ency/patientinstructions/000451.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/aftersurgery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

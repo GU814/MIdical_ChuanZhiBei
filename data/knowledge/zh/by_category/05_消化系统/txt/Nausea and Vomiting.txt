@@ -1,0 +1,105 @@
+恶心和呕吐
+=====
+
+又称：呕吐
+分类：消化系统；症状
+概要：你称之为呕吐，医生称之为恶心和呕吐。了解恶心和呕吐及其引发条件的相关信息
+
+恶心和呕吐是什么？
+
+恶心是指感觉胃部不适，好像要呕吐。呕吐则是指实际将内容物吐出。
+
+恶心和呕吐的病因有哪些？
+
+恶心和呕吐可能是许多不同情况的症状，包括：
+
+• 妊娠早期恶心（孕吐）
+
+• 肠道感染（胃肠炎）和其他感染
+
+• 偏头痛
+
+• 晕动症
+
+• 食物中毒
+
+• 包括癌症化疗在内的药物
+
+• 胃食管反流病（GERD）和溃疡
+
+• 肠道梗阻
+
+什么时候需要就医处理恶心和呕吐？
+
+恶心和呕吐很常见，通常不严重。但如果出现以下情况，应立即联系医护人员：
+
+• 你怀疑自己是因中毒而呕吐
+
+• 呕吐超过24小时
+
+• 呕吐物中有血液
+
+• 严重腹痛
+
+• 严重的头痛和颈部僵硬
+
+• 脱水的体征，如口干、尿量减少或尿色深
+
+如何诊断恶心和呕吐的原因？
+
+医护人员会询问你的病史，了解症状并进行体检。他们会寻找脱水的体征。你可能需要做一些检查，包括血液和尿液检查。女性还可能需要做妊娠测试。
+
+恶心和呕吐的治疗方法有哪些？
+
+治疗恶心和呕吐取决于病因。你可能会接受针对潜在问题的治疗。有些药物可以缓解恶心和呕吐。对于严重的呕吐情况，可能需要通过静脉（IV）补充额外的液体。
+
+你可以做些事情来感觉好些：
+
+• 保证足够的水分摄入，以避免脱水。如果难以保持液体下咽，可以经常少量多次地喝清水。
+
+• 吃清淡的食物；避免辛辣、油腻或咸的食物
+
+• 小餐多餐
+
+• 避免强烈气味，因为它们有时会引发恶心和呕吐
+
+• 如果你怀孕且有孕吐，在早上起床前吃几块苏打饼干
+
+MeSH：呕吐；恶心
+相关主题：
+  - 消化系统疾病 (https://medlineplus.gov/digestivediseases.html)
+参见：呕吐
+
+参考文献：
+  - 止吐药物：OTC 缓解恶心和呕吐: https://familydoctor.org/antiemetic-medicines-otc-relief-for-nausea-and-vomiting/
+  - 软食: https://medlineplus.gov/ency/patientinstructions/000068.htm
+  - 清淡流质饮食: https://medlineplus.gov/ency/patientinstructions/000205.htm
+  - ClinicalTrials.gov: 恶心: https://clinicaltrials.gov/search?cond=%22Nausea%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 呕吐: https://clinicaltrials.gov/search?cond=%22Vomiting%22&aggFilters=status:not%20rec
+  - 循环性呕吐综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome
+  - 循环性呕吐综合征：MedlinePlus 基因组学: https://medlineplus.gov/genetics/condition/cyclic-vomiting-syndrome
+  - 脱水: https://www.mayoclinic.org/diseases-conditions/dehydration/symptoms-causes/syc-20354086?p=1
+  - 儿童和青少年的脱水: https://kidshealth.org/en/parents/dehydration.html
+  - 孩子呕吐时预防脱水的饮料: https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Drinks-to-Prevent-Dehydration-in-a-Vomiting-Child.aspx
+  - 姜: https://www.nccih.nih.gov/health/ginger
+  - 消化不良: https://www.mayoclinic.org/diseases-conditions/indigestion/symptoms-causes/syc-20352211?p=1
+  - 婴儿呕吐: https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Infant-Vomiting.aspx
+  - 妊娠恶心呕吐：晨吐: https://www.acog.org/womens-health/faqs/morning-sickness-nausea-and-vomiting-of-pregnancy
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 恶心和呕吐: https://gi.org/topics/nausea-and-vomiting/
+  - 恶心和呕吐: https://www.mayoclinic.org/symptoms/nausea/basics/definition/SYM-20050736?p=1
+  - 恶心和呕吐: https://familydoctor.org/symptom/nausea-and-vomiting/
+  - 成人恶心和呕吐: https://medlineplus.gov/ency/article/003117.htm
+  - 婴幼儿和儿童恶心与呕吐: https://familydoctor.org/symptom/nausea-and-vomiting-in-infants-and-children/
+  - 恶心和呕吐: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nausea%22%5Bmajr%3Anoexp%5D+OR+%22Vomiting%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 呕吐（给家长的指南）: https://kidshealth.org/en/parents/vomit.html
+  - 呕血: https://www.mayoclinic.org/symptoms/vomiting-blood/basics/definition/SYM-20050732?p=1
+  - 呕血: https://medlineplus.gov/ency/article/003118.htm
+  - 什么是呕逆？（给孩子的解释）: https://kidshealth.org/en/kids/puke.html
+  - 当你有恶心和呕吐时: https://medlineplus.gov/ency/patientinstructions/000122.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/nauseaandvomiting.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

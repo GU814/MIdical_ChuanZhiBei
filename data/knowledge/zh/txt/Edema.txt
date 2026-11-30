@@ -1,0 +1,65 @@
+水肿
+===
+
+又称：水肿；肿胀
+分类：血液、心脏与循环；症状
+概要：水肿是由组织内液体引起的肿胀。它可以在身体任何部位出现，但通常在脚和腿。了解其原因及治疗方法
+
+水肿是指体内组织中积聚了过多的液体导致的肿胀。通常发生在脚踝、腿部，但也可能涉及全身。
+
+水肿的原因包括：
+
+• 过量摄入盐
+
+• 日晒伤
+
+• 心力衰竭
+
+• 肾脏疾病
+
+• 由于肝硬化引起的肝脏问题
+
+• 妊娠
+
+• 淋巴结问题，尤其是乳腺切除术后
+
+• 一些药物
+
+• 天气炎热时站立或行走较多
+
+为了减轻肿胀，医护人员可能会建议你坐着的时候抬高双腿、穿着弹力袜、减少食盐摄入，或者服用一种称为利尿剂的药物——又称为水丸。
+
+MeSH：水肿
+相关主题：
+  - 淋巴系统疾病 (https://medlineplus.gov/lymphaticdiseases.html)
+参见：水肿；肿胀
+
+参考文献：
+  - 腹部肿胀: https://medlineplus.gov/ency/article/003122.htm
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 血管性水肿: https://medlineplus.gov/ency/article/000846.htm
+  - C1酯酶抑制物: https://medlineplus.gov/ency/article/003353.htm
+  - ClinicalTrials.gov: 水肿: https://clinicaltrials.gov/search?cond=%22Edema%22&aggFilters=status:not%20rec
+  - 利尿剂: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/diuretics/art-20048129?p=1
+  - 水肿: https://familydoctor.org/condition/edema/
+  - 水肿: https://www.mayoclinic.org/diseases-conditions/edema/symptoms-causes/syc-20366493?p=1
+  - 面部肿胀: https://medlineplus.gov/ency/article/003105.htm
+  - 空中旅行期间足部水肿：值得关注吗？: https://www.mayoclinic.org/diseases-conditions/edema/expert-answers/foot-swelling/faq-20057828?p=1
+  - 足踝术语 glossary: https://medlineplus.gov/ency/article/003104.htm
+  - 运动期间手部水肿：值得关注吗？: https://www.mayoclinic.org/diseases-conditions/edema/expert-answers/hand-swelling/faq-20058255?p=1
+  - 荨麻疹和血管性水肿: https://www.mayoclinic.org/diseases-conditions/hives-and-angioedema/symptoms-causes/syc-20354908?p=1
+  - 先天性水肿: https://medlineplus.gov/ency/article/007308.htm
+  - 下肢肿胀: https://www.mayoclinic.org/symptoms/leg-swelling/basics/definition/SYM-20050910?p=1
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 水肿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Edema%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺水肿: https://www.mayoclinic.org/diseases-conditions/pulmonary-edema/symptoms-causes/syc-20377009?p=1
+  - 肺水肿: https://medlineplus.gov/ency/article/000140.htm
+  - 肿胀: https://medlineplus.gov/ency/article/003103.htm
+  - 怀孕期间踝部肿胀的原因——我能做些什么？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/swelling-during-pregnancy/faq-20058467?p=1
+  - 什么是黄斑水肿？: https://www.aao.org/eye-health/diseases/what-is-macular-edema
+  - 体部肿胀：更深入地了解水肿: https://newsinhealth.nih.gov/2022/07/when-body-parts-swell
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/edema.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

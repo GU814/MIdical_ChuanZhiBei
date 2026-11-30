@@ -1,0 +1,73 @@
+自主神经系统疾病
+========
+
+又称：自主神经功能紊乱
+分类：脑与神经
+概要：自主神经功能障碍是一类自主神经系统疾病的总称，该系统控制呼吸、心跳等功能。了解更多关于这类疾病的信息
+
+你的自主神经系统控制着心脏跳动和血管扩张或收缩等不自主的动作。当这个系统出现问题时，可能会导致严重的问题，包括：
+
+• 血压问题
+
+• 心脏问题
+
+• 呼吸和吞咽困难
+
+• 男性勃起功能障碍
+
+自主神经系统障碍可以单独发生，也可以是其他疾病如帕金森病、酒精中毒和糖尿病的结果。问题可能影响该系统的部分区域，例如在复杂性区域疼痛综合征中，也可能影响整个系统。某些类型是暂时的，但许多会随着时间恶化。当这些障碍影响到你的呼吸或心脏功能时，可能会危及生命。
+
+某些自主神经系统障碍在基础疾病得到治疗后会好转。然而，很多时候没有根治的方法。在这种情况下，治疗的目标是缓解症状。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：自主神经系统疾病
+相关主题：
+  - 晕厥 (https://medlineplus.gov/fainting.html)
+  - 低血压 (https://medlineplus.gov/lowbloodpressure.html)
+  - 神经系统疾病 (https://medlineplus.gov/neurologicdiseases.html)
+  - 周围神经疾病 (https://medlineplus.gov/peripheralnervedisorders.html)
+参见：自主神经功能紊乱；哈勒尔综合征；多系统萎缩；立位低血压；立位倾斜心动过速综合征；萨黑-德格雷综合征
+
+参考文献：
+  - 异瞳孔与霍纳综合征: https://www.aapos.org/glossary/anisocoria-and-horners-syndrome
+  - 自主神经功能障碍: https://medlineplus.gov/ency/article/001431.htm
+  - 自主神经病变: https://medlineplus.gov/ency/article/000776.htm
+  - 自主神经病变: https://www.mayoclinic.org/diseases-conditions/autonomic-neuropathy/symptoms-causes/syc-20369829?p=1
+  - 自主神经功能检查: https://medlineplus.gov/lab-tests/autonomic-testing/
+  - 伴自主神经病变的常染色体显性白质营养不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-leukodystrophy-with-autonomic-disease
+  - 先天性中枢性通气不足综合征，伴有或不伴有希尔斯普朗格病: https://rarediseases.info.nih.gov/diseases/8535/congenital-central-hypoventilation-syndrome
+  - 临床试验网：自主神经系统疾病: https://clinicaltrials.gov/search?cond=%22Autonomic+Nervous+System+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验网：直立性低血压: https://clinicaltrials.gov/search?cond=%22Hypotension,+Orthostatic%22&aggFilters=status:not%20rec
+  - 临床试验网：多系统萎缩: https://clinicaltrials.gov/search?cond=%22Multiple+System+Atrophy%22&aggFilters=status:not%20rec
+  - 临床试验网：直立性心动过速综合征: https://clinicaltrials.gov/search?cond=%22Postural+Orthostatic+Tachycardia+Syndrome%22&aggFilters=status:not%20rec
+  - 冷诱导出汗综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/cold-induced-sweating-syndrome
+  - 先天性中枢性通气不足综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/congenital-central-hypoventilation-syndrome
+  - 多巴胺β-羟化酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/dopamine-beta-hydroxylase-deficiency
+  - 家族性自主神经功能障碍: https://medlineplus.gov/ency/article/001387.htm
+  - 家族性自主神经功能不全: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-dysautonomia
+  - 霍尔姆斯-阿迪综合征: https://rarediseases.info.nih.gov/diseases/5749/holmes-adie-syndrome
+  - 哈勒尔综合征: https://www.mayoclinic.org/diseases-conditions/horner-syndrome/symptoms-causes/syc-20373547?p=1
+  - 洛纳综合征: https://medlineplus.gov/ency/article/000708.htm
+  - 洛纳综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/horner-syndrome
+  - 多系统萎缩: https://www.ninds.nih.gov/health-information/disorders/multiple-system-atrophy
+  - 多系统萎缩症 - 帕金森型: https://medlineplus.gov/ency/article/000757.htm
+  - 多系统萎缩症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/multiple-system-atrophy
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 立位低血压 (姿势性低血压): https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548?p=1
+  - 立位低血压: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/orthostatic-hypotension
+  - 自主神经系统概述: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/autonomic-nervous-system-disorders/overview-of-the-autonomic-nervous-system
+  - 立位性心动过速综合征 (POTS) (给父母的): https://kidshealth.org/en/parents/pots.html
+  - 立位性心动过速综合征 (POTS): https://www.ninds.nih.gov/health-information/disorders/postural-tachycardia-syndrome-pots
+  - 非家族性自主神经功能不全和立位低血压: https://pubmed.ncbi.nlm.nih.gov/?term=%22Autonomic+Nervous+System+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 纯自主神经功能衰竭: https://rarediseases.info.nih.gov/diseases/10428/pure-autonomic-failure/
+  - 认识POTS：学会识别这种神秘的状况: https://newsinhealth.nih.gov/2023/09/recognizing-pots
+  - 斯图韦-威德曼综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/stuve-wiedemann-syndrome
+  - 前列环素淀粉样变性：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/transthyretin-amyloidosis
+  - 三A综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/triple-a-syndrome
+  - 酪氨酸羟化酶缺乏症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tyrosine-hydroxylase-deficiency
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/autonomicnervoussystemdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

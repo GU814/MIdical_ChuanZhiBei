@@ -1,0 +1,67 @@
+胆囊癌
+===
+
+分类：癌症；消化系统
+概要：胆囊癌在早期阶段通常没有症状，因此难以诊断。了解相关检查、治疗选择及预后
+
+你的胆囊是一个梨形的器官，位于肝脏下方。它储存由肝脏产生的消化脂肪的液体——胆汁。当你胃和肠消化食物时，胆囊通过一条称为共同胆管的管道释放胆汁到小肠。
+
+胆囊癌较为罕见。这种癌症在女性和美洲原住民中更为常见。症状包括
+
+• 黄疸（皮肤和眼白变黄）
+
+• 上腹部疼痛
+
+• 发热
+
+• 恶心和呕吐
+
+• 胀气
+
+• 腹部肿块
+
+早期阶段胆囊癌很难诊断。有时医生在因其他原因切除胆囊时会发现它。但患有胆石症的人很少患胆囊癌。由于它往往被发现较晚，治疗胆囊癌颇具挑战性。治疗选项包括手术、化疗、放疗或它们的组合。
+
+NIH：美国国家癌症研究所
+
+MeSH：胆囊肿瘤
+相关主题：
+  - 胆管癌 (https://medlineplus.gov/bileductcancer.html)
+  - 胆囊疾病 (https://medlineplus.gov/gallbladderdiseases.html)
+
+参考文献：
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 治疗癌症的近距离放疗: https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/brachytherapy
+  - 胆囊癌可以预防吗？: https://www.cancer.org/cancer/types/gallbladder-cancer/causes-risks-prevention/prevention.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验.gov：胆囊肿瘤: https://clinicaltrials.gov/search?cond=%22Gallbladder+Neoplasms%22&aggFilters=status:not%20rec
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 胆囊息肉：它们会癌变吗？: https://www.mayoclinic.org/diseases-conditions/gallbladder-cancer/expert-answers/gallbladder-polyps/faq-20058450?p=1
+  - 胆囊癌概述: https://www.cancer.gov/types/gallbladder/patient/gallbladder-treatment-pdq#_1
+  - 胆囊癌关键统计数据: https://www.cancer.org/cancer/types/gallbladder-cancer/about/key-statistics.html
+  - 肝功能测试: https://medlineplus.gov/lab-tests/liver-function-tests/
+  - 胆囊癌幸存者的生活: https://www.cancer.org/cancer/types/gallbladder-cancer/after-treatment/follow-up.html
+  - MRCP（磁共振胰胆管成像）: https://www.radiologyinfo.org/en/info/mrcp
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 胆囊癌姑息治疗: https://www.cancer.org/cancer/types/gallbladder-cancer/treating/palliative-therapy.html
+  - 胆囊癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gallbladder+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胆囊癌的风险因素: https://www.cancer.org/cancer/types/gallbladder-cancer/causes-risks-prevention/risk-factors.html
+  - 胆囊癌分期: https://www.cancer.gov/types/gallbladder/patient/gallbladder-treatment-pdq#_26
+  - 胆囊癌手术治疗: https://www.cancer.org/cancer/types/gallbladder-cancer/treating/surgery.html
+  - 胆囊癌检查测试: https://www.cancer.org/cancer/types/gallbladder-cancer/detection-diagnosis-staging/diagnosis.html
+  - 局限性和局部晚期胆囊癌的治疗: https://www.cancer.gov/types/gallbladder/patient/gallbladder-treatment-pdq#_250
+  - 无法切除、转移或复发性胆囊癌的治疗: https://www.cancer.gov/types/gallbladder/patient/gallbladder-treatment-pdq#_254
+  - 胆囊癌治疗概览: https://www.cancer.gov/types/gallbladder/patient/gallbladder-treatment-pdq#_50
+  - 什么是胆囊癌？: https://www.cancer.org/cancer/types/gallbladder-cancer/about/what-is-gallbladder-cancer.html
+  - 胆囊癌研究的新进展: https://www.cancer.org/cancer/types/gallbladder-cancer/about/new-research.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gallbladdercancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

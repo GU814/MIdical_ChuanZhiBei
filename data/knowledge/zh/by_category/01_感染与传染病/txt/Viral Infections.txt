@@ -1,0 +1,149 @@
+病毒性感染
+=====
+
+分类：感染；免疫系统
+概要：病毒引起常见的感染，如普通感冒，但也导致严重的疾病。了解病毒性感染及其症状
+
+病毒是什么？
+
+病毒是极其微小的病原体。它们由遗传物质（DNA或RNA）包裹在蛋白质外壳中组成。地球上存在大量的病毒种类。只有少数几种病毒能够感染人类。这些病毒可以侵入我们的细胞，从而引发疾病。病毒可以导致的疾病包括普通感冒、流感、COVID-19和HIV等。
+
+病毒是如何传播的？
+
+病毒可以通过不同的方式传播：
+
+• 通过感染者呼出的飞沫和颗粒。你可能会吸入这些飞沫或颗粒，或者它们可能会落在你的口、鼻或眼睛上。
+
+• 触摸带有病毒的物体或表面，然后触摸自己的口、鼻或眼睛。
+
+• 从怀孕的母亲传给胎儿。
+
+• 通过受污染的食物或水。
+
+• 被感染的昆虫或动物叮咬。
+
+• 通过性接触（通常为阴道、肛门和口腔性行为）与感染者进行接触。
+
+病毒是如何导致疾病的？
+
+病毒就像劫持者。它们侵入活的正常细胞，并利用这些细胞复制自身。这个过程也称为复制。这一过程可以杀死、损害或改变感染的细胞。有时这会让你生病，症状可以从轻微到非常严重不等。其他时候，你的免疫系统可能能够将其清除，你可能没有任何症状。
+
+每种不同的病毒通常只感染你身体中的一种类型的细胞。例如，肝炎病毒会影响肝脏中的细胞。HIV则感染特定类型的免疫系统细胞。
+
+病毒感染的治疗方法是什么？
+
+对于大多数病毒感染，治疗只能帮助缓解症状，直到你的免疫系统能够对抗病毒。有些病毒感染可以通过抗病毒药物进行治疗。抗生素对病毒感染无效。
+
+病毒感染可以预防吗？
+
+疫苗可以帮助预防许多病毒感染。你可能可以通过以下方式预防某些病毒感染：
+
+• 正确洗手。
+
+• 注意食品安全。
+
+• 清洁可能被病原体污染的表面。
+
+• 避免接触野生动物。
+
+• 使用驱蚊剂防止蚊虫叮咬。如果你前往高风险地区，还应穿着长裤、长袖衬衫和袜子。
+
+• 实行安全性行为（每次进行肛交、阴道性交或口交时都使用避孕套）。
+
+• 尽量避免与生病的人密切接触。
+
+MeSH：病毒性疾病
+相关主题：
+  - 急性弛缓性脊髓炎 (https://medlineplus.gov/acuteflaccidmyelitis.html)
+  - 水痘 (https://medlineplus.gov/chickenpox.html)
+  - 基孔肯雅热 (https://medlineplus.gov/chikungunya.html)
+  - 普通感冒 (https://medlineplus.gov/commoncold.html)
+  - 新型冠状病毒感染（COVID-19） (https://medlineplus.gov/covid19coronavirusdisease2019.html)
+  - 急性喉气管支气管炎（哮吼） (https://medlineplus.gov/croup.html)
+  - 巨细胞病毒感染 (https://medlineplus.gov/cytomegalovirusinfections.html)
+  - 登革热 (https://medlineplus.gov/dengue.html)
+  - 埃博拉 (https://medlineplus.gov/ebola.html)
+  - 第五病（传染性红斑） (https://medlineplus.gov/fifthdisease.html)
+  - 流感 (https://medlineplus.gov/flu.html)
+  - 汉坦病毒感染 (https://medlineplus.gov/hantavirusinfections.html)
+  - 出血热 (https://medlineplus.gov/hemorrhagicfevers.html)
+  - 甲型肝炎 (https://medlineplus.gov/hepatitisa.html)
+  - 乙型肝炎 (https://medlineplus.gov/hepatitisb.html)
+  - 丙型肝炎 (https://medlineplus.gov/hepatitisc.html)
+  - 单纯疱疹 (https://medlineplus.gov/herpessimplex.html)
+  - HIV (https://medlineplus.gov/hiv.html)
+  - HPV（人乳头状瘤病毒） (https://medlineplus.gov/hpv.html)
+  - 单核细胞增多症 (https://medlineplus.gov/infectiousmononucleosis.html)
+  - 麻疹 (https://medlineplus.gov/measles.html)
+  - 猴痘 (https://medlineplus.gov/mpox.html)
+  - 腮腺炎 (https://medlineplus.gov/mumps.html)
+  - 诺如病毒感染 (https://medlineplus.gov/norovirusinfections.html)
+  - 脊髓灰质炎及后脊髓灰质炎综合征 (https://medlineplus.gov/polioandpostpoliosyndrome.html)
+  - 狂犬病 (https://medlineplus.gov/rabies.html)
+  - 呼吸道合胞病毒感染 (https://medlineplus.gov/respiratorysyncytialvirusinfections.html)
+  - 轮状病毒感染 (https://medlineplus.gov/rotavirusinfections.html)
+  - 风疹 (https://medlineplus.gov/rubella.html)
+  - 带状疱疹 (https://medlineplus.gov/shingles.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+  - 疣 (https://medlineplus.gov/warts.html)
+  - 西尼罗河病毒 (https://medlineplus.gov/westnilevirus.html)
+  - 寨卡病毒 (https://medlineplus.gov/zikavirus.html)
+参见：腺病毒感染；科萨奇病毒感染；肠道病毒；手足口病；病毒感染；玫瑰疹
+
+参考文献：
+  - 新疫苗即将保护您和您的家人免受今年冬季RSV的侵袭: https://magazine.medlineplus.gov/article/a-new-vaccine-is-here-to-protect-you-and-your-loved-ones-from-rsv-this-winter
+  - 关于腺病毒: https://www.cdc.gov/adenovirus/about/
+  - 关于肠病毒D68: https://www.cdc.gov/non-polio-enterovirus/about/about-enterovirus-d68.html
+  - 关于手足口病: https://www.cdc.gov/hand-foot-mouth/about/
+  - 关于人类副鼻病毒: https://www.cdc.gov/human-metapneumovirus/about/index.html
+  - 呼吸道合胞病毒（HPIVs）简介: https://www.cdc.gov/parainfluenza/about/
+  - 腺病毒: https://kidshealth.org/en/parents/adenovirus.html
+  - 细菌与病毒感染：它们有何不同？: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/expert-answers/infectious-disease/faq-20058098?p=1
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 澄清空气：关于气传病毒的一切: https://newsinhealth.nih.gov/2023/12/clearing-air
+  - ClinicalTrials.gov：腺病毒感染: https://clinicaltrials.gov/search?cond=%22Adenoviridae+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：柯萨奇病毒感染: https://clinicaltrials.gov/search?cond=%22Coxsackievirus+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：肠病毒: https://clinicaltrials.gov/search?cond=%22Enterovirus%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：手足口病: https://clinicaltrials.gov/search?cond=%22Hand,+Foot+and+Mouth+Disease%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：病毒感染: https://clinicaltrials.gov/search?cond=%22Virus+Diseases%22&aggFilters=status:not%20rec
+  - 柯萨奇病毒感染（给家长的）: https://kidshealth.org/en/parents/coxsackie.html
+  - ECHO病毒: https://medlineplus.gov/ency/article/001340.htm
+  - ELISA血液检测: https://medlineplus.gov/ency/article/003332.htm
+  - 肠病毒D68: https://medlineplus.gov/ency/patientinstructions/000782.htm
+  - 肠病毒感染（给家长的）: https://kidshealth.org/en/parents/enteroviruses.html
+  - 基因组学与病毒学: https://www.genome.gov/about-genomics/fact-sheets/Genomics-and-Virology
+  - 微生物与卫生：梅林达普斯健康专题: https://medlineplus.gov/germsandhygiene.html
+  - 手足口病: https://skinsight.com/skin-conditions/hand-foot-and-mouth-disease/infant/?Imiw9cApl=1
+  - 手足口病: https://medlineplus.gov/ency/article/000965.htm
+  - 赫普阿宁: https://medlineplus.gov/ency/article/000969.htm
+  - 人类T淋巴细胞病毒1型相关髓病（HAM）/热带痉挛性截瘫（TSP）: https://www.ninds.nih.gov/health-information/disorders/htlv-1-associated-myelopathy-hamtropical-spastic-paraparesis-tsp
+  - 人类副鼻病毒（hMPV）: https://www.lung.org/lung-health-diseases/lung-disease-lookup/human-metapneumovirus-hmpv
+  - 人类副鼻病毒（hMPV）: https://medlineplus.gov/ency/article/007857.htm
+  - 免疫球蛋白血液检测: https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/
+  - 感染控制基础: https://www.cdc.gov/infection-control/about/
+  - 感染控制：梅林达普健康主题: https://medlineplus.gov/infectioncontrol.html
+  - 淋巴结培养: https://medlineplus.gov/ency/article/003737.htm
+  - 传染性软疣: https://medlineplus.gov/ency/article/000826.htm
+  - 传染性软疣: https://www.cdc.gov/molluscum-contagiosum/about/
+  - 传染性软疣: https://skinsight.com/skin-conditions/molluscum-contagiosum/?Imiw9cApl=1
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 非脊髓灰质炎肠病毒: https://www.cdc.gov/non-polio-enterovirus/
+  - 病毒性感染概述: https://www.merckmanuals.com/home/infections/overview-of-viral-infections/overview-of-viral-infections
+  - 呼吸道合胞病毒感染: https://medlineplus.gov/ency/article/001370.htm
+  - 帕尔科病毒（给家长的）: https://kidshealth.org/en/parents/parechovirus.html
+  - PCR 检测: https://medlineplus.gov/lab-tests/pcr-tests
+  - 病毒性感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Virus+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 快速检测: https://medlineplus.gov/lab-tests/rapid-tests/
+  - 呼吸道病原体组合检测: https://medlineplus.gov/lab-tests/respiratory-pathogens-panel/
+  - 玫瑰疹: https://medlineplus.gov/ency/article/000968.htm
+  - 六岁疹（玫瑰疹）: https://skinsight.com/skin-conditions/roseola-sixth-disease/infant/?Imiw9cApl=1
+  - 慢性淋巴细胞性甲状腺炎: https://medlineplus.gov/ency/article/000375.htm
+  - 病毒性皮疹: https://skinsight.com/skin-conditions/viral-exanthem/?Imiw9cApl=1
+  - 病毒性皮疹: https://skinsight.com/skin-conditions/viral-exanthem/infant/?Imiw9cApl=1
+  - 可能导致癌症的病毒: https://www.cancer.org/cancer/risk-prevention/infections/viruses.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/viralinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

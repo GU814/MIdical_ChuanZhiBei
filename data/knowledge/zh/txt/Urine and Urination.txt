@@ -1,0 +1,106 @@
+尿液与排尿
+=====
+
+分类：肾脏与泌尿系统
+概要：健康的膀胱可以容纳最多16盎司的尿液长达2到5小时。如果这不是常态，请了解可能引起的问题
+
+你的肾脏通过过滤血液中的废物和多余水分来生成尿液。这些废物被称为尿素。血液将尿素运输到肾脏，然后尿液通过两条细长的管道——尿管，流向膀胱。膀胱储存尿液直到你准备排尿。当膀胱充盈时会膨胀成圆形，排空后则变小。如果你的泌尿系统健康，膀胱可以舒适地容纳最多16盎司（2杯）的尿液长达2到5小时。
+
+如果你有以下情况之一，可能会出现排尿问题：
+
+• 肾脏衰竭
+
+• 泌尿道感染
+
+• 前列腺增生
+
+• 膀胱控制问题，如尿失禁、膀胱过度活动症或间质性膀胱炎
+
+• 导致你无法排空膀胱的阻塞
+
+某些情况也可能导致尿液中出现血液或蛋白质。如果你有泌尿系统问题，请咨询医护人员。尿液分析和其他检查可以帮助诊断问题。治疗取决于病因。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：下尿路症状；排尿；排尿障碍；尿液
+相关主题：
+  - 膀胱疾病 (https://medlineplus.gov/bladderdiseases.html)
+  - 前列腺增生（BPH） (https://medlineplus.gov/enlargedprostatebph.html)
+  - 间质性膀胱炎 (https://medlineplus.gov/interstitialcystitis.html)
+  - 肾脏疾病 (https://medlineplus.gov/kidneydiseases.html)
+  - 膀胱过度活动症 (https://medlineplus.gov/overactivebladder.html)
+  - 输尿管疾病 (https://medlineplus.gov/ureteraldisorders.html)
+  - 尿道疾病 (https://medlineplus.gov/urethraldisorders.html)
+  - 尿液分析 (https://medlineplus.gov/urinalysis.html)
+  - 尿失禁 (https://medlineplus.gov/urinaryincontinence.html)
+  - 尿路感染 (https://medlineplus.gov/urinarytractinfections.html)
+参见：排尿痛；排尿；尿液
+
+参考文献：
+  - 保持膀胱健康的小贴士15条: https://www.nia.nih.gov/health/bladder-health-and-incontinence/15-tips-keep-your-bladder-healthy
+  - 尿氯检测: https://medlineplus.gov/ency/article/003601.htm
+  - 雌激素尿（给父母）: https://kidshealth.org/en/parents/chyluria.html
+  - 清洁捕获尿样: https://medlineplus.gov/ency/article/007487.htm
+  - ClinicalTrials.gov: 尿痛: https://clinicaltrials.gov/search?cond=%22Dysuria%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 下尿路症状: https://clinicaltrials.gov/search?cond=%22Lower+Urinary+Tract+Symptoms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 排尿: https://clinicaltrials.gov/search?cond=%22Urination%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 排尿障碍: https://clinicaltrials.gov/search?cond=%22Urination+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 尿液: https://clinicaltrials.gov/search?cond=%22Urine%22&aggFilters=status:not%20rec
+  - 膀胱镜检查: https://medlineplus.gov/ency/article/003903.htm
+  - 尿液细胞学检查: https://medlineplus.gov/ency/article/003905.htm
+  - 排尿时的晕厥（排尿性晕厥）：其成因是什么？: https://www.mayoclinic.org/diseases-conditions/vasovagal-syncope/expert-answers/micturition-syncope/faq-20058084?p=1
+  - 泡沫尿：意味着什么？: https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/foamy-urine/faq-20057871?p=1
+  - 氯化钠排泄分数: https://medlineplus.gov/ency/article/003602.htm
+  - 频繁或急迫性尿意: https://medlineplus.gov/ency/article/003140.htm
+  - 频尿: https://www.mayoclinic.org/symptoms/frequent-urination/basics/definition/SYM-20050712?p=1
+  - 新生儿肾盂积水: https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns
+  - 留置导尿管护理: https://medlineplus.gov/ency/patientinstructions/000140.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 奥科亚综合征：梅林普尔遗传学: https://medlineplus.gov/genetics/condition/ochoa-syndrome
+  - 渗透压尿液检测: https://medlineplus.gov/ency/article/003609.htm
+  - 渗透性利尿: https://medlineplus.gov/ency/article/001266.htm
+  - 尿液与排尿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urine%22%5Bmajr%3Anoexp%5D+OR+%22Urination+Disorders%22%5Bmajr%3Anoexp%5D+OR+%22Urination%22%5Bmajr%3Anoexp%5D+OR+%22Lower+Urinary+Tract+Symptoms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞尿液检查: https://medlineplus.gov/ency/article/003582.htm
+  - 女性自我导尿: https://medlineplus.gov/ency/patientinstructions/000144.htm
+  - 男性自我导尿: https://medlineplus.gov/ency/patientinstructions/000143.htm
+  - 尿钠检测: https://medlineplus.gov/ency/article/003599.htm
+  - 研究发现帮助我们知道何时需要排尿的基因: https://www.nih.gov/news-events/news-releases/study-discovers-gene-helps-us-know-when-its-time-urinate
+  - 腹股沟导尿管护理: https://medlineplus.gov/ency/patientinstructions/000145.htm
+  - 尿素氮测定: https://medlineplus.gov/ency/article/003605.htm
+  - 尿液分析: https://medlineplus.gov/ency/article/003579.htm
+  - 尿液分析：MedlinePlus 健康主题: https://medlineplus.gov/urinalysis.html
+  - 导尿管: https://medlineplus.gov/ency/article/003981.htm
+  - 尿管 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000230.htm
+  - 尿流改道术: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion
+  - 前列腺癌治疗后的尿失禁: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/urinary-dysfunction-after-prostate-cancer-treatment
+  - 尿失禁产品 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000146.htm
+  - 尿潴留: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention
+  - 泌尿系统及其功能: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+  - 夜间排尿增多: https://medlineplus.gov/ency/article/003141.htm
+  - 排尿——排尿流量困难: https://medlineplus.gov/ency/article/003143.htm
+  - 排尿——排尿量过多: https://medlineplus.gov/ency/article/003146.htm
+  - 排尿疼痛: https://medlineplus.gov/ency/article/003145.htm
+  - 排尿问题: https://familydoctor.org/symptom/urination-problems/
+  - 尿液异常颜色: https://medlineplus.gov/ency/article/003139.htm
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 尿24小时排出量: https://medlineplus.gov/ency/article/003425.htm
+  - 尿液化学分析: https://medlineplus.gov/ency/article/003342.htm
+  - 婴儿尿液采集: https://medlineplus.gov/ency/article/003417.htm
+  - 尿液颜色: https://www.mayoclinic.org/diseases-conditions/urine-color/symptoms-causes/syc-20367333?p=1
+  - 尿浓缩试验: https://medlineplus.gov/ency/article/003608.htm
+  - 尿液培养: https://medlineplus.gov/ency/article/003751.htm
+  - 导尿管采集的尿液培养: https://medlineplus.gov/ency/article/003752.htm
+  - 尿液引流袋: https://medlineplus.gov/ency/patientinstructions/000142.htm
+  - 尿液药物筛查: https://medlineplus.gov/ency/article/003364.htm
+  - 尿液气味: https://www.mayoclinic.org/symptoms/urine-odor/basics/definition/SYM-20050704?p=1
+  - 尿液气味: https://medlineplus.gov/ency/article/007298.htm
+  - 尿量减少: https://medlineplus.gov/ency/article/003147.htm
+  - 尿蛋白电泳检测: https://medlineplus.gov/ency/article/003589.htm
+  - 尿液检查：试纸法（供家长参考）: https://kidshealth.org/en/parents/dipstick.html
+  - 尿动力学检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/urodynamic-testing
+  - 尿流率: https://medlineplus.gov/ency/article/003325.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/urineandurination.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

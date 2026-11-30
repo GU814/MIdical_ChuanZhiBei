@@ -1,0 +1,68 @@
+脂质代谢障碍
+======
+
+分类：代谢问题
+概要：脂质包括脂肪、油和胆固醇。如戈谢病和塔克西病等疾病会导致脂质代谢问题。了解更多详情
+
+代谢是你身体利用食物产生能量的过程。食物由蛋白质、碳水化合物和脂肪组成。消化系统中的酶将食物分解成糖和酸，这些是身体的能量来源。你的身体可以立即使用这种能量，或者将其储存在身体组织中。如果你有代谢障碍，这个过程就会出问题。
+
+脂质代谢障碍，如戈谢病和泰-萨克斯病，涉及脂质。脂质是指脂肪或类似脂肪的物质，包括油、脂肪酸、蜡和胆固醇。如果你患有这些疾病，你可能缺乏分解脂质所需的酶，或者酶不能正常工作，导致身体无法将脂肪转化为能量。这会导致有害量的脂质在体内积累。长期下来，这会损害你的细胞和组织，尤其是脑、周围神经系统、肝脏、脾脏和骨髓。许多这类疾病可能会非常严重，甚至致命。
+
+这些疾病是遗传性的。新生儿通过血液检查可以筛查一些此类疾病。如果家族中有这类疾病的病史，父母可以通过基因检测了解自己是否携带相关基因。其他基因检测可以确定胎儿是否患有该疾病或携带相关基因。
+
+酶替代疗法可以帮助一些这类疾病。对于其他疾病，目前没有治疗方法。药物、输血和其他程序可能有助于缓解并发症。
+
+MeSH：脂肪代谢先天性错误；脂质代谢障碍
+相关主题：
+  - 氨基酸代谢障碍 (https://medlineplus.gov/aminoacidmetabolismdisorders.html)
+  - 碳水化合物代谢障碍 (https://medlineplus.gov/carbohydratemetabolismdisorders.html)
+  - 膳食脂肪 (https://medlineplus.gov/dietaryfats.html)
+  - 代谢障碍 (https://medlineplus.gov/metabolicdisorders.html)
+
+参考文献：
+  - 3-羟基酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/3-hydroxyacyl-coa-dehydrogenase-deficiency
+  - 巴森-库尔兹威格综合征: https://medlineplus.gov/ency/article/001666.htm
+  - 肉碱棕榈酰转移酶I缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-palmitoyltransferase-i-deficiency/
+  - 肉碱棕榈酰转移酶II缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-palmitoyltransferase-ii-deficiency/
+  - 肉碱-酰基肉碱转位酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carnitine-acylcarnitine-translocase-deficiency/
+  - 脑腱鞘脂质沉积病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cerebrotendinous-xanthomatosis
+  - 陈-多夫曼综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/chanarin-dorfman-syndrome
+  - 混合性高乳糜微粒血症: https://medlineplus.gov/ency/article/000405.htm
+  - 临床试验信息：脂质代谢障碍: https://clinicaltrials.gov/search?cond=%22Lipid+Metabolism+Disorders%22&aggFilters=status:not%20rec
+  - 马龙酸和甲基马龙酸尿症合并症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/combined-malonic-and-methylmalonic-aciduria/
+  - 法布里病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fabry-disease/
+  - 家族性高胆固醇血症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-hypercholesterolemia
+  - 家族性低β脂蛋白血症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-hypobetalipoproteinemia
+  - 家族性脂蛋白脂肪酶缺乏症: https://medlineplus.gov/ency/article/000408.htm
+  - 家族性脂蛋白脂肪酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-lipoprotein-lipase-deficiency
+  - 法伯氏脂质肉芽肿病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/farber-lipogranulomatosis
+  - 霍奇金病：MedlinePlus 健康主题: https://medlineplus.gov/gaucherdisease.html
+  - 遗传检测：梅德琳普尔健康专题: https://medlineplus.gov/genetictesting.html
+  - 脂质沉积病: https://www.ninds.nih.gov/health-information/disorders/lipid-storage-diseases
+  - 长链3-羟基酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/long-chain-3-hydroxyacyl-coa-dehydrogenase-deficiency
+  - 线粒体酸性脂酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lysosomal-acid-lipase-deficiency
+  - 酰基-CoA脱羧酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/malonyl-coa-decarboxylase-deficiency/
+  - 中链酰基辅酶A脱氢酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/medium-chain-acyl-coa-dehydrogenase-deficiency
+  - MEGDEL综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/megdel-syndrome/
+  - 血液中的甲基丙二酸检测: https://medlineplus.gov/ency/article/003565.htm
+  - 甲基丙二酸血症: https://medlineplus.gov/ency/article/001162.htm
+  - 伴有同型半胱氨酸尿症的甲基丙二酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/methylmalonic-acidemia-with-homocystinuria
+  - 甲基丙二酸血症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/methylmalonic-acidemia
+  - 糖脂病型Ⅳ: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mucolipidosis-type-iv/
+  - 中性脂质贮积病伴肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/neutral-lipid-storage-disease-with-myopathy
+  - 新生儿筛查: MedlinePlus 健康主题: https://medlineplus.gov/newbornscreening.html
+  - 尼曼-皮克病: https://medlineplus.gov/ency/article/001207.htm
+  - 尼曼-皮克病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/niemann-pick-disease/
+  - 原发性肉碱缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/primary-carnitine-deficiency
+  - 脂质代谢障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lipid+Metabolism%2C+Inborn+Errors%22%5Bmajr%3Anoexp%5D+OR+%22Lipid+Metabolism+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 短肢型点状软骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/rhizomelic-chondrodysplasia-punctata
+  - 短链酰基辅酶A脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/short-chain-acyl-coa-dehydrogenase-deficiency
+  - 胆甾醇血症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/sitosterolemia
+  - 史密斯-莱利-奥普茨综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/smith-lemli-opitz-syndrome
+  - 泰-萨克斯病：梅林PLUS健康主题: https://medlineplus.gov/taysachsdisease.html
+  - 脂质沉积病: https://medlineplus.gov/ency/article/001447.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lipidmetabolismdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

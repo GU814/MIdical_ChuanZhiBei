@@ -1,0 +1,53 @@
+水污染
+===
+
+分类：中毒、毒理与环境健康
+概要：许多不同的污染物会危害河流、溪流、湖泊和海洋。了解水污染如何导致植物死亡及其他问题
+
+我们都需要清洁的水。人们用它来种植作物、运营工厂，以及饮用和娱乐。鱼类和其他野生动物依赖它生存。
+
+许多不同的污染物会危害我们的河流、溪流、湖泊和海洋。最常见的三种是土壤、营养物质和细菌。雨水会将土壤冲入溪流和河流中。土壤可以杀死小动物和鱼卵，堵塞鱼鳃并阻挡光线，导致植物死亡。营养物质通常来自化肥，在湖泊、池塘和水库中造成问题。氮和磷会导致藻类生长，使水变绿。细菌通常来自污水溢出，会污染淡水或咸水。
+
+你可以帮助保护你的水资源：
+
+• 不要将清洁剂、美容产品、药品、汽车液体、油漆和园艺产品倒入下水道。将它们带到有害废物收集点。
+
+• 将多余的家用油脂（肉脂、猪油、烹饪油、起酥油、黄油、人造黄油等）、尿布、避孕套和个人卫生用品丢弃在垃圾桶中。
+
+• 清理宠物排泄物。宠物粪便含有营养物质和病原体。
+
+环境保护署
+
+MeSH：水污染
+相关主题：
+  - 隐孢子虫病 (https://medlineplus.gov/cryptosporidiosis.html)
+  - 饮水 (https://medlineplus.gov/drinkingwater.html)
+  - 环境健康 (https://medlineplus.gov/environmentalhealth.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+  - 油污事故 (https://medlineplus.gov/oilspills.html)
+  - 水安全（休闲） (https://medlineplus.gov/watersafetyrecreational.html)
+参见：菲斯特氏菌感染；污染；Septic Systems（保留原词）；生活污水；水源性疾病
+
+参考文献：
+  - 酸雨: https://www.epa.gov/acidrain
+  - 藻华: https://www.niehs.nih.gov/health/topics/agents/algal-blooms
+  - ClinicalTrials.gov: 原生动物感染: https://clinicaltrials.gov/search?cond=%22Protozoan+Infections%22&aggFilters=status:not%20rec
+  - 消费性鱼类和贝类: https://www.epa.gov/report-environment/consumable-fish-and-shellfish
+  - 环境保护署: https://www.epa.gov/
+  - 致病藻华与健康: https://www.cdc.gov/harmful-algal-blooms/about/
+  - 了解致病藻、蓝细菌及蓝细菌毒素: https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 非点源污染：农业: https://www.epa.gov/nps/nonpoint-source-agriculture
+  - 营养污染: https://www.epa.gov/nutrientpollution
+  - 海洋污染与海洋垃圾: https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-pollution
+  - 水污染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Water+Pollution%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 河流和溪流污染: https://www.niehs.nih.gov/health/kids/topics/pollution/water/river-stream
+  - 非点源污染类型: https://www.epa.gov/nps/types-nonpoint-source-pollution
+  - 水: https://www.epa.gov/one-health/water
+  - 水资源——数据与工具: https://www.usgs.gov/mission-areas/water-resources/data
+  - 海滩对人类健康的影响因素: https://www.epa.gov/beaches/what-affects-human-health-beach
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/waterpollution.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

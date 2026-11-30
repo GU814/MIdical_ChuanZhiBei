@@ -1,0 +1,62 @@
+乳房切除术
+=====
+
+分类：女性；外科与康复；女性生殖系统
+概要：乳腺切除术是用于治疗乳腺癌而移除一个或部分乳房的手术。肿块切除术则是为了移除肿瘤而进行的手术。了解更多相关信息
+
+什么是乳房切除术？
+
+乳房切除术是移除部分或全部乳房的手术。通常用于治疗乳腺癌，通过移除癌变组织。对于某些类型的乳腺癌，乳房切除术可能是首选治疗方法；而对于其他类型，则可能在化疗之后进行。如果你有非常高的乳腺癌风险，有时也会选择乳房切除术来降低风险。
+
+有哪些不同类型的乳房切除术？
+
+乳房切除术有不同的类型，每种手术移除的乳房组织和淋巴结数量不同。一些手术会移除整个乳房皮肤和乳头；而其他手术可能会移除附近的淋巴结，这些淋巴结是免疫系统的一部分，帮助保护身体免受感染和疾病的侵害。
+
+你接受哪种手术取决于癌症的分期、肿瘤的大小、乳房的大小以及是否涉及淋巴结。
+
+乳腺手术类型包括：
+
+• 全乳切除术（简单乳房切除术）是指移除含有癌变组织的整个乳房及其乳头。有时还会移除腋下的淋巴结并检查是否有癌细胞。
+
+• 改良根治性乳房切除术是指移除含有癌变组织的整个乳房，包括乳头、乳晕（乳头周围的深色皮肤）、乳房表面的皮肤、大部分腋下淋巴结以及胸肌覆盖层。
+
+• 保留乳房手术（肿块切除术）是一种保留乳房的手术。会移除肿瘤及其周围的一些正常乳腺组织，但不移除整个乳房。有时还会移除腋下的淋巴结并检查是否有癌细胞。如果癌症靠近胸壁，则可能还会移除部分胸壁覆盖层。
+
+无论你选择哪种乳腺手术，可能还需要其他治疗方法，包括放射治疗、化疗、激素治疗或靶向治疗。
+
+你可以选择在乳房切除术的同时进行乳房重建，或者稍后进行。如果治疗计划中包含放射治疗，医护人员可能会建议等待再进行乳房重建。
+
+NIH：美国国家癌症研究所
+
+MeSH：乳房切除术
+相关主题：
+  - 乳腺癌 (https://medlineplus.gov/breastcancer.html)
+  - 乳房重建 (https://medlineplus.gov/breastreconstruction.html)
+  - 淋巴水肿 (https://medlineplus.gov/lymphedema.html)
+参见：乳腺切除术
+
+参考文献：
+  - 美国癌症协会: https://www.cancer.org/
+  - 乳腺癌手术: https://www.komen.org/wp-content/uploads/BreastCancerSurgery.pdf
+  - 乳腺癌手术: https://www.cancer.gov/types/breast/treatment/surgery
+  - 乳腺肿块切除术: https://medlineplus.gov/ency/article/002918.htm
+  - 乳腺肿块切除术系列: https://medlineplus.gov/ency/presentations/100003_1.htm
+  - 乳腺手术与哺乳: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/breast-surgery.html
+  - ClinicalTrials.gov：乳房切除术: https://clinicaltrials.gov/search?intr=mastectomy&aggFilters=status:not%20rec
+  - 选择乳房切除术或局部切除术: https://www.komen.org/breast-cancer/treatment/type/surgery/mastectomy-vs-lumpectomy/
+  - 乳腺癌治疗后的随访护理: https://www.cancer.org/cancer/types/breast-cancer/living-as-a-breast-cancer-survivor.html#follow-up-care
+  - 乳房切除术: https://www.mayoclinic.org/tests-procedures/mastectomy/about/pac-20394670?p=1
+  - 乳房切除术: https://medlineplus.gov/ency/article/002919.htm
+  - 乳房切除术-出院须知: https://medlineplus.gov/ency/patientinstructions/000244.htm
+  - 乳房切除术系列: https://medlineplus.gov/ency/presentations/100031_1.htm
+  - 乳房切除术——你需要了解的: https://www.komen.org/breast-cancer/treatment/type/surgery/mastectomy/
+  - 乳腺切除和乳房重建-您应向医生询问的问题: https://medlineplus.gov/ency/patientinstructions/000253.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 乳房切除术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mastectomy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 乳腺癌手术: https://www.cancer.org/cancer/types/breast-cancer/treatment/surgery-for-breast-cancer.html
+  - 减少乳腺癌风险的手术: https://www.cancer.gov/types/breast/causes-risk-factors/prevention/preventive-breast-surgery
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mastectomy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

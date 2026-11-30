@@ -1,0 +1,60 @@
+铅中毒
+===
+
+又称：铅中毒
+分类：儿童与青少年；中毒、毒理与环境健康
+概要：吸入含铅的空气、饮用含铅的水或食用含铅的食物会导致健康问题。了解可能导致铅中毒的各种情况
+
+铅是一种自然存在于地球地壳中的金属。铅可以出现在我们环境的各个方面。它主要来自人类活动，如采矿和制造。以前，铅被用在油漆中；一些较老的房子可能仍然有含铅的油漆。你可能会通过以下方式接触到铅：
+
+• 吃含有铅的食物或喝含有铅的水。老房子中的水管可能含有铅。
+
+• 在使用铅的工作岗位上工作
+
+• 在爱好中使用铅，比如制作彩绘玻璃或釉铅陶器
+
+• 使用草药或其他含铅的食物作为传统疗法
+
+吸入空气、饮用含铅的水、吃含铅的食物，或者吞咽或接触含铅的土壤，都可能引起多种健康问题。铅可以影响你身体的几乎所有器官和系统。在成人中，铅会导致血压升高、不育、神经系统障碍以及肌肉和关节疼痛。它还可能导致情绪烦躁，并影响注意力和记忆力。
+
+对儿童来说，铅尤其危险。吞食大量铅的儿童可能会出现贫血、剧烈腹痛、肌肉无力甚至脑损伤。即使在低剂量下，铅也会影响儿童的身体和智力发育。
+
+有毒物质及疾病注册处
+
+MeSH：铅中毒
+参见：铅中毒；铅暴露
+
+参考文献：
+  - 关于儿童铅中毒预防: https://www.cdc.gov/lead-prevention/about/
+  - 关于食品、化妆品和药品中的铅: https://www.cdc.gov/lead-prevention/prevention/foods-cosmetics-medicines.html
+  - 关于工作场所的铅: https://www.cdc.gov/niosh/lead/about/index.html
+  - 孕期避免铅暴露: https://kidshealth.org/en/parents/lead.html
+  - 饮用水中铅的基本信息: https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 铅中毒: https://clinicaltrials.gov/search?cond=%22Lead+Poisoning%22&aggFilters=status:not%20rec
+  - Delta-ALA尿液检测: https://medlineplus.gov/ency/article/003457.htm
+  - 环境保护署: https://www.epa.gov/
+  - 血液重金属检测: https://medlineplus.gov/lab-tests/heavy-metal-blood-test/
+  - 隐患清除：家庭中毒素的清理: https://newsinhealth.nih.gov/2022/05/hidden-hazards
+  - 科尔、卡贾尔、阿-卡哈尔、苏尔玛、提罗、托扎利或库瓦利：不论名称如何，谨防铅中毒: https://www.fda.gov/cosmetics/cosmetic-products/kohl-kajal-al-kahal-surma-tiro-tozali-or-kwalli-any-name-beware-lead-poisoning
+  - 铅: https://www.epa.gov/lead
+  - 铅（Pb）空气污染: https://www.epa.gov/lead-air-pollution
+  - 铅 - 营养考虑: https://medlineplus.gov/ency/article/002428.htm
+  - 血铅检测（供父母参考）: https://kidshealth.org/en/parents/test-lead.html
+  - 铅暴露症状及并发症: https://www.cdc.gov/lead-prevention/symptoms-complications/
+  - 血铅水平: https://medlineplus.gov/ency/article/003360.htm
+  - 铅中毒: https://medlineplus.gov/ency/article/002473.htm
+  - 铅中毒: https://www.niehs.nih.gov/health/kids/topics/chemicals/lead
+  - 铅中毒：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/lead-poisoning/diagnosis-treatment/drc-20354723?p=1
+  - 了解铅: https://www.epa.gov/lead/learn-about-lead
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 铅中毒: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lead+Poisoning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 如何减少家庭中铅暴露的风险: https://www.epa.gov/lead/reduce-risk-lead-exposure-home
+  - 正确翻新：家庭、托儿所和学校中重要铅危害信息: https://www.epa.gov/lead/renovate-right
+  - 铅暴露症状: https://www.cdc.gov/niosh/lead/signs-symptoms/index.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/leadpoisoning.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,187 @@
+血栓
+===
+
+又称：高凝状态
+分类：血液、心脏与循环
+概要：血液形成凝块以止血。有些人会形成过多的凝块或血液异常凝固。了解出血原因及治疗方法
+
+什么是血栓？
+
+血栓是由血液中的血小板、蛋白质和细胞聚集形成的血块。当你受伤时，身体会形成血栓以止血。在出血停止并完成愈合后，你的身体通常会分解并移除血栓。但有时血栓会在不该形成的地方生成，身体会产生过多或异常的血栓，或者血栓不能像应该的那样被分解。这些血栓可能会很危险，并可能导致其他健康问题。
+
+血栓可能在四肢、肺、脑、心脏和肾脏的血管中形成或移行。血栓引起的问题类型将取决于它们的位置：
+
+• 深静脉血栓（DVT）是在下肢、大腿或骨盆区域的深静脉中形成的血栓。它可能会阻塞血管并导致腿部损伤。
+
+• 肺栓塞（PE）可能发生当深静脉血栓形成（DVT）脱落并通过血液流动到达肺部。如果肺栓塞较大，可能会损害肺部并导致其他器官无法获得足够的氧气。
+
+• 脑静脉窦血栓（CVST）是指大脑静脉窦内形成的血栓。通常情况下，静脉窦会将血液从大脑中排出。CVST 会导致血液无法正常排出，并可能引发出血性卒中。
+
+• 其他部位的血栓可能导致诸如缺血性卒中、心肌梗死、肾脏问题、肾衰竭以及妊娠相关问题。
+
+谁更容易形成血栓？
+
+某些因素会增加你形成血栓的风险：
+
+• 动脉粥样硬化
+
+• 心房颤动
+
+• 超重或肥胖
+
+• 癌症及其治疗方法
+
+• 一些遗传性疾病
+
+• 一些手术
+
+• 新型冠状病毒感染（COVID-19）
+
+• 糖尿病
+
+• 有家族血栓史
+
+• 超重和肥胖
+
+妊娠和分娩
+
+• 严重伤害
+
+• 有些药物，包括避孕药片，可能会增加血栓的风险。
+
+• 吸烟
+
+• 长时间保持一个姿势，比如在医院、长途汽车或飞机上坐着不动
+
+血栓的症状有哪些？
+
+血栓的症状因血栓的位置不同而有所差异：
+
+• 在腹部：腹痛、恶心和呕吐
+
+• 在手臂或腿部：突然或逐渐出现的疼痛、肿胀、触痛和发热感
+
+• 在肺部：呼吸困难，深呼吸时疼痛，呼吸急促，心跳加快
+
+• 在脑部：说话困难，视力问题，癫痫发作，身体一侧无力，以及突然出现的剧烈头痛
+
+• 在心脏：胸痛、出汗、呼吸急促和左臂疼痛
+
+血栓是如何被诊断出来的？
+
+为了确定你是否有一个或多个血栓，医护人员会进行：
+
+• 会进行身体检查。
+
+• 询问你的病史，包括症状。
+
+可能会要求做血液检查，包括D-二聚体检测。
+
+• 可能会安排影像学检查，如 X 线检查（X-ray）。
+
+超声检查。
+
+• 通过注射特殊造影剂后拍摄的静脉（静脉造影）或血管（血管造影）的X线检查。造影剂会在X线上显影，使医护人员能够观察血液流动情况。
+
+CT扫描。
+
+血栓的治疗方法有哪些？
+
+血栓的治疗方法取决于血栓的位置和严重程度。治疗方法可能包括：
+
+抗凝药。
+
+• 其他药物，包括溶栓药。溶栓药是用于溶解血栓的药物，通常在血栓较为严重时使用。
+
+• 手术及其他清除血栓的程序
+
+血栓可以预防吗？
+
+你可能可以通过以下方式帮助预防血栓：
+
+• 尽可能早地在卧床休息后活动，比如手术、生病或受伤之后
+
+• 每隔几小时站起来活动一下，例如在长途飞行或汽车旅行时。
+
+• 术后或长途飞行时穿着弹力袜
+
+• 定期进行身体活动
+
+• 不吸烟
+
+• 保持健康体重
+
+一些高风险的人可能需要服用抗凝药来预防血栓。
+
+MeSH：血栓形成
+相关主题：
+  - 出血性疾病 (https://medlineplus.gov/bleedingdisorders.html)
+  - 深静脉血栓形成 (https://medlineplus.gov/deepveinthrombosis.html)
+  - 血小板疾病 (https://medlineplus.gov/plateletdisorders.html)
+  - 肺栓塞 (https://medlineplus.gov/pulmonaryembolism.html)
+参见：血栓静脉炎；静脉血栓形成
+
+参考文献：
+  - 几乎完美的暴风雨: https://magazine.medlineplus.gov/article/an-almost-perfect-storm
+  - 抗磷脂综合征（APS）: https://www.nhlbi.nih.gov/health/antiphospholipid-syndrome
+  - 抗磷脂综合征 - APS: https://medlineplus.gov/ency/article/000547.htm
+  - 抗凝血酶III血液检测: https://medlineplus.gov/ency/article/003661.htm
+  - 动脉栓塞: https://medlineplus.gov/ency/article/001102.htm
+  - 血栓基础：你需要了解的内容: https://magazine.medlineplus.gov/article/the-basics-of-blood-clots-what-you-need-to-know
+  - 血栓: https://medlineplus.gov/ency/article/001124.htm
+  - 血栓: https://www.radiologyinfo.org/en/info/bloodclot
+  - 血栓: https://www.mayoclinic.org/symptoms/blood-clots/basics/definition/SYM-20050850?p=1
+  - 血栓: https://www.hematology.org/education/patients/blood-clots
+  - 血栓与妊娠: https://www.marchofdimes.org/find-support/topics/pregnancy/blood-clots-and-pregnancy
+  - 血栓解释：清除系统中的阻塞: https://newsinhealth.nih.gov/2021/05/blood-clots-explained
+  - 凝血功能: https://medlineplus.gov/ency/anatomyvideos/000011.htm
+  - 抗凝药物：我还能得血栓吗？: https://www.mayoclinic.org/diseases-conditions/deep-vein-thrombosis/expert-answers/blood-thinners/faq-20058261?p=1
+  - 抗凝药物：梅林PLUS健康主题: https://medlineplus.gov/bloodthinners.html
+  - 导管导向溶栓治疗: https://www.radiologyinfo.org/en/info/thrombo
+  - 海绵窦血栓形成: https://medlineplus.gov/ency/article/001628.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 脑静脉窦血栓形成（CVST）: https://www.hopkinsmedicine.org/health/conditions-and-diseases/cerebral-venous-sinus-thrombosis
+  - ClinicalTrials.gov: 血管炎性血栓: https://clinicaltrials.gov/search?cond=%22Thrombophlebitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 血栓: https://clinicaltrials.gov/search?cond=%22Thrombosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 静脉血栓: https://clinicaltrials.gov/search?cond=%22Venous+Thrombosis%22&aggFilters=status:not%20rec
+  - 凝血因子检测: https://medlineplus.gov/lab-tests/coagulation-factor-tests/
+  - 先天性抗凝血酶III缺乏症: https://medlineplus.gov/ency/article/000558.htm
+  - 先天性蛋白C或S缺乏症: https://medlineplus.gov/ency/article/000559.htm
+  - D-二聚体检测: https://medlineplus.gov/ency/article/007620.htm
+  - D-二聚体试验: https://medlineplus.gov/lab-tests/d-dimer-test/
+  - 弥散性血管内凝血（DIC）: https://medlineplus.gov/ency/article/000573.htm
+  - 弥散性血管内凝血（DIC）: https://www.nhlbi.nih.gov/health/disseminated-intravascular-coagulation
+  - 因子V Leiden血栓形成倾向：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/factor-v-leiden-thrombophilia
+  - 纤维蛋白降解产物血液检测: https://medlineplus.gov/ency/article/003655.htm
+  - 纤维蛋白原血液检测: https://medlineplus.gov/ency/article/003650.htm
+  - 纤维肽A血液检测: https://medlineplus.gov/ency/article/003373.htm
+  - 寻找血液科医生: https://www.hematology.org/education/patients/find-a-hematologist
+  - 遗传性抗凝血酶缺乏症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/hereditary-antithrombin-deficiency
+  - 血液是如何凝固的: https://www.nhlbi.nih.gov/health/clotting-disorders/how-blood-clots
+  - 了解因子V Leiden血栓形成倾向: https://www.genome.gov/Genetic-Disorders/Factor-V-Leiden-Thrombophilia
+  - MPV 血液检测: https://medlineplus.gov/lab-tests/mpv-blood-test/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 部分活化部分凝血活酶时间（PTT）: https://medlineplus.gov/ency/article/003653.htm
+  - 凝血酶原时间检测: https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/
+  - 蛋白C和蛋白S检测: https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/
+  - 血浆蛋白C检测: https://medlineplus.gov/ency/article/003659.htm
+  - 血浆蛋白C缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/protein-c-deficiency
+  - 血浆蛋白S检测: https://medlineplus.gov/ency/article/003660.htm
+  - 血浆蛋白S缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/protein-s-deficiency
+  - 凝血酶原相关血栓形成倾向：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/prothrombin-thrombophilia
+  - 凝血酶原时间（PT）: https://medlineplus.gov/ency/article/003652.htm
+  - 凝血酶原时间试验和 INR（PT/INR）: https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/
+  - 血栓: https://pubmed.ncbi.nlm.nih.gov/?term=%22Thrombosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾静脉血栓形成: https://medlineplus.gov/ency/article/000513.htm
+  - 停止血栓，传播信息®宣传资源: https://www.cdc.gov/blood-clots/stoptheclotspreadtheword/
+  - 浅表性静脉血栓性静脉炎: https://medlineplus.gov/ency/article/000199.htm
+  - 血栓静脉炎: https://www.mayoclinic.org/diseases-conditions/thrombophlebitis/symptoms-causes/syc-20354607?p=1
+  - 血栓静脉炎: https://medlineplus.gov/ency/article/001108.htm
+  - 血栓性血小板减少性紫癜（TTP）: https://www.nhlbi.nih.gov/health/thrombotic-thrombocytopenic-purpura
+  - 了解旅行对血栓风险的认识: https://www.cdc.gov/blood-clots/risk-factors/travel.html
+  - 什么是血液凝固过度（高凝状态）？: https://www.heart.org/en/health-topics/venous-thromboembolism/what-is-excessive-blood-clotting-hypercoagulation
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bloodclots.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

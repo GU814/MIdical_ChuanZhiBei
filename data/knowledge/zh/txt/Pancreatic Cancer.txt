@@ -1,0 +1,103 @@
+胰腺癌
+===
+
+分类：癌症；消化系统；内分泌系统
+概要：胰腺位于胃后方，是一种产生胰岛素的腺体。胰腺癌早期难以发现。了解其风险因素和症状
+
+胰腺位于胃后方、脊柱前方。它产生帮助消化的液体和调节血糖水平的激素。胰腺癌通常起源于产生这些液体的细胞。一些可能导致胰腺癌的风险因素包括：
+
+• 吸烟
+
+• 糖尿病史
+
+• 慢性胰腺炎
+
+• 某些遗传障碍
+
+胰腺癌早期难以发现，通常不会立即引起症状。等到出现症状时，这些症状往往模糊不清或被忽视。常见症状包括皮肤和眼白发黄、腹部和背部疼痛、体重减轻和疲乏。由于胰腺被其他器官遮挡，医护人员在常规检查中无法看到或摸到肿瘤。医生会通过体格检查、血液检查、影像学检查和活检来诊断。
+
+由于胰腺癌通常发现较晚且扩散迅速，治疗较为困难。可能的治疗方法包括手术、放疗、化疗和靶向疗法。靶向疗法使用药物或其他物质攻击特定的癌细胞，同时较少伤害正常细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：胰腺恶性肿瘤
+相关主题：
+  - 胰腺疾病 (https://medlineplus.gov/pancreaticdiseases.html)
+参见：胰岛细胞癌
+
+参考文献：
+  - 姑息医疗可帮助应对的7项身体挑战: https://pancan.org/news/7-physical-challenges-supportive-care-can-help/
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹腔探查: https://medlineplus.gov/ency/article/002928.htm
+  - 腹腔探查系列: https://medlineplus.gov/ency/presentations/100049_1.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 关于遗传性胰腺癌：胰腺癌可能具有遗传性: https://pathology.jhu.edu/pancreas/familial/about
+  - 胰腺癌患者的针灸治疗: https://pancan.org/news/acupuncture-for-pancreatic-cancer-patients/
+  - 胰腺癌研究进展: https://www.cancer.gov/types/pancreatic/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 尿淀粉酶: https://medlineplus.gov/ency/article/003607.htm
+  - 淀粉酶检测: https://medlineplus.gov/lab-tests/amylase-test/
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 胆道活检: https://medlineplus.gov/ency/article/003894.htm
+  - CA 19-9 血液检测（胰腺癌）: https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/
+  - 胰腺癌可以早期发现吗？: https://www.cancer.org/cancer/types/pancreatic-cancer/detection-diagnosis-staging/detection.html
+  - 胰腺癌统计事实: https://seer.cancer.gov/statfacts/html/pancreas.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 儿童胰腺癌: https://www.cancer.gov/types/pancreatic/childhood
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验资料库：胰岛细胞癌: https://clinicaltrials.gov/search?cond=%22Carcinoma,+Islet+Cell%22&aggFilters=status:not%20rec
+  - 临床试验资料库：胰腺肿瘤: https://clinicaltrials.gov/search?cond=%22Pancreatic+Neoplasms%22&aggFilters=status:not%20rec
+  - 胰腺手术后的饮食: https://pancan.org/facing-pancreatic-cancer/living-with-pancreatic-cancer/diet-and-nutrition/after-a-whipple-procedure/
+  - 胰腺癌获批药物: https://www.cancer.gov/about-cancer/treatment/drugs/pancreatic
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 胃泌素检测: https://medlineplus.gov/ency/article/003697.htm
+  - 血糖水平测试: https://medlineplus.gov/lab-tests/glucagon-blood-test/
+  - 糖肽瘤: https://medlineplus.gov/ency/article/000326.htm
+  - 胰岛细胞瘤: https://medlineplus.gov/ency/article/000387.htm
+  - 胰腺癌关键统计数据: https://www.cancer.org/cancer/types/pancreatic-cancer/about/key-statistics.html
+  - 脂肪酶试验: https://medlineplus.gov/ency/article/003465.htm
+  - 作为胰腺癌幸存者的生活: https://www.cancer.org/cancer/types/pancreatic-cancer/after-treatment/follow-up.html
+  - Lynch综合征相关癌症的风险管理: https://www.cdc.gov/colorectal-cancer-hereditary/managing-risk/index.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 新的胰腺癌研究可能改善检测和治疗: https://magazine.medlineplus.gov/article/new-pancreatic-cancer-research-may-improve-detection-and-treatment
+  - 疼痛管理: https://pathology.jhu.edu/pancreas/treatment/pain-management
+  - 胰腺癌疼痛治疗与管理: https://pancreasfoundation.org/patient-resources/pain-management/
+  - 胰腺基础: https://pathology.jhu.edu/pancreas/basics
+  - 胰腺癌: https://medlineplus.gov/ency/article/000236.htm
+  - 胰腺癌危险因素: https://www.cancer.org/cancer/types/pancreatic-cancer/causes-risks-prevention/risk-factors.html
+  - 胰腺癌分期: https://www.cancer.gov/types/pancreatic/stages
+  - 胰腺癌治疗: https://www.cancer.gov/types/pancreatic/treatment
+  - 你需要了解的胰腺癌: https://magazine.medlineplus.gov/article/pancreatic-cancer-what-you-need-to-know
+  - 胰酶和补充剂: https://pancan.org/facing-pancreatic-cancer/living-with-pancreatic-cancer/diet-and-nutrition/pancreatic-enzymes/
+  - 胰岛细胞肿瘤: https://medlineplus.gov/ency/article/000393.htm
+  - 胰腺癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pancreatic+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 生活质量: https://pathology.jhu.edu/pancreas/quality-life
+  - 关于胰腺癌的问题: https://www.cancer.org/cancer/types/pancreatic-cancer/detection-diagnosis-staging/talking-with-doctor.html
+  - 胰泌素刺激试验: https://medlineplus.gov/ency/article/003892.htm
+  - 期别与级别: https://pathology.jhu.edu/pancreas/stage-grade
+  - 胰腺神经内分泌肿瘤的分期与分级: https://www.cancer.gov/types/pancreatic/neuroendocrine-tumors/diagnosis#stages-and-grades-of-pancreatic-neuroendocrine-tumors
+  - 胰腺癌手术: https://www.cancer.org/cancer/types/pancreatic-cancer/treating/surgery.html
+  - 胰腺癌手术: https://medlineplus.gov/ency/article/007649.htm
+  - 胰腺癌手术出院指导: https://medlineplus.gov/ency/patientinstructions/000820.htm
+  - 手术治疗: https://pathology.jhu.edu/pancreas/treatment/surgical-treatment
+  - 胰腺癌检测测试: https://www.cancer.org/cancer/types/pancreatic-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 胰腺神经内分泌肿瘤（胰岛细胞肿瘤）的治疗: https://www.cancer.gov/types/pancreatic/neuroendocrine-tumors/treatment
+  - 胰蛋白酶原检测: https://medlineplus.gov/ency/article/003560.htm
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 血管活性肠肽试验: https://medlineplus.gov/ency/article/003508.htm
+  - VIP瘤: https://medlineplus.gov/ency/article/000228.htm
+  - 胰神经内分泌肿瘤是什么？: https://www.cancer.gov/types/pancreatic/neuroendocrine-tumors
+  - 胰腺癌是什么？: https://www.cancer.org/cancer/types/pancreatic-cancer/about/what-is-pancreatic-cancer.html
+  - 我应该问医生哪些问题？: https://pathology.jhu.edu/pancreas/questions-to-ask
+  - 胰腺癌研究的新进展是什么？: https://www.cancer.org/cancer/types/pancreatic-cancer/about/new-research.html
+  - 哲洛宁-埃利森综合征: https://medlineplus.gov/ency/article/000325.htm
+  - 哲洛宁-埃利森综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/zollinger-ellison-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pancreaticcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

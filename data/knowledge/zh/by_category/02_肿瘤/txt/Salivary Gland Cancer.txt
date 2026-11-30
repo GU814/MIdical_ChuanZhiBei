@@ -1,0 +1,54 @@
+唾液腺癌
+====
+
+分类：癌症；口腔与牙齿
+概要：唾液腺将唾液排入口腔。唾液腺癌是一种罕见的头颈部癌症。了解相关症状
+
+你的唾液腺会分泌唾液（有时称为口水），并通过导管排入口腔。唾液可以使食物湿润，帮助咀嚼和吞咽，并有助于消化食物。它还能清洁口腔并含有抗体，可以杀死细菌。
+
+唾液腺癌是一种头颈部癌症。较为罕见。可能不会引起任何症状，或者你会注意到：
+
+• 耳朵、脸颊、下颌、嘴唇或口腔内出现肿块
+
+• 耳朵流出液体
+
+• 吞咽困难或张口受限
+
+• 面部麻木、无力或疼痛
+
+医生会通过体格检查、影像学检查和活检来诊断唾液腺癌。治疗可能包括手术、放射治疗和/或化疗。
+
+NIH：美国国家癌症研究所
+
+MeSH：唾液腺肿瘤
+相关主题：
+  - 唾液腺疾病 (https://medlineplus.gov/salivaryglanddisorders.html)
+参见：副腮腺癌
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 腮腺癌治疗后的注意事项: https://www.cancer.org/cancer/types/salivary-gland-cancer/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 唾液腺癌的病因、危险因素与预防: https://www.cancer.org/cancer/types/salivary-gland-cancer/causes-risks-prevention.html
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 唾液腺肿瘤: https://clinicaltrials.gov/search?cond=%22Salivary+Gland+Neoplasms%22&aggFilters=status:not%20rec
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 唾液腺癌概要信息: https://www.cancer.gov/types/head-and-neck/patient/adult/salivary-gland-treatment-pdq#_1
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 唾液腺癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Salivary+Gland+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 唾液及唾液腺疾病: https://www.nidcr.nih.gov/health-info/saliva-salivary-gland-disorders
+  - 唾液腺活检: https://medlineplus.gov/ency/article/003847.htm
+  - 唾液腺癌: https://www.cancer.org/cancer/types/salivary-gland-cancer.html
+  - 唾液腺肿瘤: https://medlineplus.gov/ency/article/001040.htm
+  - 唾液造影: https://medlineplus.gov/ency/article/003812.htm
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 唾液腺癌的检查: https://www.cancer.org/cancer/types/salivary-gland-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 儿童唾液腺肿瘤治疗: https://www.cancer.gov/types/head-and-neck/patient/child/salivary-gland-treatment-pdq#_1792
+  - 唾液腺癌治疗概览: https://www.cancer.gov/types/head-and-neck/patient/adult/salivary-gland-treatment-pdq#_45
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/salivaryglandcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

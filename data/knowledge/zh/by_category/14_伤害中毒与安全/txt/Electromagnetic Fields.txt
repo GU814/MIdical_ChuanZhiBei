@@ -1,0 +1,54 @@
+电磁场
+===
+
+又称：电磁场
+分类：中毒、毒理与环境健康
+概要：电磁场有很多来源。一些人担心电磁暴露与癌症的关系，但研究结果尚不明确。了解更多信息
+
+电场和磁场（EMFs），又称辐射，是由电气设备周围产生的能量区域。日常生活中的EMF来源包括：
+
+• 电线
+
+• 电线布线
+
+• 微波炉
+
+• 计算机
+
+• 手机
+
+一些人担心暴露于EMF与癌症有关。一些研究发现，EMF暴露与儿童白血病的风险增加有关，但其他研究却没有发现这种联系。其他研究没有找到证明EMF暴露会导致其他儿童癌症的证据。在成人中，目前的研究也没有证明EMF暴露会引发癌症。
+
+一些人担心手机（无线）会导致癌症或其他健康问题。手机确实会释放射频能量（RF），这是一种电磁辐射形式。到目前为止，科学证据还没有发现手机使用与人类健康问题之间的联系。然而，在科学家可以明确得出结论之前，他们还需要进行更多的研究。如果你担心避免任何可能的风险，你可以通过以下方式减少暴露：
+
+• 减少使用手机的时间
+
+• 使用免提模式或耳机以增加头部与手机之间的距离
+
+NIH：美国国家环境健康科学研究所
+
+MeSH：电磁场
+参见：电磁场；死亡与临终
+
+参考文献：
+  - 关于非电离辐射: https://www.cdc.gov/radiation-health/about/non-ionizing-radiation.html
+  - 手机与癌症: https://medlineplus.gov/ency/article/007151.htm
+  - 手机与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/cell-phones-fact-sheet
+  - 基站辐射与癌症: https://www.cancer.org/cancer/risk-prevention/radiation-exposure/cellular-phone-towers.html
+  - ClinicalTrials.gov：电磁场: https://clinicaltrials.gov/search?cond=%22Electromagnetic+Fields%22&aggFilters=status:not%20rec
+  - 电场和磁场: https://www.niehs.nih.gov/health/topics/agents/emf
+  - 来自输电线的电场和磁场: https://www.epa.gov/radtown/electric-and-magnetic-fields-power-lines
+  - 电磁场与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/electromagnetic-fields-fact-sheet
+  - 手机与健康相关事实: https://www.cdc.gov/radiation-health/data-research/facts-stats/cell-phones.html
+  - 关于可穿戴技术的事实: https://www.cdc.gov/radiation-health/data-research/facts-stats/wearable-technology.html
+  - 食品和药物管理局: https://www.fda.gov/
+  - 微波炉: https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 无线技术产生的非电离辐射: https://www.epa.gov/radtown/non-ionizing-radiation-wireless-technology
+  - 电磁场: https://pubmed.ncbi.nlm.nih.gov/?term=%22Electromagnetic+Fields%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是电场和磁场（EMF）: https://www.niehs.nih.gov/health/kids/topics/pollution/emf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/electromagneticfields.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

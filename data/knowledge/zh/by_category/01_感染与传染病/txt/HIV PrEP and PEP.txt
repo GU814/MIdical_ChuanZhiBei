@@ -1,0 +1,113 @@
+HIV：暴露前预防和暴露后治疗
+===============
+
+又称：事后预防性治疗；事前预防性治疗
+分类：感染；免疫系统；药物治疗
+概要：预防性用药（PrEP）和暴露后预防性用药（PEP）是预防HIV的药物。它们在暴露于HIV之前或之后开具
+
+什么是PrEP和PEP？
+
+PrEP和PEP是预防HIV的药物。每种在不同情况下使用：
+
+• PrEP代表暴露前预防。它适用于尚未感染HIV但有感染风险的人。PrEP是一种药物，可以降低这种风险。你可以每天服用一片药片或每隔两到六个月注射一次。使用PrEP后，如果你接触到HIV，药物可以在HIV在体内扎根和扩散之前阻止其发挥作用。
+
+• PEP代表暴露后预防。PEP适用于可能接触过HIV的人。它仅用于紧急情况。PEP必须在可能接触HIV后的72小时内开始。
+
+PrEP（暴露前预防）
+
+谁应该考虑服用PrEP？
+
+如果你没有感染HIV，且以下情况之一适用于你，可以考虑服用PrEP：
+
+• 在过去6个月内有过肛交或阴道性行为，并且：
+
+• 与HIV阳性的人发生过性行为，
+
+• 没有持续使用安全套，或者
+
+• 过去6个月内被诊断出患有性传播感染（STI）
+
+• 注射毒品并且：
+
+• 共用注射器或其他注射设备，或者
+
+• 你的注射伴侣是HIV阳性
+
+• 你曾被开具过PEP，并且：
+
+• 继续进行高风险行为，或者
+
+• 使用了多次PEP
+
+如果你的伴侣是HIV阳性，并且正在考虑怀孕，可以与医护人员讨论PrEP。服用PrEP可能有助于保护你和你的胎儿或婴儿在尝试怀孕、怀孕期间或哺乳期间不感染HIV。
+
+PrEP的效果如何？
+
+当你坚持服用时，PrEP非常有效。它可以将通过性行为感染HIV的风险降低约99%。对于注射毒品的人，它可以将感染HIV的风险至少降低74%。如果你不坚持服用，PrEP的效果会大大降低。
+
+PrEP不能预防其他性传播感染（STI），所以你每次发生性行为时仍应使用乳胶避孕套。如果你或你的伴侣对乳胶过敏，可以使用聚氨酯避孕套。
+
+你服用PrEP期间，每3个月必须做一次HIV检测，因此你需要定期与医护人员进行复查。如果你在每天服用PrEP时遇到困难或想停止服用，请与你的医护人员讨论。
+
+PrEP会引起副作用吗？
+
+服用PrEP的人可能会出现一些副作用，比如恶心。这些副作用通常不严重，随着时间推移会自行缓解。如果你服用PrEP期间出现了让你不适且持续不退的副作用，请告知你的医护人员。
+
+PEP（暴露后预防）
+
+谁应该考虑服用PEP？
+
+如果你是HIV阴性且怀疑自己最近可能接触了HIV，应立即联系医护人员或直接前往急诊室。
+
+如果在过去的72小时内你可能是通过以下途径接触了HIV，且你是HIV阴性或不知道自己的HIV状态，可能会被开具PEP：
+
+• 在性行为中，例如与可能携带HIV的人发生性行为时避孕套破裂，
+
+• 通过共用针头或毒品准备设备
+
+• 通过性侵犯
+
+你的医护人员或急诊室医生会帮助决定是否适合你服用PEP。
+
+医护人员在工作中可能因针刺伤等潜在HIV暴露情况，也可能被开具PEP。
+
+何时开始服用PEP以及需要服用多久？
+
+PEP必须在可能接触HIV后的72小时内（3天内）开始服用。越早开始越好；每一小时都很重要。
+
+你需要每天服用PEP药物共28天。在此期间及之后，你需定期复诊，进行HIV筛查和其他相关检查。
+
+PEP会引起副作用吗？
+
+服用PEP的人可能会出现一些副作用，比如恶心。这些副作用通常不严重，随着时间推移会自行缓解。如果你服用PEP期间出现了让你不适且持续不退的副作用，请告知你的医护人员。
+
+PEP药物也可能与其他你正在服用的药物发生相互作用（称为药物相互作用）。因此，告知你的医护人员你所服用的所有其他药物非常重要。
+
+我每次进行无保护性行为时都需要服用PEP吗？
+
+PEP 只适用于紧急情况。如果你经常与 HIV 阳性伴侣发生无保护性行为，PEP 并不是合适的选择。在这种情况下，你应该和医护人员讨论是否适合使用 PrEP（暴露前预防）。
+
+MeSH：事后预防性治疗；事前预防性治疗
+相关主题：
+  - HIV (https://medlineplus.gov/hiv.html)
+  - HIV 药物 (https://medlineplus.gov/hivmedicines.html)
+参见：暴露后预防；事后预防性治疗；预防性服药；事前预防性治疗
+
+参考文献：
+  - ClinicalTrials.gov：PEP（暴露后预防）: https://clinicaltrials.gov/search?cond=HIV&intr=%22post-exposure+prophylaxis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：PrEP（暴露前预防）: https://clinicaltrials.gov/search?cond=HIV&intr=PrEP+OR+%22pre-exposure+prophylaxis%22&aggFilters=status:not%20rec
+  - HIV/AIDS术语表: https://clinicalinfo.hiv.gov/en/glossary
+  - 艾滋病/AIDS治疗指南: https://clinicalinfo.hiv.gov/en/guidelines
+  - 暴露后预防（PEP）: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/post-exposure-prophylaxis-pep
+  - 暴露前预防（PrEP）: https://www.hiv.gov/hiv-basics/hiv-prevention/using-hiv-medication-to-reduce-risk/pre-exposure-prophylaxis
+  - PrEP 高于 HIV: https://www.greaterthan.org/prep/
+  - PrEP 用于女性: https://www.thewellproject.org/hiv-information/prep-women
+  - PrEP 服务查找器: https://pleaseprepme.org/find-a-provider/
+  - PrEP 与 PEP 的区别: https://hivinfo.nih.gov/understanding-hiv/infographics/prep-vs-pep
+  - HIV：暴露前预防和暴露后治疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pre-Exposure+Prophylaxis%22%5Bmajr%3Anoexp%5D+OR+%22Post-Exposure+Prophylaxis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - PEP 是什么？: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_PEP_508c.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hivprepandpep.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,57 @@
+冻伤
+===
+
+分类：损伤与创伤；症状
+概要：你知道冻伤可能会造成永久性损伤吗？了解如何识别冻伤的症状以及如果你怀疑自己有冻伤应该怎么做
+
+冻伤是由寒冷引起的对身体的损伤，通常影响鼻子、耳朵、脸颊、下巴、手指或脚趾。冻伤可能导致永久性伤害，严重时甚至会导致截肢。
+
+如果你有冻伤，受影响区域的皮肤可能会变成白色或灰黄色。触摸时感觉可能像硬币或蜡一样。该区域还会感到麻木。
+
+如果你出现冻伤症状，应寻求医疗帮助。如果没有立即可用的医疗服务，可以采取以下步骤：
+
+• 尽可能快地进入温暖的房间。
+
+• 如果可能，不要行走以减少对冻伤脚趾或脚的损害。
+
+• 将受影响区域浸泡在温水（不是热水）中。
+
+• 你也可以用体温来温暖受影响区域。例如，可以使用腋窝来温暖冻伤的手指。
+
+• 不要用雪擦冻伤部位或按摩它，这可能会造成更多伤害。
+
+• 不要使用电热垫、灯泡加热或火炉、壁炉或暖气片的热量来取暖。由于冻伤会使该区域麻木，你可能会烫伤自己。
+
+疾病控制与预防中心（CDC）
+
+MeSH：冻伤
+相关主题：
+  - 低体温症 (https://medlineplus.gov/hypothermia.html)
+  - 寒冷天气紧急情况 (https://medlineplus.gov/winterweatheremergencies.html)
+参见：冻疮；寒冷（温度）；冻伤
+
+参考文献：
+  - 防止冻伤和低体温症: https://www.nsc.org/community-safety/safety-topics/seasonal-safety/winter-safety/frostbite
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 冻疮: https://www.mayoclinic.org/diseases-conditions/chilblains/symptoms-causes/syc-20351097?p=1
+  - ClinicalTrials.gov: 冻伤: https://clinicaltrials.gov/search?cond=%22Frostbite%22&aggFilters=status:not%20rec
+  - 寒冷与工作：类型、原因及准备: https://www.cdc.gov/niosh/cold-stress/about/
+  - 寒冷应激可以预防: https://www.osha.gov/winter-weather/cold-stress
+  - 冻伤: https://www.mayoclinic.org/diseases-conditions/frostbite/symptoms-causes/syc-20372656?p=1
+  - 冻伤: https://medlineplus.gov/ency/article/000057.htm
+  - 冻伤和冻疮: https://kidshealth.org/en/parents/frostbite.html
+  - 冻伤急救: https://skinsight.com/skin-conditions/first-aid-frostbite/?Imiw9cApl=1
+  - 冻伤：急救处理: https://www.mayoclinic.org/first-aid/first-aid-frostbite/basics/art-20056653?p=1
+  - 如何预防冻伤和低体温症: https://medlineplus.gov/ency/patientinstructions/000866.htm
+  - 低体温症与冻伤：比你想象中更容易发生: https://magazine.medlineplus.gov/article/hypothermia-and-frostbite-easier-to-develop-than-you-might-think
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 物理性过敏: https://www.merckmanuals.com/home/immune-disorders/allergic-reactions-and-other-hypersensitivity-disorders/physical-allergy
+  - 预防冻伤: https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html
+  - 预防战壕足或浸渍足: https://www.cdc.gov/natural-disasters/psa-toolkit/preventing-trench-foot-or-immersion-foot.html
+  - 冻伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Frostbite%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/frostbite.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

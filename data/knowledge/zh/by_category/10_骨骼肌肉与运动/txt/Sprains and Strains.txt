@@ -1,0 +1,56 @@
+扭伤和拉伤
+=====
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：扭伤是韧带的拉伸或撕裂，而拉伤是肌肉或肌腱的损伤。了解如何降低扭伤和拉伤的风险
+
+扭伤是韧带拉伸或撕裂。韧带是连接关节处骨头的组织。跌倒、扭转或撞击都可能导致扭伤。踝关节和腕关节扭伤较为常见。症状包括疼痛、肿胀、淤青以及无法移动关节。受伤时你可能会感觉到“啪”的一声或撕裂感。
+
+拉伤是肌肉或肌腱拉伸或撕裂。肌腱是连接肌肉与骨头的组织。扭转或拉伸这些组织可能导致拉伤。拉伤可以突然发生，也可以逐渐发展。背部和股后肌群拉伤较为常见。很多人在运动时会拉伤。症状包括疼痛、肌肉痉挛、肿胀以及难以移动肌肉。
+
+扭伤和拉伤初期的治疗通常包括休息受伤部位、冰敷、使用绷带或压缩装置固定受伤部位，以及服用药物。后期治疗可能包括进行运动和物理治疗。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：扭伤和拉伤
+相关主题：
+  - 运动损伤 (https://medlineplus.gov/sportsinjuries.html)
+  - 肌腱炎 (https://medlineplus.gov/tendinitis.html)
+参见：肌肉韧带损伤；肌肉拉伤
+
+参考文献：
+  - 踝关节扭伤-术后护理: https://medlineplus.gov/ency/patientinstructions/000574.htm
+  - 踝关节扭伤治疗: https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Ankle-Sprain-Treatment.aspx
+  - 踝关节扭伤: https://kidshealth.org/en/teens/ankle-sprains.html
+  - ClinicalTrials.gov：扭伤和拉伤: https://clinicaltrials.gov/search?cond=%22Sprains+and+Strains%22&aggFilters=status:not%20rec
+  - 肘部扭伤术后护理: https://medlineplus.gov/ency/patientinstructions/000679.htm
+  - 踝关节扭伤-术后护理: https://medlineplus.gov/ency/patientinstructions/000652.htm
+  - 半腱肌损伤: https://www.mayoclinic.org/diseases-conditions/hamstring-injury/symptoms-causes/syc-20372985?p=1
+  - 腓肠肌拉伤 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000551.htm
+  - 髂腰肌拉伤—术后护理: https://medlineplus.gov/ency/patientinstructions/000682.htm
+  - 如何护理踝关节扭伤: https://www.footcaremd.org/resources/how-to-help/how-to-care-for-a-sprained-ankle
+  - 踝关节扭伤后的强化方法: https://www.footcaremd.org/resources/how-to-help/how-to-strengthen-your-ankle-after-a-sprain
+  - 踝关节扭伤后的拉伸方法: https://www.footcaremd.org/resources/how-to-help/how-to-stretch-your-ankle-after-a-sprain
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 肌肉骨骼超声检查: https://www.radiologyinfo.org/en/info/musculous
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 扭伤和拉伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sprains+and+Strains%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 运动损伤: https://www.niams.nih.gov/health-topics/sports-injuries
+  - 扭伤拇指: https://www.orthoinfo.org/diseases--conditions/sprained-thumb
+  - 扭伤: https://www.mayoclinic.org/diseases-conditions/sprains/symptoms-causes/syc-20377938?p=1
+  - 扭伤: https://medlineplus.gov/ency/article/000041.htm
+  - 拉伤: https://medlineplus.gov/ency/article/000042.htm
+  - 拉伤和扭伤: https://kidshealth.org/en/teens/strains-sprains.html
+  - 拉伤和扭伤: https://kidshealth.org/en/parents/strains-sprains-sheet.html
+  - 拉伤和扭伤（给家长）: https://kidshealth.org/en/parents/strains-sprains.html
+  - 拉伸：注重柔韧性: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931?p=1
+  - 腱修复: https://medlineplus.gov/ency/article/002970.htm
+  - 颈部挥鞭伤: https://www.mayoclinic.org/diseases-conditions/whiplash/symptoms-causes/syc-20378921?p=1
+  - 手腕扭伤 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000568.htm
+  - 手腕扭伤: https://www.orthoinfo.org/diseases--conditions/wrist-sprains/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sprainsandstrains.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

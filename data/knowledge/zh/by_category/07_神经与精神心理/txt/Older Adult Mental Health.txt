@@ -1,0 +1,70 @@
+老年心理健康
+======
+
+又称：老年精神健康
+分类：心理健康与行为；老年人
+概要：老年心理健康包括随着年龄增长而出现的情绪、心理和社会福祉。它影响我们如何应对生活和衰老。了解更多
+
+心理健康包括我们的情绪、心理和社会福祉。它影响着我们在应对生活时的思考、感受和行为。同时，它也有助于我们处理压力、与他人建立关系以及做出选择。心理健康在人生的每一个阶段都很重要，包括老年人时期。
+
+许多老年人面临心理健康问题的风险。但这并不意味着心理健康问题是衰老过程中的正常现象。研究表明，大多数老年人对自己的生活感到满意，即使他们可能患有更多疾病或身体问题。
+
+然而，有时重要的生活变化可能会让你感到不安、压力大和悲伤。这些变化可能包括亲人去世、退休或应对严重疾病。许多老年人最终会适应这些变化。但有些人会遇到更大的困难，这可能使他们面临抑郁和焦虑等心理健康障碍的风险。
+
+识别并治疗老年人的心理健康障碍非常重要。这些障碍不仅会导致精神上的痛苦。它们也可能使你更难管理其他健康问题。特别是如果那些健康问题是慢性病的话。
+
+老年人中一些心理健康障碍的预警信号包括：
+
+• 情绪或能量水平的变化
+
+• 饮食或睡眠习惯改变
+
+• 从你喜欢的人和活动中退缩
+
+• 感觉异常困惑、健忘、易怒、烦躁、担忧或害怕
+
+• 感到麻木或觉得一切都无关紧要
+
+• 无缘无故地感到疼痛
+
+• 感到悲伤或绝望
+
+• 吸烟、饮酒或使用药物比平时多
+
+• 愤怒、烦躁或好斗
+
+• 思考和记忆挥之不去，无法摆脱
+
+• 听到声音或相信不真实的事情
+
+• 有伤害自己或他人的想法
+
+如果你认为自己可能有心理健康障碍，要寻求帮助。可以通过谈话疗法和/或药物来治疗心理障碍。如果你不知道从哪里开始，可以联系你的全科医生。
+
+MeSH：心理健康
+相关主题：
+  - 心理健康 (https://medlineplus.gov/mentalhealth.html)
+  - 老年健康 (https://medlineplus.gov/olderadulthealth.html)
+参见：情绪健康；老年人心理健康
+
+参考文献：
+  - 10个警告信号提示您年长的家庭成员可能需要帮助: https://acl.gov/sites/default/files/news%202017-03/10_Warning_Signs_Your_Older_Family_Member_May_Need_Help.pdf
+  - 老年退伍军人与创伤后应激症状: https://www.ptsd.va.gov/understand/what/aging_veterans.asp
+  - 焦虑: https://www.healthinaging.org/a-z-topic/anxiety
+  - ClinicalTrials.gov：老年人精神障碍: https://clinicaltrials.gov/search?cond=%22mental+disorders%22&aggFilters=ages:older,status:not%20rec
+  - ClinicalTrials.gov：老年人心理健康: https://clinicaltrials.gov/search?term=%22mental+health%22&aggFilters=ages:older,status:not%20rec
+  - 抑郁症与老化: https://www.cdc.gov/healthy-aging/about/depression-aging.html
+  - 抑郁症与老年人: https://www.nia.nih.gov/health/mental-and-emotional-health/depression-and-older-adults
+  - 老年人抑郁: https://medlineplus.gov/ency/article/001521.htm
+  - 老年人抑郁的缓解: https://newsinhealth.nih.gov/2023/06/easing-depression-older-adults
+  - 孤独与社会隔离——保持联系的小贴士: https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected
+  - 心理健康药物: https://www.nimh.nih.gov/health/topics/mental-health-medications
+  - 老年人心理健康: https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
+  - 老年人与心理健康: https://www.nimh.nih.gov/health/topics/older-adults-and-mental-health
+  - 老年心理健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mental+Health%22%5Bmajr%3Anoexp%5D+AND+aged+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老年人的孤独与社会隔离对健康构成风险: https://www.nia.nih.gov/news/social-isolation-loneliness-older-people-pose-health-risks
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/olderadultmentalhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

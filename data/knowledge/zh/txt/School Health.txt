@@ -1,0 +1,58 @@
+学校健康
+====
+
+分类：儿童与青少年
+概要：孩子在学校花费的时间仅次于在家，学校对儿童的健康有影响，从培养健康行为到锻炼
+
+你的孩子在学校花费的时间仅次于在家，学校对孩子的健康有很大影响。学校可以教授孩子有关健康的知识，并促进健康行为。体育课为孩子们提供了运动的机会。
+
+学校致力于：
+
+• 预防如酒精和烟草使用或欺凌与网络欺凌等风险行为
+
+• 促进如运动和健康饮食等良好习惯
+
+• 处理学生的特定健康问题，如哮喘、肥胖和传染性疾病
+
+学校的建筑和环境应该是一个安全且健康的场所。
+
+MeSH：学校卫生服务
+相关主题：
+  - 欺凌与网络欺凌 (https://medlineplus.gov/bullyingandcyberbullying.html)
+  - 儿童安全 (https://medlineplus.gov/childsafety.html)
+  - 大学健康 (https://medlineplus.gov/collegehealth.html)
+
+参考文献：
+  - 10种帮助孩子在小学取得成功的方法: https://kidshealth.org/en/parents/school-help-elementary.html
+  - 3种帮助孩子拥有健康学年的方法: https://www.healthychildren.org/English/ages-stages/teen/school/Pages/back-to-school-tips-to-help-kids-have-a-healthy-year.aspx
+  - 学校与青少年健康: https://www.cdc.gov/healthy-youth/
+  - 学校与青少年健康：数据与统计: https://www.cdc.gov/healthy-youth/data-statistics/index.html
+  - 哮喘资料单（供学校使用）: https://kidshealth.org/en/parents/asthma-factsheet.html
+  - 回到学校: https://kidshealth.org/en/teens/back-to-school.html
+  - 背包基础: https://kidshealth.org/en/teens/backpack.html
+  - 背包安全: https://kidshealth.org/en/parents/backpack.html
+  - 慢性疾病与学校: https://www.healthychildren.org/English/health-issues/conditions/chronic/pages/Chronic-Conditions-and-School.aspx
+  - 学校中的食物过敏: https://www.cdc.gov/school-health-conditions/food-allergies/
+  - 脑震荡后重返学校: https://kidshealth.org/en/teens/school-concussions.html
+  - 学校体检: https://www.healthychildren.org/English/ages-stages/gradeschool/school/pages/Health-Screenings-at-School.aspx
+  - 健康学校环境: https://www.epa.gov/schools
+  - 健康学校: https://www.cdc.gov/healthy-schools/about/
+  - 儿童健康: https://kidshealth.org/
+  - 学校室内空气质量与霉菌: https://www.epa.gov/mold/mold-and-indoor-air-quality-schools
+  - 游乐场安全（为家长）: https://kidshealth.org/en/parents/playground.html
+  - K-12学校内感染传播的预防: https://www.cdc.gov/children-and-school-preparedness/php/interventions/index.html
+  - 学校健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22School+Health+Services%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 家庭学校午餐实用指南: https://www.fna.usda.gov/tn/school-lunch-resources/realfood-guide
+  - 2023年指标学校犯罪与安全报告: https://nces.ed.gov/pubs2024/2024145.pdf
+  - 学校与糖尿病: https://kidshealth.org/en/parents/school-diabetes.html
+  - 学校拒绝上学: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/School-Refusal-007.aspx
+  - 校园暴力：学生能做什么: https://kidshealth.org/en/teens/school-violence.html
+  - 看、听、说：孩子的感官是否准备好上学了: https://newsinhealth.nih.gov/2018/07/see-hear-speak
+  - 考试技巧: https://kidshealth.org/en/teens/testing-tips.html
+  - 孩子生病时何时应留在家中不上学: https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/When-to-Keep-Your-Child-Home-from-School.aspx
+  - 美国成人和儿童瑜伽、冥想及理疗师的使用情况：2017年全国健康访谈调查: https://www.cdc.gov/yrbs/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/schoolhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

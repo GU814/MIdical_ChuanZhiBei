@@ -1,0 +1,64 @@
+气管疾病
+====
+
+又称：气管疾病
+分类：肺与呼吸
+概要：气管问题包括狭窄和炎症。你可能需要气管切开术以帮助呼吸。了解这些疾病
+
+你的气管，或称风管，是呼吸系统的一部分。气管是输送富含氧气的空气到肺部的管道，同时也将二氧化碳这种废气从肺部排出。
+
+当你吸气时，空气会从鼻孔进入，经过喉部，然后通过风管到达肺部。风管会分成两条支气管，进入肺部。
+
+气管的问题包括狭窄、炎症以及一些遗传性疾病。如果你有吞咽困难，或者患有影响咳嗽或阻塞气道的疾病，可能需要进行一种称为气管切开术的手术来帮助你呼吸。此外，如果你处于重症监护并需要使用呼吸机，也可能需要进行气管切开术。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：喉疾病
+相关主题：
+  - 窒息 (https://medlineplus.gov/choking.html)
+  - 急性喉气管支气管炎（哮吼） (https://medlineplus.gov/croup.html)
+  - 咽喉疾病 (https://medlineplus.gov/throatdisorders.html)
+参见：气管切开术；呼吸道疾病
+
+参考文献：
+  - 气管肿瘤: https://www.merckmanuals.com/home/cancer/tumors-of-the-lungs/airway-tumors
+  - 美国肺协会: https://www.lung.org/
+  - 细菌性喉炎: https://www.merckmanuals.com/home/children-s-health-issues/respiratory-disorders-in-infants-and-children/bacterial-tracheitis
+  - 上呼吸道阻塞: https://medlineplus.gov/ency/article/000067.htm
+  - 支气管镜检查和支气管肺泡灌洗（BAL）: https://medlineplus.gov/lab-tests/bronchoscopy-and-bronchoalveolar-lavage-bal/
+  - ClinicalTrials.gov: 喉部疾病: https://clinicaltrials.gov/search?cond=%22Tracheal+Diseases%22&aggFilters=status:not%20rec
+  - 先天性高位气道梗阻（CHAOS）: https://www.childrenshospital.org/conditions-treatments/congenital-high-airway-obstruction-chaos
+  - 先天性气管支气管扩张（莫内-库恩综合征）: https://rarediseases.info.nih.gov/diseases/3793/x
+  - 喉炎：梅林PLUS健康主题: https://medlineplus.gov/croup.html
+  - 内镜下气管插管: https://medlineplus.gov/ency/article/003449.htm
+  - 食道闭锁和食道气管瘘: https://www.merckmanuals.com/home/children-s-health-issues/birth-defects-of-the-digestive-tract/esophageal-atresia-and-tracheoesophageal-fistula#Treatment_v30036927
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 喉与气管: https://training.seer.cancer.gov/anatomy/respiratory/passages/larynx.html
+  - 了解呼吸机: https://medlineplus.gov/ency/patientinstructions/000458.htm
+  - 拥有气管切开管和瘘口的生活: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/living-with-a-tracheostomy-tube-and-stoma
+  - 拥有造口术后的生活: https://www.cancer.org/cancer/supportive-care/ostomies.html
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 气管疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tracheal+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 吸入性烟雾损伤: https://www.merckmanuals.com/home/injuries-and-poisoning/burns/smoke-inhalation
+  - 喉疾病: https://www.mskcc.org/cancer-care/types/tracheal-diseases
+  - 气管或支气管支架置入术: https://www.mskcc.org/cancer-care/patient-education/tracheal-bronchial-stent-placement
+  - 气管破裂: https://medlineplus.gov/ency/article/001092.htm
+  - 气管狭窄: https://www.childrenshospital.org/conditions-treatments/tracheal-stenosis
+  - 喉炎: https://medlineplus.gov/ency/article/000988.htm
+  - 气管食管瘘和食管闭锁修复: https://medlineplus.gov/ency/article/002934.htm
+  - 气管食道瘘修复 - 系列: https://medlineplus.gov/ency/presentations/100103_1.htm
+  - 气管软化症: https://www.mayoclinic.org/diseases-conditions/tracheomalacia/symptoms-causes/syc-20587222?p=1
+  - 后天性气管软化: https://medlineplus.gov/ency/article/007310.htm
+  - 先天性气管软化: https://medlineplus.gov/ency/article/001084.htm
+  - 气管切开术: https://medlineplus.gov/ency/article/002955.htm
+  - 喉罩术（给家长）: https://kidshealth.org/en/parents/tracheostomy.html
+  - 喉罩术系列 — 正常解剖: https://medlineplus.gov/ency/presentations/100043_1.htm
+  - 喉罩术护理: https://medlineplus.gov/ency/patientinstructions/000076.htm
+  - 气管切开管 - 进食: https://medlineplus.gov/ency/patientinstructions/000464.htm
+  - 气管切开管 - 发声: https://medlineplus.gov/ency/patientinstructions/000465.htm
+  - 颈部X线检查（供家长参考）: https://kidshealth.org/en/parents/xray-neck.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/trachealdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

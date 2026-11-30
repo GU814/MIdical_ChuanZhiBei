@@ -1,0 +1,58 @@
+感染性关节炎
+======
+
+又称：化脓性关节炎
+分类：骨骼、关节与肌肉；感染
+概要：化脓性关节炎是由细菌引起的关节感染。了解人们为何会患上化脓性关节炎、需要进行哪些检查以及如何治疗
+
+大多数类型的关节炎会引起关节疼痛和肿胀。关节是两块骨头相接的地方，比如肘关节或膝关节。传染性关节炎是由细菌、病毒或真菌感染引起的关节感染。症状包括：
+
+• 关节剧烈疼痛
+
+• 关节红肿
+
+• 寒战和发热
+
+• 无法移动受感染关节的部位
+
+一种传染性关节炎是反应性关节炎，这是对身体其他部位感染的一种反应。通常受影响的是膝关节、踝关节或脚趾。有时，膀胱或尿道（将尿液排出体外）的感染也会引发反应性关节炎。在女性中，阴道感染也可能引起这种反应。对于男女双方来说，细菌通过性行为传播也可能引发反应性关节炎。另一种形式的反应性关节炎则可能是因为食用了被细菌污染的食物或接触了带有细菌的东西。
+
+为了诊断传染性关节炎，医护人员可能会对血液、尿液和关节液进行检查。治疗包括药物治疗，有时还需要手术。
+
+MeSH：感染性关节炎
+相关主题：
+  - 关节炎 (https://medlineplus.gov/arthritis.html)
+参见：反应性关节炎；莱特综合征；化脓性关节炎
+
+参考文献：
+  - 关节炎基金会: 地区办事处目录: https://www.arthritis.org/local-offices/
+  - 关节穿刺术（关节抽吸）: https://kidshealth.org/en/parents/arthrocentesis.html
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - C-反应蛋白（CRP）检测: https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/
+  - ClinicalTrials.gov：关节炎、传染性疾病: https://clinicaltrials.gov/search?cond=%22Arthritis,+Infectious%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：反应性关节炎: https://clinicaltrials.gov/search?cond=%22Arthritis,+Reactive%22&aggFilters=status:not%20rec
+  - 完整血液计数（CBC）: https://medlineplus.gov/lab-tests/complete-blood-count-cbc/
+  - 真菌性关节炎: https://medlineplus.gov/ency/article/000444.htm
+  - 淋菌性关节炎: https://medlineplus.gov/ency/article/000453.htm
+  - 丙型肝炎与风湿性疾病: https://rheumatology.org/patients/hcv-and-rheumatic-disease
+  - HLA-B27抗原: https://medlineplus.gov/ency/article/003551.htm
+  - 感染性关节炎: https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/bone-and-joint-infections/infectious-arthritis?_gl=1*1tnqr7l*_up*MQ..*_ga*MzM1OTMzOTUxLjE3NjQwNzY1MjY.*_ga_CJ792HFYYC*czE3NjQwNzY1MjUkbzEkZzAkdDE3NjQwNzY1MjUkajYwJGwwJGgw
+  - 关节液培养: https://medlineplus.gov/ency/article/003742.htm
+  - 关节注射（关节穿刺）: https://rheumatology.org/patients/joint-injections-joint-aspirations
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 反应性关节炎概述: https://spondylitis.org/about-spondylitis/overview-of-spondyloarthritis/reactive-arthritis/
+  - 感染性关节炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Arthritis%2C+Infectious%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 反应性关节炎: https://medlineplus.gov/ency/article/000440.htm
+  - 反应性关节炎: https://www.niams.nih.gov/health-topics/reactive-arthritis
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 化脓性关节炎: https://www.mayoclinic.org/diseases-conditions/bone-and-joint-infections/symptoms-causes/syc-20350755?p=1
+  - 化脓性关节炎: https://medlineplus.gov/ency/article/000430.htm
+  - 关节滑液分析: https://medlineplus.gov/lab-tests/synovial-fluid-analysis/
+  - 病毒性关节炎: https://medlineplus.gov/ency/article/000416.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infectiousarthritis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

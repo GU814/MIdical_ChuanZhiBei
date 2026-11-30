@@ -1,0 +1,191 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, $color-bg-wash 0%, $color-bg-page 100%);
+  padding: $spacing-lg $spacing-md;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48rpx;
+}
+
+.title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 8rpx;
+}
+
+.subtitle {
+  display: block;
+  font-size: 14rpx;
+  color: $color-text-tertiary;
+}
+
+.section {
+  background: $color-text-white;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(43, 39, 35, 0.04);
+}
+
+.sectionHeader {
+  margin-bottom: 20rpx;
+  padding-bottom: 12rpx;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.sectionTitle {
+  font-size: 18rpx;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+/* 语音录入样式 */
+.voiceArea {
+  min-height: 180rpx;
+  background: $color-bg-page;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+
+.recordingIndicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.pulse {
+  width: 64rpx;
+  height: 64rpx;
+  background: $color-primary;
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+.recordingText {
+  font-size: 16rpx;
+  color: $color-primary;
+  font-weight: 500;
+}
+
+.placeholder {
+  font-size: 14rpx;
+  color: $color-text-tertiary;
+  text-align: center;
+}
+
+/* 图片识别样式 */
+.imageArea {
+  min-height: 280rpx;
+  background: $color-bg-page;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.previewImage {
+  width: 100%;
+  max-height: 200rpx;
+  border-radius: 8rpx;
+  margin-bottom: 16rpx;
+}
+
+.imagePlaceholder {
+  min-height: 200rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12rpx;
+}
+
+.placeholderIcon {
+  font-size: 48rpx;
+}
+
+.placeholderText {
+  font-size: 14rpx;
+  color: $color-text-tertiary;
+}
+
+/* 结果展示 */
+.resultBox {
+  background: $color-text-white;
+  border: 1rpx solid $color-border;
+  border-radius: 8rpx;
+  padding: 16rpx;
+  margin-top: 16rpx;
+}
+
+.resultLabel {
+  display: block;
+  font-size: 12rpx;
+  color: $color-text-tertiary;
+  margin-bottom: 8rpx;
+}
+
+.resultText {
+  display: block;
+  font-size: 15rpx;
+  color: $color-text-primary;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+/* 按钮组 */
+.btnGroup {
+  display: flex;
+  gap: 12rpx;
+}
+
+.btnPrimary {
+  flex: 1;
+  height: 48rpx;
+  background: $color-primary;
+  color: $color-text-white;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 16rpx;
+  font-weight: 500;
+  
+  &::after {
+    border: none;
+  }
+}
+
+.btnDanger {
+  flex: 1;
+  height: 48rpx;
+  background: $color-error;
+  color: $color-text-white;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 16rpx;
+  font-weight: 500;
+  
+  &::after {
+    border: none;
+  }
+}

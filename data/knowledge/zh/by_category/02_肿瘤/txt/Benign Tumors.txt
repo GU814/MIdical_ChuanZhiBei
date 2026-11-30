@@ -1,0 +1,108 @@
+良性肿瘤
+====
+
+又称：良性肿瘤；非癌性肿瘤
+分类：癌症
+概要：良性肿瘤可能不是癌症，但仍需由医生移除。了解更多关于良性肿瘤的信息
+
+肿瘤是身体内异常生长的组织。它们可以是良性或恶性。良性肿瘤不是癌症，而恶性肿瘤则是。良性肿瘤只在一处生长，并不能扩散或侵犯其他部位的身体组织。即便如此，如果它们压迫到重要器官，如脑部，也会很危险。
+
+肿瘤是由多余的细胞组成的。通常情况下，细胞会根据身体的需要进行生长和分裂。当细胞老化后，它们会死亡，新的细胞会取代它们的位置。有时这个过程会出现错误。当身体不需要时还会形成新的细胞，而老化的细胞也没有按期死亡。这些多余的细胞可以无限制地分裂并可能形成肿瘤。
+
+治疗通常涉及手术。良性肿瘤通常不会复发。
+
+NIH：美国国家癌症研究所
+
+MeSH：乳头状瘤；纤维瘤；腺瘤；子宫肌瘤；脂肪瘤；新生物
+相关主题：
+  - 听神经瘤 (https://medlineplus.gov/acousticneuroma.html)
+  - 结肠息肉 (https://medlineplus.gov/colonicpolyps.html)
+  - 神经纤维瘤病 (https://medlineplus.gov/neurofibromatosis.html)
+  - 结节性硬化症 (https://medlineplus.gov/tuberoussclerosis.html)
+  - 子宫肌瘤 (https://medlineplus.gov/uterinefibroids.html)
+参见：腺瘤；血管瘤；良性肿瘤
+
+参考文献：
+  - Dercum病简介: https://www.genome.gov/Genetic-Disorders/Dercum-Disease
+  - 脂肪瘤性疼痛：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/adiposis-dolorosa
+  - 醛固酮产生腺瘤：梅林多基因: https://medlineplus.gov/genetics/condition/aldosterone-producing-adenoma/
+  - 美国癌症协会: https://www.cancer.org/
+  - 心房肌瘤: https://medlineplus.gov/ency/article/007273.htm
+  - Bannayan-Riley-Ruvalcaba综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bannayan-riley-ruvalcaba-syndrome
+  - 良性耳囊肿或肿瘤: https://medlineplus.gov/ency/article/001033.htm
+  - 良性肝肿瘤: https://liverfoundation.org/liver-diseases/complications-of-liver-disease/benign-liver-tumors/
+  - 骨肿瘤: https://www.orthoinfo.org/diseases--conditions/bone-tumor/
+  - 脑和脊髓肿瘤: https://www.ninds.nih.gov/health-information/disorders/brain-and-spinal-cord-tumors
+  - Carney复合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/carney-complex
+  - 樱桃状血管瘤: https://medlineplus.gov/ency/article/001441.htm
+  - 樱桃状血管畸形: https://skinsight.com/skin-conditions/cherry-hemangioma/?Imiw9cApl=1
+  - 儿童颅咽管瘤: https://www.cancer.gov/types/brain/patient/child-cranio-treatment-pdq
+  - 儿童心脏肿瘤: https://www.cancer.gov/types/cardiac/patient-child-cardiac-treatment-pdq
+  - 软骨细胞瘤: https://www.orthoinfo.org/diseases--conditions/chondroblastoma/
+  - 软骨黏液样纤维瘤: https://www.orthoinfo.org/diseases--conditions/chondromyxoid-fibroma
+  - ClinicalTrials.gov：腺瘤: https://clinicaltrials.gov/search?cond=%22Adenoma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：血管瘤: https://clinicaltrials.gov/search?cond=%22Hemangioma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：乳头状瘤: https://clinicaltrials.gov/search?cond=%22Papilloma%22&aggFilters=status:not%20rec
+  - Cowden综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cowden-syndrome
+  - 颅咽管瘤: https://medlineplus.gov/ency/article/000345.htm
+  - CYLD皮肤综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cyld-cutaneous-syndrome/
+  - 皮肤纤维瘤: https://skinsight.com/skin-conditions/dermatofibroma/?Imiw9cApl=1
+  - 肉芽肿性肿瘤：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/desmoid-tumor
+  - 颅面皮肤脂肪瘤病: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/encephalocraniocutaneous-lipomatosis
+  - 内生软骨瘤: https://www.orthoinfo.org/diseases--conditions/enchondroma/
+  - 表皮痣: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/epidermal-nevus
+  - 表皮囊肿: https://medlineplus.gov/ency/article/000842.htm
+  - 腹外纤维肉瘤（侵袭性纤维瘤病）: https://www.orthoinfo.org/diseases--conditions/extra-abdominal-desmoid-tumors
+  - 乳腺纤维腺瘤: https://medlineplus.gov/ency/article/007216.htm
+  - 神经节瘤: https://medlineplus.gov/ency/article/001437.htm
+  - 树胶肿: https://medlineplus.gov/ency/article/000859.htm
+  - 血管瘤: https://medlineplus.gov/ency/article/001459.htm
+  - 血管瘤切除术系列: https://medlineplus.gov/ency/presentations/100114_1.htm
+  - 血管瘤和血管畸形: https://www.orthoinfo.org/diseases--conditions/hemangioma
+  - 肝血管瘤: https://medlineplus.gov/ency/article/000243.htm
+  - 遗传性多发骨软骨瘤: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/hereditary-multiple-osteochondromas
+  - 胰岛细胞瘤: https://medlineplus.gov/ency/article/000387.htm
+  - 肠道平滑肌瘤: https://medlineplus.gov/ency/article/000251.htm
+  - 青春期血管纤维瘤: https://medlineplus.gov/ency/article/001572.htm
+  - 角化棘皮瘤: https://skinsight.com/skin-conditions/keratoacanthoma/?Imiw9cApl=1
+  - 泪腺肿瘤: https://medlineplus.gov/ency/article/001611.htm
+  - 脂肪瘤: https://www.mayoclinic.org/diseases-conditions/lipoma/symptoms-causes/syc-20374470?p=1
+  - 肝血管瘤: https://www.mayoclinic.org/diseases-conditions/liver-hemangioma/symptoms-causes/syc-20354234?p=1
+  - 毛细血管血管瘤（脓肿性肉芽肿）: https://skinsight.com/skin-conditions/pyogenic-granuloma/?Imiw9cApl=1
+  - 脑膜瘤: https://www.mayoclinic.org/diseases-conditions/meningioma/symptoms-causes/syc-20355643?p=1
+  - 原发性内分泌肿瘤I型: https://www.niddk.nih.gov/health-information/endocrine-diseases/multiple-endocrine-neoplasia-type-1
+  - 鼻息肉: https://medlineplus.gov/ency/article/001641.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 非癌性乳腺状况: https://www.cancer.org/cancer/types/breast-cancer/non-cancerous-breast-conditions.html
+  - 开放肺活检: https://medlineplus.gov/ency/article/003861.htm
+  - 骨软骨瘤: https://www.orthoinfo.org/diseases--conditions/osteochondroma/
+  - 骨样骨瘤: https://www.orthoinfo.org/diseases--conditions/osteoid-osteoma
+  - 藏毛囊肿: https://skinsight.com/skin-conditions/pilar-cyst/?Imiw9cApl=1
+  - 毛母细胞瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pilomatricoma
+  - 垂体肿瘤: https://www.ninds.nih.gov/health-information/disorders/pituitary-tumors
+  - 跖纤维瘤和跖纤维瘤病: https://www.footcaremd.org/foot-and-ankle-conditions/heel/plantar-fibroma-and-plantar-fibromatosis
+  - 腺体活检: https://medlineplus.gov/ency/article/003415.htm
+  - Potocki-Shaffer 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/potocki-shaffer-syndrome
+  - 催乳素瘤: https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma
+  - PTEN基因检测: https://medlineplus.gov/lab-tests/pten-genetic-test/
+  - 良性肿瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neoplasms%22%5Bmajr%5D+AND+%28+%22Adenoma%22%5Bmajr%5D+OR+%22Lipoma%22%5Bmajr%5D+OR+%22Papilloma%22%5Bmajr%5D+OR+%22Myoma%22%5Bmajr%5D+OR+%22Fibroma%22%5Bmajr%5D+%29+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text+%5Bsb%5D
+  - 化脓性肉芽肿: https://medlineplus.gov/ency/article/001464.htm
+  - 反复发作的呼吸道乳头状瘤或喉乳头状瘤: https://www.nidcd.nih.gov/health/recurrent-respiratory-papillomatosis
+  - 皮脂腺瘤: https://medlineplus.gov/ency/article/002292.htm
+  - 油脂性丘疹: https://skinsight.com/skin-conditions/seborrheic-keratosis/?Imiw9cApl=1
+  - 油脂性丘疹: https://medlineplus.gov/ency/article/000884.htm
+  - 胃腺瘤: https://www.mayoclinic.org/diseases-conditions/stomach-polyps/symptoms-causes/syc-20377992?p=1
+  - 血管瘤（婴儿血管瘤）: https://skinsight.com/skin-conditions/infantile-hemangioma/?Imiw9cApl=1
+  - 同源软骨瘤: https://www.orthoinfo.org/diseases--conditions/synovial-chondromatosis
+  - 汗管瘤: https://skinsight.com/skin-conditions/syringoma/?Imiw9cApl=1
+  - 甲状腺结节: https://medlineplus.gov/ency/article/007265.htm
+  - 甲状腺结节: https://www.mayoclinic.org/diseases-conditions/thyroid-nodules/symptoms-causes/syc-20355262?p=1
+  - 疱疹溃疡: https://medlineplus.gov/ency/article/001310.htm
+  - 肿瘤与囊肿：有何不同？: https://www.mayoclinic.org/diseases-conditions/cancer/expert-answers/tumor/faq-20057829?p=1
+  - 子宫腺瘤: https://www.mayoclinic.org/diseases-conditions/uterine-polyps/symptoms-causes/syc-20378709?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/benigntumors.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

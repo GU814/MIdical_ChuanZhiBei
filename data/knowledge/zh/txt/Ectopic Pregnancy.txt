@@ -1,0 +1,98 @@
+异位妊娠
+====
+
+又称：腹内妊娠；输卵管妊娠
+分类：女性；妊娠与生殖；女性生殖系统
+概要：在异位妊娠或输卵管妊娠中，受精卵在子宫外生长。这对母亲可能很危险。了解需要观察的症状
+
+什么是异位妊娠？
+
+子宫是胚胎在妊娠期间生长的地方。在异位妊娠中，受精卵在子宫以外的错误位置生长，通常发生在输卵管内。这些管道负责将卵子从卵巢运输到子宫。有时，异位妊娠也可能发生在卵巢、腹腔或子宫下段（宫颈）。
+
+异位妊娠无法导致健康的妊娠，因为胚胎无法继续生长。如果妊娠继续发展，输卵管可能会破裂。这会导致内出血，可能成为危及生命的急诊情况，需要立即手术治疗。
+
+哪些因素会增加我发生异位妊娠的风险？
+
+异位妊娠通常是因为输卵管存在问题。但有时也不清楚为什么会发生异位妊娠。
+
+可能导致异位妊娠风险增加的因素包括：
+
+• 既往异位妊娠
+
+• 前列腺、腹部或输卵管手术史
+
+• 某些性传播感染（STIs）
+
+• 盆腔炎性疾病
+
+• 子宫内膜异位症
+
+• 使用宫内节育器（IUD）避孕期间怀孕
+
+• 输卵管结扎术后怀孕
+
+其他可能增加风险的因素包括：
+
+• 吸烟
+
+• 年龄超过35岁
+
+• 辅助生殖技术
+
+异位妊娠的症状有哪些？
+
+你一开始可能不会注意到任何症状，或者可能会出现一些通常与怀孕相关的症状，如月经推迟、乳房胀痛或恶心。
+
+早期的异位妊娠症状可能是轻微阴道出血和盆腔疼痛。如果出现以下症状，应立即寻求医疗帮助：
+
+• 腹部疼痛
+
+• 肩部疼痛
+
+• 阴道出血
+
+• 感觉头晕或昏厥
+
+如何诊断异位妊娠？
+
+必须通过血液检查和超声检查才能诊断异位妊娠。医护人员会进行妊娠测试以确认你是否怀孕。他们可能会进行盆腔检查以检查疼痛、压痛或肿块区域。
+
+异位妊娠的治疗方法是什么？
+
+异位妊娠需要治疗以防止对器官造成损害。医护人员会使用药物或手术移除异位组织。
+
+失去妊娠可能会非常令人沮丧。异位妊娠类似于自然流产，但必须进行治疗以防止出现并发症。人们在应对悲伤方面各有不同方式。与医护人员或咨询师讨论你的感受可能会有所帮助。许多经历过异位妊娠的女性后来都能够顺利怀上健康的宝宝。
+
+美国卫生与人类服务部妇女健康办公室
+
+MeSH：异位妊娠
+相关主题：
+  - 流产 (https://medlineplus.gov/miscarriage.html)
+参见：腹腔妊娠；宫颈妊娠；输卵管妊娠
+
+参考文献：
+  - ClinicalTrials.gov：妊娠，腹部: https://clinicaltrials.gov/search?cond=%22Pregnancy,+Abdominal%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：妊娠，异位: https://clinicaltrials.gov/search?cond=%22Pregnancy,+Ectopic%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：妊娠，输卵管: https://clinicaltrials.gov/search?cond=%22Pregnancy,+Tubal%22&aggFilters=status:not%20rec
+  - 吸宫术: https://medlineplus.gov/ency/article/002914.htm
+  - 吸宫术 - 系列: https://medlineplus.gov/ency/presentations/100013_1.htm
+  - 氯地孕酮暴露与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/des-fact-sheet
+  - 扩张和刮宫（D&C）: https://www.mayoclinic.org/tests-procedures/dilation-and-curettage/about/pac-20384910?p=1
+  - 异位妊娠: https://medlineplus.gov/ency/article/000895.htm
+  - 异位妊娠: https://www.mayoclinic.org/diseases-conditions/ectopic-pregnancy/symptoms-causes/syc-20372088?p=1
+  - 异位妊娠: https://kidshealth.org/en/parents/ectopic.html
+  - 异位妊娠: https://www.acog.org/womens-health/faqs/ectopic-pregnancy
+  - 异位/输卵管妊娠与流产: https://youngwomenshealth.org/guides/ectopic-tubal-pregnancy/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - HCG 血液检测 - 定量: https://medlineplus.gov/ency/article/003510.htm
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 妇科超声检查: https://www.radiologyinfo.org/en/info/obstetricus
+  - 妊娠试验: https://medlineplus.gov/lab-tests/pregnancy-test/
+  - 孕酮试验: https://medlineplus.gov/lab-tests/progesterone-test/
+  - 异位妊娠: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pregnancy%2C+Ectopic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ectopicpregnancy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

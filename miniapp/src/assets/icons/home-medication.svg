@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <!-- 胶囊：与其它 home 图标同一套规格（24 网格、实色填充 + 0.85 白描边、斜 38°）
+       颜色取淡紫，与已有四色（青/蓝/棕/绿）区分，且不抢主色 -->
+  <g transform="rotate(-38 12 12)" fill="#7B6BA8" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round">
+    <rect x="2.9" y="8.8" width="18.2" height="6.4" rx="3.2"/>
+    <path d="M12 9v6.2" stroke-width="0.9"/>
+  </g>
+</svg>

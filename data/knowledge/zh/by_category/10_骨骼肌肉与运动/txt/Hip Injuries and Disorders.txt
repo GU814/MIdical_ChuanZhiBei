@@ -1,0 +1,80 @@
+髋部损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：查看一些常见的和不那么常见的髋部损伤和疾病。了解不同髋部问题的检查和详情以及临床试验
+
+你的髋关节是大腿骨（股骨）与骨盆（髋骨）相接的地方。主要由两部分组成：股骨末端的球状结构，嵌入骨盆中的窝内。髋关节被称为球窝关节，因为股骨末端有球状结构，嵌入骨盆中的窝内。这使得髋关节非常稳定，并允许广泛的运动范围。当它们健康时，需要很大的力量才能受伤。然而，进行体育活动、跑步、过度使用或摔倒有时会导致髋关节损伤，如：
+
+• 拉伤
+
+• 滑囊炎
+
+• 脱位
+
+• 骨折 (bone)
+
+某些疾病也会导致髋关节损伤或问题。骨关节炎会引起疼痛和活动受限。髋部骨质疏松症会导致脆弱易碎的骨骼，容易发生骨折。这两种情况在老年人中较为常见。
+
+另一个问题是髋发育不良，即股骨末端的球状结构在髋窝内不稳定。这可能导致髋关节脱位。患有髋发育不良的婴儿通常出生时就患有此病，有时也会在后来发展出此病。
+
+髋关节障碍的治疗可能包括休息、药物、物理治疗或手术，包括髋关节置换术。
+
+MeSH：骨盆骨/损伤；髋关节脱位；髋部骨折；髋部损伤；股骨颈骨折
+相关主题：
+  - 髋关节置换术 (https://medlineplus.gov/hipreplacement.html)
+参见：骨盆
+
+参考文献：
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：股骨颈骨折: https://clinicaltrials.gov/search?cond=%22Femoral+Neck+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：髋关节脱位: https://clinicaltrials.gov/search?cond=%22Hip+Dislocation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：髋部骨折: https://clinicaltrials.gov/search?cond=%22Hip+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：髋部损伤: https://clinicaltrials.gov/search?cond=%22Hip+Injuries%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 髋部: https://clinicaltrials.gov/search?cond=%22Pelvis%22&aggFilters=status:not%20rec
+  - 髋发育不良: https://medlineplus.gov/ency/article/000971.htm
+  - 髋关节发育不良（DDH）: https://www.orthoinfo.org/diseases--conditions/developmental-dislocation-dysplasia-of-the-hip-ddh/
+  - 直接关节造影: https://www.radiologyinfo.org/en/info/arthrog
+  - 髋臼出口综合征: https://www.orthoinfo.org/diseases--conditions/femoroacetabular-impingement/
+  - 在美国髋膝关节外科学会找医生: https://findadoctor.aahks.net
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 全髋关节置换术后骨折: https://www.orthoinfo.org/diseases--conditions/fracture-after-total-hip-replacement/
+  - 为膝或髋关节手术做准备: https://medlineplus.gov/ency/patientinstructions/000167.htm
+  - 大转子疼痛综合征: https://medlineplus.gov/ency/patientinstructions/000777.htm
+  - 髋关节镜检查: https://medlineplus.gov/ency/article/007500.htm
+  - 髂腰肌拉伤—术后护理: https://medlineplus.gov/ency/patientinstructions/000682.htm
+  - 髋部骨折: https://www.mayoclinic.org/diseases-conditions/hip-fracture/symptoms-causes/syc-20373468?p=1
+  - 髋部骨折出院指导: https://medlineplus.gov/ency/patientinstructions/000168.htm
+  - 髋部骨折手术: https://medlineplus.gov/ency/article/007386.htm
+  - 髋关节注射: https://medlineplus.gov/ency/article/007633.htm
+  - 髋唇撕裂伤: https://www.mayoclinic.org/diseases-conditions/hip-labral-tear/symptoms-causes/syc-20354873?p=1
+  - 髋痛: https://www.mayoclinic.org/symptoms/hip-pain/basics/definition/SYM-20050684?p=1
+  - 髋痛: https://medlineplus.gov/ency/article/003179.htm
+  - 髋部问题: https://familydoctor.org/symptom/hip-problems/
+  - 婴儿髋部问题: https://familydoctor.org/condition/hip-problems-in-infants/
+  - 髋部康复锻炼: https://www.orthoinfo.org/recovery/hip-conditioning-program/hip-pdf/
+  - 髋关节置换：梅林德普健康专题: https://medlineplus.gov/hipreplacement.html
+  - 髋超声检查（给家长）: https://www.radiologyinfo.org/en/info/us-hip
+  - 股外侧肌腱综合征（给家长）: https://kidshealth.org/en/parents/iliotibial-band-syndrome.html
+  - 髋关节炎症性关节炎: https://www.orthoinfo.org/diseases--conditions/inflammatory-arthritis-of-the-hip
+  - 勒格-卡利-佩尔特斯病: https://medlineplus.gov/ency/article/001264.htm
+  - 勒格-卡利-佩尔特斯病（给家长）: https://kidshealth.org/en/parents/perthes-disease.html
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 肌肉骨骼超声检查: https://www.radiologyinfo.org/en/info/musculous
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 骨盆X线检查（给家长）: https://kidshealth.org/en/parents/xray-pelvis.html
+  - 骨盆 X 线检查: https://medlineplus.gov/ency/article/003809.htm
+  - 预防坠跌和髋部骨折: https://www.cdc.gov/falls/prevention/
+  - 髋部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Femoral+Neck+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Hip+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Hip+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Hip+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Hip+Dislocation%22%5Bmajr%3Anoexp%5D+OR+%22Pelvic+Bones%2Finjuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 股骨头滑脱: https://medlineplus.gov/ency/article/000972.htm
+  - 股骨头滑脱: https://familydoctor.org/condition/slipped-capital-femoral-epiphysis/
+  - 毒性滑膜炎: https://medlineplus.gov/ency/article/000981.htm
+  - 超声检查：婴儿髋关节: https://kidshealth.org/en/parents/ultrasound-hip.html
+  - X线检查：髋关节（给家长）: https://kidshealth.org/en/parents/xray-hip.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hipinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,116 @@
+动静脉畸形
+=====
+
+又称：AVM
+分类：血液、心脏与循环；脑与神经
+概要：动静脉畸形（AVMs）是动脉、静脉和毛细血管的缺陷。它们在大脑和脊髓中较为常见。了解更多
+
+动静脉畸形（AVMs）是什么？
+
+动静脉畸形（AVMs）是血管系统中的缺陷。你的血管系统是你身体的血液网络，包括：
+
+• 动脉，它们将富含氧气的血液从你的心脏输送到你的组织和器官。
+
+• 静脉，它们将血液和废物产品送回你的心脏。
+
+• 毛细血管，它们是连接小动脉和小静脉的小血管。
+
+动静脉畸形是一种异常的动脉和静脉纠结。它们彼此相连，其间没有毛细血管。由于缺乏毛细血管，从动脉来的血液会以比正常更快的速度直接流入静脉。因此，附近的组织不能获得应有的氧气。这种缺氧可能导致神经细胞和其他细胞死亡。快速的血流也可能增加动脉和静脉内的血压。这会使动脉和静脉变弱。变弱的动脉或血管可能会破裂或渗出血。
+
+动静脉畸形（AVMs）的病因是什么？
+
+AVMs较为罕见，其病因尚不清楚。大多数情况下，人们天生就有AVMs。但有时它们可能在出生后不久或成年后出现。
+
+动静脉畸形（AVMs）的症状有哪些？
+
+AVMs的症状取决于病变的位置。它们可以在身体的任何部位出现，但更常见于脑部或脊髓。大多数患有脑部或脊髓AVMs的人几乎没有或没有明显的症状。但如果变弱的血管破裂，可能会在脑内出血（称为出血）。严重的出血可能导致卒中和脑损伤。
+
+如果AVMs引起症状，这些症状可能包括：
+
+• 癫痫发作
+
+• 头痛
+
+• 病变区域的疼痛
+
+• 视力问题
+
+• 肌肉无力
+
+• 运动和语言障碍
+
+• 混乱
+
+• 头晕
+
+• 意识丧失
+
+如何诊断动静脉畸形（AVMs）？
+
+为了确定你是否患有AVMs，医护人员会：
+
+• 询问你的症状和医疗史。
+
+• 会进行体格检查。这可能包括听血管杂音。血管杂音是由动静脉畸形中的血液快速流动产生的呼呼声。
+
+• 可能会安排影像学检查，如CT扫描、MRI、超声检查或脑血管造影。在进行脑血管造影时，会向你的脑部注射一种特殊的染料，帮助血管在X线检查中显现出来。
+
+动静脉畸形（AVM）的治疗方法有哪些？
+
+AVM的治疗方法取决于以下因素：
+
+• AVM的位置
+
+• AVM的大小
+
+• 你的症状
+
+• 你的整体健康状况
+
+• 你出血的风险
+
+治疗选择可能包括：
+
+• 监测任何可能表明你有较高出血风险的体征。
+
+• 用于缓解AVM症状的药物。
+
+• 手术，如果你有较高的出血风险，可能会进行手术。AVM手术有几种类型，在某些情况下，你可能需要接受多种类型的手术。手术存在一定的风险，尤其是在脑部或脊髓部位进行手术时。因此，在决定是否进行手术之前，你需要与医护人员讨论手术的风险和益处。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：动静脉畸形
+相关主题：
+  - 出血性卒中 (https://medlineplus.gov/hemorrhagicstroke.html)
+参见：AVM
+
+参考文献：
+  - 动脉静脉瘘: https://www.mayoclinic.org/diseases-conditions/arteriovenous-fistula/symptoms-causes/syc-20369567?p=1
+  - 动脉静脉畸形 (AVMs): https://www.ninds.nih.gov/health-information/disorders/arteriovenous-malformations-avms
+  - 动脉静脉畸形 (给家长的): https://kidshealth.org/en/parents/arteriovenous-malformations.html
+  - 脑动静脉畸形 (动脉静脉畸形): https://www.mayoclinic.org/diseases-conditions/brain-avm/symptoms-causes/syc-20350260?p=1
+  - 血管畸形-动静脉畸形综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/capillary-malformation-arteriovenous-malformation-syndrome
+  - 导管血管造影: https://www.radiologyinfo.org/en/info/angiocath
+  - 导管栓塞术: https://www.radiologyinfo.org/en/info/cathembol
+  - 脑血管造影: https://medlineplus.gov/ency/article/003799.htm
+  - 脑动静脉畸形: https://medlineplus.gov/ency/article/000779.htm
+  - 临床试验.gov: 动静脉畸形: https://clinicaltrials.gov/search?cond=%22Arteriovenous+Malformations%22&aggFilters=status:not%20rec
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - 遗传性出血性毛细血管扩张症: https://medlineplus.gov/ency/article/000837.htm
+  - 遗传性出血性毛细血管扩张症: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-hemorrhagic-telangiectasia
+  - 颅内血管治疗: https://www.radiologyinfo.org/en/info/IntracranialVasc
+  - 克利夫兰-特鲁阿努瓦综合征: https://medlineplus.gov/ency/article/000150.htm
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 帕克-韦伯综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/parkes-weber-syndrome
+  - 动静脉畸形: https://pubmed.ncbi.nlm.nih.gov/?term=%22Arteriovenous+Malformations%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺动静脉瘘: https://medlineplus.gov/ency/article/001090.htm
+  - 立体定向放射外科 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000131.htm
+  - 血管超声: https://www.radiologyinfo.org/en/info/vascularus
+  - 动静脉畸形是什么？: https://www.stroke.org/en/about-stroke/types-of-stroke/hemorrhagic-strokes-bleeds/what-is-an-arteriovenous-malformation
+  - 血管畸形：了解血管异常生长: https://newsinhealth.nih.gov/2024/07/when-blood-vessels-grow-awry
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/arteriovenousmalformations.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

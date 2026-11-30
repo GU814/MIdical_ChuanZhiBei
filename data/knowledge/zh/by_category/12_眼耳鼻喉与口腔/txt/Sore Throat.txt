@@ -1,0 +1,55 @@
+咽痛
+===
+
+又称：咽炎
+分类：耳鼻喉
+概要：咽喉痛或咽炎有多种原因，包括过敏、吸烟、链球菌咽喉炎和单核细胞增多症。根据病因找到治疗选项
+
+你的咽喉是一个管道，负责将食物送入食道，空气则进入气管和喉（又称声带）。
+
+你可能会因为多种原因感到喉咙痛。通常，感冒和流感会引起喉咙痛。其他可能的原因包括：
+
+• 过敏
+
+• 单核细胞增多症
+
+• 吸烟
+
+• 化脓性扁桃体炎
+
+• 扁桃体炎
+
+治疗取决于病因。含服喉糖、多喝水和漱口可以缓解疼痛。非处方药止痛药也可以帮助缓解症状，但儿童不应服用阿司匹林。
+
+MeSH：咽炎
+相关主题：
+  - 咽喉疾病 (https://medlineplus.gov/throatdisorders.html)
+  - 扁桃体炎 (https://medlineplus.gov/tonsillitis.html)
+参见：咽炎
+
+参考文献：
+  - 美国耳鼻喉头颈外科学会: https://www.entnet.org/
+  - ClinicalTrials.gov: 扁桃体炎: https://clinicaltrials.gov/search?cond=%22Pharyngitis%22&aggFilters=status:not%20rec
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 扁桃体炎 - 咽痛: https://medlineplus.gov/ency/article/000655.htm
+  - 扁桃体炎 - 病毒性: https://medlineplus.gov/ency/article/001392.htm
+  - 咽痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pharyngitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 咽痛（扁桃体炎）: https://familydoctor.org/condition/sore-throat-pharyngitis/
+  - 咽痛基本知识: https://www.cdc.gov/sore-throat/about/
+  - 咽痛：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/sore-throat/diagnosis-treatment/drc-20351640?p=1
+  - 咽痛：症状与病因: https://www.mayoclinic.org/diseases-conditions/sore-throat/symptoms-causes/syc-20351635?p=1
+  - 咽痛：何时就医: https://osteopathic.org/what-is-osteopathic-medicine/sore-throat/
+  - 咽痛: https://www.enthealth.org/conditions/sore-throats/
+  - 咽部疼痛或瘙痒？缓解疾病或过敏引起的不适: https://newsinhealth.nih.gov/2023/11/sore-scratchy-throat
+  - A群链球菌检测: https://medlineplus.gov/lab-tests/strep-a-test/
+  - 咽炎、咽痛或扁桃体炎：有何区别？: https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/The-Difference-Between-a-Sore-Throat-Strep-and-Tonsillitis.aspx
+  - 咽部问题（症状自查）: https://familydoctor.org/symptom/throat-problems/
+  - 咽拭子培养: https://medlineplus.gov/ency/article/003746.htm
+  - 如何应对咽痛（给家长的建议）: https://kidshealth.org/en/parents/sore-throat-sheet.html
+  - 咽痛何时可能为更严重的感染？: https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/pages/When-a-Sore-Thoat-is-a-More-Serious-Infection.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sorethroat.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

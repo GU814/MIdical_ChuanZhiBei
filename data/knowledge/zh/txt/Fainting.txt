@@ -1,0 +1,58 @@
+晕厥
+===
+
+又称：一过性黑蒙
+分类：脑与神经；症状
+概要：晕厥，或昏厥，是由于大脑血流突然减少导致短暂意识丧失。了解其原因及有人晕倒时应采取的措施
+
+昏厥是一种暂时失去意识的情况。你即将昏厥时，会感到头晕、头昏或恶心。你的视野可能会“白茫茫”或“黑乎乎”。皮肤可能变得冰冷潮湿。同时你会失去肌肉控制，可能会摔倒。
+
+昏厥通常发生在血压突然下降，导致大脑血流减少的情况下。老年人较为常见。昏厥的一些病因包括：
+
+• 热度或脱水
+
+• 情绪压力
+
+• 过快站立
+
+• 某些药物
+
+• 血糖下降
+
+• 心脏问题
+
+有人昏厥时，要确保气道畅通并检查其呼吸情况。昏厥者应平躺10-15分钟。大多数人会完全恢复。虽然昏厥通常无需过于担心，但有时可能是严重问题的体征。如果你昏厥过，应该去看医护人员查明原因。
+
+MeSH：一过性黑蒙
+相关主题：
+  - 自主神经系统疾病 (https://medlineplus.gov/autonomicnervoussystemdisorders.html)
+  - 低血压 (https://medlineplus.gov/lowbloodpressure.html)
+参见：一过性黑蒙；迷走神经性晕厥
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - ClinicalTrials.gov：直立性低血压: https://clinicaltrials.gov/search?cond=%22Syncope%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直立性低血压，血管迷走性: https://clinicaltrials.gov/search?cond=%22Syncope,+Vasovagal%22&aggFilters=status:not%20rec
+  - 血管迷走性直立性低血压的常见诱因及如何降低晕厥风险: https://www.health.harvard.edu/diseases-and-conditions/common-triggers-of-vasovagal-syncope-and-how-to-reduce-your-risk-of-fainting
+  - 儿童和青少年的头晕与晕厥: https://www.healthychildren.org/English/health-issues/conditions/head-neck-nervous-system/pages/Dizziness-and-Fainting-Spells.aspx
+  - 晕厥: https://medlineplus.gov/ency/article/003092.htm
+  - 晕厥: https://www.healthinaging.org/a-z-topic/fainting-syncope
+  - 晕厥与疫苗接种: https://www.cdc.gov/vaccine-safety/about/fainting.html
+  - 排尿时的晕厥（排尿性晕厥）：其成因是什么？: https://www.mayoclinic.org/diseases-conditions/vasovagal-syncope/expert-answers/micturition-syncope/faq-20058084?p=1
+  - 晕厥的急救措施: https://www.mayoclinic.org/first-aid/first-aid-fainting/basics/art-20056606?p=1
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 晕厥: https://pubmed.ncbi.nlm.nih.gov/?term=%22Syncope%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 体位性昏厥 (晕厥): https://www.ninds.nih.gov/health-information/disorders/syncope-fainting
+  - 体位性昏厥 (晕厥): https://upbeat.org/resource/syncope/
+  - 晕厥（对家长的说明）: https://kidshealth.org/en/parents/fainting.html
+  - 倾斜试验: https://www.mayoclinic.org/tests-procedures/tilt-table-test/about/pac-20395124?p=1
+  - UpBeat.org: https://upbeat.org/
+  - 血管迷走性晕厥的诊断与治疗: https://www.mayoclinic.org/diseases-conditions/vasovagal-syncope/diagnosis-treatment/drc-20350531?p=1
+  - 血管迷走性晕厥的症状与成因: https://www.mayoclinic.org/diseases-conditions/vasovagal-syncope/symptoms-causes/syc-20350527?p=1
+  - 如何应对晕厥: https://kidshealth.org/en/parents/fainting-sheet.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fainting.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

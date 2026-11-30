@@ -1,0 +1,52 @@
+食管裂孔疝
+=====
+
+分类：消化系统
+概要：胸骨后疝是上腹部通过膈肌进入胸部区域的结果。了解症状和治疗方法
+
+食管裂孔疝是一种胃的上部通过膈肌上的一个开口突出的情况。膈肌是分隔胸部和腹部的一块薄肌肉。膈肌有助于防止胃酸反流到食管。当你患有食管裂孔疝时，胃酸更容易反流。这种胃酸从胃进入食管的现象称为胃食管反流病（GERD）。胃食管反流病可能会引起以下症状：
+
+• 胃灼热（烧心）
+
+• 吞咽困难
+
+• 干咳
+
+• 口臭
+
+• 恶心和/或呕吐
+
+• 呼吸问题
+
+• 牙齿磨损
+
+通常，食管裂孔疝的原因不明。这可能与周围肌肉的薄弱有关。有时原因可能是损伤或出生缺陷。随着年龄的增长，患食管裂孔疝的风险会上升；50岁以上的人群较为常见。如果你有肥胖或吸烟的习惯，风险也会增加。
+
+人们通常是在进行胃食管反流病、胃灼热、胸痛或腹痛的检查时发现患有食管裂孔疝的。这些检查可能包括胸部X线检查、带有钡餐的X线检查或上消化道内镜检查。
+
+如果你的食管裂孔疝没有引起任何症状或问题，你可能不需要治疗。如果有症状，一些生活方式的改变可能会有所帮助，比如少量多餐、避免某些食物、戒烟和戒酒、减肥。医护人员可能会建议使用抗酸药或其他药物。如果这些方法不起作用，你可能需要手术。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：食管裂孔疝
+
+参考文献：
+  - 成人胃食管反流（GER和GERD）: https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults
+  - 反流手术: https://medlineplus.gov/ency/article/002925.htm
+  - 儿童反流手术: https://medlineplus.gov/ency/article/007401.htm
+  - 硫酸钡吞咽检查: https://medlineplus.gov/lab-tests/barium-swallow/
+  - ClinicalTrials.gov：膈疝: https://clinicaltrials.gov/search?cond=%22Hernia,+Hiatal%22&aggFilters=status:not%20rec
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 膈疝: https://medlineplus.gov/ency/article/001137.htm
+  - 膈疝（诊断与治疗）: https://www.mayoclinic.org/diseases-conditions/hiatal-hernia/diagnosis-treatment/drc-20373385?p=1
+  - 膈疝（症状与病因）: https://www.mayoclinic.org/diseases-conditions/hiatal-hernia/symptoms-causes/syc-20373379?p=1
+  - 膈疝修复 - 系列 -- 正常解剖: https://medlineplus.gov/ency/presentations/100028_1.htm
+  - 食管裂孔疝: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hernia%2C+Hiatal%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 上消化道造影——钡餐吞咽: https://www.radiologyinfo.org/en/info/uppergi
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hiatalhernia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

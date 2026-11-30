@@ -1,0 +1,201 @@
+// 必须转发和使用 theme.scss
+@forward './theme.scss';
+@use './theme.scss' as *;
+
+// ============================================
+// 全局 SCSS 变量（建议直接复用，如有特殊设计需求可按需修改）
+// ============================================
+//
+// 本文件是"尺度层"：字号、行高、字距、间距、圆角、阴影。
+// 改这里的数值，全站按比例同步变化，不需要逐页微调。
+//
+// 这一版的三条调整原则：
+//   1) 字更少但层级更清楚 —— 在 6 档字号里靠"字重 + 颜色"拉层级，
+//      而不是靠不断加字号（字号档位太多，界面会显得吵）。
+//   2) 行高放松、字距收紧 —— 中文正文行高 1.6 起才不拥挤；
+//      大标题字距轻微收紧（-0.4rpx），避免大字号下字与字之间"散开"。
+//   3) 圆角收小、投影减淡 —— 大圆角 + 重投影是消费类 App 的语汇；
+//      医疗场景用 1rpx 描边 + 极淡投影来界定卡片，更稳更克制。
+
+// 屏幕适配（设计稿基准 750rpx）
+$screen-width: 750rpx;
+$page-padding: 36rpx; // 页面左右安全边距（+4rpx：给内容更多呼吸）
+$page-spacing: 36rpx;
+$max-content-width: 678rpx; // 750 - 36*2，内容最大宽度
+
+// 字体族
+// 不引入自定义字体文件：小程序端 @font-face 需要远程地址 + 首屏闪烁，
+// 离线环境还会直接回退。用系统字族按平台优先级排，观感差异最小。
+$font-family-base: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB',
+  'Microsoft YaHei', 'Source Han Sans CN', sans-serif;
+// 数字专用族：日期、时长、计数用等宽数字，数字跳动时不会左右抖
+$font-family-number: 'SF Pro Display', -apple-system, 'Helvetica Neue', 'DIN Alternate', sans-serif;
+
+// 间距（8px 网格系统）
+$spacing-2xs: 4rpx; // 行内细缝（如徽标与文字之间）
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+$spacing-2xl: 72rpx; // 区块之间的大留白（页面底部、空状态上下）
+
+// 圆角（语义化）
+// 整体比上一版收 2~4rpx：圆角越小，界面越"正式"；完全圆角只留给
+// 胶囊标签（徽标）和头像，用来中和硬朗感，不至于冷。
+$radius-xs: 4rpx; // 小元素：标签、徽章
+$radius-sm: 6rpx; // 卡片内小元素
+$radius-md: 10rpx; // 常规卡片
+$radius-lg: 14rpx; // 大卡片
+$radius-xl: 18rpx; // 特大卡片 / 主视觉
+$radius-button: 14rpx; // 按钮专用（圆角矩形，不用全圆胶囊）
+$radius-round: 999rpx; // 完全圆形
+
+// 按钮高度（新增）
+$button-height-sm: 64rpx; // 小按钮（次要操作）
+$button-height-md: 80rpx; // 常规按钮（主流标准）
+$button-height-lg: 96rpx; // 大按钮（主要操作、底部固定）
+$button-height-xl: 100rpx; // 主视觉按钮（首页"开始咨询"）
+
+// 阴影（语义化）
+// 全部改为暖调投影（色相跟文字色一致），透明度和扩散半径都减半。
+// 冷灰投影在暖底上会泛出一圈脏边，这是最容易被忽略、也最影响"高级感"的细节。
+$shadow-card: 0 1rpx 2rpx rgba(43, 39, 35, 0.03), 0 6rpx 18rpx rgba(43, 39, 35, 0.045);
+$shadow-card-hover: 0 2rpx 6rpx rgba(43, 39, 35, 0.05), 0 12rpx 28rpx rgba(43, 39, 35, 0.07);
+$shadow-float: 0 6rpx 22rpx rgba(43, 39, 35, 0.09); // 浮层阴影（如筛选栏、底部操作栏）
+$shadow-popup: 0 16rpx 48rpx rgba(43, 39, 35, 0.16); // 弹窗阴影
+// 主色块专用投影：只在大色块下面用，色相跟主色一致，避免灰边
+$shadow-primary: 0 10rpx 28rpx rgba(42, 93, 124, 0.22);
+
+// 字体大小
+// 档位收敛到 6 档。xl / xxl 拉开差距，标题与正文之间有了明确断层。
+$font-size-xs: 22rpx; // 辅助说明、时间戳
+$font-size-sm: 24rpx; // 次要信息
+$font-size-md: 28rpx; // 正文
+$font-size-lg: 32rpx; // 小标题、重点正文
+$font-size-xl: 38rpx; // 区块标题
+$font-size-xxl: 44rpx; // 页面主标题
+$font-size-display: 56rpx; // 数字/大标题（仅登录页等少数位置）
+// 对话正文专用：本项目主要用户是老年人，长段医疗回答比通用正文再放大一档（30rpx = 15px），
+// 且不随其它页面正文一起缩小。这是"可读性优先"的唯一例外档位。
+$font-size-chat: 30rpx;
+
+// 行高
+// 正文从 1.5 提到 1.6：中文正文在 1.5 时会显得"挤成一团"，
+// 1.6~1.7 才有阅读节奏；标题反而要收紧到 1.35，让标题成"块"。
+$line-height-tight: 1.35;
+$line-height-normal: 1.6;
+$line-height-loose: 1.85;
+// 长文阅读行高：仅对话气泡与报告正文使用。行距不足时，
+// 老年用户换行容易"串行"（读到下一行找不到起点），1.9 是明显改善的临界值。
+$line-height-reader: 1.9;
+
+// 字距
+$tracking-tight: -0.4rpx; // 大标题：轻微收紧，字与字更"抱团"
+$tracking-normal: 0;
+$tracking-wide: 1.2rpx; // 小标签
+$tracking-wider: 2.4rpx; // 栏目英文小标题 / 眉题
+
+// 字重
+// 中文里 700 在部分安卓机上会糊成一坨，所以"强调"只用 600；
+// 500 用于按钮和标签（比正文重一点，但不喧哗）。
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// 过渡动画
+$transition-fast: 0.15s ease;
+$transition-base: 0.25s ease;
+$transition-slow: 0.35s ease;
+
+// ============================================
+// 常用 Mixin
+// ============================================
+// 单行文本省略
+@mixin text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 多行文本省略
+@mixin text-ellipsis-multi($lines: 2) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $lines;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// 清除浮动
+@mixin clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+// 水平垂直居中
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 横向滚动容器（微信小程序兼容）
+@mixin scroll-x-container {
+  white-space: nowrap;
+}
+
+// 横向滚动子项（微信小程序兼容，必须配合 scroll-x-container 使用）
+@mixin scroll-x-item($width) {
+  display: inline-block;
+  width: $width;
+  vertical-align: top;
+  white-space: normal; // 恢复子项内部换行
+}
+
+// 卡片表面
+// 全站卡片统一用这一个 mixin：白底 + 1rpx 暖描边 + 极淡投影。
+// 之前每页各写各的 box-shadow，导致同一屏里卡片"厚薄"不一，是界面显乱的主因。
+@mixin surface($radius: $radius-lg) {
+  background: $color-bg-card;
+  border: 1rpx solid $color-border;
+  border-radius: $radius;
+  box-shadow: $shadow-card;
+}
+
+// 眉题（小节标题上方的小字）
+@mixin eyebrow {
+  font-size: $font-size-xs;
+  letter-spacing: $tracking-wider;
+  color: $color-text-tertiary;
+}
+
+// 数字：等宽对齐
+// 日期、次数、倒计时里数字宽度不一会让整列左右跳，tnum 固定字宽解决这个问题。
+@mixin numeric {
+  font-family: $font-family-number;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+// Button 样式重置与保护
+// 使用方法：@include button-reset;
+@mixin button-reset {
+  padding: 0;
+  margin: 0;
+  line-height: normal;
+  text-align: inherit;
+  white-space: nowrap; // 强制不换行
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box; // 关键：确保 padding 和 border 不会撑大尺寸
+
+  &::after {
+    border: none;
+  }
+}

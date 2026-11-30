@@ -1,0 +1,47 @@
+噪音
+===
+
+分类：耳鼻喉；中毒、毒理与环境健康
+概要：声音过大可能会损伤内耳的敏感结构并导致噪声性听力损失。了解如何保护听力
+
+你周围充满了各种声音，比如电视、收音机、割草机和洗衣机。通常情况下，这些声音都在安全的分贝水平，不会影响听力。但是，如果声音过大或长时间暴露在高分贝的声音中，则会对听力造成伤害。它们会损害耳内敏感结构，导致噪声性听力障碍。
+
+超过3000万美国人经常暴露在危险的声级环境中。危险的声级指的是超过80分贝的声音，并不比繁忙街道上的车流声音大。长时间听大声音乐，尤其是通过耳机听，是噪声性听力障碍的常见原因。你可以通过以下方式保护听力：
+
+• 调低音乐的音量
+
+• 使用耳塞来防护噪音大的设备
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：噪音
+相关主题：
+  - 听力障碍和耳聋 (https://medlineplus.gov/hearingdisordersanddeafness.html)
+  - 职业健康 (https://medlineplus.gov/occupationalhealth.html)
+
+参考文献：
+  - 噪声引起的听力损失简介: https://www.cdc.gov/hearing-loss/about/
+  - 声损伤: https://medlineplus.gov/ency/article/001061.htm
+  - 响亮的音乐会伤害我的耳朵吗？: https://kidshealth.org/en/kids/rock-music.html
+  - 临床试验资料库：噪音: https://clinicaltrials.gov/search?cond=%22Noise%22&aggFilters=status:not%20rec
+  - 听力损失与音乐: https://medlineplus.gov/ency/patientinstructions/000495.htm
+  - 噪音如何损害听力？: https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing
+  - 多大声才太大声？: https://www.nidcd.nih.gov/health/how-loud-too-loud
+  - 噪音对儿童的影响: https://www.healthychildren.org/English/safety-prevention/all-around/Pages/how-noise-affects-your-child.aspx
+  - 对健康的影响: https://noiseawareness.org/noise-hurts/impact-on-health/
+  - 对生活质量的影响: https://noiseawareness.org/noise-hurts/impact-on-quality-of-life/
+  - 听力保护，从我做起: https://www.cdc.gov/nceh/hearing_loss/infographic/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 噪音污染: https://www.epa.gov/clean-air-act-overview/clean-air-act-title-iv-noise-pollution
+  - 噪声性听力损失: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+  - 职业噪音暴露: https://www.osha.gov/noise
+  - 预防噪音引起的听力损失: https://www.cdc.gov/hearing-loss-children/about/preventing-noise-induced-hearing-loss.html
+  - 噪音: https://pubmed.ncbi.nlm.nih.gov/?term=%22Noise%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 声级计应用程序: https://www.cdc.gov/niosh/noise/about/app.html
+  - 噪音和光污染对健康的危害: https://magazine.medlineplus.gov/article/too-loud-and-too-bright
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/noise.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

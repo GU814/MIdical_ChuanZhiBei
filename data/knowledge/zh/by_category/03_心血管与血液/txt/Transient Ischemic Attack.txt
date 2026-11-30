@@ -1,0 +1,59 @@
+一过性脑缺血发作
+========
+
+又称：小卒中；短暂性脑缺血发作
+分类：血液、心脏与循环；脑与神经
+概要：一过性脑缺血发作（TIA）是一种小卒中。尽管症状会反复出现，了解为什么TIA需要立即医疗关注
+
+短暂性脑缺血发作（TIA）是一种持续时间仅为几分钟的卒中。当脑部某部分的血液供应暂时被阻断时就会发生。TIA的症状与其他卒中症状相似，但持续时间较短。它们会突然出现，包括：
+
+• 半身麻木或无力
+
+• 混乱或说话或理解语言困难
+
+• 视力模糊，可能是一只或两只眼睛
+
+• 行走困难
+
+• 头晕
+
+• 平衡或协调障碍
+
+大多数TIA的症状在一小时内消失，但也可能持续长达24小时。由于无法判断这些症状是来自TIA还是卒中，你应该立即去医院。
+
+TIA往往是未来可能发生卒中的预警信号。服用药物，如抗凝药，可以降低卒中的风险。医生也可能建议进行手术。你还可以通过健康的生活方式来降低风险，这包括不吸烟、不过量饮酒、保持健康的饮食和锻炼。控制其他健康问题也很重要，比如高血压和高胆固醇。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：一过性缺血发作
+相关主题：
+  - 缺血性卒中 (https://medlineplus.gov/ischemicstroke.html)
+  - 脑卒中 (https://medlineplus.gov/stroke.html)
+参见：小卒中；短暂性脑缺血发作
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 抗凝药物：梅林PLUS健康主题: https://medlineplus.gov/bloodthinners.html
+  - 头部MRI（脑部MRI）: https://www.radiologyinfo.org/en/info/mri-brain
+  - 颈动脉手术-开放手术: https://medlineplus.gov/ency/article/002951.htm
+  - 颈动脉超声成像: https://www.radiologyinfo.org/en/info/us-carotid
+  - ClinicalTrials.gov: 一过性缺血发作: https://clinicaltrials.gov/search?cond=%22Ischemic+Attack,+Transient%22&aggFilters=status:not%20rec
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 心脏和中风统计: https://www.heart.org/en/about-us/heart-and-stroke-association-statistics
+  - 中风后的生命: https://www.stroke.org/en/life-after-stroke
+  - 一过性脑缺血发作 vs. 常规卒中：有何不同？: https://www.mayoclinic.org/diseases-conditions/transient-ischemic-attack/expert-answers/mini-stroke/faq-20058390?p=1
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 一过性脑缺血发作: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ischemic+Attack%2C+Transient%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 中风的症状和体征: https://www.ninds.nih.gov/health-information/stroke/signs-and-symptoms
+  - 中风症状和预警信号: https://www.stroke.org/en/about-stroke/stroke-symptoms
+  - 一过性脑缺血发作: https://watchlearnlive.heart.org/index.php?moduleSelect=tisatk
+  - 一过性脑缺血发作: https://medlineplus.gov/ency/article/000730.htm
+  - 一过性脑缺血发作（TIA）: https://www.ninds.nih.gov/health-information/disorders/transient-ischemic-attack-tia
+  - 一过性脑缺血发作（TIA）: https://www.stroke.org/en/about-stroke/types-of-stroke/tia-transient-ischemic-attack
+  - 椎基底动脉循环障碍: https://medlineplus.gov/ency/article/001423.htm
+  - 支架是什么？: https://www.nhlbi.nih.gov/health/stents
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/transientischemicattack.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,86 @@
+寒冷天气紧急情况
+========
+
+分类：灾害
+概要：冬季天气紧急情况可能导致健康和安全挑战。制定应急计划以保护自己
+
+严寒天气可能会引发哪些问题？
+
+冬季风暴会带来极端寒冷、冻雨、降雪、冰冻和大风。保持安全和保暖可能是个挑战。你可能需要应对诸如：
+
+• 冷相关健康问题，包括冻伤和低体温症
+
+• 由于空间加热器和壁炉造成的家庭火灾和一氧化碳中毒
+
+• 路面结冰导致的驾驶条件不安全
+
+• 电力故障和通讯中断
+
+• 积雪融化后的洪水
+
+我该如何为冬季天气紧急情况做准备？
+
+如果即将有冬季风暴，你可以采取一些措施来尽量确保自己和家人的安全：
+
+• 制定一个灾难计划，包括
+
+• 确保你有重要的联系电话，包括你的医护人员、药店和兽医的电话号码
+
+• 为家人制定沟通计划
+
+• 了解如何在风暴期间获取可靠信息
+
+• 为防止寒冷侵入，给家进行保温处理，如隔热、封缝和安装防风条。学习如何防止管道冻结。
+
+• 准备一些可以在几天没有电力供应的情况下留在家里的物资
+
+• 如果你计划在紧急情况下使用壁炉或木炉子取暖，请每年检查一下烟囱或烟道
+
+• 安装烟雾探测器和电池供电的一氧化碳探测器
+
+• 如果你需要出行，确保你有应急汽车工具包，包括一些基本物资如
+
+• 除冰铲
+
+• 铁锹
+
+• 猫砂或沙子以提高轮胎抓地力
+
+• 水和小吃
+
+• 多件保暖衣物
+
+• 起动机缆线
+
+• 包含必需药品和小刀的急救包
+
+• 电池供电的收音机、手电筒和备用电池
+
+• 应急信号弹或求救旗
+
+• 防水火柴和一个罐子以融化雪水为饮用水
+
+如果你确实经历了灾难，感到压力是正常的。你可能需要帮助找到应对的方法。
+
+疾病控制与预防中心（CDC）
+
+MeSH：紧急情况；寒冷气候
+参见：寒冷（温度）；自然灾害
+
+参考文献：
+  - DisasterAssistance.gov: https://www.disasterassistance.gov/
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 如何在冬季断电期间确保儿童安全和保暖？: https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx
+  - 低体温症与冻伤：比你想象中更容易发生: https://magazine.medlineplus.gov/article/hypothermia-and-frostbite-easier-to-develop-than-you-might-think
+  - 国家气象服务：警报、预警、咨询显示: https://www.spc.noaa.gov/products/wwa/
+  - 准备应对冬季风暴: https://www.cdc.gov/winter-weather/safety/
+  - 寒冷天气紧急情况: https://pubmed.ncbi.nlm.nih.gov/?term=%22Emergencies%22%5Bmajr%3Anoexp%5D+AND+%22Cold+Climate%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 冬季风暴安全指南：风暴期间及之后: https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html
+  - 大雪暴与极端寒冷天气: https://www.ready.gov/winter-weather
+  - 冬季风暴安全: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm.html
+  - 冬季天气: https://www.osha.gov/winter-weather
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/winterweatheremergencies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,104 @@
+儿童疫苗
+====
+
+又称：注射
+分类：儿童与青少年；感染；免疫系统
+概要：儿童疫苗或免疫接种可保护你的孩子免受许多严重甚至致命疾病的侵害。了解为何以及何时应为孩子接种疫苗
+
+疫苗是什么？
+
+疫苗是通过注射（针剂）、液体、药片或鼻喷雾等方式给身体接种的，用来教导免疫系统识别并抵御有害病原体。这些病原体可能是病毒或细菌。
+
+有些类型的疫苗含有能够引起疾病的病原体。但这些病原体已经被杀死或减弱到不会使你的孩子生病的程度。有些疫苗只包含病原体的一部分。其他类型的疫苗则包含了让细胞制造病原体蛋白质的指令。
+
+这些不同类型的疫苗都能引发免疫反应，帮助身体对抗病原体。你孩子的免疫系统也会记住这种病原体，并在它再次入侵时进行攻击。这种对特定疾病的保护称为免疫力。
+
+为什么需要给我的孩子接种疫苗？
+
+婴儿出生时拥有可以抵抗大多数病原体的免疫系统，但有些严重的疾病他们无法应对。因此，他们需要通过接种疫苗来加强免疫系统。
+
+这些疾病曾经夺去了许多婴儿、儿童和成人的生命或健康。但现在有了疫苗，你的孩子可以通过接种疫苗获得对这些疾病的免疫力而无需生病。而且对于某些疫苗，接种疫苗甚至能比得病提供更好的免疫反应。
+
+给你的孩子接种疫苗也能保护他人。通常情况下，病原体可以在社区中迅速传播并使很多人患病。如果足够多的人生病，可能会导致疫情爆发。但当足够多的人接种了某种疾病的疫苗时，这种疾病就更难在其他人之间传播。整个社区感染该疾病的可能性降低。这被称为“群体免疫”。
+
+群体免疫特别重要，因为有些人无法接种某些疫苗。例如，他们可能因为免疫系统较弱而无法接种疫苗。另一些人可能对某些疫苗成分过敏。新生儿还太小不能接种某些疫苗。群体免疫可以帮助保护这些人。
+
+疫苗对儿童安全吗？
+
+疫苗是安全的。它们必须经过广泛的安全部分测试和评估，才能在美国获得批准。
+
+有些人担心儿童疫苗会导致孤独症谱系障碍（ASD）。但许多科学研究已经对此进行了调查，发现疫苗与自闭症之间没有联系。
+
+疫苗会不会让我的孩子免疫系统负担过重？
+
+不会，疫苗不会让免疫系统负担过重。每天，一个健康的孩子的免疫系统都能成功抵御成千上万的病原体。当你的孩子接种疫苗时，他们得到的是减弱或死亡的病原体。所以即使他们在一天内接种了多种疫苗，与他们日常环境中遇到的病原体相比，暴露量也非常小。
+
+什么时候需要给我的孩子接种疫苗？
+
+孩子会在常规儿童体检期间接种疫苗，并根据疫苗接种计划进行。该计划列出了推荐给儿童的疫苗种类、谁应该接种这些疫苗、需要接种多少剂以及在什么年龄接种。在美国，疾病控制与预防中心（CDC）会发布疫苗接种计划。
+
+遵循疫苗接种计划可以确保孩子在最恰当的时间获得对疾病的保护。这给了他们的身体机会，在接触到这些非常严重的疾病之前建立免疫力。
+
+MeSH：疫苗接种
+相关主题：
+  - 水痘 (https://medlineplus.gov/chickenpox.html)
+  - 新冠肺炎疫苗 (https://medlineplus.gov/covid19vaccines.html)
+  - 白喉 (https://medlineplus.gov/diphtheria.html)
+  - 流感疫苗 (https://medlineplus.gov/flushot.html)
+  - 流感嗜血杆菌感染 (https://medlineplus.gov/haemophilusinfections.html)
+  - 甲型肝炎 (https://medlineplus.gov/hepatitisa.html)
+  - 乙型肝炎 (https://medlineplus.gov/hepatitisb.html)
+  - 麻疹 (https://medlineplus.gov/measles.html)
+  - 腮腺炎 (https://medlineplus.gov/mumps.html)
+  - 脊髓灰质炎及后脊髓灰质炎综合征 (https://medlineplus.gov/polioandpostpoliosyndrome.html)
+  - 轮状病毒感染 (https://medlineplus.gov/rotavirusinfections.html)
+  - 破伤风 (https://medlineplus.gov/tetanus.html)
+  - 破伤风、白喉和百日咳疫苗 (https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html)
+  - 疫苗安全性 (https://medlineplus.gov/vaccinesafety.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+  - 百日咳 (https://medlineplus.gov/whoopingcough.html)
+参见：儿童免疫接种；疫苗接种
+
+参考文献：
+  - （可预防疾病）图片库: https://www.vaccineinformation.org/photos/
+  - 加强免疫接种: https://kidshealth.org/en/parents/booster-shots.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 儿童疫苗：棘手问题，直接答案: https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/vaccines/art-20048334?p=1
+  - 儿童疫苗：它们是什么以及为什么孩子需要接种: https://familydoctor.org/childhood-vaccines-what-they-are-and-why-your-child-needs-them/
+  - ClinicalTrials.gov：儿童免疫接种: https://clinicaltrials.gov/search?intr=immunization&aggFilters=ages:child,status:not%20rec
+  - 疫苗常见问题: https://kidshealth.org/en/parents/fact-myth-immunizations.html
+  - 疫苗短缺和延迟现状: https://www.cdc.gov/vaccines/hcp/vaccines-us/shortages-delays.html
+  - 孩子出行前需要接种疫苗吗？: https://kidshealth.org/en/parents/travel-vaccinations.html
+  - 解释疫苗如何起作用: https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html
+  - 早产儿的免疫接种: https://www.healthychildren.org/English/safety-prevention/immunizations/pages/Immunizations-For-Preterm-Babies.aspx
+  - 疫苗与自闭症之间是否存在关联？: https://kidshealth.org/en/parents/autism-studies.html
+  - 记录追踪: https://www.cdc.gov/vaccines-children/records/
+  - 儿童接种疫苗指南: https://kidshealth.org/en/kids/guide-shots.html
+  - 全国疫苗计划: https://www.hhs.gov/vaccines/index.html
+  - 免疫系统概述: https://www.niaid.nih.gov/research/immune-system-overview
+  - 儿童疫苗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Immunization%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 疫苗中的甲醛与疫苗: https://www.cdc.gov/vaccine-safety/about/thimerosal.html
+  - 婴幼儿及儿童旅行疫苗建议: https://www.cdc.gov/yellow-book/hcp/family-travel/travel-vaccine-recommendations-for-infants-and-children.html
+  - 接种疫苗是预防麻疹的最佳保护措施: https://www.fda.gov/consumers/consumer-updates/vaccination-best-protection-against-measles
+  - 青少年和年轻成人的疫苗接种: https://www.immunize.org/wp-content/uploads/catg.d/p4020.pdf
+  - 疫苗基础知识: https://www.hhs.gov/immunization/basics/index.html
+  - 疫苗基础知识: https://www.cdc.gov/vaccines/basics/
+  - 疫苗基础知识: https://www.cdc.gov/vaccines/basics/index.html
+  - 疫苗安全性：MedlinePlus 健康主题: https://medlineplus.gov/vaccinesafety.html
+  - 疫苗接种计划: https://kidshealth.org/en/parents/immunization-chart.html
+  - 疫苗 - 免疫接种: https://medlineplus.gov/ency/article/002024.htm
+  - 按年龄接种疫苗: https://www.cdc.gov/vaccines/by-age/
+  - 青春期、青少年和年轻成人的疫苗: https://www.healthychildren.org/english/safety-prevention/immunizations/pages/immunizations-for-teenagers-and-young-adults.aspx
+  - 疫苗保护儿童免受有害传染病侵害: https://www.fda.gov/consumers/consumer-updates/vaccines-protect-children-harmful-infectious-diseases
+  - 疫苗保护社区: https://www.hhs.gov/immunization/basics/work/protection/index.html
+  - VaxView 接种覆盖率: https://www.cdc.gov/vaccines/data-reporting/
+  - 我能做些什么来缓解孩子对打针的恐惧？（给家长）: https://kidshealth.org/en/parents/scared-shots.html
+  - 什么是群体免疫？: https://kidshealth.org/en/parents/herd-immunity.html
+  - 随着成长，您的孩子需要接种疫苗！: https://www.cdc.gov/vaccines/imz-schedules/child-easyread.html
+  - 您孩子的第一次疫苗接种：您需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/multi.pdf
+  - 您孩子的疫苗: https://kidshealth.org/en/parents/vaccine.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childhoodvaccines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

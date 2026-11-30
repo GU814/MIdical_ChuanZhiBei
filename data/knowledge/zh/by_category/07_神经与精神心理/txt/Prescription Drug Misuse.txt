@@ -1,0 +1,103 @@
+处方药误用
+=====
+
+又称：处方药滥用
+分类：物质使用与相关障碍
+概要：处方药滥用是指以医生未规定的不同方式使用药物。滥用某些药物可能导致成瘾
+
+处方药误用是什么？
+
+如果你服用药物的方式不同于医护人员的处方，这就叫作处方药误用。这可能包括：
+
+• 服用他人处方的药物。
+
+• 服用超过推荐剂量的药物。
+
+• 以不同于处方的方式服用药物。例如，你本应吞服药片，但可能会将其碾碎后吸鼻或注射。
+
+• 为了其他目的使用药物，比如寻求兴奋。
+
+某些处方药的误用可能导致成瘾。这包括阿片类药物、镇静剂、镇定剂和兴奋剂。药物成瘾是一种慢性脑部疾病。它会导致人们尽管明知有害仍反复使用药物。
+
+哪些人容易发生处方药误用？
+
+任何人任何年龄都可能受到处方药误用的影响，包括青少年和老年人。这可能发生在你需要特定药物治疗某种疾病、手术或受伤后的疼痛，或者慢性疼痛时。
+
+风险因素可能包括：
+
+• 对处方药及其潜在风险缺乏了解
+
+• 之前对其他物质（包括酒精和烟草）有成瘾史
+
+• 某些心理健康状况
+
+处方药误用的风险有哪些？
+
+处方药误用可能导致严重的健康后果。每种药物都有一定的副作用风险，这是医护人员在开药时会考虑的。误用这些药物的人可能不了解这些风险。某些药物在较高剂量或与其他药物一起使用时可能不安全。
+
+处方药误用的治疗方法有哪些？
+
+处方药误用的治疗通常包括药物和咨询，但具体取决于所使用的药物类型和个人需求。
+
+咨询可能是个体、家庭和/或团体疗法。它可以帮助你：
+
+• 理解处方药误用开始的原因
+
+• 学习如何改变不健康的思维和行为模式
+
+• 管理个人问题并建立积极的人际关系
+
+• 学会管理渴望并避免可能导致复吸的情况
+
+停用或减少一段时间内使用的处方药可能会导致不同药物产生不同的症状，这称为戒断。你的医护人员将与你合作，管理这些症状，让你的身体逐渐适应不再使用药物。
+
+我如何预防服用处方药时出现问题？
+
+医护人员和药师在预防或减少处方药误用方面发挥着作用，但你也可以采取措施来降低风险。
+
+帮助你降低风险并确保正确使用任何处方药的几种方法包括：
+
+• 与你的医护人员讨论你正在服用的其他处方药、非处方药以及补充剂，以确定是否可以安全地同时服用这些药物。
+
+• 仔细遵循医嘱服药。如果你正在服用用于止痛的处方药，且效果不佳，不要自行停药或改变剂量，而应咨询你的医护人员。
+
+• 如果你的医护人员开具了阿片类药物，请询问该药物的风险和益处，并询问是否可以使用风险较低成瘾性的其他药物。
+
+NIH：美国国家药物滥用研究所
+
+MeSH：药物处方；物质使用障碍；药物过度使用
+相关主题：
+  - 合成类固醇 (https://medlineplus.gov/anabolicsteroids.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 阿片类药物与阿片类药物使用障碍（OUD） (https://medlineplus.gov/opioidsandopioidusedisorderoud.html)
+参见：麻醉品；处方药滥用
+
+参考文献：
+  - 肽醇类：MedlinePlus 健康主题: https://medlineplus.gov/anabolicsteroids.html
+  - 苯巴比妥中毒和过量: https://medlineplus.gov/ency/article/000951.htm
+  - 苯二氮卓类药物: https://www.dea.gov/factsheets/benzodiazepines
+  - 联邦毒品管制局: https://www.dea.gov/
+  - 药物检测: https://medlineplus.gov/lab-tests/drug-testing/
+  - 药物检测: https://nida.nih.gov/research-topics/drug-testing
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 如何治疗处方药成瘾？: https://nida.nih.gov/publications/research-reports/misuse-prescription-drugs/how-can-prescription-drug-addiction-be-treated
+  - 如何预防处方药滥用？: https://nida.nih.gov/publications/research-reports/misuse-prescription-drugs/how-can-prescription-drug-misuse-be-prevented
+  - 心理健康筛查: https://medlineplus.gov/lab-tests/mental-health-screening/
+  - 心理健康：处方兴奋剂对身体的反应: https://nida.nih.gov/research-topics/parents-educators/mind-matter-series/prescription-stimulants
+  - 处方药滥用研究报告: https://nida.nih.gov/publications/research-reports/misuse-prescription-drugs/overview
+  - 美国国家药物滥用研究所: https://nida.nih.gov/
+  - 阿片类药物检测: https://medlineplus.gov/lab-tests/opioid-testing/
+  - 结束成瘾伙伴组织: https://drugfree.org/
+  - 处方药滥用: https://kidshealth.org/en/teens/prescription-drug-abuse.html
+  - 处方药滥用: https://www.mayoclinic.org/diseases-conditions/prescription-drug-abuse/symptoms-causes/syc-20376813?p=1
+  - 处方药误用: https://pubmed.ncbi.nlm.nih.gov/?term=%22Prescription+Drug+Overuse%22%5Bmajr%5D+OR+%22Drug+Prescriptions%22%5Bmajr%5D+AND+%22Substance-Related+Disorders%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 处方药使用: https://medlineplus.gov/ency/patientinstructions/000798.htm
+  - 什么是抑制剂？（给父母）: https://kidshealth.org/en/parents/drugs-depressants.html
+  - 美国处方药滥用的范围如何？: https://nida.nih.gov/publications/research-reports/misuse-prescription-drugs/what-scope-prescription-drug-misuse
+  - 哪类处方药常见被滥用？: https://nida.nih.gov/publications/research-reports/misuse-prescription-drugs/what-classes-prescription-drugs-are-commonly-misused
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/prescriptiondrugmisuse.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

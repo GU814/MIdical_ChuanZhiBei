@@ -1,0 +1,92 @@
+寄生虫病
+====
+
+分类：感染
+概要：寄生虫病是由寄生虫传播的疾病，通常存在于受污染的食物、水或虫咬中。请遵循以下建议保护自己
+
+寄生虫是一些生物利用其他生物——比如你的身体——作为食物和栖息地。你可能会通过受污染的食物或水、蚊虫叮咬或性接触而感染寄生虫。一些寄生虫疾病容易治疗，而另一些则不然。
+
+寄生虫的大小从微小的一细胞原生动物（如疟原虫）到可以用肉眼看到的蠕虫不等。在美国，某些寄生虫疾病也会发生。受污染的水源可能导致贾第虫感染。猫可以传播弓形虫病，这对怀孕的女性来说非常危险。而疟疾等其他寄生虫疾病则在世界的其他地方更为常见。
+
+如果你要旅行，只喝你知道安全的水非常重要。预防尤其重要。目前还没有针对寄生虫疾病的疫苗。一些药物可用于治疗寄生虫感染。
+
+MeSH：寄生虫病
+相关主题：
+  - 体虱 (https://medlineplus.gov/bodylice.html)
+  - 恰加斯病 (https://medlineplus.gov/chagasdisease.html)
+  - 隐孢子虫病 (https://medlineplus.gov/cryptosporidiosis.html)
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+  - 贾第虫感染 (https://medlineplus.gov/giardiainfections.html)
+  - 头虱 (https://medlineplus.gov/headlice.html)
+  - 利什曼病 (https://medlineplus.gov/leishmaniasis.html)
+  - 疟疾 (https://medlineplus.gov/malaria.html)
+  - 蛲虫病 (https://medlineplus.gov/pinworms.html)
+  - 阴虱 (https://medlineplus.gov/pubiclice.html)
+  - 疥疮 (https://medlineplus.gov/scabies.html)
+  - 弓形虫病 (https://medlineplus.gov/toxoplasmosis.html)
+  - 旅行健康 (https://medlineplus.gov/travelershealth.html)
+  - 滴虫病 (https://medlineplus.gov/trichomoniasis.html)
+
+参考文献：
+  - 寄生虫病A-Z索引: https://www.cdc.gov/parasites/listing/
+  - 关于河盲症: https://www.cdc.gov/filarial-worms/about/onchocerciasis.html
+  - 关于寄生虫: https://www.cdc.gov/parasites/about/index.html
+  - 关于游泳者瘙痒症: https://www.cdc.gov/swimmers-itch/about/
+  - 鞭毛虫感染: https://www.cdc.gov/acanthamoeba/about/
+  - 阿米巴病: https://medlineplus.gov/ency/article/000298.htm
+  - 阿米巴肝脓肿: https://medlineplus.gov/ency/article/000211.htm
+  - 蛔虫病: https://medlineplus.gov/ency/article/000628.htm
+  - 蛔虫病（供家长阅读）: https://kidshealth.org/en/parents/ascariasis.html
+  - 巴拉穆斯菌感染: https://www.cdc.gov/balamuthia/about/
+  - 胞内原虫: https://www.mayoclinic.org/diseases-conditions/blastocystis-hominis-infection/symptoms-causes/syc-20351205?p=1
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 虱子感染: https://clinicaltrials.gov/search?cond=%22Lice+Infestations%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 寄生虫病: https://clinicaltrials.gov/search?cond=%22Parasitic+Diseases%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 渗入性皮炎: https://medlineplus.gov/ency/article/001454.htm
+  - 溶组织内阿米巴病: https://www.cdc.gov/cyclosporiasis/
+  - 溶组织内阿米巴病: https://medlineplus.gov/ency/article/007858.htm
+  - 囊尾蚴病: https://medlineplus.gov/ency/article/000627.htm
+  - D-木糖吸收试验: https://medlineplus.gov/ency/article/003606.htm
+  - 寄生虫病的诊断: https://www.cdc.gov/parasites/testing-diagnosis/
+  - 包虫病: https://medlineplus.gov/ency/article/000676.htm
+  - 鱼肉绦虫感染: https://medlineplus.gov/ency/article/001375.htm
+  - 微生物：了解并防范细菌、病毒和感染: https://www.mayoclinic.org/diseases-conditions/infectious-diseases/in-depth/germs/art-20045289?p=1
+  - 手部卫生常见问题解答: https://www.cdc.gov/clean-hands/faq/index.html
+  - 蛲虫感染: https://medlineplus.gov/ency/article/000629.htm
+  - 福勒氏纳格勒原虫感染: https://www.cdc.gov/naegleria/about/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 粪便和寄生虫检查: https://medlineplus.gov/lab-tests/ova-and-parasite-test/
+  - 寄生虫与食物中毒: https://www.fsis.usda.gov/food-safety/foodborne-illness-and-disease/pathogens/parasites-and-foodborne-illness
+  - 寄生虫病：儿童: https://www.cdc.gov/parasites/children/
+  - 寄生虫病：术语表: https://www.cdc.gov/parasites/glossary/
+  - 旅行时的寄生虫病预防规划: https://www.cdc.gov/parasites/travelers/
+  - 旅行后寄生虫病包括嗜酸性粒细胞增多评估: https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-parasitic-disease.html
+  - 寄生虫病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Parasitic+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 直肠培养: https://medlineplus.gov/ency/article/003759.htm
+  - 血吸虫病: https://medlineplus.gov/ency/article/001321.htm
+  - 血吸虫病（bilharzia）: https://www.niaid.nih.gov/diseases-conditions/schistosomiasis-bilharzia
+  - 疟疾: https://medlineplus.gov/ency/article/001362.htm
+  - 小肠组织涂片/活检: https://medlineplus.gov/ency/article/003732.htm
+  - 十二指肠液抽吸涂片: https://medlineplus.gov/ency/article/003729.htm
+  - 粪便中的虫卵和寄生虫检查: https://medlineplus.gov/ency/article/003756.htm
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+  - 肠道寄生虫检验：绳子试验: https://medlineplus.gov/ency/article/003735.htm
+  - 强弓线虫病: https://medlineplus.gov/ency/article/000630.htm
+  - 肉绦虫感染: https://www.mayoclinic.org/diseases-conditions/tapeworm/symptoms-causes/syc-20378174?p=1
+  - 肉绦虫感染 - 牛或猪肉: https://medlineplus.gov/ency/article/001391.htm
+  - 肉绦虫感染 - 贾第虫: https://medlineplus.gov/ency/article/001378.htm
+  - 托克斯卡里asis（为家长提供）: https://kidshealth.org/en/parents/toxocariasis.html
+  - 旋毛虫病: https://medlineplus.gov/ency/article/000631.htm
+  - 忽视的热带疾病类型: https://www.niaid.nih.gov/research/neglected-tropical-diseases-types
+  - 内脏迁移性幼虫病: https://medlineplus.gov/ency/article/000633.htm
+  - 旅行者用水消毒: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html
+  - 寄生虫病的病因: https://www.cdc.gov/parasites/causes/
+  - 鞭虫感染: https://medlineplus.gov/ency/article/001364.htm
+  - 妇女与寄生虫: https://www.cdc.gov/parasites/women-basics/
+  - 肌醇测试: https://medlineplus.gov/lab-tests/xylose-testing/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/parasiticdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

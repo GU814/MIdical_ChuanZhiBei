@@ -1,0 +1,87 @@
+妊娠与药物
+=====
+
+分类：妊娠与生殖；遗传与出生缺陷
+概要：并非所有药物在怀孕期间都是安全的。某些药物可能会伤害宝宝，包括非处方药、草药和补充剂
+
+怀孕期间可以服用药物吗？
+
+有些药物在怀孕期间是安全的，但许多药物则不然。如果你怀孕了，在服用任何药物之前，请咨询你的医护人员。某些药物可能会对正在发育的胎儿造成伤害，包括：
+
+• 处方药
+
+• 非处方药
+
+• 草药和补充剂
+
+怀孕期间我应该停止服用药物吗？
+
+在你停用或开始任何药物之前，一定要与你的医护人员沟通。你可能需要服用药物来治疗怀孕前已有的健康问题。不使用你需要的药物可能会比使用药物对你和胎儿更有害。例如，许多孕妇会服用处方药来治疗糖尿病、哮喘、癫痫发作和胃灼热等健康问题。是否服用某种药物的决定应取决于该药物的风险和益处。你和你的医护人员应该共同做出这个决定。
+
+怀孕期间我可以服用维生素吗？
+
+如果你怀孕了，不应该服用常规维生素。它们可能含有过多或过少你需要的维生素。例如，每个人都需要叶酸，这是一种B族维生素。但如果你正在尝试怀孕，这一点尤其重要。在怀孕前后获得足够的叶酸可以预防脑部或脊柱的出生缺陷。在你的产前检查期间，医护人员会与你讨论产前维生素。这些是专门为怀孕期间服用的特殊维生素。
+
+食品和药物管理局
+
+MeSH：药物引起的异常
+相关主题：
+  - 出生缺陷 (https://medlineplus.gov/birthdefects.html)
+  - 胎儿酒精谱系障碍 (https://medlineplus.gov/fetalalcoholspectrumdisorders.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+  - 孕前保健 (https://medlineplus.gov/preconceptioncare.html)
+  - 妊娠与阿片类药物 (https://medlineplus.gov/pregnancyandopioids.html)
+  - 妊娠与物质使用 (https://medlineplus.gov/pregnancyandsubstanceuse.html)
+  - 生殖危害 (https://medlineplus.gov/reproductivehazards.html)
+参见：药物与妊娠
+
+参考文献：
+  - 过敏药物与妊娠：哪些是安全的？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/allergy-medications/faq-20058122?p=1
+  - 孕妇的替代方案（疟疾）: https://www.cdc.gov/malaria/hcp/clinical-guidance/pregnant-women.html
+  - 抗抑郁药：孕期安全吗？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/antidepressants/art-20046420?p=1
+  - 妊娠期间使用百忧解（Wellbutrin）: https://mothertobaby.org/fact-sheets/bupropion-wellbutrin-pregnancy/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 西酞普兰 | 艾司西酞普兰（希乐达 | 林西罗）与妊娠: https://mothertobaby.org/fact-sheets/citalopramescitalopram-celexalexapro-pregnancy/
+  - 氯地孕酮暴露与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/des-fact-sheet
+  - 金丝桃与妊娠: https://mothertobaby.org/fact-sheets/echinacea-preparations-pregnancy/
+  - 埃塔尼特（恩利）与妊娠: https://mothertobaby.org/fact-sheets/etanercept-enbrel-pregnancy/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 氟他胺与妊娠: https://mothertobaby.org/fact-sheets/finasteride/
+  - 氟康唑（达芬念）与妊娠: https://mothertobaby.org/fact-sheets/fluconazole-pregnancy/
+  - 布洛芬与妊娠: https://mothertobaby.org/fact-sheets/ibuprofen-pregnancy/
+  - 吸入性皮质激素（ICSs）与妊娠: https://mothertobaby.org/fact-sheets/inhaled-corticosteroids-icss-pregnancy/
+  - 孕期使用抗生素安全吗？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/antibiotics-and-pregnancy/faq-20058542?p=1
+  - 维A酸（阿维A）与妊娠: https://mothertobaby.org/es/hojas-informativas/la-isotretinoina-accutane/
+  - 孕期使用异维A酸及其他维甲酸类药物: https://www.marchofdimes.org/find-support/topics/pregnancy/isotretinoin-and-other-retinoids-during-pregnancy
+  - 碳酸锂与妊娠: https://mothertobaby.org/fact-sheets/lithium-pregnancy/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 妊娠期间用药: https://www.fda.gov/consumers/womens-health-topics/medicine-and-pregnancy
+  - 妊娠期间用药概览: https://www.cdc.gov/medicine-and-pregnancy/about/
+  - 孕期使用二甲双胍: https://mothertobaby.org/fact-sheets/metformin-pregnancy/
+  - 蒙特鲁卡斯特（顺尔宁）与妊娠: https://mothertobaby.org/fact-sheets/montelukast-singulair-pregnancy/
+  - 帕罗西汀（帕罗西汀）与妊娠: https://mothertobaby.org/fact-sheets/paroxetine-paxil-pregnancy/pdf/
+  - 父亲暴露与妊娠: https://mothertobaby.org/fact-sheets/paternal-exposures-pregnancy/
+  - 弗尼丁与妊娠: https://mothertobaby.org/fact-sheets/phentermine-pregnancy/
+  - 泼尼松/泼尼松龙与妊娠: https://mothertobaby.org/fact-sheets/prednisoneprednisolone-pregnancy/
+  - 妊娠与药物: https://womenshealth.gov/a-z-topics/pregnancy-and-medicines
+  - 妊娠期间使用阿片类药物：梅林戴尔健康主题: https://medlineplus.gov/pregnancyandopioids.html
+  - 孕期便秘：软便剂安全吗？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/pregnancy-constipation/faq-20058550?p=1
+  - 妊娠暴露登记处: https://www.fda.gov/consumers/womens-health-topics/pregnancy-exposure-registries
+  - 孕期处方阿片类药物: https://www.marchofdimes.org/find-support/topics/pregnancy/prescription-opioids-during-pregnancy
+  - 假麻黄碱与妊娠: https://mothertobaby.org/fact-sheets/pseudoephedrine/
+  - 妊娠与药物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Abnormalities%2C+Drug-Induced%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 药物与妊娠研究: https://www.cdc.gov/medicine-and-pregnancy/research/
+  - 赛乐特（泽弥）与妊娠: https://mothertobaby.org/fact-sheets/sertraline-zoloft-pregnancy/
+  - 磺胺甲噁唑/甲氧苄啶（复方新诺明或赛普特）与妊娠: https://mothertobaby.org/fact-sheets/sulfamethoxazoletrimethoprim-bactrim-septra-pregnancy/
+  - 四环素与妊娠: https://mothertobaby.org/fact-sheets/tetracycline-pregnancy/
+  - 沙利度胺与妊娠: https://mothertobaby.org/fact-sheets/thalidomide-pregnancy/
+  - 局部痤疮治疗与妊娠: https://mothertobaby.org/fact-sheets/topical-acne-treatments-pregnancy/
+  - 妊娠期使用特拉唑酮: https://mothertobaby.org/fact-sheets/trazodone/
+  - 妊娠期使用丙戊酸: https://mothertobaby.org/fact-sheets/valproic-acid-pregnancy/
+  - 妊娠期使用文拉法辛（Effexor）: https://mothertobaby.org/fact-sheets/venlafaxine-effexor-pregnancy/
+  - 妊娠期间的酵母菌感染：非处方药物治疗是否安全？: https://www.mayoclinic.org/diseases-conditions/vaginitis/expert-answers/yeast-infection-during-pregnancy/faq-20058355?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pregnancyandmedicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

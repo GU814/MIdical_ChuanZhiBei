@@ -1,0 +1,92 @@
+尿路感染
+====
+
+又称：尿路感染
+分类：肾脏与泌尿系统；感染
+概要：如果你排尿时感到灼热或下体有压力感，可能是泌尿道感染（UTI）的症状。了解UTI的其他症状
+
+泌尿系统是身体排除废物和多余水分的排水系统，包括两个肾脏、两条输尿管、一个膀胱和一个尿道。泌尿道感染（UTIs）是体内第二常见的感染类型。
+
+如果你有以下症状，可能患有UTI：
+
+• 尿尿时疼痛或灼热感
+
+• 发热、疲劳或乏力
+
+• 频繁感到需要排尿
+
+• 下腹部压力感
+
+• 尿液有异味或看起来浑浊或带红色
+
+• 腰部或肋骨下方疼痛
+
+任何年龄和性别的人均可能患UTI。但女性患UTI的可能性是男性的四倍。如果你患有糖尿病、需要导尿管排出膀胱尿液或脊髓损伤，患病风险更高。
+
+如果你怀疑自己患有UTI，应及时就医。医生可以通过尿液检查确定是否为UTI，并给予抗生素治疗。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：尿路感染
+相关主题：
+  - 膀胱疾病 (https://medlineplus.gov/bladderdiseases.html)
+  - 尿液分析 (https://medlineplus.gov/urinalysis.html)
+参见：膀胱感染；肾盂肾炎；尿路感染
+
+参考文献：
+  - 尿路健康简介: https://www.nichd.nih.gov/health/topics/urinary/conditioninfo
+  - 无症状细菌尿: https://medlineplus.gov/ency/article/000520.htm
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 成人膀胱感染（泌尿道感染--UTI）: https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults
+  - 儿童膀胱感染（泌尿道感染--UTI）: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-infections-in-children
+  - 尿液带血（血尿）（给家长的）: https://kidshealth.org/en/parents/hematuria.html
+  - 导尿管相关尿路感染基础知识: https://www.cdc.gov/uti/about/cauti-basics.html
+  - 导尿管相关性尿路感染: https://medlineplus.gov/ency/article/000483.htm
+  - 慢性膀胱感染：是否有治愈方法？: https://www.mayoclinic.org/diseases-conditions/cystitis/expert-answers/bladder-infection/faq-20057833?p=1
+  - ClinicalTrials.gov: 肾盂肾炎: https://clinicaltrials.gov/search?cond=%22Pyelonephritis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 泌尿道感染: https://clinicaltrials.gov/search?cond=%22Urinary+Tract+Infections%22&aggFilters=status:not%20rec
+  - 蔓越莓: https://www.nccih.nih.gov/health/cranberry
+  - 膀胱炎: https://www.mayoclinic.org/diseases-conditions/cystitis/symptoms-causes/syc-20371306?p=1
+  - 急性膀胱炎: https://medlineplus.gov/ency/article/000526.htm
+  - 膀胱镜检查: https://medlineplus.gov/ency/article/003903.htm
+  - 膀胱镜和输尿管镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy
+  - 尿液中的上皮细胞: https://medlineplus.gov/lab-tests/epithelial-cells-in-urine/
+  - 频繁或急迫性尿意: https://medlineplus.gov/ency/article/003140.htm
+  - 肾盂肾炎: https://www.mayoclinic.org/diseases-conditions/kidney-infection/symptoms-causes/syc-20353387?p=1
+  - 肾盂肾炎: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis
+  - 尿液中性粒细胞酯酶试验: https://medlineplus.gov/ency/article/003584.htm
+  - 尿液中黏液: https://medlineplus.gov/lab-tests/mucus-in-urine/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 尿液中硝酸盐: https://medlineplus.gov/lab-tests/nitrites-in-urine/
+  - 肾周脓肿: https://medlineplus.gov/ency/article/001274.htm
+  - 尿路感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urinary+Tract+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性核素膀胱造影: https://medlineplus.gov/ency/article/003832.htm
+  - 反复发作的泌尿道感染及相关疾病（给家长的资料）: https://kidshealth.org/en/parents/recurrent-uti-infections.html
+  - 逆行膀胱造影: https://medlineplus.gov/ency/article/003783.htm
+  - 检测您的膀胱健康知识: https://medlineplus.gov/ency/quiz/000521_50.htm
+  - 肾脏超声检查（包括肾、输尿管、膀胱）（给家长）: https://kidshealth.org/en/parents/renal-ultrasound.html
+  - 尿道镜检查: https://medlineplus.gov/ency/article/007593.htm
+  - 尿中管型: https://medlineplus.gov/ency/article/003586.htm
+  - 泌尿系统及其功能: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+  - 泌尿系统成像: https://www.niddk.nih.gov/health-information/diagnostic-tests/urinary-tract-imaging
+  - 尿路感染（UTI）: https://www.mayoclinic.org/diseases-conditions/urinary-tract-infection/symptoms-causes/syc-20353447?p=1
+  - 成人尿路感染: https://medlineplus.gov/ency/article/000521.htm
+  - 儿童尿路感染: https://medlineplus.gov/ency/article/000505.htm
+  - 男性尿路感染: https://www.health.harvard.edu/a_to_z/urinary-tract-infection-in-men-a-to-z
+  - 尿路感染: https://womenshealth.gov/a-z-topics/urinary-tract-infections
+  - 儿童尿路感染: https://kidshealth.org/en/parents/urinary.html
+  - 排尿疼痛: https://medlineplus.gov/ency/article/003145.htm
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 尿液培养: https://medlineplus.gov/ency/article/003751.htm
+  - 导尿管采集的尿液培养: https://medlineplus.gov/ency/article/003752.htm
+  - 尿液气味: https://medlineplus.gov/ency/article/007298.htm
+  - 尿蛋白试纸检测: https://medlineplus.gov/ency/article/003580.htm
+  - 尿蛋白电泳检测: https://medlineplus.gov/ency/article/003589.htm
+  - 尿液检查（供家长参考）: https://kidshealth.org/en/parents/labtest7.html
+  - 排尿性膀胱尿道造影: https://medlineplus.gov/ency/article/003784.htm
+  - 您就诊时——反复发作的尿路感染: https://www.health.harvard.edu/diseases-and-conditions/when-you-visit-your-doctor-recurrent-urinary-tract-infections
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/urinarytractinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

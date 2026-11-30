@@ -1,0 +1,73 @@
+患者权利
+====
+
+分类：卫生体系；个人健康问题
+概要：患者权利因州而异，但一项常见的患者权利是知情同意权。了解更多关于知情同意及其对你的影响
+
+患者权利是什么？
+
+作为患者，你拥有一定的权利。有些权利由联邦法律保障，例如获取你的医疗记录副本的权利、保持这些记录私密和安全的权利。许多州还有额外的法律保护患者。一些州、保险计划、医疗机构也有自己的患者权益法案。
+
+其他一些患者的权利包括：
+
+• 尊重对待
+
+• 在医疗服务中不受歧视
+
+• 拒绝治疗的权利
+
+• 知情同意权
+
+什么是知情同意？
+
+知情同意是一项重要的患者权利。这是一个过程，在这个过程中，你的医护人员会提供你需要的信息，帮助你做出关于自己护理的决定。这些护理可以是治疗、程序、基因检测或临床试验。信息应包括护理的风险和益处，以及你的医疗状况的详细情况。
+
+在你同意之前，了解所有信息非常重要。有时，你的医护人员可能会要求你签署一份同意书。这被称为书面同意。
+
+你有权随时改变你的同意意见。
+
+我可以在哪里寻求患者权利的帮助？
+
+如果你遇到患者权利方面的问题，有许多资源可以提供帮助：
+
+• 很多医院都有患者倡导者。这些人可以帮助你了解医疗系统，并确保你的权益得到保护。
+
+• 你所在的州可能有其他资源来帮助你，例如：
+
+• 你所在的州可能有一个处理长期护理问题的办公室（称为消费者事务办公室）。
+
+• 你所在州的卫生部门可能能够提供帮助。
+
+• 各州也有监管机构，负责保险公司的各种类型医疗机构和提供者的合规性。这些机构确保这些组织和提供者遵守规则，以便你能获得高质量的护理。
+
+• 美国卫生与公共服务部有一个民权办公室（OCR）。如果你觉得在医疗服务中受到了歧视，或者认为你的健康信息隐私权被侵犯，你可以向他们投诉。
+
+MeSH：患者权利
+相关主题：
+  - 生命末期问题 (https://medlineplus.gov/endoflifeissues.html)
+  - 家庭问题 (https://medlineplus.gov/familyissues.html)
+  - 患者安全 (https://medlineplus.gov/patientsafety.html)
+  - 个人健康记录 (https://medlineplus.gov/personalhealthrecords.html)
+参见：知情同意；辩护人计划；隐私；第二意见
+
+参考文献：
+  - 健康研究与质量署: https://www.ahrq.gov/
+  - 临床试验安全吗？: https://www.cancer.gov/research/participate/clinical-trials/safety#informed-consent
+  - ClinicalTrials.gov：知情同意: https://clinicaltrials.gov/search?intr=%22informed+consent%22&aggFilters=status:not%20rec
+  - 消费者权益和保护: https://medlineplus.gov/ency/article/001947.htm
+  - 健康与人类服务部，民权办公室: https://www.hhs.gov/ocr/index.html
+  - 查找您所在州的长期护理权益倡导项目: https://theconsumervoice.org/get-help/
+  - 知情同意: https://www.cancer.org/cancer/making-treatment-decisions/informed-consent.html
+  - 知情同意 - 成人: https://medlineplus.gov/ency/patientinstructions/000445.htm
+  - 了解您的患者权利: https://www.cancer.org/cancer/financial-insurance-matters/managing-health-insurance.html#knowing-your-patient-rights
+  - 患者权利: https://department.va.gov/vha/patient-rights/
+  - 患者权利: https://pubmed.ncbi.nlm.nih.gov/?term=%22Patient+Rights%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问题就是答案: https://www.ahrq.gov/questions/index.html
+  - 第二意见手术: https://www.medicare.gov/coverage/second-surgical-opinions
+  - 当医疗提供者可能与您家人、朋友或其他参与您护理的人沟通时: https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/consumers/consumer_ffg.pdf
+  - 您的医疗保险权益: https://www.medicare.gov/basics/your-medicare-rights
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/patientrights.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

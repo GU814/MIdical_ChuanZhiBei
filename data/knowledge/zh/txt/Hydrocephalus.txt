@@ -1,0 +1,72 @@
+脑积水
+===
+
+又称：脑积水
+分类：脑与神经；遗传与出生缺陷
+概要：脑积水是指大脑中积聚过多的脑脊液。它可以出生时就存在，也可以后来发生。了解病因及治疗方法
+
+脑积水是大脑内脑脊液积聚过多所致。正常情况下，这种液体可以缓冲你的大脑。但当积聚过多时，会对大脑产生有害的压力。
+
+脑积水可能是先天性的，即出生时就存在。其病因包括基因问题和胎儿发育问题。先天性脑积水的主要体征是头围异常增大。
+
+脑积水也可能在出生后发生，称为获得性脑积水。它可以发生在任何年龄段。其病因可能包括头部受伤、卒中、感染、肿瘤以及大脑内的出血。症状包括：
+
+• 头痛
+
+• 呕吐和恶心
+
+• 视力模糊
+
+• 平衡障碍
+
+• 膀胱控制问题
+
+• 思维和记忆问题
+
+脑积水可能会永久性地损伤大脑，导致身体和精神发育问题。未经治疗通常会导致死亡。通过治疗，许多人可以过上正常的生活，很少受到限制。治疗方法通常包括手术植入分流器。分流器是一种柔软但坚固的塑料管。它将脑脊液移至身体其他可被吸收的区域。药物和康复疗法也可以帮助。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：脑积水
+相关主题：
+  - 脑畸形 (https://medlineplus.gov/brainmalformations.html)
+  - Chiari 畸形 (https://medlineplus.gov/chiarimalformation.html)
+
+参考文献：
+  - 脑疝: https://medlineplus.gov/ency/article/001421.htm
+  - 脑外科手术: https://medlineplus.gov/ency/article/003018.htm
+  - 脑外科手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000124.htm
+  - 脑脊液（CSF）采集: https://medlineplus.gov/ency/article/003428.htm
+  - ClinicalTrials.gov：脑积水: https://clinicaltrials.gov/search?cond=%22Hydrocephalus%22&aggFilters=status:not%20rec
+  - 开颅术 - 系列: https://medlineplus.gov/ency/presentations/100048_1.htm
+  - Dandy-Walker 畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dandy-walker-malformation/
+  - 脑积水的诊断: https://www.hydroassoc.org/about-hydrocephalus/#Diagnosis_of_Hydrocephalus
+  - 前囟膨隆: https://medlineplus.gov/ency/article/003310.htm
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 脑积水: https://www.ninds.nih.gov/health-information/disorders/hydrocephalus
+  - 脑积水: https://www.mayoclinic.org/diseases-conditions/hydrocephalus/symptoms-causes/syc-20373604?p=1
+  - 脑积水: https://medlineplus.gov/ency/article/001571.htm
+  - 脑积水（给父母的）: https://kidshealth.org/en/parents/hydrocephalus.html
+  - 脑积水与分流器: https://www.spinabifidaassociation.org/blog/hydrocephalus-and-shunts/
+  - 脑积水协会: https://www.hydroassoc.org/
+  - 脑积水可治疗吗？: https://www.hydroassoc.org/about-hydrocephalus/#Is_Hydrocephalus_Treatable
+  - L1综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/l1-syndrome/
+  - 巨脑-多微沟-多指-脑积水综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/megalencephaly-polymicrogyria-polydactyly-hydrocephalus-syndrome/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 压力正常性脑积水: https://medlineplus.gov/ency/article/000752.htm
+  - 正常压力性脑积水: https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/normal-pressure-hydrocephalus
+  - 产前常见问题检查表：待产父母: https://www.hydroassoc.org/prenatal-faq-checklist-for-expectant-parents/
+  - 脑积水: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hydrocephalus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性核素脑室造影: https://medlineplus.gov/ency/article/003823.htm
+  - 透照检查: https://medlineplus.gov/ency/article/003389.htm
+  - 脑积水的类型与原因: https://www.hydroassoc.org/types-and-causes/
+  - 脑积水分流系统类型：了解要点: https://www.hydroassoc.org/types-of-shunt-systems-for-hydrocephalus/
+  - 腹腔分流术 - 出院须知: https://medlineplus.gov/ency/patientinstructions/000149.htm
+  - 腹腔分流术系列: https://medlineplus.gov/ency/presentations/100123_1.htm
+  - 腹腔分流术: https://medlineplus.gov/ency/article/003019.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hydrocephalus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

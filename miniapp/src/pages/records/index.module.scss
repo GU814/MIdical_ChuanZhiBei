@@ -1,0 +1,125 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+  // 与首页统一走 $page-padding（36rpx），三个主 tab 的左边缘才对得齐
+  padding: $spacing-md $page-padding $spacing-2xl;
+  box-sizing: border-box;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.card {
+  @include surface;
+  padding: $spacing-lg;
+  transition: box-shadow $transition-fast;
+
+  &:active {
+    box-shadow: $shadow-card-hover;
+  }
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+// 日期是列表的"索引"，用等宽数字 + 收紧字距，多行日期串下来才对得齐
+.date {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  @include numeric;
+}
+
+// 状态徽标：从"实色浅底胶囊"改成"细描边 + 无底色"。
+// 列表里每条都有一块彩色，会显得整页很吵；描边徽标只在不抢眼的前提下标记状态。
+.badge {
+  font-size: $font-size-xs;
+  color: $color-primary;
+  background: transparent;
+  border: 1rpx solid rgba($color-primary, 0.35);
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-round;
+  letter-spacing: $tracking-wide;
+  flex-shrink: 0;
+}
+
+.preview {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  letter-spacing: 0.2rpx;
+  @include text-ellipsis-multi(2);
+}
+
+.cardFooter {
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 1rpx solid $color-divider;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.visitCount {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  letter-spacing: $tracking-wide;
+}
+
+.arrow {
+  font-size: $font-size-md;
+  color: $color-text-disabled;
+  line-height: 1;
+}
+
+// 空状态
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 200rpx 0;
+}
+
+.emptyIcon {
+  font-size: 96rpx;
+  margin-bottom: $spacing-md;
+  // emoji 图标统一降一点不透明度，避免它变成整页最亮的东西
+  opacity: 0.55;
+}
+
+.emptyTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+  letter-spacing: $tracking-tight;
+}
+
+.emptyDesc {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  text-align: center;
+  line-height: $line-height-normal;
+}
+
+// 加载状态
+.footer {
+  text-align: center;
+  padding: $spacing-lg 0;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  letter-spacing: $tracking-wide;
+}

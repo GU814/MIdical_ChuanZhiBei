@@ -1,0 +1,378 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-md $page-padding $spacing-2xl;
+  box-sizing: border-box;
+}
+
+// ==================== 今日进度 ====================
+.todayCard {
+  @include surface;
+  padding: $spacing-lg;
+  background: linear-gradient(160deg, #ffffff 0%, #f4f8fa 100%);
+}
+
+.todayTop {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.todayDate {
+  display: block;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+}
+
+.todaySub {
+  display: block;
+  margin-top: $spacing-2xs;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.todayPercent {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+  @include numeric;
+}
+
+.progressTrack {
+  margin-top: $spacing-md;
+  height: 12rpx;
+  border-radius: $radius-round;
+  background: $color-bg-subtle;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: $radius-round;
+  background: $color-primary;
+  transition: width $transition-base;
+}
+
+.todayWarn {
+  display: block;
+  margin-top: $spacing-sm;
+  font-size: $font-size-sm;
+  color: $color-warning;
+}
+
+.todayHint {
+  display: block;
+  margin-top: $spacing-sm;
+  font-size: $font-size-xs;
+  line-height: 1.6;
+  color: $color-text-tertiary;
+}
+
+// ==================== 栏目头 ====================
+.sectionHead {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: $spacing-xl 0 $spacing-md;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  flex-shrink: 0;
+}
+
+.sectionRule {
+  flex: 1;
+  height: 1rpx;
+  background: $color-border;
+  margin: 0 $spacing-md;
+}
+
+.sectionAction {
+  flex-shrink: 0;
+  font-size: $font-size-sm;
+  color: $color-primary;
+  padding: 4rpx 8rpx;
+}
+
+// ==================== 待办 ====================
+.todoList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.todoRow {
+  @include surface;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: $spacing-md $spacing-lg;
+}
+
+.todoRowDone {
+  opacity: 0.62;
+}
+
+.todoTimeBox {
+  width: 108rpx;
+  flex-shrink: 0;
+}
+
+.todoTime {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+  @include numeric;
+}
+
+.todoTimeLate {
+  color: $color-error;
+}
+
+.todoStatus {
+  display: block;
+  margin-top: 2rpx;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.todoStatusLate {
+  color: $color-error;
+}
+
+.todoMain {
+  flex: 1;
+  min-width: 0;
+  padding-right: $spacing-sm;
+}
+
+.todoDrug {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.todoDrugDone {
+  text-decoration: line-through;
+  color: $color-text-tertiary;
+}
+
+.todoMeta {
+  display: block;
+  margin-top: 2rpx;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.todoNote {
+  display: block;
+  margin-top: 2rpx;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  @include text-ellipsis;
+}
+
+.todoActions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $spacing-xs;
+  flex-shrink: 0;
+}
+
+.btnTake {
+  padding: 10rpx 22rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-sm;
+}
+
+.btnSkip {
+  padding: 10rpx 18rpx;
+  border-radius: $radius-round;
+  border: 1rpx solid $color-border-strong;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.doneTag {
+  flex-shrink: 0;
+  font-size: $font-size-sm;
+  color: $color-success;
+}
+
+// ==================== 空态 ====================
+.emptyCard {
+  @include surface;
+  padding: $spacing-xl $spacing-lg;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.emptyIcon {
+  font-size: 56rpx;
+  line-height: 1;
+}
+
+.emptyTitle {
+  margin-top: $spacing-md;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.emptyDesc {
+  margin-top: $spacing-xs;
+  font-size: $font-size-sm;
+  line-height: 1.6;
+  color: $color-text-tertiary;
+  text-align: center;
+}
+
+.emptyBtn {
+  margin-top: $spacing-lg;
+  padding: 16rpx 40rpx;
+  border-radius: $radius-button;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-md;
+}
+
+.emptySimple {
+  padding: $spacing-xl 0;
+  display: flex;
+  justify-content: center;
+}
+
+.emptySimpleText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+// ==================== 筛选 ====================
+.filters {
+  display: flex;
+  flex-direction: row;
+  gap: $spacing-xs;
+  margin-bottom: $spacing-md;
+}
+
+.filterChip {
+  padding: 8rpx 22rpx;
+  border-radius: $radius-round;
+  background: $color-bg-subtle;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.filterChipOn {
+  background: rgba(42, 93, 124, 0.1);
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+// ==================== 方案卡片 ====================
+.planList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.planCard {
+  @include surface;
+  padding: $spacing-lg;
+
+  &:active {
+    box-shadow: $shadow-card-hover;
+  }
+}
+
+.planHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.planName {
+  flex: 1;
+  min-width: 0;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.planBadge {
+  flex-shrink: 0;
+  margin-left: $spacing-sm;
+  padding: 2rpx 14rpx;
+  border-radius: $radius-xs;
+  font-size: $font-size-xs;
+}
+
+.badgeActive {
+  background: rgba(79, 125, 87, 0.12);
+  color: $color-success;
+}
+
+.badgePaused {
+  background: rgba(181, 113, 74, 0.12);
+  color: $color-warning;
+}
+
+.badgeFinished {
+  background: $color-bg-subtle;
+  color: $color-text-tertiary;
+}
+
+.planFreq {
+  display: block;
+  margin-top: $spacing-xs;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.planFooter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: $spacing-sm;
+  padding-top: $spacing-sm;
+  border-top: 1rpx solid $color-divider;
+}
+
+.planDose {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.planNext {
+  font-size: $font-size-xs;
+  color: $color-primary;
+  @include numeric;
+}
+
+// ==================== 免责 ====================
+.disclaimer {
+  display: block;
+  margin-top: $spacing-xl;
+  font-size: $font-size-xs;
+  line-height: 1.7;
+  color: $color-text-tertiary;
+  text-align: center;
+}

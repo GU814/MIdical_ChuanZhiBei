@@ -1,0 +1,57 @@
+粘连
+===
+
+又称：腹腔粘连
+分类：消化系统；损伤与创伤
+概要：腹部手术是腹腔粘连的主要原因，但并非唯一原因。了解腹腔粘连的症状、体征及成因
+
+粘连是类似疤痕的组织带。正常情况下，体内组织和器官表面光滑，可以随着身体移动而轻松滑动。粘连会导致组织和器官相互黏连，可能将肠管彼此黏连、与邻近器官或腹壁黏连，甚至拉扯肠段位置错乱，从而阻塞食物通过肠道。
+
+粘连可以在身体任何部位发生，但常在腹部手术后形成。几乎每个做过腹部手术的人都会有粘连。有些粘连不会引起问题，但如果它们部分或完全阻塞了肠管，则会引起以下症状：
+
+• 严重的腹痛或痉挛
+
+• 呕吐
+
+• 胀气
+
+• 排气困难
+
+• 便秘
+
+粘连有时会通过阻止受精卵到达子宫而引起女性不孕。
+
+目前没有检测粘连的检查。医生通常在进行其他问题诊断时通过手术发现它们。
+
+有些粘连会自行消失。如果它们部分阻塞了肠管，低纤维饮食可能有助于食物在受影响区域顺利通过。如果你有完全性肠梗阻，则是危及生命的状况，应立即就医并可能需要手术治疗。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：组织粘连
+相关主题：
+  - 肠梗阻 (https://medlineplus.gov/intestinalobstruction.html)
+
+参考文献：
+  - 腹腔粘连: https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions
+  - 腹腔探查: https://medlineplus.gov/ency/article/002928.htm
+  - 腹腔探查系列: https://medlineplus.gov/ency/presentations/100049_1.htm
+  - 粘连: https://medlineplus.gov/ency/article/001493.htm
+  - ClinicalTrials.gov: 粘连: https://clinicaltrials.gov/search?cond=%22Adhesions%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 组织粘连: https://clinicaltrials.gov/search?cond=%22Tissue+Adhesions%22&aggFilters=status:not%20rec
+  - 子宫内膜异位症: https://www.mayoclinic.org/diseases-conditions/endometriosis/symptoms-causes/syc-20354656?p=1
+  - 子宫输卵管造影（子宫输卵管碘油造影）: https://www.radiologyinfo.org/en/info/hysterosalp
+  - 肠系膜缺血: https://www.mayoclinic.org/diseases-conditions/intestinal-ischemia/symptoms-causes/syc-20373946?p=1
+  - 肠梗阻和肠麻痹: https://medlineplus.gov/ency/article/000260.htm
+  - 肠梗阻修复系列: https://medlineplus.gov/ency/presentations/100116_1.htm
+  - 阴唇粘连: https://kidshealth.org/en/parents/labial-adhesions.html
+  - 阴唇粘连：家长指南: https://youngwomenshealth.org/parents/labial-adhesions-parent/?printme
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 粘连: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tissue+Adhesions%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 小肠缺血和梗死: https://medlineplus.gov/ency/article/001151.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/adhesions.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

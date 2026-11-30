@@ -1,0 +1,60 @@
+唇裂和腭裂
+=====
+
+分类：口腔与牙齿；遗传与出生缺陷
+概要：在怀孕早期阶段，胎儿可能会出现唇裂或腭裂。了解何时应进行手术修复唇裂和腭裂
+
+唇裂和腭裂是出生缺陷，发生在胎儿的嘴唇或口腔未能正常形成时。这些情况通常在妊娠早期发生。婴儿可能会出现唇裂、腭裂，或者两者兼有。
+
+唇裂是因为构成嘴唇的组织未能完全结合，导致上唇出现开口。开口可能是小裂缝或大开口，甚至可能延伸到鼻子。开口可以出现在一侧或两侧的嘴唇，极少数情况下会出现在嘴唇中间。
+
+患有唇裂的儿童也可能伴有腭裂。口腔顶部称为“腭”。腭裂是因为构成口腔顶部的组织未能正确结合。婴儿可能会出现前部和后部的腭都开口，或者只有一部分开口。
+
+患有唇裂或腭裂的儿童常常会遇到喂养和说话的问题。他们还可能出现耳部感染、听力下降以及牙齿问题。
+
+通常，手术可以闭合嘴唇和腭。唇裂手术一般在12个月之前进行，而腭裂手术则在18个月之前进行。许多儿童还会出现其他并发症，可能需要额外的手术、牙科和正畸护理，以及语言疗法。通过治疗，大多数患有唇裂或腭裂的儿童都能健康成长。
+
+疾病控制与预防中心（CDC）
+
+MeSH：唇裂；腭裂
+参见：腭裂
+
+参考文献：
+  - 22q11.2 微缺失综合征（迪乔治综合征）（给家长的）: https://kidshealth.org/en/parents/22q11-deletion.html
+  - 22q11.2 微缺失综合征：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/22q112-deletion-syndrome/
+  - 关于护理团队: https://acpacares.org/about-care-teams/
+  - 关于velocardiofacial 综合征: https://www.genome.gov/Genetic-Disorders/Velocardiofacial-Syndrome
+  - 联合角膜-外胚层缺陷-唇裂/腭裂综合征：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/ankyloblepharon-ectodermal-defects-cleft-lip-palate-syndrome/
+  - 哺乳婴儿唇裂或腭裂的护理：AAP 报告解释: https://www.healthychildren.org/English/health-issues/conditions/Cleft-Craniofacial/Pages/Cleft-Lip-and-Palate-Parent-FAQs.aspx
+  - 唇裂: https://kidshealth.org/en/parents/cleft-lip.html
+  - 唇裂和腭裂: https://www.mayoclinic.org/diseases-conditions/cleft-palate/symptoms-causes/syc-20370985?p=1
+  - 唇裂和腭裂：诊断与治疗: https://www.mayoclinic.org/diseases-conditions/cleft-palate/diagnosis-treatment/drc-20370990?p=1
+  - 唇裂和腭裂: https://medlineplus.gov/ency/article/001051.htm
+  - 唇裂和腭裂修复: https://medlineplus.gov/ency/article/002979.htm
+  - 唇裂修复 - 出院须知: https://medlineplus.gov/ency/patientinstructions/000004.htm
+  - 唇裂修复系列: https://medlineplus.gov/ency/presentations/100010_1.htm
+  - 唇裂/腭裂: https://www.cdc.gov/birth-defects/about/cleft-lip-cleft-palate.html
+  - 腭裂: https://kidshealth.org/en/parents/cleft-palate.html
+  - 腭裂伴唇裂: https://kidshealth.org/en/parents/cleft-palate-cleft-lip.html
+  - ClinicalTrials.gov：唇裂: https://clinicaltrials.gov/search?cond=%22Cleft+Lip%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：腭裂: https://clinicaltrials.gov/search?cond=%22Cleft+Palate%22&aggFilters=status:not%20rec
+  - 喂养常见问题解答: https://acpacares.org/resource/feeding-faqs/
+  - 局限性皮肤少汗症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/focal-dermal-hypoplasia/
+  - 了解常见先天缺陷: https://www.youtube.com/watch?v=Gm5frkgWEWQ
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - Opitz G/BBB 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/opitz-g-bbb-syndrome/
+  - 颌面裂（给家长的）: https://kidshealth.org/en/parents/orofacial-clefts.html
+  - 彼得斯综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/peters-plus-syndrome/
+  - 膝下翼状胬肉综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/popliteal-pterygium-syndrome/
+  - 唇裂和腭裂: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cleft+Lip%22%5Bmajr%3Anoexp%5D+OR+%22Cleft+Palate%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - RAPADILINO 综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/rapadilino-syndrome/
+  - 罗伯茨综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/roberts-syndrome/
+  - 万德沃德综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/van-der-woude-syndrome/
+  - 唇裂和/或腭裂是什么？: https://acpacares.org/resource/what-is-cleft-lip-and-or-palate/
+  - 你的宝宝第一年: https://acpacares.org/wp-content/uploads/2026/10/ACPA-Booklet_Your-Babys-First-Year.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cleftlipandpalate.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

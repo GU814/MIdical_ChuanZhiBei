@@ -1,0 +1,80 @@
+昆虫叮咬与蜇伤
+=======
+
+又称：昆虫叮咬
+分类：皮肤、毛发与指甲；损伤与创伤
+概要：你拍打掉一只虫子，现在有个痒的包。是蚊子、跳蚤还是蜱虫？学习如何预防、识别和治疗虫咬和蜇伤
+
+大多数昆虫叮咬都是无害的，虽然有时会引起不适。蜜蜂、黄蜂和胡蜂蜇伤以及火蚁叮咬通常会疼痛。蚊子和跳蚤叮咬通常会发痒。昆虫也可能传播疾病。在美国，一些蚊子可以传播西尼罗河病毒。美国境外的旅行者可能有患疟疾和其他感染的风险。
+
+预防昆虫叮咬及其并发症：
+
+• 不去打扰昆虫
+
+• 使用驱虫剂
+
+• 穿防护服
+
+• 在外就餐时要小心，因为食物会吸引昆虫
+
+• 如果你知道自己对昆虫叮咬和蜇伤有过敏反应（如过敏性休克），请随身携带急救肾上腺素盒
+
+MeSH：昆虫叮咬与蜇伤
+相关主题：
+  - 过敏性休克 (https://medlineplus.gov/anaphylaxis.html)
+  - 动物咬伤 (https://medlineplus.gov/animalbites.html)
+  - 臭虫 (https://medlineplus.gov/bedbugs.html)
+  - 莱姆病 (https://medlineplus.gov/lymedisease.html)
+  - 蚊虫叮咬 (https://medlineplus.gov/mosquitobites.html)
+  - 鼠疫 (https://medlineplus.gov/plague.html)
+  - 蜘蛛咬伤 (https://medlineplus.gov/spiderbites.html)
+  - 蜱咬伤 (https://medlineplus.gov/tickbites.html)
+参见：蜜蜂蜇伤；跳蚤叮咬；蚊虫驱避剂
+
+参考文献：
+  - 关于病媒传播疾病: https://www.cdc.gov/vector-borne-diseases/about/index.html
+  - 蜜蜂蜇伤: https://www.mayoclinic.org/diseases-conditions/bee-stings/symptoms-causes/syc-20353869?p=1
+  - 蜜蜂、黄蜂、胡蜂或黄蜂蜇伤: https://medlineplus.gov/ency/article/002847.htm
+  - 昆虫叮咬或蜇伤状况: https://skinsight.com/skin-conditions/arthropod-bite-or-sting-insect-bites/?Imiw9cApl=1
+  - 昆虫叮咬与蜇伤: https://kidshealth.org/en/teens/bug-bites.html
+  - 昆虫叮咬与蜇伤: https://kidshealth.org/en/parents/insect-bite.html
+  - 昆虫叮咬与蜇伤：何时需看皮肤科医生: https://www.aad.org/public/everyday-care/injured-skin/bites/bug-bites-see-dermatologist?NoAds
+  - 昆虫驱避剂的安全性: https://medlineplus.gov/ency/article/001969.htm
+  - 蛾幼虫: https://medlineplus.gov/ency/article/002860.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：跳蚤感染: https://clinicaltrials.gov/search?cond=%22Flea+Infestations%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：昆虫叮咬与蜇伤: https://clinicaltrials.gov/search?cond=(insect+OR+mosquito+OR+bee)+AND+(bites+OR+stings)&aggFilters=status:not%20rec
+  - 避蚊胺（DEET）: https://www.epa.gov/insect-repellents/deet
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 火蚁过敏: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/fire-ant-allergy
+  - 火蚁: https://medlineplus.gov/ency/article/002843.htm
+  - 跳蚤叮咬: https://skinsight.com/skin-conditions/flea-bite/?Imiw9cApl=1
+  - 跳蚤: https://medlineplus.gov/ency/article/001329.htm
+  - 清除纸蜂窝、黄蜂及其他蜇人昆虫: https://extension.psu.edu/getting-rid-of-paper-wasps-yellowjackets-and-other-stinging-insects
+  - 哎！我被火蚁蜇了！: https://kidshealth.org/en/kids/fire-ant.html
+  - 唉！跳蚤咬了我！: https://kidshealth.org/en/kids/flea.html
+  - 唉！小黑虫咬了我！: https://kidshealth.org/en/kids/gnat.html
+  - 如何预防蚊虫叮咬: https://www.cdc.gov/vector-borne-diseases/prevention/index.html
+  - 昆虫叮咬和蜇伤: https://medlineplus.gov/ency/article/000033.htm
+  - 儿童的昆虫叮咬和蜇伤: https://www.healthychildren.org/English/health-issues/conditions/from-insects-animals/Pages/Identifying-Insect-Bites-and-Stings.aspx
+  - 昆虫叮咬和蜇伤：急救措施: https://www.mayoclinic.org/first-aid/first-aid-insect-bites/basics/art-20056593?p=1
+  - 工作中的昆虫与蝎子: https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防跳蚤: https://www.cdc.gov/fleas/prevention/index.html
+  - 昆虫叮咬与蜇伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Insect+Bites+and+Stings%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 蜇伤过敏: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/stinging-insect-allergy
+  - 蜜蜂蜇伤: https://www.aaaai.org/conditions-treatments/just-for-kids/stinging-insect-matching-game
+  - 旅行者健康：避免虫咬: https://wwwnc.cdc.gov/travel/page/avoid-bug-bites
+  - 斑疹伤寒: https://medlineplus.gov/ency/article/001363.htm
+  - 安全使用驱虫剂（给父母的建议）: https://kidshealth.org/en/parents/repellent-use-safety.html
+  - 虚拟过敏专家: https://allergist.aaaai.org/virtual-allergist/
+  - 蜜蜂蜇伤及其他昆虫蜇伤的处理方法: https://medlineplus.gov/ency/article/002857.htm
+  - 如何应对蜜蜂蜇伤和其他昆虫蜇伤: https://kidshealth.org/en/kids/bee.html
+  - 如何应对虫咬和蜇伤: https://kidshealth.org/en/parents/insect-stings-sheet.html
+  - 对于哮喘或其他呼吸挑战的孩子：翅膀与蜇伤: https://www.healthychildren.org/English/health-issues/conditions/from-insects-animals/Pages/Wings-and-Stings.aspx
+  - 注意黄蜂安全: https://www.nps.gov/pore/planyourvisit/yoursafety_yellowjackets.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/insectbitesandstings.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

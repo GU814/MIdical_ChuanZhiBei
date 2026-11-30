@@ -1,0 +1,26 @@
+油污事故
+====
+
+分类：中毒、毒理与环境健康；灾害
+概要：了解油污对环境和经济的影响
+
+油污事故通常是因为意外、人为失误或设备故障造成的。其他原因包括自然灾害或故意行为。油污对环境和经济都有重大影响。
+
+油污还可能影响人类健康。这些影响取决于泄漏的油品类型以及泄漏地点（陆地、河流或海洋）。其他因素包括暴露类型和暴露程度。清理溢油的人风险更高，可能出现皮肤和眼刺激、神经和呼吸系统问题以及压力。关于油污的长期影响知之甚少。
+
+MeSH：石油污染
+参见：吉尔湾油污事件
+
+参考文献：
+  - 油污对人类的影响: https://www.nationalacademies.org/read/27155/chapter/7#chapter05_pz60-2
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - GuLFSTUDY（海湾长期随访研究）: https://www.niehs.nih.gov/research/atniehs/labs/epi/resources/data-sharing/gulfstudy
+  - 油污如何影响人们: https://oceanservice.noaa.gov/education/tutorial-coastal/oil-spills/os05.html
+  - 油污事故: https://response.restoration.noaa.gov/oil-and-chemical-spills/oil-spills
+  - 油污事故: https://pubmed.ncbi.nlm.nih.gov/?term=%22Petroleum+Pollution%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 如何应对油污泄漏: https://www.nps.gov/subjects/spillresponse/what-to-do.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/oilspills.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

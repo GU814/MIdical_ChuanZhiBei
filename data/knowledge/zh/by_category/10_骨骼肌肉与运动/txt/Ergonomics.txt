@@ -1,0 +1,51 @@
+人体工效学
+=====
+
+分类：骨骼、关节与肌肉；健康与生活方式；安全问题
+概要：人机工程学是一门科学，有助于改进产品、过程和工具，帮助人们更好地工作和生活，并预防伤害。了解更多信息
+
+人体工程学关注你从事的工作类型、使用的工具以及整体工作环境。目标是找到你与工作条件的最佳匹配。你工作中可能需要进行的人体工程学调整包括：
+
+• 调整电脑键盘的位置，以预防腕管综合征
+
+• 确保办公椅的高度使你的双脚可以平放在地面上
+
+• 学习正确搬运重物的方法，以防止背部受伤
+
+• 使用工具手柄涂层或特殊手套，以减少动力工具产生的振动
+
+• 无论你是坐在电脑前、站在收银台旁还是在仓库里走动，都要保持良好的姿势
+
+无论工作是什么，目标都是确保你安全、舒适，并减少工作相关的受伤风险。
+
+MeSH：人体工效学
+相关主题：
+  - 背痛 (https://medlineplus.gov/backpain.html)
+  - 腕管综合征 (https://medlineplus.gov/carpaltunnelsyndrome.html)
+  - 保持良好姿势指南 (https://medlineplus.gov/guidetogoodposture.html)
+  - 职业健康 (https://medlineplus.gov/occupationalhealth.html)
+参见：反复劳损伤
+
+参考文献：
+  - 椅子: https://ors.od.nih.gov/sr/ds/HealthAndWellness/Ergonomics/Pages/ergonomic_chair.aspx
+  - ClinicalTrials.gov: 累积创伤障碍: https://clinicaltrials.gov/search?cond=%22Cumulative+Trauma+Disorders%22&aggFilters=status:not%20rec
+  - 计算机工作站e工具：桌子: https://www.osha.gov/etools/computer-workstations/components/desks
+  - 计算机工作站e工具：良好的工作姿势: https://www.osha.gov/etools/computer-workstations/positions
+  - 计算机工作站电子工具：键盘: https://www.osha.gov/etools/computer-workstations/components/keyboards
+  - 计算机工作站e工具：指针/鼠标: https://www.osha.gov/etools/computer-workstations/components/pointer-mouse
+  - 计算机工作站电子工具：腕/掌支撑: https://www.osha.gov/etools/computer-workstations/components/wrist-palm-support
+  - 使用手提包的 ergonomic 策略: https://www.bu.edu/promotingot/files/2023/11/Ergonomic-Strategies-for-Using-a-Purse-1.pdf
+  - 职业健康与安全概述: https://www.osha.gov/ergonomics
+  - 劳动生理学与职业性肌肉骨骼疾病: https://www.cdc.gov/niosh/ergonomics/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 1992-2022年导致工作转换或限制的非致命伤害和疾病: https://www.bls.gov/opub/ted/2024/nonfatal-injuries-and-illnesses-resulting-in-days-of-job-transfer-or-restriction-1992-2022.htm
+  - 职业安全与健康管理局: https://www.osha.gov/
+  - 过度使用损伤: https://kidshealth.org/en/teens/rsi.html
+  - 预防颈部疼痛的实用建议和简单锻炼: https://www.health.harvard.edu/pain/practical-tips-and-simple-exercises-to-prevent-neck-pain
+  - 人体工效学: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ergonomics%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 职业场所劳动生理学参考指南: https://cap.mil/file/get/documents/2ab5204a-f16c-4a46-88d9-6b86a549f77b.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ergonomics.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

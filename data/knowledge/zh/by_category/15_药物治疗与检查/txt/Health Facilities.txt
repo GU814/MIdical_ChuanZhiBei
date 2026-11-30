@@ -1,0 +1,53 @@
+医疗机构
+====
+
+又称：卫生服务机构
+分类：卫生体系
+概要：健康设施是指提供医疗服务的地方，如医院、诊所、门诊中心和专科中心。了解更多
+
+医疗机构是提供医疗服务的地方。它们包括医院、诊所、门诊中心以及产科中心和精神卫生中心等专科中心。
+
+选择医疗机构时，你可以考虑：
+
+• 它距离你的住处或工作地点有多近
+
+• 你的医疗保险是否会在那里支付费用
+
+• 你的医护人员是否可以在那里为你提供服务
+
+• 医疗机构的质量
+
+质量很重要。不同医疗机构的表现各有差异。了解医疗机构质量的一种方法是查看由联邦、州和消费者组织制定的报告卡。
+
+MeSH：医疗机构；医院
+相关主题：
+  - 临终关怀 (https://medlineplus.gov/hospicecare.html)
+  - 护理院 (https://medlineplus.gov/nursinghomes.html)
+  - 患者安全 (https://medlineplus.gov/patientsafety.html)
+参见：医院
+
+参考文献：
+  - 选择一家熟练护理和康复设施: https://medlineplus.gov/ency/patientinstructions/000436.htm
+  - 美国医院快速事实: https://www.aha.org/statistics/fast-facts-us-hospitals
+  - 快速统计：门诊使用和医生办公室访问情况: https://www.cdc.gov/nchs/fastats/physician-visits.htm
+  - 寻找诊所: https://nafcclinics.org/find-clinic/
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 前往医院: https://kidshealth.org/en/kids/hospital.html
+  - 医疗成本和利用项目（HCUP）统计简报: https://hcup-us.ahrq.gov/reports/statbriefs/sbtopic.jsp
+  - 如何选择最适合手术的医院: https://medlineplus.gov/ency/article/007497.htm
+  - 隔离预防措施: https://medlineplus.gov/ency/patientinstructions/000446.htm
+  - 从医院出院 - 你的出院计划: https://medlineplus.gov/ency/patientinstructions/000867.htm
+  - 医疗保险：查找和比较附近的医疗服务提供者: https://www.medicare.gov/care-compare/
+  - 探视医院病人时预防感染: https://medlineplus.gov/ency/patientinstructions/000448.htm
+  - 医疗机构: https://pubmed.ncbi.nlm.nih.gov/?term=%22Health+Facilities%22%5Bmajr%3Anoexp%5D+OR+%22Hospitals%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问题构建器应用程序: https://www.ahrq.gov/questions/question-builder/index.html
+  - 报告患者安全问题或提出投诉: https://www.jointcommission.org/en-us/contact-us/report-a-patient-safety-event
+  - 校园健康中心: https://kidshealth.org/en/parents/school-based-health.html
+  - 护理或康复机构: https://medlineplus.gov/ency/patientinstructions/000435.htm
+  - 我应该在哪里生孩子？: https://kidshealth.org/en/parents/birth-centers-hospitals.html
+  - 疮口护理中心: https://medlineplus.gov/ency/patientinstructions/000739.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthfacilities.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

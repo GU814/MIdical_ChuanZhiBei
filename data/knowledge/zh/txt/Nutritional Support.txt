@@ -1,0 +1,64 @@
+营养支持
+====
+
+又称：人工喂养；人工补液和营养；超量营养；静脉营养；TPN；管饲
+分类：食品与营养
+概要：营养支持是针对那些通过进食或饮水无法获得足够营养的人的治疗方法。了解获取营养的过程
+
+营养支持是那些无法通过进食或饮水获得足够营养的人的疗法。你可能需要它，如果你：
+
+• 不能吞咽
+
+• 食欲有问题
+
+• 严重营养不良
+
+• 消化系统无法吸收营养物质
+
+你通过放置在静脉中的针头或导管，或者通过进入胃部的喂食管接受营养支持。
+
+MeSH：营养支持
+相关主题：
+  - 营养 (https://medlineplus.gov/nutrition.html)
+参见：人工喂养；肠外营养；TPN
+
+参考文献：
+  - 人工输液和营养: https://familydoctor.org/artificial-hydration-and-nutrition/
+  - 中心静脉导管: https://kidshealth.org/en/parents/central-lines.html
+  - 中心静脉导管: https://www.thoracic.org/patients/patient-resources/resources/central-venous-catheter.pdf
+  - 中心静脉导管敷料更换: https://medlineplus.gov/ency/patientinstructions/000156.htm
+  - 中心静脉导管冲洗: https://medlineplus.gov/ency/patientinstructions/000157.htm
+  - 中心静脉导管 - 鞘: https://medlineplus.gov/ency/patientinstructions/000491.htm
+  - ClinicalTrials.gov：营养支持: https://clinicaltrials.gov/search?intr=%22nutritional+support%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：肠内营养: https://clinicaltrials.gov/search?intr=parenteral+nutrition&aggFilters=status:not%20rec
+  - 儿童肠内营养 - 管理问题: https://medlineplus.gov/ency/patientinstructions/000164.htm
+  - 婴儿喂养管: https://medlineplus.gov/ency/article/007235.htm
+  - 经胃造口管插入术: https://medlineplus.gov/ency/article/002937.htm
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食品和药物管理局: https://www.fda.gov/
+  - 经胃造口管 - 分次喂食: https://medlineplus.gov/ency/patientinstructions/000165.htm
+  - 经胃造口管 - 泵 - 儿童: https://medlineplus.gov/ency/patientinstructions/000333.htm
+  - 经胃造口管放置 - 系列: https://medlineplus.gov/ency/presentations/100125_1.htm
+  - 植入式鞘: https://kidshealth.org/en/parents/implanted-ports.html
+  - 经空肠造口管: https://medlineplus.gov/ency/patientinstructions/000181.htm
+  - 鼻胃管: https://medlineplus.gov/ency/patientinstructions/000182.htm
+  - 临终或严重痴呆患者的营养支持: https://www.merckmanuals.com/home/disorders-of-nutrition/nutritional-support/nutritional-support-for-people-who-are-dying-or-have-severe-dementia
+  - PEG 管插入术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000900.htm
+  - 周围插入中心静脉导管（PICC线）: https://kidshealth.org/en/parents/picc-lines.html
+  - 中心静脉导管 - 更换敷料: https://medlineplus.gov/ency/patientinstructions/000462.htm
+  - 周围插入中心静脉导管 - 冲管: https://medlineplus.gov/ency/patientinstructions/000159.htm
+  - 中心静脉导管 - 插入: https://medlineplus.gov/ency/patientinstructions/000461.htm
+  - 营养支持: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nutritional+Support%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 全肠外营养: https://medlineplus.gov/ency/patientinstructions/000177.htm
+  - 全肠外营养 - 婴儿: https://medlineplus.gov/ency/article/007239.htm
+  - 管饲: https://www.merckmanuals.com/home/disorders-of-nutrition/nutritional-support/tube-feeding
+  - 管饲故障排除指南: https://cdn.ymaws.com/oley.org/resource/resmgr/docs/tf_troubleshooting_guide_19.pdf
+  - 隧道式中心静脉导管: https://kidshealth.org/en/parents/cv-catheters.html
+  - 了解经皮内镜胃造口术（PEG）: https://www.asge.org/home/for-patients/patient-information/understanding-peg
+  - 什么是肠内营养？: https://nutritioncare.org/about/what-we-do/nutrition-support/what-is-enteral-nutrition/
+  - 什么是营养支持疗法？: https://nutritioncare.org/about/what-we-do/nutrition-support/what-is-nutrition-support-therapy/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/nutritionalsupport.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

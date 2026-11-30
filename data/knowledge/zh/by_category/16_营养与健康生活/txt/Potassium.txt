@@ -1,0 +1,57 @@
+钾
+===
+
+分类：食品与营养
+概要：钾是人体必需的矿物质，对于健康细胞、肌肉、神经和心脏功能至关重要。了解最佳食物来源及所需量
+
+钾是一种你的身体需要的矿物质，也是一种电解质。它有助于神经功能和肌肉收缩，维持心跳规律，并帮助营养物质进入细胞、废物从细胞中排出。富含钾的饮食有助于抵消钠对血压的部分不良影响。
+
+很多人通过日常饮食摄取足够的钾。饮食中的钾来源包括：
+
+• 菠菜和芥蓝等绿叶蔬菜
+
+• 葡萄和黑莓等攀缘植物上的水果
+
+• 胡萝卜和土豆等根茎类蔬菜
+
+• 橙子和柚子等柑橘类水果
+
+肾脏帮助维持体内钾的正常水平。如果你患有慢性肾病，肾脏可能无法有效排除血液中的多余钾。某些药物也可能提高你的血钾水平。你可能需要特别的饮食来减少摄取的钾量。
+
+MeSH：钾，膳食；钾
+相关主题：
+  - 膳食补充剂 (https://medlineplus.gov/dietarysupplements.html)
+  - 水与电解质平衡 (https://medlineplus.gov/fluidandelectrolytebalance.html)
+  - 矿物质 (https://medlineplus.gov/minerals.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+参见：高钾血症；低钾血症
+
+参考文献：
+  - ClinicalTrials.gov: 高血钾: https://clinicaltrials.gov/search?cond=%22Hyperkalemia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 低血钾: https://clinicaltrials.gov/search?cond=%22Hypokalemia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 钾: https://clinicaltrials.gov/search?cond=%22Potassium%22&aggFilters=status:not%20rec
+  - 利尿剂：会导致低钾血症吗？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/blood-pressure/faq-20058432?p=1
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 血钾过高（高血钾）: https://www.mayoclinic.org/symptoms/hyperkalemia/basics/definition/SYM-20050776?p=1
+  - 高血钾: https://medlineplus.gov/ency/article/001179.htm
+  - 钾如何帮助预防或治疗高血压: https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/how-potassium-can-help-control-high-blood-pressure
+  - 低钾型周期性瘫痪: https://medlineplus.gov/ency/article/000312.htm
+  - 血钾低: https://medlineplus.gov/ency/article/000479.htm
+  - 血钾过低（低血钾）: https://www.mayoclinic.org/symptoms/low-potassium/basics/definition/SYM-20050632?p=1
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 钾: https://nutritionsource.hsph.harvard.edu/potassium/
+  - 钾: https://ods.od.nih.gov/factsheets/Potassium-Consumer/
+  - 血钾检测: https://medlineplus.gov/lab-tests/potassium-blood-test/
+  - 钾的饮食: https://medlineplus.gov/ency/article/002413.htm
+  - 钾在CKD饮食中的作用: https://www.kidney.org/kidney-topics/potassium-your-ckd-diet
+  - 钾检测: https://medlineplus.gov/ency/article/003484.htm
+  - 钾尿检测: https://medlineplus.gov/ency/article/003600.htm
+  - 钾: https://pubmed.ncbi.nlm.nih.gov/?term=%22Potassium%2C+Dietary%22%5Bmajr%3Anoexp%5D+OR+%22Potassium%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是钾？: https://www.eatright.org/health/essential-nutrients/minerals/what-is-potassium
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/potassium.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

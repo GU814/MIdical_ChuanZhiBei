@@ -1,0 +1,62 @@
+肠易激综合征
+======
+
+又称：IBS；肠易激综合症
+分类：消化系统
+概要：肠易激综合症（IBS）可引起许多不适。了解IBS的症状、原因及治疗方法
+
+肠易激综合征（IBS）会影响大肠，导致腹部痉挛、胀气和排便习惯改变。一些患者会出现便秘，一些则出现腹泻，还有一些人两者都会交替出现。尽管IBS会引起很大的不适，但它不会损害肠道。
+
+肠易激综合征较为常见，大约影响两倍于男性的女性患者，并且多见于45岁以下的人群。目前尚不清楚其确切的病因，也没有特定的诊断测试。医生可能会进行一些检查以排除其他疾病，这些检查可能包括粪便样本检测、血液检查和X线检查。医生还可能会进行结肠镜检查或乙状结肠镜检查。大多数被诊断为IBS的患者可以通过饮食调整、压力管理、益生菌和药物来控制症状。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：结肠功能性疾病
+参见：IBS
+
+参考文献：
+  - 7条建议：肠易激综合症和替代疗法: https://www.nccih.nih.gov/health/tips/7-tips-irritable-bowel-syndrome-and-complementary-health-approaches
+  - 肠道黏膜钙卫蛋白检测: https://medlineplus.gov/lab-tests/calprotectin-stool-test/
+  - ClinicalTrials.gov：功能性肠道疾病: https://clinicaltrials.gov/search?cond=%22Colonic+Diseases,+Functional%22&aggFilters=status:not%20rec
+  - 结肠镜检查：梅林戴尔健康主题: https://medlineplus.gov/colonoscopy.html
+  - 肠易激综合症定义与事实: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts
+  - 肠易激综合症的诊断: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis
+  - 饮食——治疗肠易激综合症的重要第一步: https://aboutibs.org/treatment/ibs-diet/
+  - 肠易激综合症的饮食、营养与膳食: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 肠胃不适：疼痛、胀气、腹胀及其他: https://newsinhealth.nih.gov/2020/02/gut-troubles
+  - 催眠疗法治疗肠易激综合症: https://aboutibs.org/treatment/complimentary-or-alternative-treatments/hypnosis-for-ibs/
+  - 肠易激综合症与非消化道功能障碍: https://aboutibs.org/what-is-ibs/ibs-and-other-disorders/ibs-and-non-gi-functional-disorders/
+  - 女性肠易激综合症: https://aboutibs.org/what-is-ibs/ibs-in-women/
+  - 肠易激综合症：知识问答: https://medlineplus.gov/ency/quiz/000246_40.htm
+  - 肠易激综合症: https://magazine.medlineplus.gov/article/ibs-what-you-need-to-know
+  - 肠易激综合症（IBS）: https://medlineplus.gov/ency/article/000246.htm
+  - 肠易激综合征: https://www.mayoclinic.org/diseases-conditions/irritable-bowel-syndrome/symptoms-causes/syc-20360016?p=1
+  - 肠易激综合征: https://www.eatright.org/health/health-conditions/digestive-and-gastrointestinal/irritable-bowel-syndrome
+  - 肠易激综合症（IBS）（供父母阅读）: https://kidshealth.org/en/parents/ibs.html
+  - 肠易激综合症和替代疗法：科学证据: https://www.nccih.nih.gov/health/providers/digest/irritable-bowel-syndrome-and-complementary-health-approaches-science
+  - 儿童肠易激综合症: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome-children
+  - 肠易激综合症: https://www.nccih.nih.gov/health/irritable-bowel-syndrome-what-you-need-to-know
+  - 低FODMAP饮食: https://medlineplus.gov/ency/patientinstructions/000984.htm
+  - 治疗肠易激综合症的药物: https://aboutibs.org/treatment/medications-for-ibs/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 薄荷油: https://www.nccih.nih.gov/health/peppermint-oil
+  - 感染后肠易激综合症: https://aboutibs.org/what-is-ibs/post-infectious-ibs/
+  - 益生菌：功效与安全性: https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety
+  - 心理治疗: https://aboutibs.org/treatment/psychological-treatments/
+  - 肠易激综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Colonic+Diseases%2C+Functional%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 识别症状: https://aboutibs.org/signs-and-symptoms/recognizing-symptoms/
+  - 管理肠易激综合症症状的放松技巧: https://aboutibs.org/treatment/psychological-treatments/relaxation-techniques-for-ibs/
+  - 睡眠与肠易激综合症——40%患者报告问题: https://aboutibs.org/signs-and-symptoms/sleep-and-irritable-bowel-syndrome/
+  - 肠痉挛：是什么意思？: https://www.mayoclinic.org/diseases-conditions/irritable-bowel-syndrome/expert-answers/spastic-colon/faq-20058473?p=1
+  - 肠易激综合症的症状和病因: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/symptoms-causes
+  - 完成肠易激综合症测试: https://s3.gi.org/patients/ibsrelief/ibstest/symptomPDF.pdf
+  - 旅行小贴士，让旅途更轻松: https://aboutibs.org/living-with-ibs/travel-and-ibs/
+  - 治疗: https://aboutibs.org/treatment/
+  - 肠易激综合症的治疗: https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/treatment
+  - 什么是肠易激综合症？: https://aboutibs.org/what-is-ibs/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/irritablebowelsyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

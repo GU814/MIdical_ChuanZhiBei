@@ -1,0 +1,62 @@
+椎间盘突出
+=====
+
+又称：Bulging disk. 突出椎间盘；Compressed disk. 压缩椎间盘；Herniated intervertebral disk. 突出的椎间盘；Herniated nucleus pulposus. 突出的髓核；Prolapsed disk. 脱出的椎间盘；Ruptured disk. 破裂的椎间盘；Slipped disk. 滑脱的椎间盘
+分类：骨骼、关节与肌肉
+概要：脱出或突出的椎间盘意味着你的椎骨或脊柱之间的柔软垫片或椎间盘向外突出。了解更多
+
+你的脊柱由26块称为椎骨的骨头组成。它们之间是充满胶状物质的软盘。这些软盘可以缓冲椎骨并保持它们的位置。随着年龄增长，软盘会退化或磨损。当它们失去缓冲能力时，可能会导致背部疼痛。
+
+突出的椎间盘是指椎间盘破裂，使其中的胶状物质泄漏，刺激附近的神经。这可能导致坐骨神经痛或背部疼痛。
+
+医生会通过体格检查和有时影像学检查来诊断突出的椎间盘。经过治疗，大多数人都能恢复。治疗方法包括休息、止痛和抗炎药物、物理治疗，有时还需要手术。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：椎间盘突出
+相关主题：
+  - 背痛 (https://medlineplus.gov/backpain.html)
+参见：突出间盘；滑脱间盘
+
+参考文献：
+  - 人工椎间盘置换（ADR）: https://www.spine.org/KnowYourBack/Treatments/Surgical-Options/Artificial-Disc-Replacement
+  - 突出椎间盘与突出椎间盘的区别: https://www.mayoclinic.org/diseases-conditions/herniated-disk/expert-answers/bulging-disk/faq-20058428?p=1
+  - 马尾综合征: https://www.orthoinfo.org/diseases--conditions/cauda-equina-syndrome
+  - 颈神经根病（压迫神经）: https://www.orthoinfo.org/diseases--conditions/cervical-radiculopathy-pinched-nerve/
+  - 临床试验.gov：椎间盘突出症: https://clinicaltrials.gov/search?cond=%22Intervertebral+Disk+Displacement%22&aggFilters=status:not%20rec
+  - 脊柱 CT 扫描: https://www.radiologyinfo.org/en/info/spinect
+  - 定义: https://www.spine.org/KnowYourBack/Resources/Definitions
+  - 硬膜造影（discogram）: https://www.radiologyinfo.org/en/info/discography
+  - 椎间盘置换-腰椎: https://medlineplus.gov/ency/article/007745.htm
+  - 椎间盘切除术: https://medlineplus.gov/ency/article/007250.htm
+  - 硬膜外注射: https://www.radiologyinfo.org/en/info/epidural
+  - 颈椎间盘突出: https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Herniated-Cervical-Disc
+  - 脱出椎间盘: https://medlineplus.gov/ency/article/000442.htm
+  - 腰部脱出椎间盘: https://www.orthoinfo.org/diseases--conditions/herniated-disk-in-the-lower-back/
+  - 腰椎间盘脱出: https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Herniated-Lumbar-Disc
+  - 脱出的髓核（突出的椎间盘）: https://medlineplus.gov/ency/anatomyvideos/000069.htm
+  - 腰椎间盘疾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/intervertebral-disc-disease/
+  - 腹腔镜脊柱手术: https://www.sages.org/wiki/laparoscopic-spine-surgery
+  - 腰椎（开放式）显微椎间盘切除术: https://www.spine.org/KnowYourBack/Treatments/Surgical-Options/Lumbar-Microscopic-Discectomy
+  - 腰椎间盘疾病（脱出的椎间盘）: https://www.hopkinsmedicine.org/health/conditions-and-diseases/lumbar-disc-disease-herniated-disc
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 腰椎脊柱手术系列: https://medlineplus.gov/ency/presentations/100119_1.htm
+  - 腰椎 CT 扫描: https://medlineplus.gov/ency/article/007350.htm
+  - 腰骶椎 CT 扫描: https://medlineplus.gov/ency/article/003787.htm
+  - 腰骶椎X线检查: https://medlineplus.gov/ency/article/003807.htm
+  - 显微椎间盘切除术系列: https://medlineplus.gov/ency/presentations/100224_1.htm
+  - 神经造影术: https://medlineplus.gov/lab-tests/myelography/
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 椎间盘突出: https://pubmed.ncbi.nlm.nih.gov/?term=%22Intervertebral+Disc+Displacement%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 腰痛的影像学评估: https://www.spine.org/KnowYourBack/Treatments/Assessment-Tools/Radiographic-Assessment-Back-Pain
+  - 脊柱骨移植系列 -- 正常解剖: https://medlineplus.gov/ency/presentations/100136_1.htm
+  - 脊柱融合: https://medlineplus.gov/ency/article/002968.htm
+  - 脊柱融合 - 系列: https://medlineplus.gov/ency/presentations/100121_1.htm
+  - 颈部脊柱手术系列: https://medlineplus.gov/ency/presentations/100133_1.htm
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 脊柱手术出院指导: https://medlineplus.gov/ency/patientinstructions/000313.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/herniateddisk.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

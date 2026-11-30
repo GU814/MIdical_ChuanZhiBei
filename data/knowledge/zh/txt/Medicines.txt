@@ -1,0 +1,80 @@
+药物
+===
+
+又称：药物
+分类：药物治疗
+概要：你可能每天都要服药或偶尔才服药。无论如何，请确保你的药物安全，并能帮助你恢康复康。了解更多
+
+药物可以治疗疾病，改善健康。像大多数人一样，你可能在人生的某个阶段需要服用药物。你可能需要每天服药，也可能只是偶尔需要服药。无论如何，你希望确保药物的安全性，并且它们能帮助你恢复健康。在美国，食品药品监督管理局负责确保处方药和非处方药的安全性和有效性。
+
+服用药物总是存在风险。在服用药物之前，你需要考虑这些风险。即使是安全的药物也可能引起不必要的副作用或与食物、酒精或其他正在服用的药物相互作用。某些药物在妊娠期间可能不安全。为了减少反应的风险并确保你能够恢复健康，正确服药非常重要。同时，在给儿童服药时也需格外小心，因为儿童对药物的作用更为敏感。
+
+MeSH：药物制剂
+相关主题：
+  - 抗生素 (https://medlineplus.gov/antibiotics.html)
+  - 化疗 (https://medlineplus.gov/cancerchemotherapy.html)
+  - 补充与整合医学 (https://medlineplus.gov/complementaryandintegrativemedicine.html)
+  - 药物反应 (https://medlineplus.gov/drugreactions.html)
+  - 药物安全 (https://medlineplus.gov/drugsafety.html)
+  - 中草药 (https://medlineplus.gov/herbalmedicine.html)
+  - 用药差错 (https://medlineplus.gov/medicationerrors.html)
+  - 药物与儿童 (https://medlineplus.gov/medicinesandchildren.html)
+  - 非处方药 (https://medlineplus.gov/overthecountermedicines.html)
+  - 止痛药 (https://medlineplus.gov/painrelievers.html)
+  - 妊娠与药物 (https://medlineplus.gov/pregnancyandmedicines.html)
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+参见：关于你的药物；药物信息；处方药
+
+参考文献：
+  - 老年人安全用药的5个提示: https://www.fda.gov/consumers/consumer-updates/5-medication-safety-tips-older-adults
+  - 遵医嘱: https://aapp.org/resource/patients/adherence
+  - 年龄增长：您与药物: https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines
+  - 生物类似药和可互换生物制剂：更多的治疗选择: https://www.fda.gov/consumers/consumer-updates/biosimilar-and-interchangeable-biologics-more-treatment-choices
+  - 选择您的药品覆盖方式: https://www.medicare.gov/health-drug-plans/part-d/basics/choose-coverage
+  - 药物费用: https://aapp.org/faq/471590/cost-medications
+  - 处置未使用药物：您应了解的内容: https://www.fda.gov/drugs/safe-disposal-medicines/disposal-unused-medicines-what-you-should-know
+  - 从安瓿中抽取药物: https://medlineplus.gov/ency/patientinstructions/000530.htm
+  - Drugs@FDA: FDA 批准的药物: https://www.accessdata.fda.gov/scripts/cder/daf/
+  - 快速统计：药物治疗用药情况: https://www.cdc.gov/nchs/fastats/drug-use-therapeutic.htm
+  - 食品和药物管理局: https://www.fda.gov/
+  - 通用药物：常见问题解答: https://www.fda.gov/drugs/generic-drugs/generic-drugs-questions-answers
+  - 给予肌内注射（IM）: https://medlineplus.gov/ency/patientinstructions/000935.htm
+  - 草药补充剂和心脏药物可能不相容: https://www.mayoclinic.org/healthy-lifestyle/consumer-health/in-depth/herbal-supplements/art-20046488?p=1
+  - 如何及何时处理未使用药物: https://medlineplus.gov/ency/patientinstructions/000943.htm
+  - 药物是如何起作用的？: https://nigms.nih.gov/biobeat/2023/10/how-do-medicines-work
+  - 如何节省药物费用: https://medlineplus.gov/ency/patientinstructions/000863.htm
+  - 如何正确服用药物: https://aapp.org/resource/patients/how-to-take-medication
+  - 消费者和患者用药信息（药物）: https://www.fda.gov/drugs/resources-drugs/information-consumers-and-patients-drugs
+  - 家中静脉治疗: https://medlineplus.gov/ency/patientinstructions/000496.htm
+  - LiverTox：药物引起的肝脏损伤的临床与研究信息: https://www.ncbi.nlm.nih.gov/books/NBK547852/
+  - 管理您的药物: https://professional.diabetes.org/sites/default/files/media/Managing_Your_Medicines.pdf
+  - 老年人应避免或谨慎使用的药物: https://www.healthinaging.org/medications-older-adults/medications-older-adults-should-avoid
+  - 药物与儿童：MedlinePlus 健康主题: https://medlineplus.gov/medicinesandchildren.html
+  - MedlinePlus: 药物、草药和膳食补充剂: https://medlineplus.gov/druginformation.html
+  - 心理健康副作用: https://aapp.org/resource/patients/side-effects
+  - 混合药物和膳食补充剂可能危害健康: https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health
+  - 药物基因组学检测: https://medlineplus.gov/ency/article/007795.htm
+  - 药物基因检测: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+  - 药物基因组学: https://medlineplus.gov/ency/article/007794.htm
+  - 药物基因组学：如何通过基因检测指导医疗决策: https://kidshealth.org/en/parents/pharmacogenomics.html
+  - 药物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pharmaceutical+Preparations%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 一些药物与驾驶不兼容: https://www.fda.gov/consumers/consumer-updates/some-medicines-and-driving-dont-mix
+  - 药物储存: https://medlineplus.gov/ency/patientinstructions/000534.htm
+  - 药物自杀警告: https://aapp.org/faq/471018/suicide-warnings-medications
+  - 服药 - 向提供者提问: https://medlineplus.gov/ency/patientinstructions/000535.htm
+  - 帮助您记住按时服药的技术：自动药片分配器: https://aapp.org/resource/patients/pill-dispensers
+  - 治疗药物浓度: https://medlineplus.gov/ency/article/003430.htm
+  - 治疗药物监测: https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/
+  - 仔细考虑：管理药物的利弊: https://www.fda.gov/drugs/information-consumers-and-patients-drugs/think-it-through-managing-benefits-and-risks-medicines
+  - 了解药物及其作用: https://kidshealth.org/en/teens/meds.html
+  - 理解获批药物的未批准用途“开标签”: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label
+  - 合理使用药物: https://www.fda.gov/consumers/womens-health/use-medicines-wisely
+  - 药物在您体内的变化: https://nigms.nih.gov/biobeat/2023/09/what-happens-to-medicine-in-your-body
+  - 什么是药理学？: https://nigms.nih.gov/biobeat/2023/08/what-is-pharmacology
+  - 您感觉需要更换药物时: https://medlineplus.gov/ency/patientinstructions/000616.htm
+  - 如何安全处置未使用的药物: https://www.fda.gov/consumers/consumer-updates/where-and-how-dispose-unused-medicines
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

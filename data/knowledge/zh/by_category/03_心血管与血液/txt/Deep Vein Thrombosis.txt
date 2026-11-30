@@ -1,0 +1,75 @@
+深静脉血栓形成
+=======
+
+又称：DVT
+分类：血液、心脏与循环
+概要：深静脉血栓（DVT）是在体内深处的静脉中形成的血块，通常在腿部。了解其成因、症状及治疗方法
+
+深静脉血栓（DVT）是指在身体深处的静脉中形成的血栓。大多数深静脉血栓发生在小腿或大腿。如果静脉肿胀，这种情况称为静脉炎。深静脉血栓可能会脱落并移至肺部，引起严重的肺栓塞。
+
+长时间静坐会增加患深静脉血栓的风险。一些增加血栓风险的药物和障碍也可能导致深静脉血栓。常见症状包括：
+
+• 静脉部位发热和触痛
+
+• 受影响部位疼痛或肿胀
+
+• 皮肤发红
+
+治疗包括使用药物缓解疼痛和炎症、溶解血栓以及防止新血栓形成。将受影响的部位抬高并敷以湿热敷料也有帮助。如果你要长途驾车或乘飞机旅行，应适时休息，走动或伸展腿部，并多喝水。
+
+MeSH：静脉血栓形成
+相关主题：
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+  - 周围动脉疾病 (https://medlineplus.gov/peripheralarterialdisease.html)
+  - 肺栓塞 (https://medlineplus.gov/pulmonaryembolism.html)
+  - 血管疾病 (https://medlineplus.gov/vasculardiseases.html)
+参见：DVT；静脉血栓形成
+
+参考文献：
+  - 静脉血栓栓塞症（血栓）简介: https://www.cdc.gov/blood-clots/about/
+  - 美国心脏协会: https://www.heart.org/en/
+  - 抗凝血酶III血液检测: https://medlineplus.gov/ency/article/003661.htm
+  - 血栓基础：你需要了解的内容: https://magazine.medlineplus.gov/article/the-basics-of-blood-clots-what-you-need-to-know
+  - 妊娠与血液凝固: https://www.hematology.org/education/patients/blood-clots/pregnancy
+  - 抗凝药物：梅林PLUS健康主题: https://medlineplus.gov/bloodthinners.html
+  - 导管导向溶栓治疗: https://www.radiologyinfo.org/en/info/thrombo
+  - 慢性静脉功能不全: https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-venous-insufficiency
+  - ClinicalTrials.gov: 血管炎: https://clinicaltrials.gov/search?cond=%22Phlebitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 血管炎性血栓: https://clinicaltrials.gov/search?cond=%22Thrombophlebitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 静脉血栓: https://clinicaltrials.gov/search?cond=%22Venous+Thrombosis%22&aggFilters=status:not%20rec
+  - 压力袜: https://medlineplus.gov/ency/patientinstructions/000597.htm
+  - D-二聚体试验: https://medlineplus.gov/lab-tests/d-dimer-test/
+  - D-二聚体检测: https://medlineplus.gov/ency/article/007620.htm
+  - 静脉血栓栓塞症数据与统计: https://www.cdc.gov/blood-clots/data-research/facts-stats/
+  - 深静脉血栓形成: https://www.orthoinfo.org/diseases--conditions/deep-vein-thrombosis/
+  - 深静脉血栓形成（DVT）: https://www.nhlbi.nih.gov/health/deep-vein-thrombosis
+  - 深静脉血栓形成的出院指导: https://medlineplus.gov/ency/patientinstructions/000027.htm
+  - 深静脉血栓形成: https://medlineplus.gov/ency/article/000156.htm
+  - 医生查找器（介入放射科医师数据库）: https://www.sirweb.org/doctor-finder/
+  - 多普勒超声检查: https://medlineplus.gov/lab-tests/doppler-ultrasound/
+  - 如何识别和预防深静脉血栓形成: https://newsinhealth.nih.gov/2017/01/how-spot-prevent-deep-vein-thrombosis
+  - 下腔静脉滤器（IVC Filter）: https://www.radiologyinfo.org/en/info/VenaCavaFilter
+  - 肢体周径测量: https://medlineplus.gov/ency/article/007288.htm
+  - 肠系膜静脉血栓形成: https://medlineplus.gov/ency/article/001157.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 蓝色疼痛症候群: https://medlineplus.gov/ency/article/000200.htm
+  - 血栓后综合征: https://www.stoptheclot.org/postthrombotic-syndrome/
+  - 血栓后综合征: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.109.925651
+  - 骨科手术后预防血栓: https://www.orthoinfo.org/recovery/preventing-blood-clots-after-orthopaedic-surgery-video/
+  - 预防深静脉血栓形成: https://www.acog.org/womens-health/faqs/preventing-deep-vein-thrombosis
+  - 深静脉血栓形成: https://pubmed.ncbi.nlm.nih.gov/?term=%22Venous+Thrombosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 旅行者健康：深静脉血栓形成与肺栓塞: https://www.cdc.gov/yellow-book/hcp/travel-air-sea/deep-vein-thrombosis-and-pulmonary-embolism.html
+  - 了解旅行对血栓风险的认识: https://www.cdc.gov/blood-clots/risk-factors/travel.html
+  - 下肢血管解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/vasculature-of-the-leg/
+  - 下肢静脉造影: https://medlineplus.gov/ency/article/003773.htm
+  - 静脉造影 -- 静脉血流检查: https://www.radiologyinfo.org/en/info/venography
+  - 静脉功能不全: https://medlineplus.gov/ency/article/000203.htm
+  - 静脉血栓栓塞与马拉松运动员: https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.113.004586
+  - 静脉血栓 - 系列: https://medlineplus.gov/ency/presentations/100168_1.htm
+  - 静脉超声: https://www.radiologyinfo.org/en/info/venousus
+  - 什么是静脉血栓栓塞？: https://www.nhlbi.nih.gov/health/venous-thromboembolism
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/deepveinthrombosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

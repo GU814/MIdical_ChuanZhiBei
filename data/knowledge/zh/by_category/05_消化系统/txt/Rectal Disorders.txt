@@ -1,0 +1,61 @@
+直肠疾病
+====
+
+分类：消化系统
+概要：直肠是大肠的下部。常见问题包括痔疮、脓肿、失禁和癌症
+
+直肠是大肠的下部，人体储存粪便的地方。直肠问题很常见，包括痔疮、脓肿、失禁和癌症。
+
+很多人对谈论直肠问题感到尴尬。但遇到这类问题时，还是应该去看医生。特别是如果出现疼痛或出血，这一点尤为重要。治疗方法会根据具体问题有所不同。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肛门疾病
+相关主题：
+  - 肛门疾病 (https://medlineplus.gov/analdisorders.html)
+  - 大便失禁 (https://medlineplus.gov/bowelincontinence.html)
+  - 排便 (https://medlineplus.gov/bowelmovement.html)
+  - 结直肠癌 (https://medlineplus.gov/colorectalcancer.html)
+  - 消化系统疾病 (https://medlineplus.gov/digestivediseases.html)
+  - 痔疮 (https://medlineplus.gov/hemorrhoids.html)
+参见：直肠炎；直肠膨出
+
+参考文献：
+  - 美国胃肠病学院: https://gi.org
+  - 全美结肠直肠外科医师学会: https://fascrs.org/
+  - 肛门直肠脓肿: https://medlineplus.gov/ency/article/001519.htm
+  - 肛镜检查: https://medlineplus.gov/ency/article/003890.htm
+  - ClinicalTrials.gov：直肠炎: https://clinicaltrials.gov/search?cond=%22Proctitis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直肠疾病: https://clinicaltrials.gov/search?cond=%22Rectal+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直肠脱垂: https://clinicaltrials.gov/search?cond=%22Rectal+Prolapse%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：直肠膨出: https://clinicaltrials.gov/search?cond=%22Rectocele%22&aggFilters=status:not%20rec
+  - 结肠镜检查：梅林戴尔健康主题: https://medlineplus.gov/colonoscopy.html
+  - 直肠指检: https://medlineplus.gov/ency/article/007069.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 直肠内异物: https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/foreign-objects-in-the-rectum
+  - 肛提肌综合征: https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/levator-syndrome
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 下消化道X线检查（钡灌肠）: https://www.radiologyinfo.org/en/info/lowergi
+  - 肛门和盆底功能测试：肛门及盆底区域: https://aboutgimotility.org/motility-testing/anorectal-and-pelvic-floor-area/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 肛门和直肠概述: https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/overview-of-the-anus-and-rectum
+  - 盆底功能障碍: https://aboutgimotility.org/learn-about-gi-motility/disorders-of-the-pelvic-floor/pelvic-floor-dyssynergia/
+  - 结肠和直肠息肉: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Polyps-of-the-Colon-and-Rectum.aspx
+  - 后阴道膨出（直肠膨出）: https://www.mayoclinic.org/diseases-conditions/rectocele/symptoms-causes/syc-20353414?p=1
+  - 直肠炎: https://medlineplus.gov/ency/article/001139.htm
+  - 直肠炎: https://www.mayoclinic.org/diseases-conditions/proctitis/symptoms-causes/syc-20376933?p=1
+  - 直肠炎: https://www.niddk.nih.gov/health-information/digestive-diseases/proctitis
+  - 直肠疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rectal+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 直肠活检: https://medlineplus.gov/ency/article/003891.htm
+  - 直肠出血: https://medlineplus.gov/ency/article/007741.htm
+  - 直肠脱垂: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectal-Prolapse.aspx
+  - 直肠脱垂: https://medlineplus.gov/ency/article/001132.htm
+  - 直肠脱垂修复: https://medlineplus.gov/ency/article/002932.htm
+  - 直肠脱垂修复系列: https://medlineplus.gov/ency/presentations/100037_1.htm
+  - 单发性直肠溃疡综合征: https://www.mayoclinic.org/diseases-conditions/rectal-ulcer/symptoms-causes/syc-20377749?p=1
+  - 了解直肠出血: https://www.veteranshealthlibrary.va.gov/3,83033
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/rectaldisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

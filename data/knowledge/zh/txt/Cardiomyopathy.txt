@@ -1,0 +1,77 @@
+心肌病
+===
+
+又称：心律失常性右室心肌病；扩张型心肌病；肥厚型心肌病；心肌病；限制型心肌病
+分类：血液、心脏与循环
+概要：心肌病是一种导致心脏变大、增厚或变硬的疾病。了解不同类型的病因、症状和治疗方法
+
+心肌病是指心脏肌肉的疾病。这些疾病会使你的心脏肌肉扩大或变得比正常情况下更厚、更僵硬。在极少数情况下，瘢痕组织会替代肌肉组织。
+
+一些人即使患有心肌病也能过上长寿且健康的生活，并且他们甚至可能并不知道自己患病。但在其他人身上，心肌病可能会使心脏泵血能力下降，从而导致严重的并发症，包括：
+
+• 心力衰竭
+
+• 心律失常
+
+• 心脏瓣膜问题
+
+• 心脏骤停
+
+心肌病可能由心肌梗死、高血压、感染或其他疾病引起。某些类型的心肌病会在家族中遗传，但在许多人身上，病因却不明。治疗可能包括药物、手术、其他医疗程序以及生活方式的改变。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：心肌病
+相关主题：
+  - 先天性心脏病 (https://medlineplus.gov/congenitalheartdefects.html)
+  - 心脏健康检查 (https://medlineplus.gov/hearthealthtests.html)
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 异位性右室心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/arrhythmogenic-right-ventricular-cardiomyopathy
+  - 巴索综合征：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/barth-syndrome/
+  - 心肌病: https://medlineplus.gov/ency/anatomyvideos/000022.htm
+  - 心肌病: https://www.mayoclinic.org/diseases-conditions/cardiomyopathy/symptoms-causes/syc-20370709?p=1
+  - 心肌病: https://medlineplus.gov/ency/article/001105.htm
+  - 心肌病: https://www.texasheart.org/heart-health/heart-information-center/topics/cardiomyopathy/
+  - 儿童和青少年心肌病: https://www.healthychildren.org/English/health-issues/conditions/heart/Pages/Pediatric-Cardiomyopathy.aspx
+  - 心肌病的原因: https://www.childrenscardiomyopathy.org/pages/about-disease/causes/
+  - 临床试验网：心肌病: https://clinicaltrials.gov/search?cond=%22Cardiomyopathies%22&aggFilters=status:not%20rec
+  - 丹农病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/danon-disease
+  - 舒张功能不全: https://www.texasheart.org/heart-health/heart-information-center/topics/diastolic-dysfunction/
+  - 扩张型心肌病: https://medlineplus.gov/ency/article/000168.htm
+  - 扩张型心肌病: https://www.mayoclinic.org/diseases-conditions/dilated-cardiomyopathy/symptoms-causes/syc-20353149?p=1
+  - 伴有共济失调的扩张型心肌病综合征：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/dilated-cardiomyopathy-with-ataxia-syndrome
+  - 早发性肌病伴致命性心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/early-onset-myopathy-with-fatal-cardiomyopathy
+  - 超声心动图: https://medlineplus.gov/lab-tests/echocardiography/
+  - 心电图: https://medlineplus.gov/ency/article/003868.htm
+  - 家族性扩张型心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/nonsyndromic-dilated-cardiomyopathy
+  - 家族性肥厚型心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/nonsyndromic-hypertrophic-cardiomyopathy
+  - 家族性限制型心肌病：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/familial-restrictive-cardiomyopathy
+  - 心脏解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/heart-anatomy/
+  - 心脏健康检查：梅德林普斯健康主题: https://medlineplus.gov/hearthealthtests.html
+  - 心脏PET扫描: https://medlineplus.gov/ency/article/007343.htm
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 肥厚型心肌病: https://medlineplus.gov/ency/article/000192.htm
+  - 心肌病（HCM）: https://www.heart.org/en/health-topics/cardiomyopathy/what-is-cardiomyopathy-in-adults/hypertrophic-cardiomyopathy
+  - 破碎心综合征真实存在吗？: https://www.heart.org/en/health-topics/cardiomyopathy/what-is-cardiomyopathy-in-adults/is-broken-heart-syndrome-real
+  - 伴有毛发卷曲的角化过度症：梅林戴尔基因组学: https://medlineplus.gov/genetics/condition/keratoderma-with-woolly-hair
+  - 血液乳酸脱氢酶同工酶检测: https://medlineplus.gov/ency/article/003499.htm
+  - 心肌活检: https://medlineplus.gov/ency/article/003873.htm
+  - 心肌炎: https://www.mayoclinic.org/diseases-conditions/myocarditis/symptoms-causes/syc-20352539?p=1
+  - 心肌炎: https://medlineplus.gov/ency/article/000149.htm
+  - 心肌炎（给父母的）: https://kidshealth.org/en/parents/myocarditis.html
+  - 儿童心肌炎: https://medlineplus.gov/ency/article/007307.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 产后心肌病: https://medlineplus.gov/ency/article/000188.htm
+  - 心肌病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cardiomyopathies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 限制型心肌病: https://medlineplus.gov/ency/article/000189.htm
+  - 限制型心肌病: https://www.texasheart.org/heart-health/heart-information-center/topics/restrictive-cardiomyopathy/
+  - 年轻人猝死：心脏问题常被指责: https://www.mayoclinic.org/diseases-conditions/sudden-cardiac-arrest/in-depth/sudden-death/art-20047571?p=1
+  - 什么是心肌病？: https://www.nhlbi.nih.gov/health/cardiomyopathy
+  - X连锁扩张型心肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/x-linked-dilated-cardiomyopathy
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cardiomyopathy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

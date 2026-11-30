@@ -1,0 +1,193 @@
+心律失常
+====
+
+又称：心律不齐
+分类：血液、心脏与循环
+概要：如果你患有心律失常，即不规则心跳，心脏可能会跳得太快、太慢或出现不规则的节律。了解病因及治疗方法
+
+心律失常是什么？
+
+心律失常是指你的心跳速率或节律出现问题。你的心跳过快、过慢，或者心跳模式不规律。控制你心跳的电信号发生变化会导致心律失常。
+
+• 当你的心跳比正常情况下更快时，称为心动过速。
+
+• 当你的心跳过慢时，称为心动过缓。
+
+• 当信号提前到来时，称为早搏或额外搏动。你可能会感觉到心跳漏了一拍。
+
+心律失常有很多类型。心律失常可能影响心脏的上腔或下腔。最常见的类型是房颤，它会导致心跳不规则且过快。
+
+有些心律失常是无害的，比如你在运动时心跳加速，在睡眠时心跳减慢。但如果你经常出现不规则的心跳，可能意味着你的心脏没有足够泵血到体内。接受治疗并遵循健康心脏的生活方式可以帮助控制心律失常。这也有助于预防可能导致某些心律失常的心脏损伤。
+
+心律失常的病因是什么？
+
+许多因素都可能影响你的心跳节律，比如曾经发生过心肌梗死、吸烟、先天性心脏病缺陷以及压力。其他可能增加某些类型心律失常风险的因素包括：
+
+• 有心律失常家族史
+
+• 患有某些健康状况，包括心脏和血管疾病、肺部疾病、肾脏疾病、肥胖和睡眠呼吸暂停
+
+• 是老年人
+
+• 最近进行了心脏、肺部或咽喉手术
+
+• 为了其他健康状况而服用某些药物
+
+• 使用非法药物
+
+如果你有风险因素，一些让你的心脏更努力工作、提高血压或引起强烈情绪压力的情况可能会触发心律失常。
+
+心律失常的症状有哪些？
+
+你可能不会有任何明显的心律失常症状。你的医护人员可能在常规检查中发现心律失常。心律失常的症状包括：
+
+• 心跳过快或过慢
+
+• 心跳漏跳、颤动或强烈搏动
+
+• 胸痛或不适
+
+• 头晕或昏厥
+
+• 呼吸急促
+
+• 出汗
+
+• 疲劳或乏力
+
+如果你出现胸痛、呼吸困难或认为自己可能发生了心肌梗死，请立即寻求急诊医疗服务。
+
+如何诊断心律失常？
+
+为了确定你是否患有心律失常，医护人员可能会安排进行心电图（ECG/EKG）。这项检查记录心脏的电活动，并且是发现心律失常最常用的方法。医护人员还可能：
+
+• 询问你的病史，包括症状和生活习惯
+
+• 进行体格检查，包括测量心跳和脉搏
+
+• 安排血液检查和其他心脏检查
+
+• 检查腿部或脚部是否有肿胀
+
+• 寻找可能导致心律失常的其他健康状况的体征，例如甲状腺疾病
+
+心律失常的治疗方法有哪些？
+
+治疗可能包括药物、植入式心脏复律除颤器（ICD）或起搏器，有时也可能需要手术。医护人员还可能会建议避免可能诱发心律失常的活动。
+
+治疗的目标是恢复正常的心脏节律。如果不进行治疗，心律失常可能会损害心脏、大脑和其他器官，并且可能是致命的。
+
+心律失常可以预防吗？
+
+为了帮助预防心律失常，医护人员可能会建议你做出有利于心脏健康的生活方式改变，并治疗可能导致心律失常的健康状况。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：心律失常
+相关主题：
+  - 房颤 (https://medlineplus.gov/atrialfibrillation.html)
+  - 心脏健康检查 (https://medlineplus.gov/hearthealthtests.html)
+  - 心脏起搏器和植入式除颤器 (https://medlineplus.gov/pacemakersandimplantabledefibrillators.html)
+  - 心脏骤停 (https://medlineplus.gov/suddencardiacarrest.html)
+参见：低心率；心律失常；多源性房颤；窦房结综合征；快速性心律失常
+
+参考文献：
+  - 自动体外除颤器（AED）和公众除颤计划（PAD）: https://cpr.heart.org/en/-/media/CPR-Files/Training-Programs/AED-Implementation/2023-updates/KJ1683-AED-PAD-Program-QA.pdf?sc_lang=en
+  - 心率全解: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse
+  - 美国心脏协会: https://www.heart.org/en/
+  - 安德森-塔威尔综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/andersen-tawil-syndrome
+  - 钙粘蛋白-B综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ankyrin-b-syndrome
+  - 抗心律失常药物: https://www.texasheart.org/heart-health/heart-information-center/topics/antiarrhythmics/
+  - 心律失常（异常心跳）: https://kidshealth.org/en/parents/arrhythmias.html
+  - 心律失常: https://medlineplus.gov/ency/article/001101.htm
+  - 心律失常: https://medlineplus.gov/ency/anatomyvideos/000005.htm
+  - 房颤和房扑: https://medlineplus.gov/ency/article/000184.htm
+  - 成人房扑（AFL）: https://upbeat.org/condition/atrial-flutter/
+  - 自动体外除颤器：你需要AED吗？: https://www.mayoclinic.org/diseases-conditions/heart-arrhythmia/in-depth/automated-external-defibrillators/art-20043909?p=1
+  - 低心率: https://www.mayoclinic.org/diseases-conditions/bradycardia/symptoms-causes/syc-20355474?p=1
+  - 布拉格达综合征: https://www.mayoclinic.org/diseases-conditions/brugada-syndrome/symptoms-causes/syc-20370489?p=1
+  - 布拉格达综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/brugada-syndrome
+  - 束支传导阻滞: https://www.mayoclinic.org/diseases-conditions/bundle-branch-block/symptoms-causes/syc-20370514?p=1
+  - 心脏消融术: https://medlineplus.gov/ency/article/007368.htm
+  - 心脏骤停：梅林PLUS健康主题: https://medlineplus.gov/cardiacarrest.html
+  - 心脏传导系统: https://medlineplus.gov/ency/anatomyvideos/000021.htm
+  - 心脏事件监测器: https://medlineplus.gov/ency/article/007700.htm
+  - 心复律: https://medlineplus.gov/ency/article/007110.htm
+  - 儿茶酚胺相关多形性室速：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/catecholaminergic-polymorphic-ventricular-tachycardia
+  - 心律失常分类: https://www.texasheart.org/heart-health/heart-information-center/topics/categories-of-arrhythmias/
+  - 临床试验数据库：心律失常，心脏: https://clinicaltrials.gov/search?cond=%22Arrhythmias,+Cardiac%22&aggFilters=status:not%20rec
+  - 临床试验数据库：心动过缓: https://clinicaltrials.gov/search?cond=%22Bradycardia%22&aggFilters=status:not%20rec
+  - 临床试验数据库：窦房结功能障碍: https://clinicaltrials.gov/search?cond=%22Sick+Sinus+Syndrome%22&aggFilters=status:not%20rec
+  - 临床试验数据库：心动过速: https://clinicaltrials.gov/search?cond=%22Tachycardia%22&aggFilters=status:not%20rec
+  - 心律失常常见检查: https://www.heart.org/en/health-topics/arrhythmia/symptoms-diagnosis--monitoring-of-arrhythmia/common-tests-for-arrhythmia
+  - 传导障碍: https://www.nhlbi.nih.gov/health/conduction-disorders
+  - 地高辛毒性: https://medlineplus.gov/ency/article/000165.htm
+  - 早期预警征兆: https://upbeat.org/resource/early-warning-signs/
+  - 异位心搏: https://medlineplus.gov/ency/article/001100.htm
+  - 心电图: https://medlineplus.gov/ency/article/003868.htm
+  - 心电生理学研究: https://www.heart.org/en/health-topics/arrhythmia/symptoms-diagnosis--monitoring-of-arrhythmia/electrophysiology-studies
+  - 运动负荷试验: https://medlineplus.gov/ency/article/003878.htm
+  - 快速心率 - 心动过速: https://medlineplus.gov/ency/article/007855.htm
+  - 寻找专科医生: https://upbeat.org/connect-support/find-a-specialist/
+  - 心脏解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/heart-anatomy/
+  - 心脏传导阻滞: https://medlineplus.gov/ency/article/007658.htm
+  - 心脏疾病: https://upbeat.org/conditions/heart-conditions/
+  - 心脏健康检查：梅德林普斯健康主题: https://medlineplus.gov/hearthealthtests.html
+  - 心脏病信息中心: https://www.texasheart.org/heart-health/heart-information-center/
+  - 心悸: https://medlineplus.gov/ency/article/003081.htm
+  - 心悸（给父母）: https://kidshealth.org/en/parents/heart-palpitations.html
+  - 心悸测试: https://medlineplus.gov/ency/quiz/003081_33.htm
+  - 心脏检查: https://www.nhlbi.nih.gov/health/heart-tests
+  - 心脏治疗: https://www.nhlbi.nih.gov/health/heart-treatments-procedures
+  - 心跳: https://medlineplus.gov/ency/anatomyvideos/000067.htm
+  - 动态心电图（24小时）: https://medlineplus.gov/ency/article/003877.htm
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 内心底电生理检查 (EPS): https://medlineplus.gov/ency/article/003867.htm
+  - Jervell和Lange-Nielsen综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/jervell-and-lange-nielsen-syndrome
+  - 长QT综合征: https://www.nhlbi.nih.gov/health/long-qt-syndrome
+  - 心律失常药物: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/medications-for-arrhythmia
+  - 多源性室上性心动过速: https://medlineplus.gov/ency/article/000186.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 其他心律失常: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/other-heart-rhythm-disorders
+  - 心脏起搏器和植入式除颤器：MedlinePlus健康主题: https://medlineplus.gov/pacemakersandimplantabledefibrillators.html
+  - 阵发性房室折返性心动过速 (PSVT): https://medlineplus.gov/ency/article/000183.htm
+  - 立位性心动过速综合征 (POTS): https://www.ninds.nih.gov/health-information/disorders/postural-tachycardia-syndrome-pots
+  - 期前收缩 -- PACs和PVCs: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/premature-contractions-pacs-and-pvcs
+  - 心律失常的预防与治疗: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia
+  - 进行性家族性心传导阻滞：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/progressive-familial-heart-block
+  - 心律失常: https://pubmed.ncbi.nlm.nih.gov/?term=%22Arrhythmias%2C+Cardiac%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脉搏: https://medlineplus.gov/ency/article/003399.htm
+  - 认识POTS：学会识别这种神秘的状况: https://newsinhealth.nih.gov/2023/09/recognizing-pots
+  - Romano-Ward综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/romano-ward-syndrome
+  - 短QT综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/short-qt-syndrome
+  - 窦房结综合征: https://www.mayoclinic.org/diseases-conditions/sick-sinus-syndrome/symptoms-causes/syc-20377554?p=1
+  - 心脏窦性病: https://medlineplus.gov/ency/article/000161.htm
+  - 心脏窦性病：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/sick-sinus-syndrome
+  - 期前收缩: https://upbeat.org/resource/skipped-beats/
+  - 慢心率 -  Bradycardia: https://medlineplus.gov/ency/article/007856.htm
+  - 缓慢的心跳: https://upbeat.org/resource/slow-heartbeat/
+  - 物质: https://upbeat.org/heart-health-resources/lifestyle/substances/
+  - 年轻人猝死：心脏问题常被指责: https://www.mayoclinic.org/diseases-conditions/sudden-cardiac-arrest/in-depth/sudden-death/art-20047571?p=1
+  - 体位性昏厥 (晕厥): https://www.ninds.nih.gov/health-information/disorders/syncope-fainting
+  - 快速性心律失常: https://www.mayoclinic.org/diseases-conditions/tachycardia/symptoms-causes/syc-20355127?p=1
+  - 心动过速：快速心率: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate
+  - 倾斜试验: https://www.mayoclinic.org/tests-procedures/tilt-table-test/about/pac-20395124?p=1
+  - 蒂莫西综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/timothy-syndrome
+  - 儿童心律失常的治疗: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/treating-arrhythmias-in-children
+  - 了解心律失常的风险: https://www.heart.org/en/health-topics/arrhythmia/understand-your-risk-for-arrhythmia
+  - UpBeat.org: https://upbeat.org/
+  - 室性纤维颤动: https://medlineplus.gov/ency/article/007200.htm
+  - 室性纤维颤动: https://www.mayoclinic.org/diseases-conditions/ventricular-fibrillation/symptoms-causes/syc-20364523?p=1
+  - 室性心动过速: https://medlineplus.gov/ency/article/000187.htm
+  - 除颤器是什么？: https://www.nhlbi.nih.gov/health/defibrillators
+  - 心律失常是什么？: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia
+  - 心律失常是什么？: https://www.nhlbi.nih.gov/health/arrhythmias
+  - 心脏骤停是什么？: https://www.nhlbi.nih.gov/health/cardiac-arrest
+  - 瓦尔萨尔-帕金森-惠特综合征: https://www.nhlbi.nih.gov/health/wolff-parkinson-white-syndrome
+  - 瓦尔萨尔-帕金森-惠特综合征 (WPW): https://medlineplus.gov/ency/article/000151.htm
+  - 瓦尔萨尔-帕金森-惠特综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/wolff-parkinson-white-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/arrhythmia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

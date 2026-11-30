@@ -1,0 +1,62 @@
+沙门氏菌感染
+======
+
+分类：感染
+概要：沙门氏菌是一组常见的食源性疾病病原菌。了解症状。知道何时以及谁应该看医生
+
+沙门氏菌是一组细菌的名称。在美国，它是最常见的食源性疾病原因之一。
+沙门氏菌存在于未煮熟的家禽、鸡蛋、牛肉中，有时也会出现在未清洗的水果和蔬菜上。你也可以在接触宠物后感染，尤其是蛇、乌龟和蜥蜴等爬行动物。
+
+症状包括：
+
+• 发热
+
+• 腹泻
+
+• 腹痛
+
+• 头痛
+
+• 可能伴有恶心、呕吐和食欲不振
+
+症状通常持续4-7天。医护人员通过粪便检查诊断感染。大多数人在不需要治疗的情况下会康复。但在老年人、婴儿以及患有慢性疾病的人群中，感染可能会更严重。如果沙门氏菌进入血液，情况可能会很危险。通常的治疗方法是使用抗生素。
+
+由沙门氏菌引起的更严重的疾病——伤寒，在美国并不常见，但经常发生在发展中国家。
+
+NIH：美国国家过敏与传染病研究所
+
+MeSH：沙门氏菌感染
+相关主题：
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+参见：细菌性痢疾
+
+参考文献：
+  - 家禽养殖: https://www.cdc.gov/healthy-pets/about/backyard-poultry.html
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 伤寒沙门菌感染: https://clinicaltrials.gov/search?cond=%22Salmonella+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 细菌性副伤寒: https://clinicaltrials.gov/search?cond=%22Typhoid+Fever%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 安全享用自制冰淇淋: https://www.fda.gov/food/buy-store-serve-safe-food/enjoying-homemade-ice-cream-without-risk-salmonella-infection
+  - 妊娠期间的食物中毒: https://www.marchofdimes.org/find-support/topics/pregnancy/food-poisoning-during-pregnancy
+  - 食品安全.gov: https://www.foodsafety.gov/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防沙门菌感染: https://www.cdc.gov/salmonella/prevention/
+  - 沙门菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Salmonella+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 爬行动物与两栖动物: https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html
+  - 宠物食品和零食的安全处理: https://www.avma.org/resources-tools/pet-owners/petcare/safe-handling-pet-food-and-pet-treats
+  - 伤寒沙门菌肠炎: https://medlineplus.gov/ency/article/000294.htm
+  - 沙门菌感染（沙门菌病）: https://www.cdc.gov/salmonella/
+  - 沙门菌感染——诊断与治疗: https://www.mayoclinic.org/diseases-conditions/salmonella/diagnosis-treatment/drc-20355335?p=1
+  - 沙门菌感染（给父母的资料）: https://kidshealth.org/en/parents/salmonellosis.html
+  - 沙门菌感染问答: https://www.fsis.usda.gov/food-safety/foodborne-illness-and-disease/illnesses-and-pathogens/salmonella
+  - 从农场到餐桌的鸡蛋: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+  - 伤寒与副伤寒（国际旅行信息）: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html
+  - 细菌性斑疹伤寒: https://medlineplus.gov/ency/article/001332.htm
+  - 细菌性斑疹伤寒疫苗：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/typhoid.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/salmonellainfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

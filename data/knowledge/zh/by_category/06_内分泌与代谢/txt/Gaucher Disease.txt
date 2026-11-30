@@ -1,0 +1,36 @@
+戈谢病
+===
+
+分类：遗传与出生缺陷；代谢问题
+概要：霍奇金氏病是一种罕见的遗传性疾病，患者体内缺乏一种名为葡萄糖脑苷脂酶的酶。了解其三种类型
+
+戈谢病是一种罕见的遗传障碍。它是一种脂质代谢障碍。如果你患有此病，体内缺乏一种名为葡萄糖脑苷脂酶的酶。这会导致过多的脂肪物质在你的脾脏、肝脏、肺部、骨骼以及有时在脑部堆积。这会妨碍这些器官正常工作。
+
+戈谢病有三种类型：
+
+• 第1型是最常见的形式，会导致脾脏和肝脏肿大、骨痛和骨折（骨头断裂），有时还会引起肺部和肾脏问题。它不会影响脑部。这种类型可以在任何年龄出现。
+
+• 第2型会导致严重的脑损伤，在婴儿期出现。大多数患有此病的儿童在两岁前会死亡。
+
+• 在第3型中，可能会出现脾脏和肝脏肿大。脑部逐渐受到影响。通常在儿童或青少年时期开始发病。
+
+戈谢病目前没有根治方法。对于第1型和第3型，治疗选项包括药物和酶替代疗法，通常非常有效。对于第2型和第3型的脑损伤，目前没有很好的治疗方法。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：戈谢病
+
+参考文献：
+  - ClinicalTrials.gov: 霍奇金病: https://clinicaltrials.gov/search?cond=%22Gaucher+Disease%22&aggFilters=status:not%20rec
+  - 戈谢病: https://www.merckmanuals.com/home/children-s-health-issues/hereditary-metabolic-disorders/gaucher-disease
+  - 霍奇金病: https://medlineplus.gov/ency/article/000564.htm
+  - 霍奇金病与妊娠: https://mothertobaby.org/fact-sheets/gaucher-disease-pregnancy/
+  - 霍奇金病：梅林普斯遗传学: https://medlineplus.gov/genetics/condition/gaucher-disease/
+  - 霍奇金病：新生儿筛查及随访: https://newbornscreening.hrsa.gov/conditions/gaucher-disease#newborn-screen-and-follow-up
+  - 脂质沉积病: https://www.ninds.nih.gov/health-information/disorders/lipid-storage-diseases
+  - 戈谢病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gaucher+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gaucherdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,42 @@
+健康保险
+====
+
+分类：卫生体系
+概要：健康保险可以帮助你免受高昂医疗费用的困扰。了解不同类型的保障内容以及涵盖范围
+
+健康保险可以帮助你抵御高昂的医疗费用。这是一份你与保险公司之间的合同。你购买一个计划或保险政策，而公司承诺在你需要医疗服务时为你支付部分费用。
+
+在美国，许多人通过雇主获得健康保险。大多数情况下，雇主会帮助支付保险费用。通过雇主的保险通常包括管理式保健计划。这些计划与医护人员和医疗机构签订合同，为成员提供低成本的服务。你也可以自行购买健康保险。
+
+符合某些条件的人可以申请政府提供的健康保险，如Medicare和Medicaid。《平价医疗法案》扩大了美国许多人的健康保险覆盖范围。
+
+MeSH：医疗保险
+相关主题：
+  - 经济援助 (https://medlineplus.gov/financialassistance.html)
+  - 管理式医疗 (https://medlineplus.gov/managedcare.html)
+  - Medicaid（美国医疗补助） (https://medlineplus.gov/medicaid.html)
+  - Medicare（美国老年医保） (https://medlineplus.gov/medicare.html)
+参见：Affordable Care Act；HIPAA；保险
+
+参考文献：
+  - 中央医疗保险与医疗补助服务中心: https://www.cms.gov/
+  - 医疗保险基础知识: https://kidshealth.org/en/teens/insurance.html
+  - 医疗保险数据: https://www.census.gov/topics/health/health-insurance/data.html
+  - HealthCare.gov: https://www.healthcare.gov/
+  - 如何选择医疗保险计划: https://medlineplus.gov/ency/patientinstructions/000861.htm
+  - 如何获得医疗费用帮助: https://www.usa.gov/help-with-medical-bills
+  - 如何购买医疗保险: https://kidshealth.org/en/parents/buy-health-insurance.html
+  - 未参保人群的关键事实: https://www.kff.org/uninsured/key-facts-about-the-uninsured-population/
+  - 医疗账单权利: https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights
+  - 需要医疗保险吗？: https://www.healthcare.gov/get-coverage/
+  - 健康保险: https://pubmed.ncbi.nlm.nih.gov/?term=%22Insurance%2C+Health%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 医疗费用储蓄账户: https://medlineplus.gov/ency/patientinstructions/000864.htm
+  - 医疗保险市场的提示: https://www.healthcare.gov/quick-guide/
+  - 理解医疗保险计划: https://medlineplus.gov/ency/patientinstructions/000879.htm
+  - 理解医疗费用: https://medlineplus.gov/ency/patientinstructions/000878.htm
+  - 理解医院账单: https://medlineplus.gov/ency/patientinstructions/000881.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthinsurance.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

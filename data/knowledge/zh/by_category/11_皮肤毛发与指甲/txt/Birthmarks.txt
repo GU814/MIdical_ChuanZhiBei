@@ -1,0 +1,62 @@
+胎记
+===
+
+又称：咖啡斑；血管瘤；蓝痣；色素痣；疱疹
+分类：皮肤、毛发与指甲
+概要：痣可分为两大类：血管性，如血管瘤和葡萄酒色斑；色素性，如痣或蒙古斑。了解更多详情
+
+出生时就存在的皮肤异常称为胎记。胎记分为两种类型。血管性胎记是由未正常形成的血管组成，通常是红色的。血管性胎记包括血管瘤和葡萄酒色斑。色素性胎记由色素细胞聚集而成，造成皮肤颜色变化，可以是多种颜色，从浅棕色到棕色、灰色到黑色，甚至蓝色。痣也可以是胎记。
+
+许多类型的胎记的具体病因尚不清楚，但有些胎记会在家族中遗传。医生会检查你的宝宝的胎记，看是否需要治疗或只需观察。色素性胎记通常不需要治疗，除了痣。血管性胎记的治疗方法包括激光手术。
+
+大多数胎记并不严重，有些会自行消失。有些则会保持不变或随年龄增长而恶化。通常胎记只会影响外观。但某些类型的胎记会增加患皮肤癌的风险。如果胎记出血、疼痛、发痒或感染，请联系医护人员。
+
+MeSH：色素痣；血管瘤
+相关主题：
+  - 色素痣 (https://medlineplus.gov/moles.html)
+参见：血管瘤；色素痣
+
+参考文献：
+  - 先天性色素痣: https://skinsight.com/skin-conditions/congenital-melanocytic-nevus/?Imiw9cApl=1
+  - 先天性色素痣（给父母的）: https://kidshealth.org/en/parents/birthmarks.html
+  - 色素性色素痣: https://medlineplus.gov/ency/article/000828.htm
+  - 色素痣：疾病、治疗和图片: https://skinsight.com/disease-groups/birthmarks-conditions-treatments-and-pictures/?Imiw9cApl
+  - 色素痣：体征与症状: https://www.aad.org/public/diseases/a-z/birthmarks-symptoms?NoAds
+  - 咖啡牛奶斑: https://skinsight.com/skin-conditions/cafeau-lait-spot/?Imiw9cApl
+  - 毛细血管血管瘤: https://www.aapos.org/glossary/capillary-hemangioma
+  - 樱桃状血管瘤: https://medlineplus.gov/ency/article/001441.htm
+  - 樱桃状血管畸形: https://skinsight.com/skin-conditions/cherry-hemangioma/?Imiw9cApl=1
+  - ClinicalTrials.gov：血管瘤: https://clinicaltrials.gov/search?cond=%22Hemangioma%22&aggFilters=status:not%20rec
+  - 临床试验.gov：痣: https://clinicaltrials.gov/search?cond=%22Nevus%22&aggFilters=status:not%20rec
+  - 先天性血管瘤（给父母的）: https://kidshealth.org/en/parents/congenital-hemangioma.html
+  - 表皮黑色素细胞增多症: https://medlineplus.gov/ency/article/001472.htm
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 大型先天性色素痣：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/giant-congenital-melanocytic-nevus
+  - 了解血管瘤指南: https://ccakids.org/wp-content/uploads/2022/01/Hemangioma-guide_2018.pdf
+  - 血管瘤: https://medlineplus.gov/ency/article/001459.htm
+  - 血管瘤切除术系列: https://medlineplus.gov/ency/presentations/100114_1.htm
+  - 血管瘤: https://www.aocd.org/page/Hemangiomas?
+  - 婴儿血管瘤（给父母的）: https://kidshealth.org/en/parents/infantile-hemangioma.html
+  - 婴儿血管瘤：关于草莓婴儿胎记: https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Infantile-Hemangiomas-Baby-Birthmarks.aspx
+  - 克利夫兰-特鲁阿努瓦综合征: https://medlineplus.gov/ency/article/000150.htm
+  - 激光治疗色素痣: https://www.asds.net/skin-experts/skin-treatments/laser-light-therapy/laser-therapy-for-birthmarks
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 酒渣鼻斑: https://medlineplus.gov/ency/article/001475.htm
+  - 酒渣鼻斑: https://skinsight.com/skin-conditions/port-wine-stain/?Imiw9cApl=1
+  - 酒渣鼻斑: https://kidshealth.org/en/parents/port-wine-stains.html
+  - 胎记: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hemangioma%22%5Bmajr%3Anoexp%5D+OR+%22Nevus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红色色素痣: https://medlineplus.gov/ency/article/001440.htm
+  - 鲑鱼斑: https://skinsight.com/skin-conditions/salmon-patch/?Imiw9cApl=1
+  - 孔雀斑: https://medlineplus.gov/ency/article/001388.htm
+  - 血管瘤（婴儿血管瘤）: https://skinsight.com/skin-conditions/infantile-hemangioma/?Imiw9cApl=1
+  - 斯图尔-韦伯综合征: https://medlineplus.gov/ency/article/001426.htm
+  - 斯图尔-韦伯综合征: https://www.ninds.nih.gov/health-information/disorders/sturge-weber-syndrome
+  - 斯图尔-韦伯综合征: https://kidshealth.org/en/parents/sturge-weber-syndrome.html
+  - 血管病变激光治疗: https://skinsight.com/skin-conditions/laser-vascular-lesion-treatment/?Imiw9cApl=1
+  - LCMN（大型先天性黑色素细胞痣）是什么意思？: https://www.nevus.org/what-is-cmn
+  - 什么是血管瘤？: https://www.aao.org/eye-health/diseases/hemangioma
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/birthmarks.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

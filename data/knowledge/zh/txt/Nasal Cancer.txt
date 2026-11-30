@@ -1,0 +1,55 @@
+鼻腔癌
+===
+
+又称：鼻腔癌；鼻旁窦癌
+分类：癌症；耳鼻喉
+概要：鼻腔及副鼻窦癌较为罕见，但如果你是吸烟者，则风险较高。了解其他增加风险的因素
+
+你的鼻旁窦是一些围绕鼻腔的小空腔。它们的内壁覆盖着产生黏液的细胞，防止鼻腔干燥。鼻腔是位于鼻子后面的通道。当你呼吸时，空气会经过这个通道到达咽喉。
+
+鼻腔和鼻旁窦癌较为罕见。如果你有以下情况之一，风险会增加：
+
+• 男性且年龄超过40岁
+
+• 曝露于某些工作场所化学物质
+
+• 感染了人乳头瘤病毒（HPV）
+
+• 吸烟者
+
+早期可能没有症状，后期的症状可能会与感染相似。医生会通过影像学检查、带有光源的管状仪器观察鼻腔内部以及活检来诊断鼻腔癌。治疗选项包括手术、放疗和化疗。
+
+NIH：美国国家癌症研究所
+
+MeSH：鼻部肿瘤
+相关主题：
+  - 鼻部损伤和疾病 (https://medlineplus.gov/noseinjuriesanddisorders.html)
+参见：鼻旁窦癌；鼻窦癌
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 鼻腔及鼻窦癌治疗后: https://www.cancer.org/cancer/types/nasal-cavity-and-paranasal-sinus-cancer/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 克利夫兰医学中心: https://www.american-rhinologic.org/
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 鼻腔及鼻窦癌的原因、风险因素与预防: https://www.cancer.org/cancer/types/nasal-cavity-and-paranasal-sinus-cancer/causes-risks-prevention.html
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 鼻腔肿瘤: https://clinicaltrials.gov/search?cond=%22Nose+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 鼻窦肿瘤: https://clinicaltrials.gov/search?cond=%22Paranasal+Sinus+Neoplasms%22&aggFilters=status:not%20rec
+  - 嗅神经母细胞瘤: https://rarediseases.info.nih.gov/diseases/2197/esthesioneuroblastoma
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 鼻窦和鼻腔癌概要: https://www.cancer.gov/types/head-and-neck/patient/adult/paranasal-sinus-treatment-pdq#_1
+  - 鼻腔及鼻窦癌统计数据: https://www.cancer.org/cancer/types/nasal-cavity-and-paranasal-sinus-cancer/key-statistics.html
+  - 鼻腔及鼻窦癌分期: https://www.cancer.org/cancer/types/nasal-cavity-and-paranasal-sinus-cancer/detection-diagnosis-staging/staging.html
+  - 鼻腔和副鼻窦癌: https://www.cancer.org/cancer/types/nasal-cavity-and-paranasal-sinus-cancer.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 化疗引起的口腔并发症: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 鼻癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nose+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/nasalcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

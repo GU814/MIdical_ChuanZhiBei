@@ -1,0 +1,66 @@
+干细胞
+===
+
+分类：移植与捐献
+概要：有两种主要类型的干细胞：胚胎干细胞和成体干细胞。了解干细胞与其他身体细胞的三种不同之处
+
+干细胞是具有分化成多种不同类型细胞潜力的细胞，它们作为身体的修复系统发挥作用。干细胞主要有两种类型：胚胎干细胞和成体干细胞。
+
+干细胞与身体中的其他细胞有三种不同之处：
+
+• 它们可以在长时间内进行自我复制和更新
+
+• 它们未分化，因此不能在体内执行特定功能
+
+• 它们具有分化为特定类型细胞的潜力，如肌肉细胞、血细胞和脑细胞
+
+医生和科学家对干细胞充满兴趣，因为它们可能在许多健康和医学研究领域发挥作用。研究干细胞有助于解释诸如出生缺陷和癌症等严重疾病的成因。未来，干细胞或许可以用于制造治疗多种疾病的细胞和组织，例如帕金森病、阿尔茨海默病、脊髓损伤、心脏病、糖尿病和关节炎。
+
+NIH：美国国立卫生研究院（NIH）
+
+MeSH：干细胞移植；干细胞；血液干细胞移植；血液干细胞
+相关主题：
+  - 骨髓移植 (https://medlineplus.gov/bonemarrowtransplantation.html)
+参见：脐带血；干细胞移植
+
+参考文献：
+  - 关于干细胞治疗的9件事: https://www.aboutstemcells.org/info/nine-things-to-know-about-stem-cell-treatments
+  - 关于移植——血液干细胞: https://bloodstemcell.hrsa.gov/transplant-basics/about-transplantation
+  - 成为血液干细胞捐赠者: https://www.youtube.com/watch?v=mnTnkR7I0zk
+  - 血液与骨髓移植信息网络: https://bmtinfonet.org/
+  - 骨髓（干细胞）捐赠: https://medlineplus.gov/ency/patientinstructions/000839.htm
+  - ClinicalTrials.gov：造血干细胞移植: https://clinicaltrials.gov/search?intr=%22hematopoietic+stem+cell+transplantation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：造血干细胞: https://clinicaltrials.gov/search?cond=%22Hematopoietic+Stem+Cells%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：干细胞移植: https://clinicaltrials.gov/search?intr=%22Stem+Cell+Transplantation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：干细胞: https://clinicaltrials.gov/search?cond=%22Stem+Cells%22&aggFilters=status:not%20rec
+  - 脐带血检测与储存: https://medlineplus.gov/lab-tests/cord-blood-testing-and-banking/
+  - 骨髓和干细胞移植治疗的疾病: https://bmtinfonet.org/transplant-article/diseases-treated-transplant
+  - 采集外周血干细胞（PBSC）: https://www.nmdp.org/get-involved/join-the-registry/donate-pbsc
+  - 捐赠和移植统计数据: https://bloodstemcell.hrsa.gov/data/donation-and-transplantation-statistics
+  - 关注干细胞研究: https://www.ninds.nih.gov/current-research/focus-tools-topics/focus-stem-cell-research
+  - 进行血液干细胞或骨髓移植: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/process.html
+  - 移植物抗宿主病: https://medlineplus.gov/ency/article/001309.htm
+  - 干细胞简介: https://stemcells.nih.gov/info/basics
+  - 骨髓或血液干细胞移植后的生活: https://www.nmdp.org/patients/transplant-support/life-after-transplant
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - NIH 干细胞信息: https://stemcells.nih.gov/
+  - 移植计划——血液干细胞: https://bloodstemcell.hrsa.gov/transplant-basics/planning-transplant
+  - 公立脐带血银行及捐赠医院: https://www.nmdp.org/what-we-do/partnerships/global-transplant-network/cord-blood-banks-and-hospitals
+  - 干细胞: https://pubmed.ncbi.nlm.nih.gov/?term=%22Stem+Cells%22%5Bmajr%3Anoexp%5D+OR+%22Hematopoietic+Stem+Cells%22%5Bmajr%3Anoexp%5D+OR+%22Stem+Cell+Transplantation%22%5Bmajr%3Anoexp%5D+OR+%22Hematopoietic+Stem+Cell+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 干细胞词汇表: https://www.aboutstemcells.org/info/glossary
+  - 血液干细胞或骨髓移植的副作用: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/transplant-side-effects.html
+  - 干细胞移植（为父母）: https://kidshealth.org/en/parents/stem-cells.html
+  - 干细胞移植（为青少年）: https://kidshealth.org/en/teens/stem-cells.html
+  - 血液干细胞移植在癌症治疗中的应用: https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant
+  - 干细胞：它们是什么以及它们的作用: https://www.mayoclinic.org/tests-procedures/bone-marrow-transplant/in-depth/stem-cells/art-20048117?p=1
+  - 造血干细胞移植前的治疗步骤: https://www.nmdp.org/patients/transplant-support/preparing-for-transplant/treatment-before-transplant
+  - 干细胞类型: https://www.aboutstemcells.org/info/stem-cell-types
+  - 脐带血捐赠流程及常见问题: https://www.nmdp.org/get-involved/join-the-registry/donate-cord-blood/cord-blood-donation-process
+  - 什么是干细胞？: https://www.aboutstemcells.org/stem-cell-intro
+  - 什么是捐献干细胞或骨髓的感受？: https://www.cancer.org/cancer/treatment-types/stem-cell-transplant/donors.html
+  - 在考虑未证实的干细胞治疗前应询问什么？: https://www.aboutstemcells.org/info/what-should-i-ask-before-considering-an-unproven-stem-cell-treatment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/stemcells.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

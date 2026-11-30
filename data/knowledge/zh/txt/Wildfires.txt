@@ -1,0 +1,38 @@
+山火
+===
+
+又称：森林大火；野火
+分类：灾害
+概要：森林火灾极其危险。它们会迅速蔓延并摧毁房屋。烟雾可能影响你的健康。了解如何做好准备
+
+野火是在森林、草地或草原等自然区域失控燃烧的火灾。它们往往在未被察觉的情况下开始，迅速蔓延，会破坏自然资源、摧毁房屋，并威胁公众和消防员的安全。
+
+人类是引发大多数野火的主要原因。这可能是由于人们不小心管理好营火、焚烧垃圾或随意丢弃烟蒂等意外事故造成的。也有可能是故意纵火，称为纵火。闪电和熔岩也会引发野火。在干燥条件下，野火更为常见。强风会使野火蔓延得更快。
+
+如果你居住在受野火威胁的地区，虽然无法保证绝对安全，但你可以采取措施保护自己。你应该制定一个灾难计划。做好准备有助于减少恐惧、焦虑和损失。如果你确实经历了灾难，感到压力是正常的。你可能需要寻求帮助来找到应对的方法。
+
+美国联邦紧急事务管理局
+
+MeSH：山火
+
+参考文献：
+  - 美国国家空气质量信息系统（AirNow.gov）: https://www.airnow.gov/
+  - 避免野火损害：房主清单: https://www.fema.gov/pdf/hazard/wildfire/wdfrdam.pdf
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 火灾烟雾对身体的影响: https://www.cdc.gov/wildfires/risk-factors/index.html
+  - 国家火灾新闻——当前野火: https://www.nifc.gov/fire-information/nfn
+  - 应对野火: https://www.cdc.gov/wildfires/safety/index.html
+  - 防止儿童接触野火烟雾和灰烬: https://www.epa.gov/sites/default/files/2018-11/documents/protecting-children-from-wildfire-smoke-and-ash.pdf
+  - 山火: https://pubmed.ncbi.nlm.nih.gov/?term=%22Wildfires%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 野火后安全指南: https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-after-a-wildfire.html
+  - 野火与野火烟雾的安全指南: https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html
+  - 林火烟雾和灼热的眼睛：5种应对方法: https://www.aao.org/eye-health/tips-prevention/what-to-do-when-smoke-gets-in-your-eyes
+  - 山火: https://www.samhsa.gov/mental-health/disaster-preparedness/disaster-types/wildfires
+  - 山火: https://www.ready.gov/wildfires
+  - 野火对您的安全影响: https://www.cdc.gov/wildfires/about/index.html
+  - 火灾：家长需知: https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Wildfires-Information-for-Parents.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/wildfires.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,55 @@
+产后护理
+====
+
+又称：产后健康
+分类：女性；妊娠与生殖
+概要：产后护理对自我照顾非常重要。产后护理包括在宝宝出生后管理身体和情绪上的挑战
+
+带回家一个新生命是女性生活中最快乐的时刻之一。但这也带来了身体和情绪上的挑战。
+
+• 尽可能多休息。你可能会发现自己只能吃饭、睡觉并照顾宝宝。这完全没问题。在接下来的六周内，你可能会有间歇性的阴道出血，类似于月经期。
+
+• 你的双腿和双脚也可能肿胀，感到便秘，出现类似月经痛的症状。即使你不进行母乳喂养，乳头也可能流出乳汁，乳房可能感觉胀痛或不适。
+
+• 遵循医生关于接下来几周内可以进行的活动（如爬楼梯或散步）的建议。
+
+• 医生通常建议你在产后四到六周内避免性生活。
+
+除了身体上的变化，你可能会感到悲伤或有“产后忧郁”的感觉。如果你极度悲伤，无法照顾自己或宝宝，你可能患有严重的产后抑郁症。
+
+美国卫生与人类服务部妇女健康办公室
+
+MeSH：产褥期疾病；产后护理；产后期
+相关主题：
+  - 产后抑郁 (https://medlineplus.gov/postpartumdepression.html)
+参见：孕产妇健康
+
+参考文献：
+  - 产后 - 在医院: https://medlineplus.gov/ency/patientinstructions/000629.htm
+  - ClinicalTrials.gov: 产褥期护理: https://clinicaltrials.gov/search?cond=%22Postnatal+Care%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 产后期: https://clinicaltrials.gov/search?cond=%22Postpartum+Period%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 产褥期疾病: https://clinicaltrials.gov/search?cond=%22Puerperal+Disorders%22&aggFilters=status:not%20rec
+  - 会阴切开术后护理: https://medlineplus.gov/ency/patientinstructions/000483.htm
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 妊娠后运动: https://www.acog.org/womens-health/faqs/exercise-after-pregnancy
+  - 产后感染: https://www.merckmanuals.com/home/women-s-health-issues/postpartum-care/infections-after-childbirth
+  - 妊娠后减重: https://medlineplus.gov/ency/patientinstructions/000586.htm
+  - 乳腺炎: https://www.mayoclinic.org/diseases-conditions/mastitis/symptoms-causes/syc-20374829?p=1
+  - 产后避孕: https://www.acog.org/womens-health/faqs/postpartum-birth-control
+  - 孕妇及产后妇女: https://www.cdc.gov/hearher/pregnant-postpartum/
+  - 为孕妇或产后妇女提供支持: https://www.cdc.gov/hearher/caring/
+  - 产后护理: https://pubmed.ncbi.nlm.nih.gov/?term=%22Postnatal+Care%22%5Bmajr%3Anoexp%5D+OR+%22Puerperal+Disorders%22%5Bmajr%3Anoexp%5D+OR+%22Postpartum+Period%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于带宝宝回家您需要问医生的问题: https://medlineplus.gov/ency/patientinstructions/000949.htm
+  - 关于妊娠后护理您需要问医生的问题: https://medlineplus.gov/ency/patientinstructions/000961.htm
+  - 从分娩中恢复: https://womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth
+  - 从生产中恢复: https://kidshealth.org/en/parents/recovering-delivery.html
+  - 急性母体警告征兆的体征和症状: https://www.cdc.gov/hearher/maternal-warning-signs/
+  - 阴道分娩 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000628.htm
+  - 产后需注意的警告信号: https://www.marchofdimes.org/find-support/blog/warning-signs-to-look-after-having-baby-0
+  - 带宝宝回家后的身体变化：前6周: https://www.marchofdimes.org/find-support/topics/postpartum/your-body-after-baby-first-6-weeks
+  - 产后复查: https://www.marchofdimes.org/find-support/topics/postpartum/your-postpartum-checkups
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/postpartumcare.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

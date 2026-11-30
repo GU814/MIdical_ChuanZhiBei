@@ -1,0 +1,125 @@
+疫苗
+===
+
+又称：疫苗接种
+分类：感染；免疫系统
+概要：疫苗可以预防致命性疾病。遵循推荐的免疫接种计划以在生命各个阶段保护自己和他人
+
+疫苗是什么？
+
+疫苗是通过注射（针剂）、液体、药片或鼻喷雾等方式摄入体内的，用来教导你的免疫系统识别并防御有害病原体。例如，有针对以下疾病的疫苗：
+
+• 病毒，如流感病毒和新冠病毒
+
+• 细菌，包括破伤风、白喉和百日咳
+
+疫苗的类型有哪些？
+
+疫苗主要有几种类型：
+
+• 减毒活疫苗使用的是病原体的弱化形式。
+
+• 灭活疫苗使用的是被杀死的病原体。
+
+• 亚单位、重组、多糖和结合疫苗仅使用病原体的具体部分，如蛋白质、糖或外壳。
+
+• 类毒素疫苗使用的是病原体产生的毒素（有害产物）。
+
+• mRNA疫苗使用信使RNA，它为你的细胞提供指令，使其制造病原体的蛋白质（或蛋白质的一部分）。
+
+• 病毒载体疫苗使用遗传物质，它为你的细胞提供指令，使其制造病原体的蛋白质。这些疫苗还含有另一种无害病毒，帮助将遗传物质送入你的细胞。
+
+这些疫苗虽然作用机制不同，但都能引发免疫反应。免疫反应是你的身体对被视为外来或有害物质进行防御的方式。这些物质包括能导致疾病的病原体。
+
+免疫反应是如何发生的？
+
+免疫反应有多个步骤：
+
+• 当病原体入侵时，你的身体会视其为外来物。
+
+• 你的免疫系统帮助你抵抗病原体。
+
+• 你的免疫系统还会记住病原体。如果它再次入侵，你的免疫系统会攻击它。这种“记忆”保护你免受该病原体引起的疾病侵害。这种类型的保护称为免疫力。
+
+什么是免疫接种和疫苗？
+
+免疫接种是变得对某种疾病具有抵抗力的过程。但它也可以指通过接种疫苗来获得对疾病的抵抗力。
+
+为什么疫苗很重要？
+
+疫苗很重要，因为它们能保护你免受许多疾病的侵害。这些疾病可能非常严重。所以通过接种疫苗获得免疫力比患病后自然获得免疫力要安全。
+
+对于某些疫苗来说，接种疫苗实际上能给你提供比患病更好的免疫反应。
+
+但疫苗不仅能保护你自己，还能通过群体免疫来保护周围的人。
+
+什么是群体免疫？
+
+群体免疫，或称为 herd immunity，是指疫苗可以帮助保持社区健康的概念。
+
+通常，病原体可以在社区内迅速传播，使很多人患病。如果足够多的人生病，可能会导致疫情爆发。但当足够多的人接种了某种疾病的疫苗时，这种疾病就更难传播给其他人。这种保护方式意味着整个社区感染该疾病的可能性会降低。
+
+群体免疫特别重要的是对于不能接种某些疫苗的人群。例如，他们可能因为免疫系统较弱而无法接种疫苗。还有些人对某些疫苗成分过敏。新生儿则太小还不能接种某些疫苗。群体免疫可以帮助保护他们。
+
+疫苗安全吗？
+
+疫苗是安全的。它们必须经过广泛的安全部分测试和评估，才能在美国获得批准。
+
+什么是疫苗接种计划？
+
+疫苗或免疫接种计划列出了不同人群推荐接种哪些疫苗。它包括谁应该接种这些疫苗、需要接种多少剂以及何时接种。在美国，疾病控制与预防中心（CDC）会发布疫苗接种计划。
+
+儿童和成人都应该按照计划接种疫苗。遵循计划可以让他们在最恰当的时间获得对疾病的保护。
+
+MeSH：疫苗接种；疫苗接种；疫苗
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 新冠肺炎疫苗 (https://medlineplus.gov/covid19vaccines.html)
+  - 流感疫苗 (https://medlineplus.gov/flushot.html)
+  - 破伤风、白喉和百日咳疫苗 (https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html)
+  - 疫苗安全性 (https://medlineplus.gov/vaccinesafety.html)
+参见：成人免疫接种
+
+参考文献：
+  - （可预防疾病）图片库: https://www.vaccineinformation.org/photos/
+  - 成人接种疫苗的5个重要理由: https://www.cdc.gov/vaccines-adults/reasons/index.html
+  - 新疫苗即将保护您和您的家人免受今年冬季RSV的侵袭: https://magazine.medlineplus.gov/article/a-new-vaccine-is-here-to-protect-you-and-your-loved-ones-from-rsv-this-winter
+  - 不同年龄段成人的免疫接种时间表（补充更新于2024年6月27日）: https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html
+  - 抗体滴度血液检测: https://medlineplus.gov/ency/article/003333.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 儿童免疫接种：梅德琳Plus健康主题: https://medlineplus.gov/childhoodimmunization.html
+  - ClinicalTrials.gov：成人疫苗临床试验: https://clinicaltrials.gov/search?intr=vaccines&aggFilters=ages:adult%20older,status:not%20rec
+  - 疫苗短缺和延迟现状: https://www.cdc.gov/vaccines/hcp/vaccines-us/shortages-delays.html
+  - 解释疫苗如何起作用: https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html
+  - 接种疫苗保护您的健康（19至49岁成人）: https://odphp.health.gov/myhealthfinder/doctor-visits/vaccines-shots/get-vaccines-protect-your-health-adults-ages-19-49-years
+  - 糖尿病患者的免疫接种: https://medlineplus.gov/ency/patientinstructions/000331.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 全国疫苗计划: https://www.hhs.gov/vaccines/index.html
+  - 免疫系统概述: https://www.niaid.nih.gov/research/immune-system-overview
+  - 妊娠与接种疫苗: https://www.cdc.gov/vaccines-pregnancy/
+  - 疫苗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Immunization%22%5Bmajr%3Anoexp%5D+OR+%22Vaccination%22%5Bmajr%3Anoexp%5D+OR+%22Vaccines%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 成人接种疫苗禁忌症筛查清单: https://www.immunize.org/wp-content/uploads/catg.d/p4065.pdf
+  - 保持您的疫苗记录更新: https://www.cdc.gov/vaccines-adults/recommended-vaccines/keeping-vaccine-records-up-to-date.html
+  - 旅行健康：目的地: https://wwwnc.cdc.gov/travel/destinations/list
+  - 接种疫苗是预防麻疹的最佳保护措施: https://www.fda.gov/consumers/consumer-updates/vaccination-best-protection-against-measles
+  - 癌症患者接种疫苗和流感疫苗: https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment.html
+  - 疫苗接种与老年人: https://www.nia.nih.gov/health/immunizations-and-vaccines/vaccinations-and-older-adults
+  - 糖尿病成人疫苗接种: https://www.immunize.org/wp-content/uploads/catg.d/p4043.pdf
+  - 疫苗基础知识: https://www.cdc.gov/vaccines/basics/index.html
+  - 疫苗基础知识: https://www.cdc.gov/vaccines/basics/
+  - 疫苗基础知识: https://www.hhs.gov/immunization/basics/index.html
+  - 成人疫苗信息: https://www.cdc.gov/vaccines-adults/
+  - 妊娠前、妊娠中及妊娠后的疫苗接种建议: https://www.cdc.gov/vaccines-pregnancy/recommended-vaccines/index.html
+  - 疫苗安全性：MedlinePlus 健康主题: https://medlineplus.gov/vaccinesafety.html
+  - 疫苗: https://medlineplus.gov/ency/anatomyvideos/000137.htm
+  - 疫苗 - 免疫接种: https://medlineplus.gov/ency/article/002024.htm
+  - 接种疫苗与怀孕: https://mothertobaby.org/fact-sheets/vaccines-pregnancy/
+  - 按疾病分类的疫苗: https://www.cdc.gov/vaccines/hcp/by-disease/
+  - 疫苗保护社区: https://www.hhs.gov/immunization/basics/work/protection/index.html
+  - VaxView 接种覆盖率: https://www.cdc.gov/vaccines/data-reporting/
+  - 您应接种的疫苗: https://www.cdc.gov/vaccines-adults/recommended-vaccines/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vaccines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

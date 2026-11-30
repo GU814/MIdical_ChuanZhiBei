@@ -1,0 +1,71 @@
+上肢损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：上肢损伤和上肢疾病可能由神经问题、癌症、扭伤、脱位、肌腱炎以及关节炎等条件引起
+
+你身体中有206块骨头，其中3块在手臂上：肱骨、桡骨和尺骨。你的手臂还由肌肉、关节、肌腱和其他结缔组织构成。手臂的任何部位受伤都可能发生在运动、跌倒或事故中。
+
+手臂损伤的类型包括：
+
+• 肌腱炎和滑囊炎
+
+• 扭伤
+
+• 脱位
+
+• 骨折 (bone)
+
+• 神经障碍
+
+• 骨关节炎
+
+你可能会出现手、腕、肘或肩等部位的问题或受伤。
+
+MeSH：肱骨骨折；上肢损伤；尺骨骨折；桡骨骨折；上肢/生理病理学
+相关主题：
+  - 肘部损伤与疾病 (https://medlineplus.gov/elbowinjuriesanddisorders.html)
+  - 手部损伤和疾病 (https://medlineplus.gov/handinjuriesanddisorders.html)
+  - 肩部损伤和疾病 (https://medlineplus.gov/shoulderinjuriesanddisorders.html)
+  - 腕部损伤和疾病 (https://medlineplus.gov/wristinjuriesanddisorders.html)
+
+参考文献：
+  - 上臂CT扫描: https://medlineplus.gov/ency/article/007347.htm
+  - 上臂MRI扫描: https://medlineplus.gov/ency/article/007358.htm
+  - 上臂疼痛: https://www.mayoclinic.org/symptoms/arm-pain/basics/definition/SYM-20050870?p=1
+  - 上肢再植: https://www.assh.org/handcare/condition/hand-arm-finger-replantation
+  - 腋窝肿块: https://medlineplus.gov/ency/article/003099.htm
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 臂丛神经病变: https://medlineplus.gov/ency/article/001418.htm
+  - 新生儿臂丛神经损伤: https://medlineplus.gov/ency/article/001395.htm
+  - 骨折：上臂: https://www.mayoclinic.org/diseases-conditions/broken-arm/symptoms-causes/syc-20353260?p=1
+  - 手臂和上臂瘀伤: https://drive.google.com/file/d/1UzKb6mFdrt7N1T3IpP6N6U4S76Q50eAH/view
+  - 布尔格病: https://www.mayoclinic.org/diseases-conditions/buergers-disease/symptoms-causes/syc-20350658?p=1
+  - 持续性运动性间隔综合征: https://www.mayoclinic.org/diseases-conditions/chronic-exertional-compartment-syndrome/symptoms-causes/syc-20350830?p=1
+  - ClinicalTrials.gov: 上肢损伤: https://clinicaltrials.gov/search?cond=%22Arm+Injuries%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肱骨骨折: https://clinicaltrials.gov/search?cond=%22Humeral+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 尺骨骨折: https://clinicaltrials.gov/search?cond=%22Radius+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 桡骨骨折: https://clinicaltrials.gov/search?cond=%22Ulna+Fractures%22&aggFilters=status:not%20rec
+  - 桡骨远端骨折（腕部骨折）: https://www.orthoinfo.org/diseases--conditions/distal-radius-fractures-broken-wrist/
+  - 寻找手外科医生: https://www.assh.org/handcare/fahs
+  - 儿童前臂骨折: https://www.orthoinfo.org/diseases--conditions/forearm-fractures-in-children/
+  - 前臂X线检查（给父母的）: https://kidshealth.org/en/parents/xray-forearm.html
+  - 手腕/手臂问题: https://familydoctor.org/symptom/hand-wrist-arm-problems/
+  - Liebenberg 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/liebenberg-syndrome
+  - 淋巴水肿: https://www.mayoclinic.org/diseases-conditions/lymphedema/symptoms-causes/syc-20374682?p=1
+  - 上肢肌肉: https://training.seer.cancer.gov/anatomy/muscular/groups/upper.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 神经损伤: https://www.assh.org/handcare/condition/nerve-injury
+  - 上肢损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Humeral+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Ulna+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Arm%2Fphysiopathology%22%5Bmajr%3Anoexp%5D+OR+%22Radius+Fractures%22%5Bmajr%3Anoexp%5D+OR+%22Arm+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 尺骨骨折-术后护理: https://medlineplus.gov/ency/patientinstructions/000561.htm
+  - 尺神经功能障碍: https://medlineplus.gov/ency/article/000790.htm
+  - 骨骼肢体异常: https://medlineplus.gov/ency/article/003170.htm
+  - 肘部尺神经卡压（肘管综合征）: https://www.orthoinfo.org/diseases--conditions/ulnar-nerve-entrapment-at-the-elbow/
+  - 血管疾病: https://www.assh.org/handcare/condition/vascular-disease
+  - 沃尔夫-帕金森-怀特综合征: https://medlineplus.gov/ency/article/001221.htm
+  - 上臂X线检查（肱骨）（给父母的）: https://kidshealth.org/en/parents/xray-humerus.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/arminjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

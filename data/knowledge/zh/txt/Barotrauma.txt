@@ -1,0 +1,38 @@
+气压伤
+===
+
+分类：耳鼻喉；安全问题
+概要：气压或水压的变化可能导致身体损伤（巴罗创伤）。例如，海拔变化可能会导致耳朵疼痛
+
+耳压伤是指由于气压或水压变化导致身体受伤。其中一种常见情况发生在耳朵上。海拔高度的变化可能会引起耳朵疼痛。这种情况可能发生在乘飞机、驾车穿越山区或潜水时。潜水者还可能出现减压病，影响全身。
+
+耳压伤的常见症状包括：
+
+• 疼痛
+
+• 耳朵堵塞感
+
+• 听力下降
+
+• 头晕
+
+治疗耳压伤的方法包括嚼口香糖和打哈欠以缓解压力。一些药物如减充血剂也可能有所帮助。
+
+MeSH：气压伤
+
+参考文献：
+  - 飞机耳: https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701?p=1
+  - 气压伤: https://www.merckmanuals.com/home/injuries-and-poisoning/diving-and-compressed-air-injuries/barotrauma
+  - ClinicalTrials.gov：压耳症: https://clinicaltrials.gov/search?cond=%22Barotrauma%22&aggFilters=status:not%20rec
+  - 减压病: https://www.health.harvard.edu/a_to_z/decompression-sickness-a-to-z
+  - 高海拔时耳朵堵塞: https://medlineplus.gov/ency/article/002077.htm
+  - 耳压伤: https://medlineplus.gov/ency/article/001064.htm
+  - 耳朵与高海拔（压耳症）: https://www.enthealth.org/conditions/ears-and-altitude-barotrauma/
+  - 乘飞机与孩子的耳朵: https://kidshealth.org/en/parents/flying-ears.html
+  - 气压伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Barotrauma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 压耳症的识别与预防: https://dan.org/safety-prevention/diver-safety/divers-blog/recognizing-and-preventing-barotrauma/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/barotrauma.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

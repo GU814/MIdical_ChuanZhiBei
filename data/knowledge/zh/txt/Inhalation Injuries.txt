@@ -1,0 +1,58 @@
+吸入性损伤
+=====
+
+分类：肺与呼吸；损伤与创伤
+概要：有许多物质可以吸入并造成内部损伤，如烟雾和有毒气体。了解症状及治疗方法
+
+吸入性损伤是呼吸道和肺部的急性损伤。如果你吸入了有毒物质，如烟雾（来自火灾）、化学物质、颗粒污染物或气体，就可能发生吸入性损伤。吸入性损伤也可能由极端高温引起，这类损伤属于热损伤的一种。超过一半因火灾导致的死亡是由吸入性损伤引起的。
+
+吸入性损伤的症状取决于你吸入了什么物质，但通常包括：
+
+• 咳嗽和痰
+
+• 喉咙刺痛
+
+• 鼻窦发炎
+
+• 呼吸急促
+
+• 胸痛或胸闷
+
+• 头痛
+
+• 眼睛刺痛
+
+• 鼻子流涕
+
+如果你有慢性心脏病或肺病，吸入性损伤可能会使病情加重。
+
+为了做出诊断，医护人员可能会使用支气管镜检查你的气道并检查是否有损伤。其他可能的检查包括肺部影像学检查、血液检查和肺功能测试。
+
+如果你发生吸入性损伤，医护人员会确保你的气道没有阻塞。治疗通常采用氧气疗法，在某些情况下还会使用药物。一些患者可能需要使用呼吸机来呼吸。大多数人会好转，但有些人可能会有永久性的肺部或呼吸问题。吸烟者和严重受伤的人更容易出现永久性问题。
+
+你可以采取措施预防吸入性损伤：
+
+• 在家时，注意防火安全，包括预防火灾并制定火灾发生时的应对计划
+
+• 如果附近有野火烟雾或空气中颗粒污染物较多，尽量减少户外活动时间。尽可能保持室内空气清洁，关闭窗户并使用空气净化器。如果你有哮喘、其他肺病或心脏病，应遵循医护人员关于药物和呼吸管理的建议。
+
+• 在处理化学物质或气体时，请安全操作并使用防护装备
+
+MeSH：吸入性烧伤
+参见：吸入性烟雾损伤
+
+参考文献：
+  - 空气污染物: https://www.cdc.gov/air-quality/pollutants/
+  - 化学性肺炎: https://medlineplus.gov/ency/article/000143.htm
+  - 火灾烟雾对身体的影响: https://www.cdc.gov/wildfires/risk-factors/index.html
+  - 肺部问题与火山烟雾: https://medlineplus.gov/ency/article/007468.htm
+  - 颗粒物（PM）污染: https://www.epa.gov/pm-pollution
+  - 吸入性损伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Burns%2C+Inhalation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 呼吸机类型及使用: https://www.cdc.gov/niosh/ppe/respirators/index.html
+  - 吸入性烟雾损伤: https://www.merckmanuals.com/home/injuries-and-poisoning/burns/smoke-inhalation
+  - 火灾：家长需知: https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Wildfires-Information-for-Parents.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/inhalationinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

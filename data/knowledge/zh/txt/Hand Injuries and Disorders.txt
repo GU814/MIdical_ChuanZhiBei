@@ -1,0 +1,81 @@
+手部损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：了解如果你的手部出现问题如疼痛或僵硬可以做些什么。了解手部损伤和疾病
+
+无论你是多大年纪，从事什么职业，都在使用你的手。当它们出现问题时，你可能无法进行日常活动。
+
+手部问题包括：
+
+• 腕管综合征 - 神经在手腕处受压，常导致手指麻木
+
+• 造成骨折（骨裂）、韧带撕裂和脱位的损伤
+
+• 骨关节炎 - 磨损性关节炎，也可能引起畸形
+
+• 肌腱炎——肌腱的炎症
+
+• 指关节和拇指的各种障碍与损伤
+
+MeSH：手部损伤
+相关主题：
+  - 腕管综合征 (https://medlineplus.gov/carpaltunnelsyndrome.html)
+  - 肘部损伤与疾病 (https://medlineplus.gov/elbowinjuriesanddisorders.html)
+  - 指部损伤和疾病 (https://medlineplus.gov/fingerinjuriesanddisorders.html)
+  - 雷诺现象 (https://medlineplus.gov/raynaudphenomenon.html)
+  - 肩部损伤和疾病 (https://medlineplus.gov/shoulderinjuriesanddisorders.html)
+  - 腕部损伤和疾病 (https://medlineplus.gov/wristinjuriesanddisorders.html)
+
+参考文献：
+  - 上肢再植: https://www.assh.org/handcare/condition/hand-arm-finger-replantation
+  - 手部关节炎: https://www.orthoinfo.org/diseases--conditions/arthritis-of-the-hand/
+  - Baller-Gerold 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/baller-gerold-syndrome
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 臂丛神经病变: https://medlineplus.gov/ency/article/001418.htm
+  - 爪形手: https://medlineplus.gov/ency/article/003169.htm
+  - ClinicalTrials.gov：手部损伤: https://clinicaltrials.gov/search?cond=%22Hand+Injuries%22&aggFilters=status:not%20rec
+  - 手部冰冷: https://www.mayoclinic.org/symptoms/cold-hands/basics/definition/SYM-20050648?p=1
+  - 脱位：急救: https://www.mayoclinic.org/first-aid/first-aid-dislocation/basics/art-20056693?p=1
+  - 杜阿氏-辐射状射线综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/duane-radial-ray-syndrome
+  - 杜普伊特伦挛缩: https://medlineplus.gov/ency/article/001233.htm
+  - 端肢X线检查: https://medlineplus.gov/ency/article/003461.htm
+  - Feingold 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/feingold-syndrome
+  - 寻找手外科医生: https://www.assh.org/handcare/fahs
+  - 指尖损伤和截肢: https://www.orthoinfo.org/diseases--conditions/fingertip-injuries-and-amputations/
+  - 格雷格头颅多发性并指综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/greig-cephalopolysyndactyly-syndrome
+  - 手骨折后的护理: https://medlineplus.gov/ency/patientinstructions/000552.htm
+  - 手部骨折: https://www.orthoinfo.org/diseases--conditions/hand-fractures
+  - 手或足部肌肉痉挛: https://medlineplus.gov/ency/article/003194.htm
+  - 手部夹板 - 系列: https://medlineplus.gov/ency/presentations/100142_1.htm
+  - 手部X光检查: https://medlineplus.gov/ency/article/003811.htm
+  - 手足生殖器综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hand-foot-genital-syndrome
+  - 手腕/手臂问题: https://familydoctor.org/symptom/hand-wrist-arm-problems/
+  - 霍尔-奥拉姆综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/holt-oram-syndrome
+  - 手或足瘙痒: https://skinsight.com/disease-groups/itchy-hands-or-feet/?Imiw9cApl
+  - 音乐家扭转症: https://dystonia-foundation.org/types-of-dystonia/musicians-dystonia/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 手指和手指的神经损伤: https://www.orthoinfo.org/diseases--conditions/nerve-injuries/
+  - 神经损伤: https://www.assh.org/handcare/condition/nerve-injury
+  - 口面数字综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/oral-facial-digital-syndrome
+  - 手部疾病的概述: https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/overview-of-hand-disorders
+  - Pallister-Hall 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pallister-hall-syndrome
+  - 波兰综合症：MedlinePlus 基因: https://medlineplus.gov/genetics/condition/poland-syndrome
+  - 手部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hand+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 尺神经功能障碍: https://medlineplus.gov/ency/article/000790.htm
+  - RAPADILINO 综合症：梅林_plus_遗传学: https://medlineplus.gov/genetics/condition/rapadilino-syndrome/
+  - 单侧手掌横纹: https://medlineplus.gov/ency/article/003290.htm
+  - 蒂莫西综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/timothy-syndrome
+  - 城镇-布罗克斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/townes-brocks-syndrome/
+  - 震颤: https://medlineplus.gov/ency/article/003192.htm
+  - 尺神经功能障碍: https://medlineplus.gov/ency/article/000789.htm
+  - 血管疾病: https://www.assh.org/handcare/condition/vascular-disease
+  - 沃尔夫-帕金森-怀特综合征: https://medlineplus.gov/ency/article/001221.htm
+  - 什么是手外科医生？: https://www.orthoinfo.org/treatment/what-is-a-hand-surgeon/
+  - 为父母提供的手部X光检查（For Parents）: https://kidshealth.org/en/parents/xray-hand.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/handinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

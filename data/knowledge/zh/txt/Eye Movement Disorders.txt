@@ -1,0 +1,86 @@
+眼球运动障碍
+======
+
+分类：眼与视觉
+概要：了解眼球运动障碍，如斜视，即两只眼睛朝向不同方向；以及眼震，即快速眼球运动
+
+当你注视一个物体时，会用到几块肌肉来移动双眼以聚焦。如果肌肉有问题，眼睛就不能正常工作。
+
+眼运动障碍有很多种。其中两种常见的是：
+
+• 斜视 - 一种双眼不在同一方向对齐的障碍。这会导致“斜视”或“斗鸡眼”。
+
+• 眼震 - 快速、不受控制的眼球运动，有时称为“舞动眼”
+
+一些眼运动障碍是先天性的。其他则会随着时间发展，并可能与其他问题相关，比如受伤。治疗方法包括眼镜、遮盖疗法、眼肌锻炼和手术。对于大多数类型的眼震，目前没有根治方法。
+
+MeSH：眼球运动障碍
+参见：斜视；震颤麻痹；麻痹性斜视
+
+参考文献：
+  - 异常头部姿势: https://www.aapos.org/glossary/abnormal-head-position
+  - 关于杜阿氏综合征: https://www.genome.gov/Genetic-Disorders/Duane-Syndrome
+  - 调节内斜视: https://www.aapos.org/glossary/accommodative-esotropia
+  - 成人斜视（成人眼球偏斜）: https://www.aapos.org/patient/patient-resources/adult-strabismus-new
+  - 美国小儿眼科及斜视协会: https://www.aapos.org/home
+  - 眼部解剖结构: https://www.aapos.org/glossary/anatomy-of-the-eye
+  - 成人眼部手术麻醉: https://www.aapos.org/glossary/anesthesia-for-adults-having-eye-surgery
+  - 小脑性共济失调伴眼动不能：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ataxia-with-oculomotor-apraxia/
+  - 布朗综合征: https://www.aapos.org/glossary/brown-syndrome
+  - Nystagmus, Pathologic：临床试验信息 - MedlinePlus Genetics: https://clinicaltrials.gov/search?cond=%22Nystagmus,+Pathologic%22&aggFilters=status:not%20rec
+  - 脉络膜运动障碍：临床试验信息: https://clinicaltrials.gov/search?cond=%22Ocular+Motility+Disorders%22&aggFilters=status:not%20rec
+  - 斜视：临床试验信息: https://clinicaltrials.gov/search?cond=%22Strabismus%22&aggFilters=status:not%20rec
+  - 额外眶外肌纤维化：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-fibrosis-of-the-extraocular-muscles
+  - 共同凝视麻痹: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/conjugate-gaze-palsies
+  - 收敛不足: https://www.aapos.org/glossary/convergence-insufficiency
+  - 三颅神经病变: https://medlineplus.gov/ency/article/000698.htm
+  - 六颅神经病变: https://medlineplus.gov/ency/article/000690.htm
+  - 神经麻痹: https://www.aapos.org/glossary/cranial-nerve-palsy
+  - 散瞳滴眼液: https://www.aapos.org/glossary/dilating-eye-drops
+  - 分离垂直偏斜: https://www.aapos.org/glossary/dissociated-vertical-deviation
+  - 杜阿氏综合征: https://www.aapos.org/glossary/duane-syndrome
+  - 杜阿氏-辐射状射线综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/duane-radial-ray-syndrome
+  - 内斜视: https://www.aapos.org/glossary/esotropia
+  - 外斜视: https://www.aapos.org/glossary/exotropia
+  - 眼外肌功能检查: https://medlineplus.gov/ency/article/003397.htm
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 眼肌修复手术: https://medlineplus.gov/ency/article/002961.htm
+  - 眼肌修复手术后出院指导: https://medlineplus.gov/ency/patientinstructions/000111.htm
+  - 眼肌修复系列: https://medlineplus.gov/ency/presentations/100062_1.htm
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 寻找眼科医师: https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor
+  - 第四脑神经（上斜肌）麻痹: https://www.aapos.org/glossary/fourth-nerve-palsy
+  - 水平凝视麻痹伴进行性脊柱侧弯：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/horizontal-gaze-palsy-with-progressive-scoliosis
+  - 眼睛如何工作: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+  - 内直肌核外眼肌麻痹: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/internuclear-ophthalmoplegia
+  - 单纯型Duane后退综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isolated-duane-retraction-syndrome
+  - 单眼抬眉不足: https://aapos.org/glossary/monocular-elevation-deficiency
+  - 单一眼固定综合征（MFS）: https://aapos.org/glossary/monofixation-syndrome-mfs
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 震颤麻痹: https://www.aapos.org/glossary/nystagmus
+  - 震颤麻痹: https://medlineplus.gov/ency/article/003037.htm
+  - 震颤麻痹: https://www.aao.org/eye-health/diseases/what-is-nystagmus
+  - 眼球运动麻痹性 apraxia: https://www.aapos.org/glossary/oculomotor-apraxia
+  - 视网膜筛查: https://www.aapos.org/glossary/photoscreening
+  - 视觉训练: https://engage.aapos.org/glossary/prisms
+  - 渐进性外展肌麻痹：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/progressive-external-ophthalmoplegia
+  - 进行性上视束萎缩症（PSP）: https://www.ninds.nih.gov/health-information/disorders/progressive-supranuclear-palsy-psp
+  - 眼球运动障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ocular+Motility+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 第六脑神经麻痹: https://www.aapos.org/glossary/sixth-nerve-palsy
+  - 斜视: https://www.aapos.org/glossary/strabismus
+  - 斜视: https://medlineplus.gov/ency/article/001004.htm
+  - 斜视测量: https://www.aapos.org/glossary/strabismus-measurements
+  - 斜视手术: https://www.aapos.org/glossary/strabismus-surgery
+  - 核上性眼肌麻痹: https://medlineplus.gov/ency/article/001624.htm
+  - 第三脑神经麻痹: https://www.aapos.org/glossary/third-nerve-palsy
+  - 视频眼震图（VNG）: https://medlineplus.gov/lab-tests/videonystagmography-vng/
+  - 视力筛查: https://medlineplus.gov/lab-tests/vision-screening/
+  - 视觉训练: https://www.aapos.org/glossary/vision-therapy
+  - 成人斜视是什么？: https://www.aao.org/eye-health/diseases/what-is-strabismus
+  - 微血管颅神经麻痹是什么？: https://www.aao.org/eye-health/diseases/microvascular-cranial-nerve-palsy
+  - X连锁婴儿震颤性眼球震颤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/x-linked-infantile-nystagmus
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/eyemovementdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

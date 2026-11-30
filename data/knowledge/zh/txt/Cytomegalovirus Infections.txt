@@ -1,0 +1,44 @@
+巨细胞病毒感染
+=======
+
+又称：CMV
+分类：感染
+概要：巨细胞病毒（CMV）是一种全球广泛存在的病毒。大多数CMV感染者无需治疗。了解哪些人处于风险中及如何预防感染
+
+巨细胞病毒（CMV）是一种在全球范围内存在的病毒。它与引起水痘和传染性单核细胞增多症（mono）的病毒有关。据估计，到40岁时，美国约50%至80%的成年人曾感染过CMV。一旦CMV进入人体，就会终身存在。
+
+CMV主要通过接触体液传播。大多数感染CMV的人都不会生病，也不知道自己被感染。但在婴儿和免疫系统较弱的人中，病毒性感染可能会很严重。如果孕妇在怀孕期间感染了CMV，可能会将病毒传给胎儿。通常情况下，这些婴儿不会有健康问题。但有些婴儿可能会出现终身残疾。
+
+血液检查可以判断一个人是否曾感染过CMV。大多数感染CMV的人都不需要治疗。如果你的免疫系统较弱，医生可能会开抗病毒药物。良好的个人卫生习惯，包括正确的手部清洁，可能有助于预防感染。
+
+疾病控制与预防中心（CDC）
+
+MeSH：巨细胞病毒感染
+相关主题：
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+参见：巨细胞病毒感染
+
+参考文献：
+  - 关于巨细胞病毒: https://www.cdc.gov/cytomegalovirus/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 巨细胞病毒感染: https://clinicaltrials.gov/search?cond=%22Cytomegalovirus+Infections%22&aggFilters=status:not%20rec
+  - 巨细胞病毒 - 胃肠炎/结肠炎: https://medlineplus.gov/ency/article/000667.htm
+  - 巨细胞病毒血液检测: https://medlineplus.gov/ency/article/003546.htm
+  - 新生儿巨细胞病毒: https://www.cdc.gov/cytomegalovirus/congenital-infection/
+  - 巨细胞病毒肺炎: https://medlineplus.gov/ency/article/000664.htm
+  - 巨细胞病毒视网膜炎: https://medlineplus.gov/ency/article/000665.htm
+  - 先天性巨细胞病毒感染与听力损失: https://www.cdc.gov/cytomegalovirus/congenital-infection/hearing-loss.html
+  - 先天性巨细胞病毒: https://medlineplus.gov/ency/article/001343.htm
+  - 巨细胞病毒（CMV）与妊娠: https://mothertobaby.org/fact-sheets/cytomegalovirus-cmv-pregnancy/pdf/
+  - 巨细胞病毒（CMV）感染: https://www.mayoclinic.org/diseases-conditions/cmv/symptoms-causes/syc-20355358?p=1
+  - 巨细胞病毒（CMV）感染: https://medlineplus.gov/ency/article/000568.htm
+  - 巨细胞病毒（CMV）检测: https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/
+  - 巨细胞病毒（CMV）（为父母而设）: https://kidshealth.org/en/parents/cytomegalovirus.html
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 巨细胞病毒感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cytomegalovirus+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cytomegalovirusinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

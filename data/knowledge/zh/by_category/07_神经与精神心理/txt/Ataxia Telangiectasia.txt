@@ -1,0 +1,42 @@
+共济失调毛细血管扩张症
+===========
+
+分类：脑与神经；遗传与出生缺陷
+概要：遗传性共济失调-毛细血管扩张症（AT）是一种影响多个身体系统的遗传性疾病，包括神经系统和免疫系统
+
+共济失调毛细血管扩张症（A-T）是一种罕见的遗传性疾病。它影响神经系统、免疫系统和其他身体系统。症状通常在5岁前的儿童中出现，包括：
+
+• 共济失调 - 协调运动困难
+
+• 平衡差
+
+• 说话含糊不清
+
+• 皮肤和眼中的细小红色蜘蛛状血管扩张，称为毛细血管扩张症
+
+• 肺部感染
+
+• 发育迟缓，包括身体和性发育延迟
+
+患有A-T的人患糖尿病和癌症的风险较高，尤其是淋巴瘤和白血病。尽管它影响大脑，但A-T患者通常智力正常或高于常人。
+
+A-T目前没有治愈方法。治疗可能改善某些症状，包括增强免疫系统的注射、物理治疗和言语治疗以及高剂量维生素。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：共济失调毛细血管扩张症
+
+参考文献：
+  - 痉挛性共济失调- telangiectasia: https://medlineplus.gov/ency/article/001394.htm
+  - 共济失调毛细血管扩张症: https://www.ninds.nih.gov/health-information/disorders/ataxia-telangiectasia
+  - 痉挛性共济失调（针对家长）: https://kidshealth.org/en/parents/ataxia-telangiectasia.html
+  - 痉挛性共济失调：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ataxia-telangiectasia
+  - ClinicalTrials.gov: 痉挛性共济失调- telangiectasia: https://clinicaltrials.gov/search?cond=%22Ataxia+Telangiectasia%22&aggFilters=status:not%20rec
+  - 了解 A-T: https://atcp.org/learn-about-a-t/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 共济失调毛细血管扩张症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ataxia+Telangiectasia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ataxiatelangiectasia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

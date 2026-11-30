@@ -1,0 +1,60 @@
+肾囊肿
+===
+
+分类：肾脏与泌尿系统
+概要：多囊肾病（PKD）是肾囊肿增大肾脏并使其功能下降，最终导致肾衰竭。了解PKD的症状
+
+囊肿是一种充满液体的囊袋。你可能会随着年龄增长而出现简单的肾脏囊肿，它们通常是无害的。也有一些疾病会导致肾脏囊肿，其中一种是多囊肾病（PKD）。这种病具有遗传性。在PKD中，许多囊肿会在肾脏内生长。这会使肾脏增大并影响其功能。大约一半患有最常见类型PKD的人最终会发展为肾衰竭。PKD还会在身体其他部位，如肝脏，形成囊肿。
+
+最初往往没有症状。后来可能出现的症状包括：
+
+• 背部和腰部疼痛
+
+• 头痛
+
+• 尿液中带血
+
+医生通过影像学检查和家族史来诊断PKD。目前尚无根治方法。治疗可以缓解症状和并发症，包括药物治疗和生活方式的改变，如有肾衰竭则需要透析或肾脏移植。
+
+获得性囊性肾病（ACKD）发生在慢性肾病患者身上，尤其是那些正在接受透析的人。与PKD不同的是，患者的肾脏大小正常，囊肿不会在身体其他部位形成。ACKD通常没有症状。通常情况下，囊肿是无害的，不需要治疗。如果它们导致并发症，则治疗方法包括药物、排空囊肿或手术。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肾囊性疾病
+相关主题：
+  - 肾脏疾病 (https://medlineplus.gov/kidneydiseases.html)
+  - 肾衰竭 (https://medlineplus.gov/kidneyfailure.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 肾移植 (https://medlineplus.gov/kidneytransplantation.html)
+参见：肾囊性疾病；多囊肾病
+
+参考文献：
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 获得性肾囊肿病: https://www.niddk.nih.gov/health-information/kidney-disease/acquired-cystic-kidney-disease
+  - 遗传性多囊肾病: https://medlineplus.gov/ency/article/000465.htm
+  - 临床试验库：肾脏疾病，囊性: https://clinicaltrials.gov/search?cond=%22Kidney+Diseases,+Cystic%22&aggFilters=status:not%20rec
+  - 临床试验库：多囊肾病: https://clinicaltrials.gov/search?cond=%22Polycystic+Kidney+Diseases%22&aggFilters=status:not%20rec
+  - 肾囊肿: https://familydoctor.org/condition/kidney-cysts/
+  - 美国肾脏疾病统计数据: https://www.niddk.nih.gov/health-information/health-statistics/kidney-disease
+  - 肾脏检查：MedlinePlus 健康主题: https://medlineplus.gov/kidneytests.html
+  - 多囊肾病的生活: https://pkdcure.org/about-the-disease/living-with-pkd/
+  - Meckel 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/meckel-syndrome
+  - 肾髓质囊性病1型：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/medullary-cystic-kidney-disease-type-1/
+  - 肾盂囊肿: https://www.niddk.nih.gov/health-information/kidney-disease/children/medullary-sponge-kidney
+  - 多囊畸形肾: https://www.niddk.nih.gov/health-information/kidney-disease/children/multicystic-dysplastic-kidney
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 全国肾脏基金会: https://www.kidney.org/
+  - 肾小管间质性肾病：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/nephronophthisis/
+  - 多囊肾病: https://medlineplus.gov/ency/article/000502.htm
+  - 多囊肾病（PKD）: https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease
+  - 多囊肾病：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/polycystic-kidney-disease
+  - 肾囊肿: https://pubmed.ncbi.nlm.nih.gov/?term=%22Kidney+Diseases%2C+Cystic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾囊肿: https://www.radiologyinfo.org/en/info/renal-cyst
+  - 简单性肾囊肿: https://www.niddk.nih.gov/health-information/kidney-disease/simple-kidney-cysts
+  - 你的肾脏及其工作原理: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kidneycysts.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,63 @@
+幼儿健康
+====
+
+分类：儿童与青少年
+概要：本页将教你关于幼儿健康的知识。了解常见疾病的预警信号以及常规体检的预期结果
+
+大多数幼儿都会生病。父母很难判断病情的严重性。你可以学习识别常见的预警体征。最终，要相信自己的直觉。如果你对学步儿的情况感到担忧，应立即联系医护人员。
+
+定期体检对幼儿健康很重要。在这些体检中，幼儿会接种推荐的疫苗。常规检查和筛查有助于预防和治疗健康问题，同时监测他们的生长发育情况。
+
+MeSH：幼儿
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 幼儿发育 (https://medlineplus.gov/toddlerdevelopment.html)
+  - 幼儿营养 (https://medlineplus.gov/toddlernutrition.html)
+
+参考文献：
+  - AAP（美国儿科学会）儿童保健访视时间表: https://www.healthychildren.org/English/family-life/health-management/pages/Well-Child-Care-A-Check-Up-for-Success.aspx
+  - 低铁引起的贫血 - 婴儿和幼儿: https://medlineplus.gov/ency/article/007618.htm
+  - 抗生素不总是答案: https://www.cdc.gov/antibiotic-use/media/pdfs/Arent-Always-The-Answer-FS-508.pdf
+  - 婴幼儿睡前习惯: https://medlineplus.gov/ency/article/002392.htm
+  - 婴幼儿胸痛: https://familydoctor.org/symptom/chest-pain-in-infants-and-children/
+  - 常见儿童骨骼系统问题: https://kidshealth.org/en/parents/common-ortho.html
+  - 咳嗽（供家长参考）: https://kidshealth.org/en/parents/childs-cough.html
+  - 婴儿和儿童的排泄问题或便秘: https://familydoctor.org/symptom/elimination-problems-or-constipation-in-infants-and-children/
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 儿童健康快速统计资料: https://www.cdc.gov/nchs/fastats/child-health.htm
+  - 发热惊厥: https://www.ninds.nih.gov/health-information/disorders/febrile-seizures
+  - 婴幼儿喂养问题: https://familydoctor.org/symptom/feeding-problems-in-infants-and-children/
+  - 儿童高热: https://kidshealth.org/en/parents/fever.html
+  - 婴幼儿和儿童发热: https://familydoctor.org/symptom/fever-in-infants-and-children/
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 如何从医生的就诊中获益: https://kidshealth.org/en/parents/talk-doctor.html
+  - 婴幼儿和儿童听力测试: https://kidshealth.org/en/parents/hear.html
+  - 如何给儿童服药: https://familydoctor.org/how-to-give-your-child-medicine/
+  - 如何测量直肠温度: https://kidshealth.org/en/parents/rectal-temperature.html
+  - 如何测量腋下（腋窝）温度: https://kidshealth.org/en/parents/axillary-temperature.html
+  - 如何测量口腔温度: https://kidshealth.org/en/parents/oral-temperature.html
+  - 儿童养育：培养健康的孩子: https://www.cdc.gov/parents/infants/healthy-children.html
+  - 进步性足内翻: https://kidshealth.org/en/parents/gait.html
+  - 嵌套症（儿童）: https://medlineplus.gov/ency/article/000958.htm
+  - 儿童和睡眠（供家长参考）: https://kidshealth.org/en/parents/sleep.html
+  - 儿童健康: https://kidshealth.org/
+  - 1至2岁幼儿的医疗护理: https://kidshealth.org/en/parents/med12yr.html
+  - 2至3岁幼儿的医疗护理: https://kidshealth.org/en/parents/medical-care-2-3.html
+  - 婴幼儿和儿童口腔问题: https://familydoctor.org/symptom/mouth-problems-in-infants-and-children/
+  - 婴幼儿和儿童恶心与呕吐: https://familydoctor.org/symptom/nausea-and-vomiting-in-infants-and-children/
+  - 足外翻: https://kidshealth.org/en/parents/out-toeing.html
+  - 幼儿健康: https://pubmed.ncbi.nlm.nih.gov/?term=Child%2C+Preschool+%5Bmajr%5D+AND+english%5Bla%5D+AND+%22last+5+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 儿童反复感染: https://familydoctor.org/condition/repeated-infections-in-children/
+  - 测量孩子的体温: https://kidshealth.org/en/parents/take-temperature.html
+  - 幼儿营养：MedlinePlus 健康主题: https://medlineplus.gov/toddlernutrition.html
+  - 趾行步态: https://kidshealth.org/en/parents/toe-walking.html
+  - 治疗呕吐：孩子呕吐时应采取的措施: https://www.healthychildren.org/English/health-issues/conditions/abdominal/pages/Treating-Vomiting.aspx
+  - 当您的孩子在儿科重症监护病房时: https://kidshealth.org/en/parents/picu.html
+  - 您的宝宝与流感: https://medlineplus.gov/ency/article/007444.htm
+  - 您孩子的第一次疫苗接种：您需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/multi.pdf
+  - 青少年危险行为监测系统: https://kidshealth.org/en/parents/vision.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/toddlerhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

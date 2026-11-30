@@ -1,0 +1,44 @@
+医疗器械安全
+======
+
+分类：安全问题
+概要：医疗器械可以诊断、治疗、预防或治愈某些疾病。了解如何安全使用医疗器械非常重要。了解更多
+
+医疗器械是指用于诊断、治疗或预防疾病的产品，它们从简单的血糖仪到复杂的呼吸机不等。你可能在家里或工作中使用它们，也可能需要在医院使用。
+
+安全使用医疗器械：
+
+• 了解你的设备如何工作。将说明书放在手边
+
+• 理解并正确应对设备报警
+
+• 出现紧急情况时要有备用计划和物资
+
+• 保留紧急联系电话并在需要时更新
+
+• 教育家人和护理人员了解你的设备
+
+食品和药物管理局
+
+MeSH：设备安全
+相关主题：
+  - 药物安全 (https://medlineplus.gov/drugsafety.html)
+参见：设备安全
+
+参考文献：
+  - 家庭护理医疗设备手册：检查清单: https://www.fda.gov/medical-devices/home-health-and-consumer-devices/brochure-home-healthcare-medical-devices-checklist
+  - ClinicalTrials.gov：设备和供应品: https://clinicaltrials.gov/search?cond=%22Equipment+and+Supplies%22&aggFilters=status:not%20rec
+  - 食品和药物管理局: https://www.fda.gov/
+  - 全身 CT 扫描：你需要了解的: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/full-body-ct-scans-what-you-need-know
+  - 处理锐器和针头: https://medlineplus.gov/ency/patientinstructions/000444.htm
+  - 医疗器械安全: https://www.fda.gov/medical-devices/medical-device-safety
+  - 医疗器械安全行动计划：保护患者，促进公共卫生: https://www.fda.gov/about-fda/cdrh-reports/medical-device-safety-action-plan-protecting-patients-promoting-public-health
+  - 医疗器械安全信息通报: https://www.fda.gov/medical-devices/medical-device-safety/safety-communications
+  - MedWatch: 美国食品药品监督管理局安全性信息及不良事件报告项目: https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program
+  - 医疗器械安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Equipment+Safety%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 家庭、工作和旅行中安全使用锐器（针头和注射器）: https://www.fda.gov/medical-devices/consumer-products/safely-using-sharps-needles-and-syringes-home-work-and-travel
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicaldevicesafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

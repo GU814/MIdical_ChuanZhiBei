@@ -1,0 +1,53 @@
+精神分裂症
+=====
+
+分类：心理健康与行为
+概要：精神分裂症是一种严重的脑部疾病，可能包括听到不存在的声音和认为他人试图伤害自己
+
+精神分裂症是一种严重的脑部疾病。患者可能会听到不存在的声音，认为他人在试图伤害他们。有时他们在说话时会显得不合逻辑。这种障碍使他们难以维持工作或照顾自己。
+
+精神分裂症的症状通常在16至30岁之间开始。男性往往比女性更早出现症状。45岁以后很少发病。精神分裂症有三种类型的症状：
+
+• 精神病性症状扭曲了患者的思维。这包括幻觉（听到或看到不存在的事物）、妄想（不真实的信念）、组织思想困难以及奇怪的行为。
+
+• “阴性”症状使情绪表达和正常功能变得困难。患者可能会显得抑郁和退缩。
+
+• 认知症状影响思维过程。这包括使用信息、做决定和集中注意力的困难。
+
+目前尚不清楚精神分裂症的确切病因。基因、环境和脑化学因素可能都起着作用。
+
+没有根治的方法。药物可以帮助控制许多症状。你可能需要尝试不同的药物以找到最适合的一种。你应该按照医生的建议长期服用药物。额外的治疗方法可以帮助你日常应对疾病，包括心理治疗、家庭教育、康复和技能培训。
+
+NIH：美国国家精神卫生研究所
+
+MeSH：精神分裂症
+
+参考文献：
+  - 脑刺激疗法: https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies
+  - ClinicalTrials.gov: 精神分裂症: https://clinicaltrials.gov/search?cond=%22Schizophrenia%22&aggFilters=status:not%20rec
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 幻觉: https://medlineplus.gov/ency/article/003258.htm
+  - 心理疾病援助: https://www.nimh.nih.gov/health/find-help
+  - 严重精神疾病患者的生活管理: https://www.samhsa.gov/mental-health/serious-mental-illness/managing-life
+  - 心理健康药物: https://www.nimh.nih.gov/health/topics/mental-health-medications
+  - 心理健康提供者：寻找建议: https://www.mayoclinic.org/diseases-conditions/mental-illness/in-depth/mental-health-providers/art-20045530?p=1
+  - 精神状态测试: https://medlineplus.gov/ency/article/003326.htm
+  - 美国精神卫生协会: https://www.nami.org/
+  - 美国国家精神卫生研究所: https://www.nimh.nih.gov/
+  - 精神分裂症与精神病测试: https://screening.mhanational.org/screening-tools/psychosis/
+  - 心理治疗: https://www.nimh.nih.gov/health/topics/psychotherapies
+  - 精神分裂症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Schizophrenia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 精神分裂情感性障碍: https://medlineplus.gov/ency/article/000930.htm
+  - 精神分裂情感性障碍: https://www.mayoclinic.org/diseases-conditions/schizoaffective-disorder/symptoms-causes/syc-20354504?p=1
+  - 精神分裂症: https://medlineplus.gov/ency/article/000928.htm
+  - 精神分裂症: https://www.nimh.nih.gov/health/publications/schizophrenia
+  - 精神分裂症: https://www.psychiatry.org/patients-families/schizophrenia
+  - 精神分裂症: https://www.nami.org/About-Mental-Illness/Mental-Health-Conditions/Schizophrenia/
+  - 儿童、青少年和年轻成人精神分裂症: https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/Schizophrenia.aspx
+  - 精神分裂症：梅林戴尔基因网: https://medlineplus.gov/genetics/condition/schizophrenia
+  - 了解妄想: https://www.nimh.nih.gov/health/publications/understanding-psychosis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/schizophrenia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

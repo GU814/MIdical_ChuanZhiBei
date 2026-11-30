@@ -1,0 +1,106 @@
+脊髓性肌萎缩症
+=======
+
+又称：SMA 脊肌萎缩症
+分类：脑与神经；遗传与出生缺陷
+概要：脊肌萎缩症（SMA）会攻击脊髓中的神经细胞，削弱随意肌。了解更多关于遗传、类型以及可能的治疗方法的信息
+
+脊髓性肌萎缩症（SMA）是什么？
+
+脊髓性肌萎缩症（SMA）是一组遗传性疾病，会损害和杀死运动神经元。运动神经元是一种位于脊髓和大脑下部的神经细胞，控制手臂、腿部、面部、胸部、咽喉和舌头的运动。
+
+随着运动神经元死亡，肌肉开始变弱并萎缩（逐渐消失）。随着时间推移，肌肉损伤会加重，并可能影响说话、行走、吞咽和呼吸。
+
+脊髓性肌萎缩症（SMA）有哪些类型及其症状？
+
+SMA有不同的类型，这些类型根据疾病严重程度及症状出现的时间进行分类：
+
+• 1型又称Werdnig-Hoffman病或婴儿型起病的SMA。这是最严重的类型，也是最常见的类型。患有此类型的婴儿通常在6个月大之前就会表现出疾病的体征。在更严重的情况下，体征可能在出生前或出生后不久就出现（0型或1A型）。这些婴儿可能会有吞咽和呼吸困难，并且活动量较少。他们通常会有慢性肌肉或肌腱缩短（称为挛缩）。他们通常无法在没有帮助的情况下坐起来。未经治疗，许多患有此类型的孩子会在2岁之前死亡。
+
+• 2型是中度至重度SMA。通常在6至18个月大时被首次注意到。大多数患有此类型的孩子可以不依靠支撑物坐着，但不能站立或行走。他们也可能有呼吸困难。他们通常可以活到青少年或年轻成年期。
+
+• 3型又称Kugelberg-Welander病。这是影响儿童的最轻微类型。该疾病的体征通常在18个月大之后出现。患有此类型的孩子可以自己走路，但可能有跑步、从椅子上站起来或爬楼梯的困难。他们还可能出现脊柱侧弯（脊柱弯曲）、挛缩和呼吸道感染。经过治疗，大多数患有此类型的孩子将拥有正常的寿命。
+
+• 四型较为罕见且通常症状较轻。它通常在21岁以后才会出现症状。症状包括轻度到中度的腿部肌肉无力、震颤以及轻微的呼吸问题。这些症状会随着时间逐渐恶化。患有此类型SMA的人通常可以拥有正常的寿命。
+
+脊髓性肌萎缩症（SMA）的病因是什么？
+
+大多数类型的SMA是由SMN1基因的变化引起的。该基因负责产生运动神经元所需的蛋白质，以维持其健康和功能。但当SMN1基因的一部分缺失或异常时，就不会有足够的蛋白质供给运动神经元。这会导致运动神经元死亡。
+
+通常情况下，人们有两个SMN1基因拷贝，一个来自父亲，一个来自母亲。SMA通常只会在两个基因拷贝都发生基因变化时才会出现。如果只有一个基因拷贝发生了变化，通常不会有任何症状，但这个基因可能会遗传给下一代。
+
+一些较为罕见的SMA类型可能由其他基因的变化引起。
+
+如何诊断脊髓性肌萎缩症（SMA）？
+
+医护人员会使用多种工具来诊断SMA：
+
+• 体格检查
+
+• 医疗史，包括询问家族病史
+
+• 基因检测以检查导致SMA的基因变化
+
+• 如果未发现基因变化，可能会进行电生理检查（如肌电图和神经传导研究）以及肌肉活检
+
+有SMA家族史的父母可能希望进行产前检测，以检查胎儿是否携带SMN1基因变化。羊水穿刺或在某些情况下进行绒毛取样（CVS）以获取测试样本。
+
+在一些州，SMA的基因检测是新生儿筛查的一部分。
+
+脊髓性肌萎缩症（SMA）的治疗方法有哪些？
+
+目前尚无治愈SMA的方法。治疗可以缓解症状并预防并发症。可能包括：
+
+• 药物帮助身体产生更多运动神经元所需的蛋白质
+
+• 2岁以下儿童的基因疗法
+
+• 物理治疗、职业治疗和康复疗法有助于改善姿势和关节的活动度。这些疗法也可能改善血液循环，减缓肌肉无力和萎缩。一些人可能还需要针对说话、咀嚼和吞咽困难的治疗。
+
+• 辅助设备如支撑物或矫形器、语音合成器和轮椅，帮助人们保持更多的独立性
+
+• 良好的营养和均衡饮食有助于维持体重和体能。一些人可能需要鼻饲管以获取所需的营养。
+
+• 对颈部、咽喉和胸部肌肉无力的人提供呼吸支持。支持措施可能包括白天帮助呼吸的设备以及夜间预防睡眠呼吸暂停的装置。一些人可能需要使用呼吸机。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：脊髓性肌萎缩
+相关主题：
+  - 肌营养不良症 (https://medlineplus.gov/musculardystrophy.html)
+  - 神经肌肉疾病 (https://medlineplus.gov/neuromusculardisorders.html)
+参见：SMA 脊肌萎缩症
+
+参考文献：
+  - 关于脊肌萎缩症（SMA）：常见问题解答: https://smafoundation.org/about-sma/faq/
+  - ClinicalTrials.gov：脊肌萎缩症相关肌肉萎缩: https://clinicaltrials.gov/search?cond=%22Muscular+Atrophy,+Spinal%22&aggFilters=status:not%20rec
+  - 描述脊肌萎缩症: https://www.curesma.org/describing-sma/
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 遗传学: https://www.curesma.org/genetics/
+  - 凯尼迪病的症状: https://kennedysdisease.org/living-with-kd/what-is-kennedys-disease/symptoms.html
+  - 了解脊肌萎缩症: https://www.genome.gov/Genetic-Disorders/Spinal-Muscular-Atrophy
+  - 医疗问题：呼吸风险与护理: https://www.curesma.org/breathing/
+  - 医疗问题：骨骼肌肉系统: https://www.curesma.org/musculoskeletal/
+  - 医疗问题：营养: https://www.curesma.org/nutrition/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 新生儿筛查脊肌萎缩症（SMA）: https://www.curesma.org/newborn-screening-for-sma/
+  - 脊髓性肌萎缩症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Muscular+Atrophy%2C+Spinal%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脊肌萎缩症：婴儿和儿童: https://www.curesma.org/infants-and-children/
+  - 脊肌萎缩症：检测与诊断: https://www.curesma.org/testing-diagnosis/
+  - SMArt Moves：早期行动: https://smartmoves.curesma.org/early-action/
+  - SMArt Moves：早期治疗: https://smartmoves.curesma.org/early-treatment/
+  - 脊髓和延髓肌肉萎缩：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spinal-and-bulbar-muscular-atrophy
+  - 脊肌萎缩症: https://medlineplus.gov/ency/article/000996.htm
+  - 脊髓性肌萎缩症: https://www.ninds.nih.gov/health-information/disorders/spinal-muscular-atrophy
+  - 脊肌萎缩症（SMA）: https://kidshealth.org/en/parents/sma.html
+  - 脊肌萎缩症（SMA）: https://www.mda.org/sites/default/files/2020/11/MDA_SMA_Fact_Sheet_Nov_2020.pdf
+  - 以下肢为主的脊肌萎缩症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy-with-lower-extremity-predominance
+  - 脊髓性肌萎缩伴进行性肌阵挛癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy-with-progressive-myoclonic-epilepsy
+  - 脊肌萎缩症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spinal-muscular-atrophy
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - X连锁婴儿型脊肌萎缩症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/x-linked-infantile-spinal-muscular-atrophy
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/spinalmuscularatrophy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

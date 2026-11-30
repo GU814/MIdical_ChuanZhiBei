@@ -1,0 +1,65 @@
+椎管狭窄
+====
+
+分类：骨骼、关节与肌肉
+概要：脊柱狭窄会导致脊柱内发生狭窄，从而对神经和脊髓造成压迫。这可能导致疼痛、麻木和足部问题
+
+你的脊柱保护着脊髓，让你能够站立和弯曲。椎管狭窄会导致脊柱变窄。这种狭窄会对神经和脊髓产生压力，并可能引起疼痛。
+
+椎管狭窄主要发生在50岁以上的人群中。脊柱受伤或脊柱管径狭窄的年轻人群也存在风险。关节炎和脊柱侧弯等疾病也会导致椎管狭窄。症状可能会逐渐出现，也可能完全不出现。它们包括：
+
+• 颈部或背部疼痛
+
+• 上肢或下肢麻木、无力、抽筋或疼痛
+
+• 下肢放射痛
+
+• 足部问题
+
+医生会通过体格检查和影像学检查来诊断椎管狭窄。治疗方法包括药物治疗、物理治疗、使用支具和手术。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：椎管狭窄
+相关主题：
+  - 背痛 (https://medlineplus.gov/backpain.html)
+  - 脊柱损伤和疾病 (https://medlineplus.gov/spineinjuriesanddisorders.html)
+
+参考文献：
+  - 脊柱解剖: https://www.spine.org/KnowYourBack/Resources/Anatomy-Spine
+  - 关节炎基金会: 地区办事处目录: https://www.arthritis.org/local-offices/
+  - 背部手术：何时是个好主意？: https://www.mayoclinic.org/diseases-conditions/back-pain/in-depth/back-surgery/art-20048274?p=1
+  - 马尾综合征: https://www.orthoinfo.org/diseases--conditions/cauda-equina-syndrome
+  - 颈椎成形术: https://www.spine.org/KnowYourBack/Treatments/Surgical-Options/Cervical-Laminoplasty
+  - 颈椎狭窄、脊髓病和神经根病: https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Cervical-Stenosis-Myelopathy-and-Radiculopathy
+  - ClinicalTrials.gov：椎管狭窄: https://clinicaltrials.gov/search?cond=%22Spinal+Stenosis%22&aggFilters=status:not%20rec
+  - 脊柱 CT 扫描: https://www.radiologyinfo.org/en/info/spinect
+  - 定义: https://www.spine.org/KnowYourBack/Resources/Definitions
+  - 硬膜外注射: https://www.radiologyinfo.org/en/info/epidural
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 寻找您附近的物理治疗师: https://www.choosept.com/find-a-pt
+  - 椎板切开术: https://medlineplus.gov/ency/article/007390.htm
+  - 椎间孔扩大术: https://medlineplus.gov/ency/article/007389.htm
+  - 椎间孔扩大术: https://www.mayoclinic.org/tests-procedures/laminectomy/about/pac-20394533?p=1
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 腰椎脊柱手术系列: https://medlineplus.gov/ency/presentations/100119_1.htm
+  - 腰椎 CT 扫描: https://medlineplus.gov/ency/article/007350.htm
+  - 神经造影术: https://medlineplus.gov/lab-tests/myelography/
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 椎管狭窄: https://pubmed.ncbi.nlm.nih.gov/?term=%22Spinal+Stenosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问您的外科医生关于脊柱手术的问题: https://medlineplus.gov/ency/patientinstructions/000971.htm
+  - 风湿科医生目录: https://my.rheumatology.org/rheumatology-provider-directory
+  - 脊柱融合: https://medlineplus.gov/ency/article/002968.htm
+  - 脊柱融合 - 系列: https://medlineplus.gov/ency/presentations/100121_1.htm
+  - 椎管狭窄: https://rheumatology.org/patients/spinal-stenosis
+  - 椎管狭窄: https://www.mayoclinic.org/diseases-conditions/spinal-stenosis/symptoms-causes/syc-20352961?p=1
+  - 椎管狭窄: https://www.niams.nih.gov/health-topics/spinal-stenosis
+  - 椎管狭窄: https://medlineplus.gov/ency/article/000441.htm
+  - 颈部脊柱手术系列: https://medlineplus.gov/ency/presentations/100133_1.htm
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 脊柱手术出院指导: https://medlineplus.gov/ency/patientinstructions/000313.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/spinalstenosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

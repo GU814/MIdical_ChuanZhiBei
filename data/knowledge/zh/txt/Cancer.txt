@@ -1,0 +1,227 @@
+癌症
+===
+
+又称：恶性肿瘤；肿瘤；新生物；疱疹溃疡
+分类：癌症
+概要：如果你或你所爱的人被诊断出患有癌症，请了解诊断、治疗、风险因素、应对策略及其他相关信息
+
+什么是癌症？
+
+癌症不只是一个疾病，而是一类疾病。癌症始于你的细胞，这些细胞是身体的构建块。通常情况下，当身体需要时会形成新的细胞来替换死亡的细胞。有时这个过程会出错。即使不需要，也会生长新的细胞；而旧的细胞不会在应该的时候死亡。这些多余的细胞可以形成一个称为肿瘤的肿块。
+
+肿瘤可以是良性或恶性。良性肿瘤不是癌症，而恶性肿瘤则是。恶性肿瘤中的细胞可以侵犯附近的组织，并且还可以脱离并扩散到身体的其他部位。癌症从一个部位转移到另一个部位的过程称为转移。症状和治疗方法取决于癌症的类型及其发展程度。
+
+癌症有哪些类型？
+
+有超过100种不同的癌症类型。癌症几乎可以在你身体的任何部位开始。大多数癌症根据它们开始的位置来命名。例如，肺癌始于肺部，乳腺癌始于乳腺。
+
+癌症也可能根据形成它的细胞类型来描述，如如果癌症起源于骨骼和软组织，则称为肉瘤。癌变中最常见的是癌。它是由上皮细胞形成的，这些细胞覆盖着你身体的内外表面。
+
+癌症是如何发展的？
+
+癌症是一种遗传性疾病。这意味着基因的变化导致了癌症的发生。基因变化也被称为基因变异或突变。基因是你细胞中的DNA部分，由你的父母遗传而来。然而，并非所有癌症都是由从父母那里遗传的基因引起的。
+
+你一生中可能会发生基因变化，这些变化会影响细胞的功能。通常情况下，身体会在癌变之前清除受损的细胞，但这种能力会随着年龄的增长而下降。其他可能影响你患癌风险的因素包括：
+
+• 日光紫外线（UV）辐射暴露
+
+• 吸烟
+
+• 饮食
+
+• 身体活动不足
+
+癌症的症状有哪些？
+
+癌症的症状取决于癌症的类型。例如，癌症可能引起的症状包括：
+
+• 乳房中的肿块
+
+• 尿液（尿）或粪便（大便）中带血
+
+• 无缘无故的出血或瘀伤
+
+• 不愈合的溃疡
+
+• 吞咽困难
+
+• 新出现的痣或现有痣的变化
+
+癌症可能会引起各种症状，但通常不会引起疼痛。不要等到出现疼痛才去看医护人员。如果你的症状几周内没有好转，应去看医护人员。
+
+如何诊断癌症？
+
+没有一种单一的检查可以确诊癌症。医生会根据你的症状来决定需要做哪些检查。医生可能会：
+
+• 询问你的病史
+
+• 询问你的家族病史，包括有癌症病史的亲属
+
+• 进行体格检查
+
+• 进行筛查检查，如乳腺X线摄影、结肠镜检查或巴氏涂片检查
+
+• 让你做血液检查或影像学检查
+
+为了确定你是否患有癌症，医生可能会让你做活检。活检是取出并检查身体组织、细胞或体液的程序。
+
+癌症的治疗方法有哪些？
+
+治疗方式取决于癌症的类型和病情的严重程度。大多数治疗计划可能包括手术、放疗和/或化疗。有些治疗可能涉及激素疗法、免疫疗法或其他类型的生物疗法，或者干细胞移植。
+
+癌症可以预防吗？
+
+通常无法确切知道为什么某些人会得癌症而另一些人不会。有些因素是无法控制的，可能会增加或减少你患癌的风险，例如遗传特定基因或年龄。但一些生活方式习惯可能会增加某些类型癌症的风险。应避免或减少以下生活习惯：
+
+• 吸烟和使用烟草
+
+• 过度暴露在阳光下
+
+• 饮酒过量
+
+• 缺乏身体活动
+
+• 肥胖
+
+NIH：美国国家癌症研究所
+
+MeSH：新生物
+相关主题：
+  - 癌症替代疗法 (https://medlineplus.gov/canceralternativetherapies.html)
+  - 化疗 (https://medlineplus.gov/cancerchemotherapy.html)
+  - 肿瘤免疫治疗 (https://medlineplus.gov/cancerimmunotherapy.html)
+  - 癌症——与癌症共存 (https://medlineplus.gov/cancerlivingwithcancer.html)
+  - 放射治疗 (https://medlineplus.gov/radiationtherapy.html)
+  - 妊娠期肿瘤 (https://medlineplus.gov/tumorsandpregnancy.html)
+参见：恶性肿瘤；肿瘤；新生物；肿瘤学；疱疹溃疡
+
+参考文献：
+  - 癌症药物A-Z列表: https://www.cancer.gov/about-cancer/treatment/drugs
+  - 关于癌症临床研究: https://www.cancer.gov/research/participate/about-cancer-clinical-research
+  - 应对癌症: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer
+  - 辅助治疗：防止癌症复发的治疗: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/adjuvant-therapy/art-20046687?p=1
+  - 癌症患者中的青少年和年轻成人: https://www.cancer.gov/types/aya
+  - 预立医疗指令: https://www.cancer.gov/about-cancer/managing-care/advance-directives
+  - 美国癌症协会: https://www.cancer.org/
+  - 血管生成抑制剂: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/angiogenesis-inhibitors-fact-sheet
+  - 抗氧化剂与癌症预防: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/antioxidants-fact-sheet
+  - BAP1肿瘤易感性综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bap1-tumor-predisposition-syndrome
+  - 活检：用于诊断癌症的活检类型: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/biopsy/art-20043922?p=1
+  - 布朗综合症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bloom-syndrome
+  - 癌症: https://medlineplus.gov/ency/article/001289.htm
+  - 癌症: https://familydoctor.org/condition/cancer/
+  - 癌症替代疗法：MedlinePlus 健康主题: https://medlineplus.gov/canceralternativetherapies.html
+  - 癌症与淋巴结: https://medlineplus.gov/ency/patientinstructions/000824.htm
+  - 癌症与男性: https://www.cdc.gov/cancer/features/cancer-and-men.html
+  - 癌症与女性: https://www.cdc.gov/cancer/features/cancer-and-women.html
+  - 癌症病因：关于癌症成因的流行误区: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-causes/art-20044714?p=1
+  - 化学治疗：癌症 MedlinePlus 健康主题: https://medlineplus.gov/cancerchemotherapy.html
+  - 国家卫生研究院临床中心的癌症临床试验: https://www.cancer.gov/about-cancer/treatment/clinical-center
+  - 癌症聚集现象: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/cancer-clusters-fact-sheet
+  - 癌症数据与统计: https://www.cdc.gov/cancer/data/
+  - 免疫疗法：癌症 MedlinePlus 健康主题: https://medlineplus.gov/cancerimmunotherapy.html
+  - 儿童癌症：MedlinePlus 健康主题: https://medlineplus.gov/cancerinchildren.html
+  - 癌症预防概览: https://www.cancer.gov/about-cancer/causes-prevention/patient-prevention-overview-pdq
+  - 通过生活方式预防癌症: https://medlineplus.gov/ency/patientinstructions/000825.htm
+  - 癌症筛查概览: https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq
+  - 癌症分期: https://www.cancer.gov/about-cancer/diagnosis-staging/staging
+  - 癌症统计数据: https://www.cancer.gov/about-cancer/understanding/statistics
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 癌症手术：物理切除癌症: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-surgery/art-20044171?p=1
+  - 早期绝经的癌症治疗: https://medlineplus.gov/ency/patientinstructions/000912.htm
+  - 预防感染的癌症治疗: https://medlineplus.gov/ency/patientinstructions/000913.htm
+  - 癌症治疗: https://medlineplus.gov/ency/patientinstructions/000901.htm
+  - 携手抗癌：癌症健康主题 - MedlinePlus: https://medlineplus.gov/cancerlivingwithcancer.html
+  - 未知原发部位的癌肿治疗: https://www.cancer.gov/types/unknown-primary/patient/unknown-primary-treatment-pdq
+  - 甲胎蛋白血液检测: https://medlineplus.gov/ency/article/003574.htm
+  - 烧烤肉类中的化学物质与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验信息 - 供患者和护理者参考: https://www.cancer.gov/research/participate/clinical-trials
+  - ClinicalTrials.gov：癌肿: https://clinicaltrials.gov/search?cond=%22Carcinoma%22&aggFilters=status:not%20rec
+  - 临床试验信息 - 供患者和护理者参考: https://clinicaltrials.gov/search?cond=%22Neoplasms%22&aggFilters=status:not%20rec
+  - 癌症常见误区与误解: https://www.cancer.gov/about-cancer/causes-prevention/risk/myths
+  - 计算机断层扫描（CT）检查与癌症: https://www.cancer.gov/about-cancer/diagnosis-staging/ct-scans-fact-sheet
+  - 化妆品与癌症风险: https://www.cancer.org/cancer/risk-prevention/chemicals/cosmetics.html
+  - Cowden综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cowden-syndrome
+  - 脑脊液分析: https://medlineplus.gov/ency/article/003369.htm
+  - 脑脊液细胞计数: https://medlineplus.gov/ency/article/003625.htm
+  - DICER1 综合征 - MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dicer1-syndrome
+  - 饮食与癌症: https://medlineplus.gov/ency/article/002096.htm
+  - 批准用于全身任何部位实体瘤的药物: https://www.cancer.gov/about-cancer/treatment/drugs/solid-tumors
+  - 情绪与癌症: https://www.cancer.gov/about-cancer/coping/feelings
+  - 癌症检查与检测: https://www.cancer.org/cancer/diagnosis-staging/tests.html
+  - 原发于生殖细胞的非生殖腺肿瘤治疗: https://www.cancer.gov/types/extragonadal-germ-cell/patient/extragonadal-treatment-pdq
+  - 寻找癌症治疗: https://www.cancer.gov/about-cancer/managing-care/finding-cancer-care
+  - 细针穿刺: https://www.enthealth.org/conditions/fine-needle-aspiration/
+  - 含氟饮用水: https://www.cancer.gov/about-cancer/causes-prevention/risk/myths/fluoridated-water-fact-sheet
+  - 遗传检测与癌症风险: https://medlineplus.gov/ency/patientinstructions/000842.htm
+  - 评估癌症风险的遗传检测: https://www.cancer.org/cancer/risk-prevention/genetics/genetic-testing-for-cancer-risk.html
+  - 评估遗传性癌症风险的遗传检测: https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet
+  - 癌症的遗传学: https://www.cancer.gov/about-cancer/causes-prevention/genetics
+  - 染发剂及其他护发产品与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/hair-dyes-fact-sheet
+  - 癌症的诊断方法: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis
+  - 如何研究癌症: https://medlineplus.gov/ency/patientinstructions/000927.htm
+  - 如何告知孩子你患有癌症: https://medlineplus.gov/ency/patientinstructions/000934.htm
+  - 用于治疗癌症的热疗: https://medlineplus.gov/ency/patientinstructions/000904.htm
+  - 用于治疗癌症的热疗: https://www.cancer.gov/about-cancer/treatment/types/hyperthermia
+  - 治疗癌症的免疫疗法: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy
+  - 癌症患者的非正式护理者: https://www.cancer.gov/about-cancer/coping/family-friends/family-caregivers-pdq
+  - 核型基因检测: https://medlineplus.gov/lab-tests/karyotype-genetic-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/ency/article/003471.htm
+  - 激光治疗癌症: https://medlineplus.gov/ency/patientinstructions/000905.htm
+  - 激光用于治疗癌症: https://www.cancer.gov/about-cancer/treatment/types/surgery/lasers
+  - 降低癌症风险：健康生活方式预防癌症: https://newsinhealth.nih.gov/2021/02/lowering-your-cancer-risk
+  - 淋巴造影: https://medlineplus.gov/ency/article/003798.htm
+  - 胸腔恶性畸胎瘤: https://medlineplus.gov/ency/article/001316.htm
+  - 远处转移癌：当癌症扩散时: https://www.cancer.gov/types/metastatic-cancer
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 国家癌症研究所新闻: https://www.cancer.gov/news-events
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI的临床试验项目与倡议: https://www.cancer.gov/research/infrastructure/clinical-trials
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 核医学检查用于癌症诊断: https://www.cancer.org/cancer/diagnosis-staging/tests/imaging-tests/nuclear-medicine-scans-for-cancer.html
+  - 肥胖与癌症: https://www.cdc.gov/cancer/risk-factors/obesity.html
+  - 肥胖与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/obesity/obesity-fact-sheet
+  - 病理报告: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/pathology-reports-fact-sheet
+  - 彭茨-杰赫综合征: https://medlineplus.gov/ency/article/000244.htm
+  - 彭茨-杰赫综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/peutz-jeghers-syndrome/
+  - 光动力疗法治疗癌症: https://medlineplus.gov/ency/patientinstructions/000906.htm
+  - 体力活动与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/obesity/physical-activity-fact-sheet
+  - 胸腔积液分析: https://medlineplus.gov/ency/article/003624.htm
+  - 血清蛋白质电泳: https://medlineplus.gov/ency/article/003540.htm
+  - 癌症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射治疗：梅林PLUS健康主题: https://medlineplus.gov/radiationtherapy.html
+  - 复发性癌症：当癌症复发时: https://www.cancer.gov/types/recurrent-cancer
+  - 纤维瘤倾向综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/rhabdoid-tumor-predisposition-syndrome
+  - sentinel 淋巴结活检: https://www.cancer.gov/about-cancer/diagnosis-staging/staging/sentinel-node-biopsy-fact-sheet
+  - 癌症生存统计数据与图表: https://cancercontrol.cancer.gov/ocs/statistics
+  - 远离烟草: https://www.cancer.org/cancer/risk-prevention/tobacco.html
+  - 压力与癌症: https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet
+  - 不适当抗利尿激素分泌综合征: https://medlineplus.gov/ency/article/000314.htm
+  - 与孩子谈论父母的绝症: https://medlineplus.gov/ency/patientinstructions/000848.htm
+  - 治疗性癌症疗法: https://medlineplus.gov/ency/patientinstructions/000902.htm
+  - 治疗性疗法：向医生提问: https://medlineplus.gov/ency/patientinstructions/000829.htm
+  - 烟草: https://canceratlas.cancer.org/risk-factors/tobacco/
+  - 疱疹溃疡: https://medlineplus.gov/ency/article/001310.htm
+  - 肿瘤分级: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-grade
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 肿瘤标志物: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet
+  - 了解癌症预后: https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis
+  - 了解癌症分期: https://medlineplus.gov/ency/patientinstructions/000850.htm
+  - 了解你的癌症预后: https://medlineplus.gov/ency/patientinstructions/000926.htm
+  - 上呼吸道活检: https://medlineplus.gov/ency/article/003856.htm
+  - 癌症患者接种疫苗和流感疫苗: https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment.html
+  - 维生素D与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/vitamin-d-fact-sheet
+  - 温纳综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/werner-syndrome
+  - 如果癌症复发会怎样: https://medlineplus.gov/ency/patientinstructions/000833.htm
+  - 什么是癌症？: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+  - 癌症转移：改善转移治疗: https://newsinhealth.nih.gov/2024/08/when-cancer-spreads
+  - 你的癌症治疗失效了: https://medlineplus.gov/ency/patientinstructions/000851.htm
+  - 你的癌症护理团队: https://medlineplus.gov/ency/patientinstructions/000929.htm
+  - 你的癌症诊断 - 你需要第二个意见吗？: https://medlineplus.gov/ency/patientinstructions/000930.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

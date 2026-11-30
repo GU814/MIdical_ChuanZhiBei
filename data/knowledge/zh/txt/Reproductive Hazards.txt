@@ -1,0 +1,96 @@
+生殖危害
+====
+
+分类：女性；妊娠与生殖；男性；中毒、毒理与环境健康；性健康问题；女性生殖系统；男性生殖系统
+概要：生殖危害可能会影响你的生殖健康、生育能力和拥有健康孩子的能力。了解不同类型及其预防方法
+
+什么是生殖危害？
+
+生殖危害是指影响男性或女性生殖健康的各种物质，也包括可能影响夫妻生育健康孩子的物质。这些物质可能是化学的、物理的或生物的。一些常见的类型包括：
+
+• 酒精
+
+• 如杀虫剂等化学物质
+
+• 吸烟
+
+• 法定和非法药物
+
+• 重金属如铅和汞
+
+• 辐射
+
+• 一些病毒
+
+你可能通过皮肤接触、吸入或吞食的方式接触到生殖危害。这可以在任何地方发生，但在工作场所或家中更为常见。
+
+生殖危害可能带来哪些健康影响？
+
+生殖危害可能带来的健康影响包括不孕、流产、出生缺陷以及儿童发育障碍。它们造成何种健康影响及其严重程度取决于多种因素，包括：
+
+• 物质的种类
+
+• 你接触到多少这种物质
+
+• 它是如何进入你的身体的
+
+• 你接触这种物质的时间长度或频率
+
+• 你对这种物质的反应
+
+生殖危害如何影响男性？
+
+对于男性，生殖危害可能会影响精子。这些危害可能导致精子数量、形态或游动方式出现问题。它们也可能损害精子的DNA。这样精子可能无法受精卵子。或者可能导致胎儿发育问题。
+
+生殖危害如何影响女性？
+
+对于女性，生殖危害可能扰乱月经周期，导致激素失衡，从而增加患骨质疏松症、心脏病和某些癌症的风险。它们还可能影响女性怀孕的能力。
+
+如果女性在怀孕期间接触到这些危害，其影响会因接触时间不同而异。在怀孕前三个月，可能会导致出生缺陷或流产。在怀孕最后六个月，可能会影响胎儿的生长，损害大脑发育或引发早产。
+
+如何避免生殖危害？
+
+为了尽量避免生殖危害：
+
+• 怀孕期间避免饮酒和非法药物。
+
+• 如果你吸烟，尽量戒掉。如果你不吸烟，也不要开始。
+
+• 如果你在使用家用化学品或杀虫剂，请采取防护措施。
+
+• 保持良好的个人卫生，包括勤洗手。
+
+• 如果你的工作环境中存在危险，请确保遵守安全的工作实践和程序。
+
+MeSH：母亲暴露；父亲暴露
+相关主题：
+  - 出生缺陷 (https://medlineplus.gov/birthdefects.html)
+  - 妊娠感染 (https://medlineplus.gov/infectionsandpregnancy.html)
+  - 不孕症 (https://medlineplus.gov/infertility.html)
+  - 妊娠 (https://medlineplus.gov/pregnancy.html)
+  - 妊娠与药物 (https://medlineplus.gov/pregnancyandmedicines.html)
+  - 妊娠与物质使用 (https://medlineplus.gov/pregnancyandsubstanceuse.html)
+  - 产前护理 (https://medlineplus.gov/prenatalcare.html)
+  - 性传播感染 (https://medlineplus.gov/sexuallytransmittedinfections.html)
+参见：孕期危险因素
+
+参考文献：
+  - 关于暴露与生殖健康: https://www.cdc.gov/niosh/reproductive-health/prevention/
+  - 孕期避免铅暴露: https://kidshealth.org/en/parents/lead.html
+  - ClinicalTrials.gov: 男性生殖危害: https://clinicaltrials.gov/search?cond=exposure+AND+(sperm+OR+testicle)&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 孕母暴露: https://clinicaltrials.gov/search?cond=%22Maternal+Exposure%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 妊娠危害: https://clinicaltrials.gov/search?cond=Prenatal+Exposure+OR+Exposure+During+Pregnancy+OR+Teratogenesis&aggFilters=status:not%20rec
+  - 内分泌干扰物: https://www.niehs.nih.gov/health/topics/agents/endocrine
+  - 吸烟如何影响生殖健康: https://www.fda.gov/tobacco-products/health-effects-tobacco-use/how-smoking-affects-reproductive-health
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 妊娠与汞: https://www.marchofdimes.org/find-support/topics/pregnancy/mercury-and-pregnancy
+  - 父亲暴露与妊娠: https://mothertobaby.org/fact-sheets/paternal-exposures-pregnancy/
+  - 女性生殖健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Maternal+Exposure%22%5Bmajr%3Anoexp%5D+OR+%22Paternal+Exposure%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性照射与妊娠: https://hps.org/wp-content/uploads/2024/12/pregnancy_fact_sheet.pdf
+  - 孕期安全使用家用化学品: https://kidshealth.org/en/parents/chemicals-pregnancy.html
+  - 环境中的毒素是否会影响我的生育能力？: https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/will-toxins-in-the-environment-affect-my-ability-to-have-children/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/reproductivehazards.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

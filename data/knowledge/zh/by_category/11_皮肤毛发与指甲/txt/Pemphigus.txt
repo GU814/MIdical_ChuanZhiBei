@@ -1,0 +1,44 @@
+天疱疮
+===
+
+分类：皮肤、毛发与指甲；免疫系统
+概要：天疱疮和大疱性天疱疮是一种自身免疫性疾病，影响皮肤和口腔中的细胞。了解症状、诊断和治疗
+
+天疱疮是一种自身免疫障碍。如果你患有此病，你的免疫系统会攻击皮肤和口腔中的健康细胞，导致水疱和溃疡。目前尚不清楚其病因。天疱疮不会从一个人传染给另一个人，也不被认为是遗传的。但某些人的基因可能会使他们更容易患天疱疮。
+
+大疱性类天疱疮也是一种自身免疫性皮肤病。它会导致不易破裂的深层水疱。大疱性类天疱疮在老年人中最为常见，可能对年老且身体状况不佳的患者致命。
+
+医生会通过体格检查、活检和血液检查来诊断天疱疮。治疗天疱疮和大疱性类天疱疮的方法相同：使用一种或多种药物控制症状。这些药物可能包括：
+
+• 类固醇，用于减轻炎症
+
+• 抑制免疫系统反应的药物
+
+• 治疗相关感染的抗生素
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：孕娠疱疹；良性黏膜类天疱疮；天疱疮；大疱性类天疱疮；家族性良性天疱疮
+参见：膨胀性天疱疮；天疱疮
+
+参考文献：
+  - 良性黏膜类天疱疮: https://rarediseases.info.nih.gov/diseases/5913/mucous-membrane-pemphigoid
+  - 膨胀性天疱疮: https://www.merckmanuals.com/home/skin-disorders/blistering-diseases/bullous-pemphigoid
+  - 大疱性类天疱疮: https://medlineplus.gov/ency/article/000883.htm
+  - ClinicalTrials.gov：良性黏膜类天疱疮: https://clinicaltrials.gov/search?cond=%22Pemphigoid,+Benign+Mucous+Membrane%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：大疱性类天疱疮: https://clinicaltrials.gov/search?cond=%22Pemphigoid,+Bullous%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：天疱疮: https://clinicaltrials.gov/search?cond=%22Pemphigus%22&aggFilters=status:not%20rec
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 黏膜类天疱疮: https://www.merckmanuals.com/home/skin-disorders/blistering-diseases/mucous-membrane-pemphigoid
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 尼科斯基征: https://medlineplus.gov/ency/article/003285.htm
+  - 天疱疮: https://www.niams.nih.gov/health-topics/pemphigus
+  - 普尔梅吉乌斯病: https://medlineplus.gov/ency/article/000882.htm
+  - 坏死性天疱疮: https://www.merckmanuals.com/home/skin-disorders/blistering-diseases/pemphigus-vulgaris
+  - 坏死性天疱疮: https://skinsight.com/skin-conditions/pemphigus-vulgaris/?Imiw9cApl=1
+  - 天疱疮: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pemphigus%22%5Bmajr%3Anoexp%5D+OR+%22Pemphigoid%2C+Bullous%22%5Bmajr%3Anoexp%5D+OR+%22Pemphigus%2C+Benign+Familial%22%5Bmajr%3Anoexp%5D+OR+%22Pemphigoid%2C+Benign+Mucous+Membrane%22%5Bmajr%3Anoexp%5D+OR+%22Pemphigoid+Gestationis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pemphigus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

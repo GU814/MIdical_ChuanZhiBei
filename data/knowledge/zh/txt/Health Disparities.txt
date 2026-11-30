@@ -1,0 +1,80 @@
+健康不平等
+=====
+
+分类：卫生体系；人群
+概要：健康差异指的是不同人群之间健康状况的不同。了解更多
+
+健康不平等是指不同人群之间的健康差异。这些健康差异可能包括：
+
+• 某些疾病的发生率
+
+• 疾病的严重程度
+
+• 因疾病而出现并发症的人数
+
+• 因疾病死亡的人数
+
+• 人们能否获得医疗服务
+
+• 接受某种疾病筛查的人数
+
+这些人群可能基于以下因素：
+
+• 种族
+
+• 民族
+
+• 移民身份
+
+• 残疾
+
+• 性别
+
+• 性取向
+
+• 地理位置
+
+• 收入
+
+• 教育水平
+
+NIH：美国国家少数族裔健康与健康差异研究所
+
+MeSH：医疗服务不平等；健康状况差异
+相关主题：
+  - 男性健康 (https://medlineplus.gov/menshealth.html)
+  - 老年健康 (https://medlineplus.gov/olderadulthealth.html)
+  - 农村健康问题 (https://medlineplus.gov/ruralhealthconcerns.html)
+  - 女性健康 (https://medlineplus.gov/womenshealth.html)
+参见：卫生公平
+
+参考文献：
+  - 为什么我睡不着！: https://magazine.medlineplus.gov/article/why-cant-i-sleep
+  - 数据显示：妊娠期间的健康差异: https://magazine.medlineplus.gov/article/by-the-numbers-health-disparities-in-pregnancy
+  - 癌症数据与统计: https://www.cdc.gov/cancer/data/
+  - 癌症健康差异定义与实例: https://www.cancer.gov/about-nci/organization/crchd/about-health-disparities/definitions
+  - 癌症统计数据按人口学特征分类: https://surveillance.cancer.gov/statistics/types/demographics.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：医疗差异: https://clinicaltrials.gov/search?term=Healthcare+Disparities&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：种族和 Ethnic差异: https://clinicaltrials.gov/search?term=(racial+OR+ethnic)+AND+disparities&aggFilters=status:not%20rec
+  - 美国卫生与人类服务部，少数族裔健康办公室: https://minorityhealth.hhs.gov/
+  - 空气污染影响的差异性: https://www.lung.org/clean-air/outdoors/who-is-at-risk/disparities
+  - HIV、病毒性肝炎、性传播疾病及结核病的健康差异: https://www.cdc.gov/health-disparities-hiv-std-tb-hepatitis/
+  - 口腔健康差异: https://www.cdc.gov/oral-health/health-equity/
+  - 印第安人健康差异: https://www.ihs.gov/newsroom/index.cfm/factsheets/disparities/
+  - LGBT —— 健康人民2030: https://odphp.health.gov/healthypeople/objectives-and-data/browse-objectives/lgbt
+  - 少数族裔健康: https://www.cdc.gov/minority-health/about/
+  - 全国医疗质量和健康差异报告: https://www.ahrq.gov/research/findings/nhqrdr/index.html
+  - 美国国家少数族裔健康与健康差异研究所: https://www.nimhd.nih.gov
+  - 忽视的疾病: https://www.genome.gov/FAQ/Neglected-Diseases
+  - NIH指定的健康差异群体: https://www.nimhd.nih.gov/about/nih-designated-populations-health-disparities
+  - 健康不平等: https://pubmed.ncbi.nlm.nih.gov/?term=%22Health+Status+Disparities%22%5Bmajr%3Anoexp%5D+OR+%22Healthcare+Disparities%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 农村医疗差异: https://www.ruralhealthinfo.org/topics/rural-health-disparities
+  - 关于非洲裔美国女性和心脏病的真实情况: https://www.nhlbi.nih.gov/resources/truth-about-african-american-women-and-heart-disease-fact-sheet
+  - 结核病与黑人或非洲裔美国人: https://www.cdc.gov/tb/health-equity/black-or-african-american-persons.html
+  - 什么是健康差异？: https://www.nimhd.nih.gov/about/what-are-health-disparities
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthdisparities.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,91 @@
+放射治疗
+====
+
+又称：放射性近距离治疗；放射治疗
+分类：癌症；外科与康复
+概要：放射治疗是用于阻止癌症扩散的治疗方法。必须小心进行以最小化副作用并最大化疗效
+
+放射治疗是什么？
+
+放射治疗是一种癌症治疗方法。它使用高剂量的辐射杀死癌细胞并阻止其扩散。它也可能用于缓解癌症症状。放射治疗可能会损害健康细胞，但这些细胞通常比癌细胞更容易自我修复。
+
+你可能需要几天或几周的时间才能开始接受放射治疗以杀死癌细胞。但在你的治疗结束后，癌细胞应该会持续死亡数周甚至数月。
+
+放射治疗在癌症治疗中何时使用？
+
+放射治疗可以治疗多种类型的癌症。它可能在治疗的不同阶段或出于不同的目的被使用。有时放射治疗会与其他治疗方法一起使用，比如手术、化疗或免疫疗法。
+
+放射治疗是如何进行的？
+
+你可能会每天接受一次放射治疗，或者分两次较小剂量的放射治疗持续几周。辐射可以来自特殊的机器（外部），也可以是将放射性物质放置在体内（内部）。
+
+你接受哪种放射治疗取决于许多因素，包括：
+
+• 癌症类型
+
+• 癌症大小
+
+• 癌症在体内的位置
+
+• 癌症与敏感于辐射的正常组织的距离
+
+• 辐射需要深入体内多远
+
+• 你的整体健康状况和医疗史
+
+• 你是否会接受其他类型的癌症治疗
+
+• 其他因素，如年龄和其他健康状况
+
+放射治疗的副作用有哪些？
+
+治疗必须精心计划以减少副作用。放射治疗不仅会损害癌细胞还会损害正常细胞。虽然健康细胞通常可以自我修复，但损伤它们可能会导致副作用。
+
+副作用因人而异。常见的副作用包括皮肤变化和疲乏。其他副作用取决于被治疗的身体部位。大多数副作用在你完成治疗后的几个月内会消失。
+
+NIH：美国国家癌症研究所
+
+MeSH：放射治疗
+相关主题：
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+参见：放射性近距离治疗；放射外科；放射治疗
+
+参考文献：
+  - 腹部放疗-出院指导: https://medlineplus.gov/ency/patientinstructions/000054.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 放射性近距离治疗: https://www.radiologyinfo.org/en/info/brachy
+  - 治疗癌症的近距离放疗: https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/brachytherapy
+  - 放射治疗后出院指导: https://medlineplus.gov/ency/patientinstructions/000055.htm
+  - 乳腺外束放射治疗 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000056.htm
+  - 胸部放射治疗 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000057.htm
+  - ClinicalTrials.gov：放射治疗: https://clinicaltrials.gov/search?intr=radiotherapy&aggFilters=status:not%20rec
+  - 辐射在医学中的常见问题: https://www.epa.gov/radiation/frequent-questions-radiation-medicine#x-rays
+  - 伽玛刀: https://www.radiologyinfo.org/en/info/gamma_knife
+  - 血细胞计数低：癌症治疗的副作用: https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-treatment/art-20046192?p=1
+  - 口腔和颈部放疗后出院须知: https://medlineplus.gov/ency/patientinstructions/000058.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 化疗引起的口腔并发症: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq
+  - 口腔黏膜炎 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000047.htm
+  - 盆腔放疗出院须知: https://medlineplus.gov/ency/patientinstructions/000059.htm
+  - 质子治疗: https://medlineplus.gov/ency/article/007281.htm
+  - 质子治疗: https://www.radiologyinfo.org/en/info/protonthera
+  - 放射治疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Radiotherapy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性肠炎: https://medlineplus.gov/ency/article/000300.htm
+  - 放射治疗: https://medlineplus.gov/ency/article/001918.htm
+  - 放射治疗: https://kidshealth.org/en/teens/radiation.html
+  - 向医生询问放射治疗相关问题: https://medlineplus.gov/ency/patientinstructions/000187.htm
+  - 放射治疗-皮肤护理: https://medlineplus.gov/ency/patientinstructions/000735.htm
+  - 放射治疗与您：癌症患者的支撑: https://www.cancer.gov/publications/patient-education/radiation-therapy-and-you
+  - 放射治疗副作用: https://www.cancer.org/cancer/treatment-types/radiation/effects-on-different-parts-of-body.html
+  - 放射治疗治疗癌症: https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy
+  - 放射免疫疗法（RIT）: https://www.radiologyinfo.org/en/info/radio-immuno
+  - RadiologyInfo: https://www.radiologyinfo.org/
+  - 立体定向放射外科 - CyberKnife: https://medlineplus.gov/ency/article/007274.htm
+  - 立体定向放射外科 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000131.htm
+  - 立体定向放射外科 - Gamma Knife: https://medlineplus.gov/ency/article/007577.htm
+  - 规划您的放射治疗需要考虑什么: https://www.cancer.org/cancer/treatment-types/radiation/basics.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/radiationtherapy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

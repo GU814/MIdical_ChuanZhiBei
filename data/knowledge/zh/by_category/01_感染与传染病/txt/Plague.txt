@@ -1,0 +1,43 @@
+鼠疫
+===
+
+又称：鼠疫；肺鼠疫
+分类：感染
+概要：鼠疫是由主要存在于鼠类和它们身上的跳蚤中发现的细菌引起的感染。鼠疫有三种形式
+
+肺鼠疫是由耶尔森菌（Yersinia pestis）引起的感染。细菌主要存在于老鼠和吸食这些老鼠血液的跳蚤身上。人们和其他动物可以通过被受感染的老鼠或跳蚤咬伤而感染肺鼠疫。过去，肺鼠疫曾摧毁过整个文明。如今由于生活条件改善和抗生素的应用，肺鼠疫已较为罕见。
+
+肺鼠疫有三种形式：
+
+• 堕入性肺鼠疫会导致扁桃体、腺样体、脾脏和胸腺发炎。症状包括发热、疼痛、寒战以及淋巴结肿大且触痛。
+
+• 败血性肺鼠疫中，细菌在血液中繁殖。这会引起发热、寒战、休克以及皮肤或其他器官下的出血。
+
+• 肺型肺鼠疫是最严重的形式。细菌进入肺部并引发肺炎。感染这种形式的人可以将其传播给他人。这种类型可能成为生物恐怖武器。
+
+实验室检查可以诊断肺鼠疫。治疗是使用强效抗生素。目前没有疫苗。
+
+MeSH：鼠疫
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+参见：腺鼠疫；肺鼠疫
+
+参考文献：
+  - 关于鼠疫: https://www.cdc.gov/plague/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 鼠疫的诊断: https://www.cdc.gov/plague/diagnosis-testing/
+  - 鼠疫的传播方式: https://www.cdc.gov/plague/causes/
+  - 地图与统计数据: https://www.cdc.gov/plague/maps-statistics/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 鼠疫: https://medlineplus.gov/ency/article/000596.htm
+  - 鼠疫: https://www.niaid.nih.gov/diseases-conditions/plague
+  - 鼠疫: https://www.nps.gov/articles/000/plague.htm
+  - 如何预防鼠疫: https://www.cdc.gov/plague/prevention/
+  - 鼠疫: https://pubmed.ncbi.nlm.nih.gov/?term=%22Plague%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 腊疾的症状: https://www.cdc.gov/plague/signs-symptoms/
+  - 世界卫生组织: https://www.who.int/en/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/plague.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

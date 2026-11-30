@@ -1,0 +1,148 @@
+链球菌感染
+=====
+
+又称：心理压力
+分类：感染；耳鼻喉
+概要：葡萄球菌是一种可以引起咽炎（A组）或血液感染（B组）的细菌。了解如何预防和治疗
+
+链球菌感染是什么？
+
+streptococcus 简称 strep，是一种常存在于你鼻咽部位的细菌。大多数链球菌感染较轻，但具体情况取决于你的整体健康状况，有些可能会变得严重。
+
+链球菌有几种类型，其中两种最常见：A组和B组，它们导致了大部分的链球菌感染。
+
+链球菌感染是如何传播的？
+
+链球菌感染可能通过不同的方式传播：
+
+• A组链球菌可以由感染者传播，即使他们没有生病症状时，例如：
+
+• 咳嗽或打喷嚏
+
+• 共用杯子或餐具
+
+• 触摸了带有细菌的物体后又触碰了自己的眼睛、嘴巴或鼻子
+
+• 触碰他们的开放性伤口或溃疡
+
+• B组链球菌可以通过阴道分娩时的体液传播给新生儿
+
+哪些人更容易感染链球菌？
+
+A组链球菌感染在5至15岁的儿童中最为常见，但成人也可能感染。如果你有免疫系统受损、开放性伤口或溃疡，或者患有某些病毒性疾病如感冒或流感，你可能更容易感染。
+
+B组链球菌通常对新生儿构成更大威胁。成人也可能感染B组链球菌，尤其是65岁及以上或已有其他健康问题的人。
+
+链球菌感染的症状是什么？
+
+症状取决于感染类型。大多数A组链球菌感染较轻，但有些可能会变得严重。
+
+A组链球菌可能引起：
+
+• 咽喉炎。喉咙红肿且疼痛。扁桃体可能会肿胀并带有白色斑点。
+
+• 猩红热。一种在咽喉炎后出现的疾病。它会导致全身扩散的红色皮疹。
+
+• 脓疱疮。一种皮肤感染，导致水疱或脓疱，通常出现在嘴、鼻子周围或手臂和腿部。
+
+• 蜂窝织炎。一种皮肤感染，导致红肿疼痛，通常发生在腿部。
+
+• 坏死性筋膜炎（食肉菌病）。一种罕见但严重的感染，迅速蔓延至皮肤和组织。
+
+• 链球菌中毒性休克综合征。一种罕见但危及生命的疾病，细菌释放毒素可导致器官衰竭。
+
+B组链球菌可能引起：
+
+• 新生儿的血液感染、肺炎和脑膜炎
+
+• 成人尿路感染、血液感染、皮肤感染和肺炎
+
+链球菌感染如何诊断？
+
+A组链球菌。诊断链球菌感染的方式取决于感染类型。你的医疗保健提供者通常会通过快速测试或咽拭子培养来诊断咽炎。其他类型的链球菌感染可能需要体格检查、实验室检测、影像学检查，甚至在某些情况下需要手术。
+
+B组链球菌。如果你怀孕了，你的提供者通常会在怀孕36至37周时对你进行B组链球菌筛查。
+
+链球菌感染的治疗方法是什么？
+
+你的治疗方式取决于感染类型：
+
+• A组链球菌感染通常在一周左右可以自行痊愈。如果需要治疗，你的提供者可能会给你开抗生素。更严重的（侵袭性）A组链球菌感染可能需要你在医院接受抗生素治疗。未经治疗，这些感染可能导致严重的健康问题。
+
+• 妊娠期间的B组链球菌感染会通过分娩时静脉注射（IV）抗生素来治疗，以保护新生儿。成人患有B组链球菌感染也会接受抗生素治疗。
+
+链球菌感染可以预防吗？
+
+你可以通过养成良好的卫生习惯来帮助预防一些A组链球菌感染，包括：
+
+• 避免与感染者密切接触
+
+• 经常用肥皂和水洗手
+
+• 咳嗽或打喷嚏时遮住口鼻
+
+为了帮助预防新生儿的B组链球菌感染，你应该在怀孕期间进行筛查。如果你检测结果为阳性，在分娩时给予抗生素可以保护你的宝宝。
+
+MeSH：链球菌感染
+相关主题：
+  - 蜂窝织炎 (https://medlineplus.gov/cellulitis.html)
+  - 脓疱疮 (https://medlineplus.gov/impetigo.html)
+  - 肺炎链球菌感染 (https://medlineplus.gov/pneumococcalinfections.html)
+  - 扁桃体炎 (https://medlineplus.gov/tonsillitis.html)
+参见：风湿热；猩红热；咽炎（链球菌）
+
+参考文献：
+  - A组链球菌感染简介: https://www.cdc.gov/group-a-strep/about/index.html
+  - B组链球菌疾病的简介: https://www.cdc.gov/group-b-strep/about/index.html
+  - 关于坏死性筋膜炎: https://www.cdc.gov/group-a-strep/about/necrotizing-fasciitis.html
+  - 猩红热简介: https://www.cdc.gov/group-a-strep/about/scarlet-fever.html
+  - 链球菌咽喉炎简介: https://www.cdc.gov/group-a-strep/about/strep-throat.html
+  - 抗DNase B血液检测: https://medlineplus.gov/ency/article/003537.htm
+  - 抗链球菌溶血素O滴度: https://medlineplus.gov/ency/article/003522.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 风湿热: https://clinicaltrials.gov/search?cond=%22Rheumatic+Fever%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 链球菌感染: https://clinicaltrials.gov/search?cond=%22Streptococcal+Infections%22&aggFilters=status:not%20rec
+  - 疱疹样皮炎: https://medlineplus.gov/ency/article/000864.htm
+  - 嗜血链球菌感染: https://medlineplus.gov/ency/article/000618.htm
+  - 肾小球肾炎: https://www.mayoclinic.org/diseases-conditions/glomerulonephritis/symptoms-causes/syc-20355705?p=1
+  - 肾小球肾炎（给父母的）: https://kidshealth.org/en/parents/glomerulonephritis.html
+  - A组链球菌感染（给家长）: https://kidshealth.org/en/parents/group-a-strep.html
+  - A组β溶血性链球菌感染: https://www.niaid.nih.gov/diseases-conditions/group-streptococcal-infections
+  - B群链球菌监测与趋势: https://www.cdc.gov/group-b-strep/php/surveillance/
+  - 新生儿B群链球菌败血症: https://medlineplus.gov/ency/article/001366.htm
+  - B群链球菌与妊娠: https://medlineplus.gov/ency/patientinstructions/000511.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections
+  - 坏死性软组织感染: https://medlineplus.gov/ency/article/001443.htm
+  - PANS（儿童急性发作神经精神综合征）和PANDAS（与链球菌感染相关的儿童自身免疫性神经精神疾病）：常见问题解答: https://www.nimh.nih.gov/health/publications/pandas
+  - 肛周链球菌性蜂窝织炎: https://medlineplus.gov/ency/article/001346.htm
+  - 咽峡炎后肾小球肾炎（GN）: https://medlineplus.gov/ency/article/000503.htm
+  - 如何预防A组链球菌感染: https://www.cdc.gov/group-a-strep/prevention/index.html
+  - 预防新生儿B群链球菌疾病: https://www.cdc.gov/group-b-strep/prevention/
+  - 链球菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Streptococcal+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 反复发作的链球菌咽喉炎：扁桃体切除术何时有用？: https://www.mayoclinic.org/diseases-conditions/strep-throat/expert-answers/recurring-strep-throat/faq-20058360?p=1
+  - 风湿热: https://medlineplus.gov/ency/article/003940.htm
+  - 风湿热: https://www.heart.org/en/health-topics/rheumatic-fever
+  - 猩红热: https://medlineplus.gov/ency/article/000974.htm
+  - 猩红热: https://skinsight.com/skin-conditions/scarlet-fever/?Imiw9cApl
+  - 猩红热（给家长）: https://kidshealth.org/en/parents/scarlet-fever.html
+  - 脓毒症: https://kidshealth.org/en/parents/sepsis.html
+  - A群链球菌检测: https://medlineplus.gov/lab-tests/strep-a-test/
+  - B群链球菌检测: https://medlineplus.gov/lab-tests/strep-b-test/
+  - 咽拭子快速检测（给家长）: https://kidshealth.org/en/parents/test-rapid-strep.html
+  - 咽拭子培养（给家长）: https://kidshealth.org/en/parents/labtest11.html
+  - 咽链球菌感染: https://medlineplus.gov/ency/article/000639.htm
+  - 儿童和青少年咽链球菌感染（给家长）: https://kidshealth.org/en/parents/strep-throat.html
+  - 链球菌感染: https://www.merckmanuals.com/home/infections/bacterial-infections-gram-positive-bacteria/streptococcal-infections
+  - 非A群或B群链球菌感染: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Streptococcal-Infections-Not-A-or-B.aspx
+  - 链球菌筛查: https://medlineplus.gov/ency/article/003745.htm
+  - 斯迪文舞蹈病: https://www.ninds.nih.gov/health-information/disorders/sydenham-chorea
+  - 斯迪文舞蹈病: https://medlineplus.gov/ency/article/001358.htm
+  - 咽拭子培养: https://medlineplus.gov/ency/article/003746.htm
+  - 毒性休克综合征: https://medlineplus.gov/ency/article/000653.htm
+  - 毒性休克综合征（给父母）: https://kidshealth.org/en/parents/toxic-shock.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/streptococcalinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

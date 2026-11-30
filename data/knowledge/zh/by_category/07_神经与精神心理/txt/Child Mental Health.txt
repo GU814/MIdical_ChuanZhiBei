@@ -1,0 +1,95 @@
+儿童心理健康
+======
+
+分类：儿童与青少年；心理健康与行为
+概要：早期识别和治疗儿童的精神疾病很重要。了解预警信号、检查和治疗方法
+
+早期识别和治疗儿童的精神疾病非常重要。一旦精神疾病发展起来，它就会成为孩子行为的一部分，这使得治疗变得更加困难。
+
+但有时很难判断孩子是否出现了严重问题。日常生活中的压力可能会导致孩子行为的变化。例如，有了新的兄弟姐妹或转到新学校都可能使孩子暂时表现出不良行为。一些警告信号表明可能存在更严重的问题：
+
+• 在多个环境中出现问题（在学校、在家、与同龄人）
+
+• 饮食或睡眠习惯改变
+
+• 社交退缩或对以前不害怕的事物产生恐惧
+
+• 回归到更常见的儿童行为，如尿床
+
+• 表现出不安的迹象，如悲伤或易哭
+
+• 自伤行为的迹象，如撞头或突然频繁受伤
+
+• 反复出现死亡念头
+
+医生或精神健康专家会通过观察孩子的体征和症状、医疗史及家族史来诊断精神健康问题。治疗方法包括药物治疗和心理疗法。
+
+NIH：美国国家精神卫生研究所
+
+MeSH：精神障碍；心理健康；儿童心理学；儿童精神科
+相关主题：
+  - 欺凌与网络欺凌 (https://medlineplus.gov/bullyingandcyberbullying.html)
+  - 儿童行为障碍 (https://medlineplus.gov/childbehaviordisorders.html)
+  - 精神障碍 (https://medlineplus.gov/mentaldisorders.html)
+  - 心理健康 (https://medlineplus.gov/mentalhealth.html)
+参见：儿童心理健康
+
+参考文献：
+  - 3种方法帮助孩子摆脱孤独感: https://kidshealth.org/en/parents/help-lonely-child.html
+  - About Adverse Childhood Experiences: 关于不良童年经历: https://www.cdc.gov/aces/about/
+  - 关于儿童心理健康: https://www.cdc.gov/children-mental-health/about/
+  - 美国儿童和青少年精神病学院: https://www.aacap.org/
+  - 焦虑障碍: https://kidshealth.org/en/parents/anxiety-disorders.html
+  - 儿童和青少年双相障碍: https://www.nimh.nih.gov/health/publications/bipolar-disorder-in-children-and-teens
+  - 缓解童年压力：安全、安全的关系对健康的影响: https://newsinhealth.nih.gov/2024/07/buffering-childhood-stress
+  - 儿童和青少年心理健康: https://www.nimh.nih.gov/health/topics/child-and-adolescent-mental-health
+  - 儿童与青少年精神科医生查找器: https://www.aacap.org/AACAP/Families_Youth/CAP_Finder/AACAP/Families_and_Youth/Resources/CAP_Finder.aspx
+  - 童年逆境：缓冲压力与建立韧性: https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/ACEs-Adverse-Childhood-Experiences.aspx
+  - 儿童抑郁：家长需要了解的内容: https://kidshealth.org/en/parents/understanding-depression.html
+  - 儿童与哀伤: https://medlineplus.gov/ency/patientinstructions/000749.htm
+  - 儿童与心理健康：这只是个阶段吗？: https://www.nimh.nih.gov/health/publications/children-and-mental-health
+  - 临床试验：儿童精神障碍: https://clinicaltrials.gov/search?cond=%22mental+disorders%22&aggFilters=ages:child,status:not%20rec
+  - 临床试验：儿童心理健康: https://clinicaltrials.gov/search?term=%22mental+health%22&aggFilters=ages:child,status:not%20rec
+  - 全面精神科评估: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Comprehensive-Psychiatric-Evaluation-052.aspx
+  - 应对悲伤情绪: https://kidshealth.org/en/kids/sadness.html
+  - 情绪调节障碍: https://www.nimh.nih.gov/health/topics/disruptive-mood-dysregulation-disorder-dmdd
+  - 儿童广泛性焦虑障碍: https://medlineplus.gov/ency/article/007687.htm
+  - 关注精神健康研究！: https://www.nimh.nih.gov/sites/default/files/documents/health/publications/get-excited-about-mental-health-research-508.pdf
+  - 就诊心理治疗师: https://kidshealth.org/en/kids/going-to-therapist.html
+  - 绿色空间可能改善孩子的心理健康: https://newsinhealth.nih.gov/2024/06/green-spaces-may-improve-kids-mental-health
+  - 儿童与悲伤: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Grief-008.aspx
+  - 听到声音和看到事物: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Hearing-Voices-and-Seeing-Things-102.aspx
+  - 心理疾病援助: https://www.nimh.nih.gov/health/find-help
+  - 帮助儿童和青少年应对创伤事件: https://www.nimh.nih.gov/health/publications/helping-children-and-adolescents-cope-with-disasters-and-other-traumatic-events
+  - 帮助儿童应对压力: https://www.healthychildren.org/English/healthy-living/emotional-wellness/Pages/Helping-Children-Handle-Stress.aspx
+  - 社交联系如何帮助孩子和青少年减少孤独感？: https://kidshealth.org/en/parents/social-connection.html
+  - 如何在不确定时期帮助儿童建立韧性: https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/how-to-help-children-build-resilience-in-uncertain-times.aspx
+  - 如何与孩子谈论悲剧和其他创伤性新闻事件: https://www.healthychildren.org/English/family-life/Media/Pages/talking-to-children-about-tragedies-and-other-news-events.aspx
+  - 心理健康: https://www.parentcenterhub.org/emotionaldisturbance/
+  - 精神健康急诊护理: https://www.childrensmn.org/services/care-specialties-departments/mental-health-program/emergency-care/
+  - 心理健康药物: https://www.nimh.nih.gov/health/topics/mental-health-medications
+  - 心理健康筛查: https://medlineplus.gov/lab-tests/mental-health-screening/
+  - 儿童精神疾病：识别症状: https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/mental-illness-in-children/art-20046577?p=1
+  - 美国国家精神卫生研究所: https://www.nimh.nih.gov/
+  - 心理学家查找器: https://locator.apa.org/?partner=nlm
+  - 心理治疗: https://www.nimh.nih.gov/health/topics/psychotherapies
+  - 儿童和青少年的心理治疗：不同种类: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Psychotherapies-For-Children-And-Adolescents-086.aspx
+  - 儿童心理障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Psychology%2C+Child%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+OR+%22Mental+Health%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+OR+%22Child+Psychiatry%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+OR+%22Mental+Disorders%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 婴幼儿或早期儿童反应性依附障碍: https://medlineplus.gov/ency/article/001547.htm
+  - 居家治疗项目: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Residential-Treatment-Programs-097.aspx
+  - 分离焦虑: https://kidshealth.org/en/parents/sep-anxiety.html
+  - 为家庭心理健康而调整睡眠习惯: https://www.healthychildren.org/English/healthy-living/sleep/Pages/Sleep-and-Mental-Health.aspx
+  - 抗击压力！: https://www.nimh.nih.gov/health/publications/stand-up-to-stress
+  - 刻板运动障碍: https://medlineplus.gov/ency/article/001548.htm
+  - 暴风雨压力：帮助孩子保持冷静: https://kidshealth.org/en/parents/storms-calm.html
+  - 儿童期的压力: https://medlineplus.gov/ency/article/002059.htm
+  - 带孩子去看治疗师: https://kidshealth.org/en/parents/finding-therapist.html
+  - 谈论你的感受: https://kidshealth.org/en/kids/talk-feelings.html
+  - 创伤事件与儿童: https://medlineplus.gov/ency/patientinstructions/000588.htm
+  - 当你感到孤独时该怎么做: https://kidshealth.org/en/kids/feel-lonely.html
+  - 当何时寻求帮助: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/When-To-Seek-Help-For-Your-Child-024.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/childmentalhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

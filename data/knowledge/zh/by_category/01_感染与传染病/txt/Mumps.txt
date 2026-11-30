@@ -1,0 +1,57 @@
+腮腺炎
+===
+
+分类：儿童与青少年；感染
+概要：流行性腮腺炎症状包括发热、头痛和肌肉疼痛。目前尚无治疗方法，但MMR疫苗可以预防。了解疫苗的相关事实
+
+腮腺炎是由腮腺炎病毒引起的一种疾病。它通常开始表现为：
+
+• 发热
+
+• 头痛
+
+• 肌肉酸痛
+
+• 疲劳
+
+• 食欲下降
+
+之后，耳下的唾液腺或下颌部位会出现肿胀和触痛。肿胀可能出现在脸部的一侧或两侧。症状通常持续7到10天。严重并发症较为罕见。
+
+你可能会通过接触患有腮腺炎的人而感染此病。目前没有针对腮腺炎的治疗方法，但麻疹-腮腺炎-风疹（MMR）疫苗可以预防该病。
+
+在常规疫苗接种计划在美国实施之前，腮腺炎是婴儿、儿童和年轻人中常见的疾病。现在在美国，腮腺炎是一种罕见的疾病。
+
+疾病控制与预防中心（CDC）
+
+MeSH：腮腺炎
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+
+参考文献：
+  - 风疹: https://www.cdc.gov/mumps/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验数据库：风疹: https://clinicaltrials.gov/search?cond=%22Mumps%22&aggFilters=status:not%20rec
+  - 麻疹和腮腺炎检测: https://medlineplus.gov/lab-tests/measles-and-mumps-tests/
+  - 孕妇和哺乳期妇女的麻疹、风疹和腮腺炎疫苗: https://mothertobaby.org/fact-sheets/measles-mumps-and-rubella-mmr-vaccine/
+  - 麻疹、腮腺炎和风疹（MMR）疫苗安全性: https://www.cdc.gov/vaccine-safety/vaccines/mmr.html
+  - 麻疹、腮腺炎和风疹（MMR）疫苗——你需要了解的: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmr.pdf
+  - MMRV Vaccine (Measles, Mumps, Rubella, and Varicella): What You Need to Know: 关于麻疹、腮腺炎、风疹和水痘联合疫苗（MMRV）您需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmrv.pdf
+  - 腮腺炎: https://www.mayoclinic.org/diseases-conditions/mumps/symptoms-causes/syc-20375361?p=1
+  - 腮腺炎: https://medlineplus.gov/ency/article/001557.htm
+  - 腮腺炎: https://familydoctor.org/condition/mumps/
+  - 风疹（给父母的）: https://kidshealth.org/en/parents/mumps.html
+  - 风疹病例与暴发: https://www.cdc.gov/mumps/outbreaks/
+  - 风疹症状与并发症: https://www.cdc.gov/mumps/signs-symptoms/
+  - 风疹疫苗接种: https://www.cdc.gov/mumps/vaccines/index.html
+  - 美国传染病基金会: https://www.nfid.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 睾丸炎: https://www.mayoclinic.org/diseases-conditions/orchitis/symptoms-causes/syc-20375860?p=1
+  - 睾丸炎: https://medlineplus.gov/ency/article/001280.htm
+  - 如何保护自己免受风疹感染: https://www.cdc.gov/mumps/infographics/mumps-protect-yourself.jpg
+  - 腮腺炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mumps%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mumps.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

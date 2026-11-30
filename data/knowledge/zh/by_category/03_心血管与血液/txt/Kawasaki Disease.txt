@@ -1,0 +1,93 @@
+川崎病
+===
+
+又称：肉芽肿性多血管炎
+分类：血液、心脏与循环；皮肤、毛发与指甲；免疫系统
+概要：加藤病是一种罕见的儿童疾病，会导致身体血管壁炎症。了解需要寻找的症状
+
+什么是川崎病？
+
+川崎病是一种罕见的疾病，通常影响小儿童。该病的其他名称为川崎综合征或黏膜皮肤淋巴结综合征。这是一种血管炎，即血管发炎。川崎病很严重，但大多数儿童如果及时接受治疗，可以完全康复。
+
+川崎病是由什么引起的？
+
+川崎病是由于免疫系统错误地损伤了血管所致。研究人员尚未完全了解其原因。但当这种情况发生时，血管会发炎并可能变窄或闭塞。
+
+遗传学可能在川崎病中起作用。还可能存在环境因素，如感染。它似乎并不具有传染性，这意味着它不会从一个孩子传给另一个孩子。
+
+哪些人更容易患川崎病？
+
+川崎病通常影响五岁以下的儿童。但有时也会发生在较大儿童和成人身上。男孩比女孩更常见。任何种族的孩子都可能受到影响，但亚洲或太平洋岛裔血统的孩子更容易患病。
+
+川崎病的症状有哪些？
+
+川崎病的症状可能包括：
+
+• 发热持续至少五天
+
+• 皮疹，通常出现在背部、胸部和腹股沟
+
+• 手脚肿胀
+
+• 唇部、口腔内侧、舌头、手掌和脚底的红肿
+
+• 红眼（结膜炎）
+
+• 颈部淋巴结肿大
+
+如果孩子发热四天以上，尤其是伴有其他川崎病症状，请联系孩子的医护人员。
+
+川崎病还可能引起哪些问题？
+
+有时川崎病会影响冠状动脉的内壁。这些动脉为心脏输送血液和氧气。这可能导致：
+
+• 动脉瘤（动脉壁膨胀变薄）。这会增加动脉中血栓形成的风险。如果不治疗，血栓可能会导致心肌梗死或内出血。
+
+• 心脏发炎。
+
+• 心脏瓣膜问题。
+
+川崎病还可能影响身体的其他部位，包括脑和神经系统、免疫系统以及消化系统。
+
+川崎病如何诊断？
+
+没有专门针对川崎病的检查。为了判断你的孩子是否患有川崎病，医护人员会：
+
+• 进行体格检查，包括观察体征和症状
+
+• 可能会安排血液和尿液检查以排除其他疾病并检查炎症迹象
+
+• 可能会安排检查心脏损伤的测试，如超声心动图和心电图（EKG）
+
+川崎病的治疗方法有哪些？
+
+川崎病通常会在医院通过静脉注射免疫球蛋白（IVIG）抗体进行治疗。抗体是你的免疫系统用来对抗感染的蛋白质。
+
+阿司匹林也可能作为治疗的一部分。但是，除非医护人员告诉你这样做，否则不要给你的孩子服用阿司匹林。阿司匹林可能会导致儿童瑞氏综合征。这是一种罕见且严重的疾病，可能会影响脑和肝。
+
+治疗通常有效。但如果效果不佳，医护人员可能会给你孩子使用其他药物来对抗炎症。如果疾病影响了孩子的心脏，他们可能还需要接受其他药物、手术或其他医疗程序。
+
+MeSH：黏膜皮肤淋巴结综合征
+相关主题：
+  - 血管炎 (https://medlineplus.gov/vasculitis.html)
+参见：黏膜皮肤淋巴结综合征
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 临床试验资料库：川崎病: https://clinicaltrials.gov/search?cond=%22Mucocutaneous+Lymph+Node+Syndrome%22&aggFilters=status:not%20rec
+  - 心电图: https://medlineplus.gov/ency/article/003868.htm
+  - 红细胞沉降率（ESR）: https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/
+  - 心脏检查: https://www.nhlbi.nih.gov/health/heart-tests
+  - 川崎病: https://medlineplus.gov/ency/article/000989.htm
+  - 川崎病（给家长的）: https://kidshealth.org/en/parents/kawasaki.html
+  - 婴幼儿及年幼儿童川崎病: https://www.healthychildren.org/English/health-issues/conditions/heart/Pages/Kawasaki-Disease.aspx
+  - 川崎病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kawasaki-disease
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 川崎病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mucocutaneous+Lymph+Node+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是川崎病？: https://www.heart.org/-/media/Files/Health-Topics/Answers-by-Heart/What-is-Kawasaki-Disease.pdf
+  - 什么是血管炎？: https://www.nhlbi.nih.gov/health/vasculitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kawasakidisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

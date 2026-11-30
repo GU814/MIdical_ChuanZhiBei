@@ -1,0 +1,45 @@
+机动车辆安全
+======
+
+又称：机动车辆安全；汽车安全；车辆安全
+分类：安全问题
+概要：每年美国都有数千人因车祸丧生。了解如何在路上保持安全
+
+每年美国都有成千上万的人死于交通事故。预防这些事故是车辆安全的一部分。你可以做以下几件事来更安全地驾驶：
+
+• 确保你的车辆安全且处于良好工作状态
+
+• 儿童要使用儿童安全座椅
+
+• 系好安全带
+
+• 不要超速或粗暴驾驶
+
+• 不要酒驾或药驾
+
+安全还涉及注意他人。与自行车和摩托车共享道路，留意行人。
+
+MeSH：驾驶汽车；安全；交通事故 / 预防与控制
+参见：交通安全；汽车安全；汽车座椅；驾驶；交通事故；车辆安全
+
+参考文献：
+  - 空气囊安全: https://kidshealth.org/en/parents/air-bag-safety.html
+  - 儿童安全座椅: https://medlineplus.gov/ency/patientinstructions/000670.htm
+  - 驾驶与老年人: https://medlineplus.gov/ency/patientinstructions/000955.htm
+  - 电动和混合动力车辆：电池、充电和安全: https://www.nhtsa.gov/vehicle-safety/electric-and-hybrid-vehicles
+  - 保障车内儿童安全: https://kidshealth.org/en/parents/auto.html
+  - 前庭安全：家庭信息: https://www.healthychildren.org/english/safety-prevention/at-home/pages/lawnmower-safety.aspx
+  - 摩托车安全: https://www.nhtsa.gov/road-safety/motorcycles
+  - ATV和OHV安全: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/ATV-Safety-Information-Center
+  - 机动车辆安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Safety%22%5Bmajr%3Anoexp%5D+AND+%22Automobile+Driving%22%5Bmajr%3Anoexp%5D+OR+%22Accidents%2C+Traffic%2Fprevention++and++control%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 孩子乘坐高尔夫球车和电动滑板车的风险: https://www.stlouischildrens.org/health-resources/pulse/risks-of-golf-carts-and-e-scooters
+  - 老年人安全驾驶: https://www.nia.nih.gov/health/safety/safe-driving-older-adults
+  - 安全驾驶：方向盘后的自我保护: https://newsinhealth.nih.gov/2020/06/safe-driving
+  - 踏板金属：老年人何时应停止驾驶？: https://newsinhealth.nih.gov/2021/10/taking-pedal-metal
+  - 青少年安全驾驶：青少年如何成为更安全的司机: https://www.nhtsa.gov/road-safety/teen-driving
+  - 交通运输安全: https://www.cdc.gov/transportation-safety/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/motorvehiclesafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

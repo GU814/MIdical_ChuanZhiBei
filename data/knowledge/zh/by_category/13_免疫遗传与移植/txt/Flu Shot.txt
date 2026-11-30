@@ -1,0 +1,130 @@
+流感疫苗
+====
+
+又称：流感疫苗
+分类：免疫系统
+概要：流感疫苗能使你的身体产生对抗流感病毒的抗体。了解更多关于预防流感的接种信息
+
+流感是什么？
+
+流感（influenza）是一种呼吸道感染。它由流感病毒引起，这些病毒会感染你的鼻、咽和肺。这些病毒可以通过人与人之间的接触传播。
+
+大多数患流感的人都能自行康复，不需要医疗护理。但对某些人来说，流感可能会很严重，可能导致并发症，甚至死亡。65岁及以上的人、5岁以下的儿童、孕妇以及患有某些健康状况的人更容易出现流感并发症。
+
+每年接种流感疫苗是降低患流感及其并发症风险的最佳方法。
+
+接种流感疫苗有哪些好处？
+
+每年接种流感疫苗有很多理由：
+
+• 它可能防止你患上流感。
+
+• 如果你确实感染了流感，病情可能会较轻。你可能也不太可能因流感而住院或出现并发症。
+
+• 如果你有某些慢性健康状况，接种流感疫苗可以帮助预防流感使你的病情恶化。例如，如果你患有COPD或糖尿病，流感可能会使你的病情严重到需要住院的程度。接种流感疫苗可以降低这种风险。
+
+• 在怀孕期间接种疫苗不仅可以帮助你在怀孕期间和之后避免流感，还可以帮助保护你的宝宝在出生后的头几个月免受流感的侵害。
+
+• 研究表明，接种疫苗可以降低儿童患严重致命流感的风险。
+
+• 它也可能保护你周围的人，包括那些更容易出现并发症的人。
+
+流感疫苗是如何起作用的？
+
+流感疫苗会在你接种后大约两周内促使你的免疫系统产生抗体。这些抗体可以提供对疫苗中所含流感病毒的感染保护。
+
+谁需要接种流感疫苗？
+
+美国疾病控制与预防中心（CDC）建议6个月及以上的人群每年接种流感疫苗，除非有极少数例外情况。
+
+对于容易因流感发展成严重并发症的人来说，流感疫苗尤为重要。
+
+流感疫苗有不同的类型。有注射型疫苗（针剂）和鼻喷型疫苗。还有专门为65岁及以上人群设计的疫苗。请咨询医护人员哪种适合你。
+
+哪些人不应该接种流感疫苗？
+
+有些人群不应该接种流感疫苗：
+
+• 6个月以下的婴儿。
+
+• 对流感疫苗或其任何成分有严重、危及生命的过敏反应史，这可能包括明胶、抗生素或其他成分。
+
+有些人接种流感疫苗前需要咨询医护人员。这些人包括：
+
+• 对疫苗中的任何成分有过敏史。
+
+• 有过格林-巴利综合征（GBS）病史的人。一些有GBS病史的人不应该接种流感疫苗。
+
+如果你中度或重度不适，通常需要等到恢复后再接种流感疫苗。
+
+为什么我每年都得打流感疫苗？
+
+你需要每年接种流感疫苗是因为：
+
+• 疫苗提供的免疫保护会随时间下降。你需要每年都接种以增强这种保护。
+
+• 流感病毒不断变化，所以每年的流感疫苗都会更新。流感疫苗将包括对即将在下一个流感季节最常见的病毒的防护。
+
+什么时候应该接种流感疫苗？
+
+大多数需要接种一次流感疫苗的人，九月和十月通常是接种的好时机。最好在十月底前完成接种。
+
+有些儿童需要接种两次流感疫苗。他们应在疫苗上市后尽快接种第一剂，并在第一剂接种四周后接种第二剂。
+
+如果你怀孕了，请咨询医护人员何时接种疫苗。根据你怀孕的阶段，接种时间可能会有所不同。
+
+流感疫苗会引起副作用吗？
+
+流感疫苗已被证明是安全的。但像任何医疗产品一样，它们也可能引起副作用。如果你有任何副作用，通常都是轻微的，并会在几天内自行消失。常见副作用包括：
+
+• 注射部位的疼痛、红肿
+
+• 头痛
+
+• 发热
+
+• 恶心
+
+• 肌肉酸痛
+
+流感疫苗和其他注射一样，偶尔会引起昏厥。在极少数情况下，有些人会出现严重的过敏反应。
+
+疾病控制与预防中心（CDC）
+
+MeSH：流感疫苗
+相关主题：
+  - 流感 (https://medlineplus.gov/flu.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+参见：流感疫苗
+
+参考文献：
+  - 流感疫苗的好处: https://www.cdc.gov/flu-vaccines-work/benefits/
+  - 儿童可以同时接种新冠肺炎疫苗、流感疫苗和RSV疫苗吗？: https://kidshealth.org/en/parents/covid-flu-vaccines.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：流感疫苗: https://clinicaltrials.gov/search?intr=%22Influenza+Vaccines%22&aggFilters=status:not%20rec
+  - FDA 在确保流感疫苗供应方面的关键作用: https://www.fda.gov/consumers/consumer-updates/fdas-critical-role-ensuring-safe-and-effective-flu-vaccines
+  - 流感疫苗: https://kidshealth.org/en/teens/flu-shot.html
+  - 流感疫苗与蛋过敏者: https://www.cdc.gov/flu/vaccines/egg-allergies.html
+  - 免疫缺陷患者流感疫苗使用指导: https://www.aaaai.org/tools-for-the-public/conditions-library/immuno-deficiency/flu-vaccine-guidance
+  - 流感疫苗安全性: https://www.cdc.gov/flu/vaccine-safety/
+  - 流感疫苗与妊娠: https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html
+  - Fluzone高剂量季节性流感疫苗: https://www.cdc.gov/flu/vaccine-types/flu-zone.html
+  - Guillain-Barré综合征与流感疫苗: https://www.cdc.gov/flu/vaccine-safety/guillainbarre.html
+  - 了解季节性流感疫苗（灭活或重组）：您需要知道的内容: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/flu.pdf
+  - 适逢接种流感疫苗的好时机: https://www.fda.gov/consumers/consumer-updates/its-good-time-get-your-flu-vaccine
+  - 关于季节性流感疫苗的关键事实: https://www.cdc.gov/flu/vaccines/keyfacts.html
+  - 季节性流感疫苗的常见误解: https://www.cdc.gov/flu/prevention/misconceptions.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 流感疫苗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Influenza+Vaccines%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 重组流感（流感）疫苗: https://www.cdc.gov/flu/vaccine-types/flublok-vaccine.html
+  - 流感疫苗中的季胺汞: https://www.cdc.gov/flu/vaccine-safety/thimerosal.html
+  - 是否已经太晚接种流感疫苗？: https://kidshealth.org/en/parents/late-flu-shot.html
+  - 癌症患者接种疫苗和流感疫苗: https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment.html
+  - 疫苗不良事件报告系统（VAERS）: https://vaers.hhs.gov/
+  - 疫苗 - 免疫接种: https://medlineplus.gov/ency/article/002024.htm
+  - 您孩子的疫苗：流感（流感）疫苗: https://kidshealth.org/en/parents/flu-vaccine.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/flushot.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

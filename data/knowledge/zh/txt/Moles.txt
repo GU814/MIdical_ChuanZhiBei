@@ -1,0 +1,50 @@
+色素痣
+===
+
+又称：色素痣
+分类：皮肤、毛发与指甲
+概要：色素痣是皮肤生长物，大多数人身上都有。nevus 是一种不寻常的色素痣或胎记。如果它们大小或颜色发生变化，请检查
+
+痣是皮肤上的生长物。当皮肤中的色素细胞——黑色素细胞聚集在一起时就会形成痣。痣非常常见，大多数人的皮肤上大约有10到40颗痣。人可能会时不时地长出新的痣，通常直到40岁左右。在老年人中，痣往往会逐渐消失。
+
+痣通常是粉红色、浅棕色或棕色的。它们可以是平的也可以是凸起的。通常呈圆形或椭圆形，直径一般不超过橡皮擦大小。
+
+大约每十个人中就有一人会长有至少一颗不寻常（或非典型）的痣，其外观不同于普通痣。这些痣被称为痣细胞痣，比普通痣更有可能发展成黑色素瘤，这是一种皮肤癌。如果你的痣看起来不寻常、变大、颜色或形状发生变化或其他任何异常情况，你应该让医疗专业人员检查。
+
+NIH：美国国家癌症研究所
+
+MeSH：色素痣
+相关主题：
+  - 皮肤色素沉着障碍 (https://medlineplus.gov/skinpigmentationdisorders.html)
+参见：色素痣
+
+参考文献：
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 不典型痣: https://drive.google.com/file/d/1ltJIHELiEOOM21Q28UY3YAYDtFy1aAHo/view
+  - 先天性色素痣: https://skinsight.com/skin-conditions/congenital-melanocytic-nevus/?Imiw9cApl=1
+  - 先天性色素痣（给父母的）: https://kidshealth.org/en/parents/birthmarks.html
+  - 色素性色素痣: https://medlineplus.gov/ency/article/000828.htm
+  - 临床试验.gov：痣: https://clinicaltrials.gov/search?cond=%22Nevus%22&aggFilters=status:not%20rec
+  - 常见痣、痣细胞痣与黑色素瘤风险: https://www.cancer.gov/types/skin/moles-fact-sheet
+  - 皮肤癌筛查：身体痣图谱: https://assets.ctfassets.net/1ny4yoiyrqia/6wNdpZvXXhBc1sutZyaLno/a57b563481dab97b01985655ceaefb5e/body-mole-map.pdf
+  - 寻找皮肤外科医生: https://www.asds.net/find-a-dermatologic-surgeon/advanced/true
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 先天巨大痣: https://medlineplus.gov/ency/article/001453.htm
+  - 痣: https://skinsight.com/skin-conditions/common-acquired-nevus-mole/?Imiw9cApl=1
+  - 不典型痣（不典型痣）: https://skinsight.com/skin-conditions/atypical-nevus/?Imiw9cApl=1
+  - 色素痣: https://drive.google.com/file/d/1hWPKdiePnpDN7aJpTsbOkgmMnzvFAt-o/view
+  - 痣：概览: https://www.aad.org/public/diseases/a-z/moles-overview?NoAds
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 痣切除: https://www.nevus.org/nevus-removal
+  - CMN相关的心理挑战: https://www.nevus.org/psychological-challenges
+  - 色素痣: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nevus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮肤自我检查: https://medlineplus.gov/ency/patientinstructions/000711.htm
+  - 先天性黑色素痣的治疗选择: https://www.nevus.org/treatment-options
+  - 莫氏痣长什么样: https://www.cancer.gov/types/skin/mole-photos
+  - LCMN（大型先天性黑色素细胞痣）是什么意思？: https://www.nevus.org/what-is-cmn
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/moles.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

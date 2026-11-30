@@ -1,0 +1,63 @@
+发热
+===
+
+又称：发热
+分类：感染；症状
+概要：你发烧了吗？了解可能导致发热的原因以及何时发热可能危险
+
+发热是指体温高于正常水平。正常体温因人而异，但通常约为98.6°F（37°C）。发热并不是一种疾病，通常是身体试图对抗疾病或感染的迹象。
+
+感染是引起大多数发热的原因。你发烧是因为你的身体正在努力杀死导致感染的病毒或细菌。大多数这些病毒和细菌在你正常体温时表现良好。但如果你发烧了，它们更难以生存。发热还会激活你的免疫系统。
+
+发热的其他原因包括：
+
+• 药物，包括某些抗生素、降压药和抗癫痫药物
+
+• 热相关疾病
+
+• 癌症
+
+• 自身免疫性疾病
+
+• 一些儿童疫苗
+
+治疗取决于发热的原因。如果发热很高，医护人员可能会建议你服用非处方药如对乙酰氨基酚或布洛芬。成人也可以服用阿司匹林，但发烧的儿童不应服用阿司匹林。同时，确保充分饮水以防止脱水。
+
+MeSH：发热
+参见：高温；发热
+
+参考文献：
+  - 对于儿童，为什么剂量很重要：对乙酰氨基酚: https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/acetaminophen/art-20046721?p=1
+  - ClinicalTrials.gov: 发热: https://clinicaltrials.gov/search?cond=%22Fever%22&aggFilters=status:not%20rec
+  - 冷吡erin相关自身炎症综合征（CAPS）: https://rheumatology.org/patients/cryopyrin-associated-autoinflammatory-syndromes-caps
+  - 冷吡erin相关周期性综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cryopyrin-associated-periodic-syndromes/
+  - 家族性地中海热: https://medlineplus.gov/ency/article/000363.htm
+  - 家族性地中海热: https://www.mayoclinic.org/diseases-conditions/familial-mediterranean-fever/symptoms-causes/syc-20372470?p=1
+  - 家族性地中海热：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/familial-mediterranean-fever/
+  - 发热惊厥: https://www.ninds.nih.gov/health-information/disorders/febrile-seizures
+  - 发热: https://medlineplus.gov/ency/article/003090.htm
+  - 发热: https://familydoctor.org/symptom/fever/
+  - 发热: https://www.mayoclinic.org/diseases-conditions/fever/symptoms-causes/syc-20352759?p=1
+  - 儿童高热: https://kidshealth.org/en/parents/fever.html
+  - 婴幼儿和儿童发热: https://familydoctor.org/symptom/fever-in-infants-and-children/
+  - 发热/高热与妊娠: https://mothertobaby.org/fact-sheets/hyperthermia-pregnancy/
+  - 发热：急救措施: https://www.mayoclinic.org/first-aid/first-aid-fever/basics/art-20056685?p=1
+  - 如何测量直肠温度: https://kidshealth.org/en/parents/rectal-temperature.html
+  - 如何测量腋下（腋窝）温度: https://kidshealth.org/en/parents/axillary-temperature.html
+  - 如何测量口腔温度: https://kidshealth.org/en/parents/oral-temperature.html
+  - 羟甲基戊二酸单酰辅酶A激酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mevalonate-kinase-deficiency/
+  - 中岛-新村综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/nakajo-nishimura-syndrome/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 周期性发热、口疮性咽峡炎、腺炎综合征（PFAPA）（儿童）: https://rheumatology.org/patients/periodic-fever-aphthous-stomatitis-pharyngitis-adenitis-syndrome-pfapa-juvenile
+  - 发热: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fever%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 测量孩子的体温: https://kidshealth.org/en/parents/take-temperature.html
+  - 体温测量: https://medlineplus.gov/ency/article/003400.htm
+  - 体温计：了解选项: https://www.mayoclinic.org/diseases-conditions/fever/in-depth/thermometers/art-20046737?p=1
+  - 肿瘤坏死因子受体相关周期性综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/tumor-necrosis-factor-receptor-associated-periodic-syndrome/
+  - 当您的婴儿或幼儿发烧时: https://medlineplus.gov/ency/patientinstructions/000319.htm
+  - 姚综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/yao-syndrome/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fever.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

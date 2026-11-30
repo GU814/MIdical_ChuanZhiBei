@@ -1,0 +1,50 @@
+出汗
+===
+
+又称：出汗
+分类：皮肤、毛发与指甲
+概要：出汗是人体散热的方式。过多出汗称为多汗症，过少出汗称为无汗症。了解哪些是正常现象
+
+汗液是由皮肤中的腺体分泌的一种清澈、含盐的液体。出汗是身体散热的方式。你主要在腋下、脚掌和手掌部位出汗。当汗液与皮肤上的细菌混合时，可能会产生异味。定期洗澡并使用止汗剂或除臭剂可以帮助控制异味。
+
+天气炎热或运动、焦虑或发烧时大量出汗是正常的。在绝经期间也会出现这种情况。如果你经常过度出汗，则称为多汗症。病因包括甲状腺障碍、神经系统障碍、低血糖或其他健康问题。
+
+出汗过少，即无汗症，可能会危及生命，因为这会导致身体过热。无汗症的病因包括脱水、烧伤以及某些皮肤和神经障碍。
+
+MeSH：出汗
+相关主题：
+  - 化脓性汗腺炎 (https://medlineplus.gov/hidradenitissuppurativa.html)
+参见：体臭；多汗症；出汗
+
+参考文献：
+  - 无汗症: https://medlineplus.gov/ency/article/003219.htm
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 抗汗剂与乳腺癌风险: https://www.cancer.org/cancer/risk-prevention/chemicals/antiperspirants-and-breast-cancer-risk.html
+  - 体味（为年轻男性）: https://youngmenshealthsite.org/guides/body-odor/
+  - 体味（针对年轻女性）: https://youngwomenshealth.org/guides/body-odor/
+  - ClinicalTrials.gov：多汗症: https://clinicaltrials.gov/search?cond=%22Hyperhidrosis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：出汗问题: https://clinicaltrials.gov/search?cond=%22Sweat%22&aggFilters=status:not%20rec
+  - 脱水: https://kidshealth.org/en/kids/dehydration.html
+  - 内镜胸交感神经切断术: https://medlineplus.gov/ency/article/007291.htm
+  - 多汗症（多汗）: https://skinsight.com/skin-conditions/hyperhidrosis/?Imiw9cApl=1
+  - 汗疱疹（丘疹性荨麻疹或靡烂性粟粒疹）: https://www.mayoclinic.org/diseases-conditions/heat-rash/symptoms-causes/syc-20373276?p=1
+  - 汗疱疹或针刺感（Miliaria rubra）: https://skinsight.com/skin-conditions/miliaria-rubra/?Imiw9cApl=1
+  - 潮热和出汗: https://www.cancer.org/cancer/side-effects/hair-skin-nails/hot-flashes-and-sweating.html
+  - 多汗症: https://medlineplus.gov/ency/article/007259.htm
+  - 多汗症（多汗）: https://www.mayoclinic.org/diseases-conditions/hyperhidrosis/symptoms-causes/syc-20367152?p=1
+  - 多汗症：常见问题: https://www.aad.org/public/diseases/a-z/hyperhidrosis-overview?NoAds
+  - 离子导入疗法: https://medlineplus.gov/ency/article/007293.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 出汗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sweat%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮肤 - 潮湿: https://medlineplus.gov/ency/article/003216.htm
+  - 闻病：体味可能是疾病的征兆: https://newsinhealth.nih.gov/2018/09/smelling-sickness
+  - 出汗: https://medlineplus.gov/ency/anatomyvideos/000127.htm
+  - 出汗: https://medlineplus.gov/ency/article/003218.htm
+  - 出汗与体味: https://www.mayoclinic.org/diseases-conditions/sweating-and-body-odor/symptoms-causes/syc-20353895?p=1
+  - 我可以做些什么来减少出汗？: https://kidshealth.org/en/teens/expert-sweating.html
+  - 汗液是什么？: https://kidshealth.org/en/kids/sweat.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/sweat.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

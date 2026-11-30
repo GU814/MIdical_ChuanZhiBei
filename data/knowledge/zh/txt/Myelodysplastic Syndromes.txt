@@ -1,0 +1,74 @@
+骨髓增生异常综合征
+=========
+
+又称：MDS
+分类：免疫系统
+概要：骨髓增生异常综合征（MDS）较为罕见。它们有时会在常规血液检查中被发现。了解症状、风险因素及治疗选项
+
+你的骨髓是某些骨头，如髋骨和股骨内的多孔组织。它含有未成熟的细胞，称为干细胞。这些干细胞可以发展成携带氧气通过全身的红血球、对抗感染的白血球以及帮助血液凝固的血小板。如果你患有骨髓增生异常综合征，干细胞无法发育成健康的血细胞。许多干细胞在骨髓中死亡。这意味着你没有足够的健康细胞，这可能导致感染、贫血或容易出血。
+
+骨髓增生异常综合征通常不会引起早期症状，有时是在常规血液检查中发现的。如果你有症状，可能包括：
+
+• 呼吸急促
+
+• 疲劳或感觉疲倦
+
+• 皮肤比平时更苍白
+
+• 容易淤青或出血
+
+• 皮肤下出现针尖大小的瘀点，由出血引起
+
+• 发热或频繁感染
+
+骨髓增生异常综合征较为罕见。高风险人群包括60岁以上的人、接受化疗或放射治疗的人以及接触某些化学物质的人。治疗方法包括输血、药物治疗、化疗和造血干细胞移植。
+
+NIH：美国国家癌症研究所
+
+MeSH：骨髓增生异常综合征
+相关主题：
+  - 骨髓疾病 (https://medlineplus.gov/bonemarrowdiseases.html)
+参见：MDS
+
+参考文献：
+  - 5q 缺失综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/5q-minus-syndrome
+  - 美国癌症协会: https://www.cancer.org/
+  - 骨髓衰竭性贫血和骨髓增生异常综合征: https://www.niddk.nih.gov/health-information/blood-diseases/aplastic-anemia-myelodysplastic-syndromes/all-content
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - 髓系发育不良综合征能否预防？: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/causes-risks-prevention/prevention.html
+  - 国家临床试验数据库：髓系发育不良综合征: https://clinicaltrials.gov/search?cond=%22Myelodysplastic+Syndromes%22&aggFilters=status:not%20rec
+  - 治疗慢性粒单核细胞白血病（CMML）的一般方法: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/treating/general-approach.html
+  - 髓系发育不良综合征概要信息: https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq#_1
+  - 骨髓增生异常/骨髓增生性疾病概述: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_1
+  - 少年粒单核细胞白血病（JMML）: https://kidshealth.org/en/parents/jmml.html
+  - 髓系发育不良综合征（MDS）关键统计数据: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/about/key-statistics.html
+  - 髓系发育不良综合征: https://medlineplus.gov/ency/article/007716.htm
+  - 髓系发育不良综合征（MDS）预后评分（风险分组）: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/detection-diagnosis-staging/staging.html
+  - 骨髓增生异常综合征: https://www.mayoclinic.org/diseases-conditions/myelodysplastic-syndrome/symptoms-causes/syc-20366977?p=1
+  - 髓系发育不良综合征（MDS）: https://www.nmdp.org/patients/understanding-transplant/diseases-treated-by-transplant/myelodysplastic-syndromes
+  - 未分类的骨髓增生异常/骨髓增生性疾病: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_307
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 骨髓增生异常综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Myelodysplastic+Syndromes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 髓系发育不良综合征（MDS）的风险因素: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/causes-risks-prevention/risk-factors.html
+  - 慢性粒单核细胞白血病（CMML）的检测方法: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/detection-diagnosis-staging/how-diagnosed.html
+  - 髓系发育不良综合征（MDS）的检查: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/detection-diagnosis-staging/how-diagnosed.html
+  - 髓系发育不良综合征的治疗: https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq#_92
+  - 髓系发育不良综合征治疗概要: https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq#_49
+  - 骨髓增生异常/骨髓增殖性肿瘤治疗概览: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_156
+  - 髓系发育不良综合征（MDS）的类型: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/about/mds-types.html
+  - 什么是髓系发育不良综合征？: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/about/what-is-mds.html
+  - 慢性粒单核细胞白血病（CMML）的病因: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/causes-risks-prevention/what-causes.html
+  - 髓系发育不良综合征的原因是什么？: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/causes-risks-prevention/what-causes.html
+  - 慢性粒单核细胞白血病（CMML）是什么: https://www.cancer.org/cancer/types/chronic-myelomonocytic-leukemia/about/what-is-chronic-myelomonocytic.html
+  - 髓系发育不良综合征（MDS）研究的新进展: https://www.cancer.org/cancer/types/myelodysplastic-syndrome/about/new-research.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/myelodysplasticsyndromes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

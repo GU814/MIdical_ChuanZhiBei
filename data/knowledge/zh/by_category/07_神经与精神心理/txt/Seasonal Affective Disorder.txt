@@ -1,0 +1,53 @@
+季节性情绪障碍
+=======
+
+又称：SAD；季节性抑郁；季节性情绪障碍
+分类：心理健康与行为
+概要：季节性情感障碍或SAD是在冬季自然阳光较少时，一些人经历的一种抑郁类型
+
+季节性情绪障碍（SAD）是一种随季节变化而出现的抑郁障碍。它通常在深秋和初冬开始，到春天和夏天消失。虽然也有在春夏之季发病的情况，但这种情况较少见。SAD 的症状可能包括：
+
+• 感到悲伤
+
+• 对未来悲观
+
+• 感到无助、无价值和易怒
+
+• 对以前喜欢的活动失去兴趣或乐趣
+
+• 精力低落
+
+• 睡眠困难或过度睡眠
+
+• 对碳水化合物的渴望和体重增加
+
+• 有死亡或自杀的想法
+
+SAD 在女性、年轻人以及远离赤道地区的人群中更为常见。如果你或你的家人患有抑郁障碍，你患 SAD 的风险也会增加。
+
+SAD 确切的病因尚不清楚。研究发现，SAD 患者可能存在血清素失衡，血清素是一种影响情绪的大脑化学物质。他们的身体还会产生过多的褪黑激素，这是一种调节睡眠的激素，同时维生素 D 的水平不足。
+
+SAD 主要的治疗方法是光疗。光疗的原理是用人工光源替代你在秋冬季节缺少的阳光。每天早上你坐在光疗箱前接受明亮的人工光照。但有些 SAD 患者单独使用光疗效果不佳，抗抑郁药物和心理治疗可以减轻症状，单独或与光疗结合使用。
+
+NIH：美国国家精神卫生研究所
+
+MeSH：季节性情绪障碍
+参见：SAD
+
+参考文献：
+  - ClinicalTrials.gov: 季节性情感障碍: https://clinicaltrials.gov/search?cond=%22Seasonal+Affective+Disorder%22&aggFilters=status:not%20rec
+  - 感觉抑郁？：识别和治疗季节性情感障碍: https://newsinhealth.nih.gov/2024/11/feeling-sad
+  - 具有季节模式的重性抑郁障碍: https://www.nami.org/types-of-conditions/depression/major-depressive-disorder-with-a-seasonal-pattern/
+  - 季节性情绪障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Seasonal+Affective+Disorder%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 季节性情感障碍: https://medlineplus.gov/ency/article/001532.htm
+  - 季节性情绪障碍: https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder
+  - 季节性情感障碍 (SAD): https://www.mayoclinic.org/diseases-conditions/seasonal-affective-disorder/symptoms-causes/syc-20364651?p=1
+  - 季节性情感障碍 (SAD): https://kidshealth.org/en/teens/sad.html
+  - 季节性情感障碍 (SAD)：不仅仅是冬季忧郁: https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder-sad-more-than-the-winter-blues
+  - 季节性情感障碍治疗：选择光疗箱: https://www.mayoclinic.org/diseases-conditions/seasonal-affective-disorder/in-depth/seasonal-affective-disorder-treatment/art-20048298?p=1
+  - 季节性情感障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/seasonal-affective-disorder/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/seasonalaffectivedisorder.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,54 @@
+H1N1流感（猪流感）
+===========
+
+又称：猪流感
+分类：感染；肺与呼吸
+概要：猪流感是一种猪可以感染的病毒，但人类感染也会发生。2009年感染人的是一种名为H1N1的毒株。了解更多
+
+猪流感是由病毒引起的一种感染。这种病毒可以感染猪，但人通常不会得猪流感，不过人类感染猪流感的情况确实存在。2009年，一种名为H1N1的猪流感病毒感染了世界各地许多人。
+
+该病毒具有传染性，可以从人传给人。人的猪流感症状与普通流感类似，包括发热、咳嗽、喉咙痛、肌肉疼痛、头痛、寒战和疲乏。
+
+你可以服用抗病毒药物来预防或治疗猪流感。目前有针对猪流感的疫苗可用。为了帮助预防呼吸道疾病如流感等病原体的传播，你可以：
+
+• 咳嗽或打喷嚏时用纸巾遮住鼻子和嘴巴。使用后将纸巾丢弃。
+
+• 经常用肥皂和水洗手，尤其是在咳嗽或打喷嚏之后。你也可以使用酒精基的手部清洁剂。
+
+• 尽量避免触摸眼睛、鼻子或嘴巴。病原体就是这样传播的。
+
+• 尽量避免与生病的人密切接触。
+
+• 如果生病了就待在家里，不要去上班或上学。
+
+疾病控制与预防中心（CDC）
+
+MeSH：流感 A 病毒，H1N1 亚型；人类流感
+相关主题：
+  - 动物疾病与健康 (https://medlineplus.gov/animaldiseasesandyourhealth.html)
+  - 禽流感 (https://medlineplus.gov/birdflu.html)
+  - 流感 (https://medlineplus.gov/flu.html)
+  - 流感疫苗 (https://medlineplus.gov/flushot.html)
+参见：猪流感
+
+参考文献：
+  - 关于猪的流感: https://www.cdc.gov/swine-flu/about/influenza-in-swine.html
+  - 关于猪流感/变异流感: https://www.cdc.gov/swine-flu/about/
+  - CDC对变异流感病毒的风险评估与报告: https://www.cdc.gov/swine-flu/variant-flu-in-humans/risk-and-reporting.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验.gov：流感，人类: https://clinicaltrials.gov/search?cond=%22Influenza,+Human%22&aggFilters=status:not%20rec
+  - 大学生流感: https://medlineplus.gov/ency/article/007446.htm
+  - H1N1流感（猪流感）: https://medlineplus.gov/ency/article/007421.htm
+  - 了解季节性流感疫苗（灭活或重组）：您需要知道的内容: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/flu.pdf
+  - 孕妇与流感: https://medlineplus.gov/ency/article/007443.htm
+  - H1N1流感（猪流感）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Influenza%2C+Human%22%5Bmajr%3Anoexp%5D+AND+%22Influenza+A+Virus%2C+H1N1+Subtype%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 癌症患者接种疫苗和流感疫苗: https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment.html
+  - 美国每周流感 surveillance 报告: https://www.cdc.gov/fluview/
+  - 世界卫生组织: https://www.who.int/en/
+  - 您的宝宝与流感: https://medlineplus.gov/ency/article/007444.htm
+  - 关于您孩子的视力: https://medlineplus.gov/ency/article/007445.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/h1n1fluswineflu.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

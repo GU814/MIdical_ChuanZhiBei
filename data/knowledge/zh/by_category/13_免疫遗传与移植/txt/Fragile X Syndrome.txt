@@ -1,0 +1,52 @@
+脆性X综合征
+======
+
+又称：FRAXA；FXS
+分类：遗传与出生缺陷
+概要：脆性X综合征是由基因变化引起，并由父母遗传给子女的遗传性疾病。了解这种遗传性疾病的症状和影响
+
+脆性X综合征是最常见的遗传性发育障碍。特定基因的问题导致了这种疾病。正常情况下，该基因会生成一种你需要的脑部发育蛋白质。但问题是导致人几乎不生成或根本不生成这种蛋白质，从而引发脆性X综合征的症状。
+
+只有基因发生轻微变化的人可能不会表现出任何脆性X综合征的症状。而基因发生较大变化的人可能会有严重的症状，这些症状可能包括：
+
+• 智力问题，从学习障碍到严重的智力残疾
+
+• 社交和情绪问题，比如男孩的攻击行为或女孩的害羞
+
+• 语言和沟通问题，尤其是在男孩身上更为常见
+
+基因血液检查可以诊断脆性X综合征。目前没有治愈方法。可以通过教育、行为或物理疗法以及药物来治疗一些症状。早期接受治疗有助于改善情况。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：脆性X综合征
+相关主题：
+  - 孤独症谱系障碍（自闭症） (https://medlineplus.gov/autismspectrumdisorder.html)
+  - 发育障碍 (https://medlineplus.gov/developmentaldisabilities.html)
+参见：FRAXA
+
+参考文献：
+  - 关于脆性X综合征: https://www.cdc.gov/fragile-x-syndrome/about/
+  - 关于脆性X综合征: https://www.genome.gov/Genetic-Disorders/Fragile-X-Syndrome
+  - 关于脆性X相关原发性卵巢功能不全（FXPOI）: https://www.nichd.nih.gov/health/topics/fxpoi/conditioninfo
+  - 自闭症（及脆性X综合征）: https://fragilex.org/fxs/topics/autism/
+  - ClinicalTrials.gov: 脆性X综合征: https://clinicaltrials.gov/search?cond=%22Fragile+X+Syndrome%22&aggFilters=status:not%20rec
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 脆性X综合征入门: https://fragilex.org/fx/about/
+  - 脆性X前突变: https://fragilex.org/premutation/about/
+  - 脆性X综合征: https://medlineplus.gov/ency/article/001668.htm
+  - 脆性X综合征: https://www.nichd.nih.gov/health/topics/fragilex
+  - 脆性X综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fragile-x-syndrome
+  - 脆性X相关障碍（FXD）：家庭、医疗保健提供者、咨询师及教育者手册: https://fragilex.org/wp-content/uploads/2012/01/Handbook-FXD_3rd_Edition.pdf
+  - 脆性X相关原发性卵巢功能不全（FXPOI）: https://fragilex.org/premutation/fx-conditions/fxpoi/
+  - 脆性X相关震颤和共济失调综合征（FXTAS）: https://www.nichd.nih.gov/health/topics/fxtas
+  - 医疗保健提供者如何诊断脆性X综合征？: https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/diagnosis
+  - 其他脆性X综合征常见问题: https://www.nichd.nih.gov/health/topics/fragilex/more_information/faqs
+  - 脆性X综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fragile+X+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脆性X综合征的症状: https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/commonsymptoms
+  - 脆性X综合征的治疗: https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/treatments
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fragilexsyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

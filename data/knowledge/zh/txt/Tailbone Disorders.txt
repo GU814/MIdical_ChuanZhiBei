@@ -1,0 +1,36 @@
+尾骨疾病
+====
+
+又称：骶尾部疾病
+分类：骨骼、关节与肌肉
+概要：尾骨位于脊柱的底部。了解尾骨疾病及其导致尾骨疼痛的问题
+
+尾骨是脊柱，即 Backbone 或 spine 最底部的小骨。尾骨障碍包括尾骨损伤、疼痛、感染、囊肿和肿瘤。你很少会摔断尾骨。大多数情况下，受伤会导致淤青或拉伤韧带。向后跌落在硬物上，比如滑倒在地上冰上，是最常见的此类伤害原因。各种尾骨障碍的症状包括尾骨区域的疼痛、坐立时疼痛、由于压迫尾骨区域神经而引起的手臂或腿部的疼痛或麻木感，以及可以看见或摸到的肿块或生长物。
+
+MeSH：尾骨；脊柱疾病
+参见：尾骨；藏毛囊肿
+
+参考文献：
+  - 全美结肠直肠外科医师学会: https://fascrs.org/
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - ClinicalTrials.gov: 藏毛囊肿: https://clinicaltrials.gov/search?cond=%22Pilonidal+Sinus%22&aggFilters=status:not%20rec
+  - 脊柱 CT 扫描: https://www.radiologyinfo.org/en/info/spinect
+  - 肛提肌综合征: https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/levator-syndrome
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 藏毛囊肿: https://www.mayoclinic.org/diseases-conditions/pilonidal-cyst/symptoms-causes/syc-20376329?p=1
+  - 藏毛囊肿（给家长的）: https://kidshealth.org/en/parents/pilonidal-cyst.html
+  - 梅毒样疾病: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Pilonidal-Disease.aspx
+  - 藏毛囊肿疾病: https://medlineplus.gov/ency/article/003253.htm
+  - 尾骨疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Coccyx%22%5Bmajr%5D+AND+%22Spinal+Diseases%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 骶尾窝凹陷: https://www.mayoclinic.org/diseases-conditions/sacral-dimple/symptoms-causes/syc-20377353?p=1
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 治疗藏毛囊肿手术: https://medlineplus.gov/ency/article/007591.htm
+  - 尾骨疼痛：如何缓解？: https://www.mayoclinic.org/diseases-conditions/back-pain/expert-answers/tailbone-pain/faq-20058211?p=1
+  - 尾骨损伤: https://medlineplus.gov/ency/article/000008.htm
+  - 尾骨损伤-术后护理: https://medlineplus.gov/ency/patientinstructions/000573.htm
+  - 什么是吉普斯手术？治疗藏毛囊肿（给家长）: https://kidshealth.org/en/parents/pilonidal_gips_animation.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tailbonedisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

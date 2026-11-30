@@ -1,0 +1,93 @@
+帕金森病
+====
+
+又称：震颤麻痹；颤抖麻痹
+分类：老年人；脑与神经
+概要：帕金森病（PD）是一种运动障碍疾病。它会导致震颤、僵硬和动作迟缓。病情会逐渐恶化。了解如何帮助治疗
+
+帕金森病（PD）是一种运动障碍。当大脑中的神经细胞不能产生足够的多巴胺这种脑化学物质时，就会发生这种情况。有时是遗传性的，但大多数病例似乎并不在家族中遗传。接触环境中的某些化学物质可能起到一定作用。
+
+症状通常逐渐开始，往往从身体的一侧开始。后来影响到身体的两侧。包括：
+
+• 手、臂、腿、下巴和面部的震颤
+
+• 上肢、下肢和躯干的僵硬
+
+• 运动缓慢
+
+• 平衡和协调能力差
+
+随着症状恶化，患有该病的人可能会出现行走、说话或做简单任务困难的问题。他们还可能出现抑郁、睡眠问题或咀嚼、吞咽或说话困难等问题。
+
+目前没有针对PD的确诊测试，因此诊断起来比较困难。医生会通过病史和神经学检查来诊断。
+
+帕金森病通常在60岁左右开始，但有时也会提前出现。男性比女性更常见。目前尚无治愈帕金森病的方法。多种药物有时能显著改善症状。对于严重病例，手术和深部脑刺激（DBS）可能有所帮助。DBS手术中会在大脑植入电极，通过发送电脉冲来刺激控制运动的大脑部位。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：帕金森病
+相关主题：
+  - 运动障碍 (https://medlineplus.gov/movementdisorders.html)
+参见：震颤麻痹；搅乱性麻痹
+
+参考文献：
+  - 脑外的四大发现: https://magazine.medlineplus.gov/article/4-discoveries-beyond-the-brain
+  - 日常生活活动: https://www.parkinson.org/living-with-parkinsons/management/activities-daily-living
+  - 大脑基础知识：神经元的生与死: https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron
+  - 脑PET扫描: https://medlineplus.gov/ency/article/007341.htm
+  - 脑外科手术: https://medlineplus.gov/ency/article/003018.htm
+  - 脑外科手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000124.htm
+  - ClinicalTrials.gov：帕金森病: https://clinicaltrials.gov/search?cond=%22Parkinson+Disease%22&aggFilters=status:not%20rec
+  - 认知变化: https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/cognitive
+  - 类似帕金森病的状况: https://www.parkinson.org/understanding-parkinsons/getting-diagnosed/conditions-that-mimic-parkinsons
+  - 深部脑刺激: https://medlineplus.gov/ency/article/007453.htm
+  - 深部脑刺激（DBS）: https://www.ninds.nih.gov/health-information/disorders/deep-brain-stimulation-dbs
+  - 治疗帕金森病及其他运动障碍的脑深部电刺激(DBS): https://www.ninds.nih.gov/about-ninds/what-we-do/impact/ninds-contributions-approved-therapies/deep-brain-stimulation-dbs-treatment-parkinsons-disease-and-other-movement-disorders
+  - 饮食与营养: https://www.parkinson.org/living-with-parkinsons/management/diet-nutrition
+  - 多巴胺转运体缺乏症：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/dopamine-transporter-deficiency-syndrome/
+  - 驾驶: https://www.parkinson.org/living-with-parkinsons/management/activities-daily-living/driving
+  - 运动: https://www.parkinson.org/living-with-parkinsons/treatment/exercise
+  - 寻找医疗服务: https://www.parkinson.org/living-with-parkinsons/finding-care
+  - 关注帕金森病研究: https://www.ninds.nih.gov/current-research/focus-disorders/focus-parkinsons-disease-research
+  - 为护理伙伴提供信息: https://www.parkinson.org/resources-support/carepartners
+  - 诊断过程: https://www.parkinson.org/understanding-parkinsons/getting-diagnosed
+  - 生活中的帕金森病: https://www.parkinson.org/living-with-parkinsons
+  - 管理与生活方式: https://www.parkinson.org/living-with-parkinsons/management
+  - 医用大麻: https://www.parkinson.org/living-with-parkinsons/treatment/medical-marijuana
+  - 运动能力: https://www.parkinson.org/living-with-parkinsons/management/activities-daily-living/mobility
+  - 运动症状: https://www.parkinson.org/understanding-parkinsons/movement-symptoms
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 初识帕金森病: https://www.parkinson.org/living-with-parkinsons/new-to-parkinsons
+  - 非运动症状: https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms
+  - 非处方和补充疗法: https://www.parkinson.org/living-with-parkinsons/treatment/over-the-counter-complementary-therapies
+  - 疼痛: https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/pain
+  - 帕金森病: https://medlineplus.gov/ency/anatomyvideos/000095.htm
+  - 帕金森病: https://medlineplus.gov/ency/article/000755.htm
+  - 帕金森病: https://www.mayoclinic.org/diseases-conditions/parkinsons-disease/symptoms-causes/syc-20376055?p=1
+  - 帕金森病: https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease
+  - 帕金森病: https://www.niehs.nih.gov/health/topics/conditions/parkinson
+  - 帕金森病痴呆: https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/parkinson-s-disease-dementia
+  - 帕金森病简介: https://magazine.medlineplus.gov/article/parkinsons-disease-explained
+  - 帕金森病：病因、症状与治疗: https://www.nia.nih.gov/health/parkinsons-disease/parkinsons-disease-causes-symptoms-and-treatments
+  - 帕金森病：梅林德普遗传学: https://medlineplus.gov/genetics/condition/parkinsons-disease/
+  - 帕金森病今日博客: https://www.parkinson.org/resources-support/blog
+  - 帕金森病图书馆：视频与网络研讨会: https://www.parkinson.org/resources-support/pd-library?_page=1&keywords=&_limit=9&library_type=21
+  - 处方药物: https://www.parkinson.org/living-with-parkinsons/treatment/prescription-medications
+  - 帕金森病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Parkinson+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 相关疾病（帕金森病）: https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/related-conditions
+  - 继发性帕金森病: https://medlineplus.gov/ency/article/000759.htm
+  - 睡眠障碍: https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/sleep-disorders
+  - 语言和吞咽问题: https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/speech-swallowing
+  - 帕金森病分期: https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/stages
+  - 准备帕金森病就诊的步骤: https://www.parkinson.org/sites/default/files/documents/Steps-Prepare-Parkinson-Appointment.pdf
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 治疗: https://www.parkinson.org/living-with-parkinsons/treatment
+  - 理解帕金森病：统计数据: https://www.parkinson.org/understanding-parkinsons/statistics
+  - 理解帕金森综合征: https://www.parkinson.org/library/fact-sheets/parkinsonism
+  - 什么是帕金森病？（为儿童）: https://kidshealth.org/en/kids/parkinson.html
+  - 青少年期发病的帕金森病: https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/young-onset-parkinsons
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/parkinsonsdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

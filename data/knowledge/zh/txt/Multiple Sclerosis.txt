@@ -1,0 +1,162 @@
+多发性硬化
+=====
+
+又称：MS
+分类：骨骼、关节与肌肉；脑与神经
+概要：多发性硬化（MS）会减慢或阻断大脑与身体之间的信息传递。MS可以是轻度也可以是重度。了解MS的症状及治疗
+
+什么是多发性硬化症？
+
+多发性硬化症（MS）是一种影响大脑和脊髓，即中枢神经系统的疾病。MS会损害髓鞘，这是包裹在神经细胞外的保护层。髓鞘有助于神经快速传递信息。当它受损时，大脑与身体之间的信息传递会变慢或被阻断，从而导致多发性硬化症的症状。
+
+多发性硬化的类型有哪些？
+
+并非所有患有多发性硬化症的人都会有相同的经历。根据疾病随时间变化的方式，MS被分为几种类型：
+
+• 复发缓解型多发性硬化症。最常见的类型。人们会经历新的或恶化的症状发作（复发），随后是恢复期，症状减轻或消失。
+
+• 继发进展型多发性硬化症。一些患有复发缓解型多发性硬化症的人后来会发展成这种类型。症状会随着时间缓慢恶化，几乎没有或没有恢复期。
+
+• 原发进展型多发性硬化症。从一开始就缓慢恶化，没有明显的复发或恢复期。
+
+• 单一发作临床隔离综合征。一次持续至少24小时的症状发作，类似于多发性硬化症的表现。这可能是多发性硬化的早期迹象，但并非所有人都会发展成多发性硬化症。
+
+• 磁共振成像孤立综合征。大脑变化在MRI上看起来像是多发性硬化症，但患者没有症状。一些人最终会出现多发性硬化症的症状，而另一些人则不会。
+
+多发性硬化症的病因是什么？
+
+目前尚不清楚多发性硬化症的确切原因。许多人认为它是一种自身免疫性疾病。这意味着你的免疫系统错误地攻击健康的细胞。在多发性硬化症中，免疫系统攻击髓鞘。
+
+几个因素可能共同作用以增加患多发性硬化症的风险，包括：
+
+• 之前感染EB病毒，这是传染性单核细胞增多症（俗称“接吻病”）最常见的原因。
+
+• 环境因素，如吸烟、少晒太阳或维生素D水平低。
+
+• 遗传因素，如某些基因。这些是细胞中由父母遗传下来的DNA的一部分。拥有某些基因可能会增加患多发性硬化症的风险，但并不是所有携带这些基因的人都会患病。
+
+• 多发性硬化症家族史，即有直系亲属被诊断为多发性硬化症。
+
+• 你的性别，因为多发性硬化症在女性中的发病率是男性的两到三倍。
+
+• 你的年龄，因为多发性硬化症（MS）最常在20至40岁之间发病。
+
+多发性硬化的症状有哪些？
+
+多发性硬化症的症状因人而异。有些人症状较轻，而另一些人则可能有更严重的问题。症状取决于哪些神经受到影响。常见症状包括：
+
+• 视力模糊或重影，或眼痛（通常由于视神经炎）
+
+• 排尿控制困难
+
+• 肌肉无力
+
+• 肌肉僵硬或抽搐
+
+• 协调、行走或平衡障碍
+
+• 感觉麻木、刺痛或“针刺感”
+
+• 记忆或思维问题
+
+• 疲劳
+
+• 头晕或眩晕
+
+• 情绪变化
+
+如何诊断多发性硬化
+
+没有特定的多发性硬化症检测方法。医护人员可能会使用多种工具进行诊断，包括：
+
+• 了解你的健康史和症状
+
+• 身体检查和神经系统检查，检查你的反射、力量和感觉
+
+• MRI扫描以查看大脑和脊髓的损伤情况
+
+• 血液检查以排除其他疾病
+
+• 腰椎穿刺（腰穿）以检查脑脊液中是否存在多发性硬化症的迹象
+
+多发性硬化症的治疗方法有哪些？
+
+目前没有治愈多发性硬化症的方法，但治疗可以帮助管理症状并减缓疾病进展。治疗方法可能包括：
+
+• 疾病修饰药物。这些药物有助于减缓多发性硬化症并减少复发。它们可以口服、注射或输液。
+
+• 用于缓解症状的药物，如肌肉僵硬或疼痛。
+
+• 物理治疗和职业疗法有助于改善运动、力量和日常活动。
+
+日常管理多发性硬化症可能会影响你的情绪感受。为了应对这些变化，你可以尝试减少压力，与支持性的人建立联系，吃健康的食物，并尽可能保持活跃。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：多发性硬化
+参见：MS
+
+参考文献：
+  - 进阶多发性硬化护理需求: https://www.nationalmssociety.org/managing-ms/treating-ms/advanced-care-needs
+  - BAER - 脑干听觉诱发电位: https://medlineplus.gov/ency/article/003926.htm
+  - 建立关系与多发性硬化: https://www.nationalmssociety.org/managing-ms/living-with-ms/relationships
+  - 可能你看不出什么异样！（常见的“隐形”多发性硬化症状）: https://cdn.sanity.io/files/y936aps5/production/c1eb2e85aea829f3b911fcc585fa62cb33b36e02.pdf
+  - 脑脊液（CSF）采集: https://medlineplus.gov/ency/article/003428.htm
+  - 脑脊液（CSF）分析: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/
+  - ClinicalTrials.gov：多发性硬化: https://clinicaltrials.gov/search?cond=%22Multiple+Sclerosis%22&aggFilters=status:not%20rec
+  - CNN的约翰·基恩不让多发性硬化拖住他的脚步: https://magazine.medlineplus.gov/article/cnns-john-king-isnt-letting-multiple-sclerosis-slow-him-down
+  - 全面护理方法应对多发性硬化: https://www.nationalmssociety.org/managing-ms/treating-ms/comprehensive-care
+  - 脑脊液细胞计数: https://medlineplus.gov/ency/article/003625.htm
+  - 脑脊液免疫球蛋白G（IgG）指数: https://medlineplus.gov/lab-tests/csf-immunoglobulin-g-igg-index/
+  - 脑脊液髓磷脂基本蛋白: https://medlineplus.gov/ency/article/003370.htm
+  - 脑脊液寡克隆带检测: https://medlineplus.gov/ency/article/003631.htm
+  - 脑脊液寡克隆带检测系列: https://medlineplus.gov/ency/presentations/100145_1.htm
+  - 每日肠道护理计划: https://medlineplus.gov/ency/patientinstructions/000133.htm
+  - 抑郁与多发性硬化: https://www.nationalmssociety.org/understanding-ms/what-is-ms/ms-symptoms/depression
+  - 多发性硬化的饮食与营养: https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/diet-nutrition
+  - 疾病修饰治疗: https://www.nationalmssociety.org/managing-ms/treating-ms/disease-modifying-therapies
+  - 穿衣轻松、时尚又舒适: https://www.als.org/navigating-als/resources/fyi-dressing-ease-style-and-comfort
+  - 多发性硬化患者的锻炼: https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/exercise
+  - 多发性硬化症患者的家庭计划与妊娠: https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/pregnancy
+  - 多发性硬化患者的生活财务规划: https://www.nationalmssociety.org/resources/financial-planning
+  - 支持伙伴指南: https://cdn.sanity.io/files/y936aps5/production/aecdc13c9d92b721ef4b0be3dc8d14f20f5868f6.pdf
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 如何诊断多发性硬化: https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed
+  - 多发性硬化对黑人社区的影响: https://www.nationalmssociety.org/understanding-ms/what-is-ms/who-gets-ms/how-ms-affects-the-black-community
+  - 管理多发性硬化：治疗可以延缓未来发作: https://newsinhealth.nih.gov/2019/01/managing-multiple-sclerosis
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 多发性硬化: https://medlineplus.gov/ency/article/000737.htm
+  - 多发性硬化: https://www.mayoclinic.org/diseases-conditions/multiple-sclerosis/symptoms-causes/syc-20350269?p=1
+  - 多发性硬化（给父母的）: https://kidshealth.org/en/parents/multiple-sclerosis.html
+  - 多发性硬化（MS）: https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms
+  - 多发性硬化的出院指导: https://medlineplus.gov/ency/patientinstructions/000129.htm
+  - 多发性硬化与补充健康方法：科学怎么说: https://www.nccih.nih.gov/health/providers/digest/multiple-sclerosis-and-complementary-health-approaches-science
+  - 多发性硬化与我: https://www.va.gov/MS/MILITARY_SERVICE/YouTube_Multiple_Sclerosis_and_Me.asp
+  - 多发性硬化的梅林戴尔基因: https://medlineplus.gov/genetics/condition/multiple-sclerosis/
+  - 多发性硬化症：你需要了解的: https://magazine.medlineplus.gov/article/multiple-sclerosis-what-you-need-to-know
+  - 阵挛: https://www.ninds.nih.gov/health-information/disorders/myoclonus
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 美国多发性硬化学会: https://www.nationalmssociety.org/
+  - 视神经脊髓炎谱系障碍: https://medlineplus.gov/ency/article/007809.htm
+  - 视神经脊髓炎谱系障碍: https://www.ninds.nih.gov/health-information/disorders/neuromyelitis-optica-spectrum-disorder
+  - 视神经炎: https://medlineplus.gov/ency/article/000741.htm
+  - 腭肌阵挛: https://medlineplus.gov/ency/article/001637.htm
+  - 儿童多发性硬化症: https://www.nationalmssociety.org/understanding-ms/what-is-ms/who-gets-ms/pediatric-multiple-sclerosis
+  - 主要进行性多发性硬化症（PPMS）: https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/primary-progressive-ms
+  - 多发性硬化: https://pubmed.ncbi.nlm.nih.gov/?term=%22Multiple+Sclerosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 康复与多发性硬化症: https://www.nationalmssociety.org/managing-ms/treating-ms/rehabilitation
+  - 复发缓解型多发性硬化症（RRMS）: https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/relapse-remitting-ms
+  - 多发性硬化症研究进展: https://www.nationalmssociety.org/understanding-ms/ms-research/research-news-progress
+  - 多发性硬化症患者资源: https://www.nationalmssociety.org/resources
+  - 继发进行性多发性硬化症（SPMS）: https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/secondary-progressive-ms
+  - 共济失调: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#spasticity
+  - 多发性硬化症患者的行走保持: https://www.nationalmssociety.org/managing-ms/living-with-ms/mobility-and-accessibility/staying-mobile
+  - 多发性硬化症补充剂: https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/diet-nutrition/vitamin-mineral-and-supplements
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 多发性硬化症的症状: https://www.va.gov/MS/LEARN_ABOUT_MULTIPLE_SCLEROSIS/Symptoms_of_Multiple_Sclerosis.asp
+  - 维生素D与多发性硬化症：是否有联系？: https://www.mayoclinic.org/diseases-conditions/multiple-sclerosis/expert-answers/vitamin-d-and-ms/faq-20058258?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/multiplesclerosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,87 @@
+血管炎
+===
+
+又称：血管炎
+分类：血液、心脏与循环
+概要：血管炎，也称为血管炎，是指血管炎症。了解其症状及治疗方法
+
+血管炎是血管的炎症。当身体的免疫系统错误地攻击血管时就会发生。这可能是由于感染、药物或另一种疾病引起的。病因往往不明。
+
+血管炎可以影响动脉、静脉和毛细血管。动脉是将血液从心脏输送到身体器官的血管。静脉是将血液回流到心脏的血管。毛细血管是连接小动脉和静脉的小血管。
+
+当血管发炎时，可能会：
+
+• 变窄，使得血液更难通过。
+
+• 完全闭合，使血液无法通过。
+
+• 伸展和变弱到足以膨出。膨出部分称为动脉瘤。如果破裂，可能会导致体内危险的出血。
+
+血管炎的症状可能不同，但通常包括发热、肿胀和全身不适感。治疗的主要目标是停止炎症。类固醇和其他抗炎药物往往很有帮助。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：血管炎
+相关主题：
+  - 白塞病 (https://medlineplus.gov/behcetssyndrome.html)
+  - 巨细胞动脉炎 (https://medlineplus.gov/giantcellarteritis.html)
+  - 肉芽肿性多血管炎 (https://medlineplus.gov/granulomatosiswithpolyangiitis.html)
+  - 风湿性多肌痛 (https://medlineplus.gov/polymyalgiarheumatica.html)
+  - 血管疾病 (https://medlineplus.gov/vasculardiseases.html)
+参见：血管炎
+
+参考文献：
+  - 关于动脉炎: https://vasculitisfoundation.org/education/vasculitis-types/aortitis/
+  - 腺苷脱氨酶2缺陷：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/adenosine-deaminase-2-deficiency/
+  - 抗中性粒细胞胞浆抗体（ANCA）检测: https://medlineplus.gov/lab-tests/antineutrophil-cytoplasmic-antibodies-anca-test/
+  - 主动脉血管造影: https://medlineplus.gov/ency/article/003814.htm
+  - 自身免疫协会: https://autoimmune.org/
+  - 巴尔干病: https://www.hopkinsvasculitis.org/types-vasculitis/buergers-disease/
+  - C-反应蛋白: https://medlineplus.gov/ency/article/003356.htm
+  - C-反应蛋白（CRP）检测: https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/
+  - 中枢神经系统血管炎: https://vasculitisfoundation.org/education/vasculitis-types/central-nervous-system-vasculitis/
+  - 脑血管造影: https://medlineplus.gov/ency/article/003799.htm
+  - ClinicalTrials.gov: 血管炎: https://clinicaltrials.gov/search?cond=%22Vasculitis%22&aggFilters=status:not%20rec
+  - 结缔组织病: https://medlineplus.gov/ency/article/001223.htm
+  - 冷球蛋白血症: https://medlineplus.gov/ency/article/000540.htm
+  - 冷球蛋白血症性血管炎: https://vasculitisfoundation.org/education/vasculitis-types/cryoglobulinemic-vasculitis/
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - 环磷酰胺（赛可新）: https://www.hopkinsvasculitis.org/vasculitis-treatments/cyclophosphamide-cytoxan/
+  - 嗜酸粒细胞肉芽肿性多血管炎，曾称川崎-斯特劳斯综合征（EGPA）: https://www.hopkinsvasculitis.org/types-vasculitis/churgstrauss-syndrome-css/
+  - 红细胞沉降率（ESR）: https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/
+  - 多血管炎性肉芽肿病：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/granulomatosis-with-polyangiitis
+  - 威尔科克森紫癜: https://www.hopkinsvasculitis.org/types-vasculitis/henochschnlein-purpura/
+  - 过敏性血管炎: https://medlineplus.gov/ency/article/000874.htm
+  - IgA 肉芽肿 - 哈内克-舒恩莱因紫癜: https://medlineplus.gov/ency/article/000425.htm
+  - 免疫系统与风湿性疾病: https://rheumatology.org/immune-system-rheumatic-disease
+  - 免疫球蛋白A（IgA）血管炎: https://www.niddk.nih.gov/health-information/kidney-disease/iga-vasculitis
+  - 韦格纳肉芽肿病：梅林PLUS健康主题: https://medlineplus.gov/kawasakidisease.html
+  - 甲氨蝶呤: https://www.hopkinsvasculitis.org/vasculitis-treatments/methotrexate-mtx/
+  - 微小多发性血管炎: https://www.hopkinsvasculitis.org/types-vasculitis/microscopic-polyangiitis/
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 坏死性血管炎: https://medlineplus.gov/ency/article/000432.htm
+  - 节段性动脉炎: https://medlineplus.gov/ency/article/001438.htm
+  - 节段性动脉炎: https://www.hopkinsvasculitis.org/types-vasculitis/polyarteritis-nodosa/
+  - 泼尼松: https://www.hopkinsvasculitis.org/vasculitis-treatments/prednisone/
+  - 血管炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vasculitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 紫癜: https://medlineplus.gov/ency/article/003232.htm
+  - 类风湿血管炎: https://www.hopkinsvasculitis.org/types-vasculitis/rheumatoid-vasculitis/
+  - 破裂性出血: https://medlineplus.gov/ency/article/003283.htm
+  - 坎萨斯 arteritis: https://medlineplus.gov/ency/article/001250.htm
+  - 坎萨斯's 动脉炎: https://www.hopkinsvasculitis.org/types-vasculitis/takayasus-arteritis/
+  - 上呼吸道活检: https://medlineplus.gov/ency/article/003856.htm
+  - 瘙痒性血管炎: https://vasculitisfoundation.org/education/vasculitis-types/urticarial-vasculitis/
+  - 血管炎: https://www.mayoclinic.org/diseases-conditions/vasculitis/symptoms-causes/syc-20363435?p=1
+  - 血管炎: https://rheumatology.org/patients/vasculitis
+  - 神经系统血管炎: https://www.ninds.nih.gov/health-information/disorders/vasculitis-nervous-system
+  - 血管炎术语表 A 到 Z: https://vasculitisfoundation.org/resources/glossary/
+  - 什么是血管炎？: https://www.nhlbi.nih.gov/health/vasculitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vasculitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,51 @@
+类癌肿瘤
+====
+
+分类：癌症
+概要：肿瘤可发生在肺部或消化道。了解风险因素、检查、治疗及其他相关信息
+
+类癌肿瘤是罕见的、生长缓慢的癌症。它们通常起源于消化道内壁或肺部。这些肿瘤生长缓慢，在早期阶段不会产生症状。因此，被诊断为消化道或肺部类癌的患者平均年龄约为60岁。
+
+到了晚期，肿瘤有时会分泌激素，导致类癌综合征。该综合征会引起面部和胸部上部潮红、腹泻以及呼吸困难。
+
+手术是治疗类癌肿瘤的主要方法。如果肿瘤尚未扩散到身体其他部位，手术可以治愈癌症。
+
+MeSH：肿瘤性类癌
+
+参考文献：
+  - 5-HIAA 尿液检测: https://medlineplus.gov/ency/article/003612.htm
+  - 肺神经内分泌肿瘤治疗后的注意事项: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/after-treatment.html
+  - 美国癌症协会: https://www.cancer.org/
+  - 胃肠道类癌肿瘤可以早期发现吗？: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/detection-diagnosis-staging/detection.html
+  - 类癌综合征: https://www.mayoclinic.org/diseases-conditions/carcinoid-syndrome/symptoms-causes/syc-20370666?p=1
+  - 类癌综合征: https://medlineplus.gov/ency/article/000347.htm
+  - 类癌肿瘤: https://www.mayoclinic.org/diseases-conditions/carcinoid-tumors/symptoms-causes/syc-20351039?p=1
+  - 肺神经内分泌肿瘤的病因、危险因素与预防: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/causes-risks-prevention.html
+  - 儿童胃肠道神经内分泌肿瘤: https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/child-gi-neuroendocrine-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 类癌肿瘤: https://clinicaltrials.gov/search?cond=%22Carcinoid+Tumor%22&aggFilters=status:not%20rec
+  - 肺神经内分泌肿瘤的早期检测、诊断与分期: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/detection-diagnosis-staging.html
+  - 常见问题: https://www.carcinoid.org/for-patients/more-information/faq/
+  - 胃肠道类癌肿瘤的风险因素: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/causes-risks-prevention/risk-factors.html
+  - 胃肠道神经内分泌肿瘤概要信息: https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq#_1
+  - 胃肠道类癌肿瘤的关键统计数据: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/about/key-statistics.html
+  - 作为胃肠道类癌肿瘤幸存者的生活: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/after-treatment/follow-up.html
+  - 肺类癌肿瘤分期: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/detection-diagnosis-staging/staging.html
+  - 肺神经内分泌肿瘤: https://www.cancer.org/cancer/types/lung-carcinoid-tumor.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 类癌肿瘤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Carcinoid+Tumor%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于胃肠道类癌肿瘤的提问: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/detection-diagnosis-staging/talking-with-doctor.html
+  - 儿茶酚胺血清素检测: https://medlineplus.gov/ency/article/003562.htm
+  - 胃肠道神经内分泌肿瘤的分期: https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq#_27
+  - 治疗肺类癌肿瘤的手术: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/treating/surgery.html
+  - 胃肠道类癌肿瘤的检查: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/detection-diagnosis-staging/how-diagnosed.html
+  - 治疗肺神经内分泌肿瘤: https://www.cancer.org/cancer/types/lung-carcinoid-tumor/treating.html
+  - 根据疾病范围治疗胃肠道类癌肿瘤: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/treating/by-stage.html
+  - 胃肠道神经内分泌肿瘤的治疗概览: https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq#_57
+  - 胃肠道类癌肿瘤的病因: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/causes-risks-prevention/what-causes.html
+  - 什么是胃肠道类癌肿瘤？: https://www.cancer.org/cancer/types/gastrointestinal-carcinoid-tumor/about/what-is-gastrointestinal-carcinoid.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/carcinoidtumors.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,239 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 $spacing-xl;
+  // 顶部暖雾到 55% 处收干净：登录页内容少，渐变拉太长会显得"上半截发黄"
+  background: linear-gradient(180deg, $color-bg-wash 0%, $color-bg-page 55%);
+}
+
+.logo {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: $radius-xl;
+  // 单色相深浅渐变（原来是"蓝→青"的双色相，看起来像第三方 SDK 的默认图标）
+  background: linear-gradient(150deg, $color-primary-light 0%, $color-primary-dark 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-lg;
+  box-shadow: $shadow-primary;
+}
+
+.logoText {
+  font-size: 72rpx;
+  color: $color-text-white;
+}
+
+.title {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  line-height: $line-height-tight;
+  margin-bottom: $spacing-xs;
+}
+
+.subtitle {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-xl;
+  text-align: center;
+  line-height: $line-height-normal;
+}
+
+.loginBtn {
+  width: $max-content-width;
+  height: $button-height-lg;
+  border-radius: $radius-button;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-lg;
+  transition: all $transition-base;
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.features {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: $spacing-md;
+}
+
+.featureItem {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin: $spacing-xs $spacing-sm;
+}
+
+/* ---- 登录后个人信息录入 ---- */
+.profileForm {
+  width: $max-content-width;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  border: 1rpx solid $color-border;
+  box-shadow: $shadow-card;
+  padding: $spacing-lg $spacing-lg $spacing-md;
+  margin-bottom: $spacing-lg;
+  display: flex;
+  flex-direction: column;
+}
+
+.formTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  text-align: center;
+  margin-bottom: $spacing-xs;
+}
+
+.formHint {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  text-align: center;
+  margin-bottom: $spacing-lg;
+}
+
+.fieldRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.fieldLabel {
+  width: 120rpx;
+  flex-shrink: 0;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  letter-spacing: $tracking-wide;
+}
+
+.genderRow {
+  display: flex;
+  flex-direction: row;
+}
+
+.genderTag {
+  padding: 12rpx 36rpx;
+  margin-right: $spacing-sm;
+  border-radius: $radius-button;
+  background: $color-bg-page;
+  border: 1rpx solid $color-border;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.genderTagActive {
+  background: rgba($color-primary, 0.1);
+  border: 1rpx solid $color-primary;
+  color: $color-primary;
+}
+
+.ageInput {
+  flex: 1;
+  height: 64rpx;
+  padding: 0 $spacing-sm;
+  border-radius: $radius-sm;
+  background: $color-bg-page;
+  border: 1rpx solid $color-border;
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.inputPlaceholder {
+  color: $color-text-tertiary;
+}
+
+.saveBtn {
+  width: 100%;
+  height: $button-height-lg;
+  line-height: $button-height-lg;
+  border-radius: $radius-button;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-sm;
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.skipText {
+  text-align: center;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  padding: $spacing-xs 0;
+}
+
+/* ---- 头像 / 昵称填写(微信填写组件) ---- */
+.avatarRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.avatarImg {
+  width: 110rpx;
+  height: 110rpx;
+  border-radius: 50%;
+  margin-right: $spacing-md;
+  background: $color-bg-page;
+}
+
+.avatarPlaceholder {
+  width: 110rpx;
+  height: 110rpx;
+  border-radius: 50%;
+  margin-right: $spacing-md;
+  background: $color-bg-page;
+  border: 1rpx solid $color-border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarPlaceholderText {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.avatarBtn {
+  flex: 1;
+  height: 72rpx;
+  line-height: 72rpx;
+  border-radius: $radius-button;
+  background: rgba($color-primary, 0.1);
+  border: 1rpx solid $color-primary;
+  color: $color-primary;
+  font-size: $font-size-sm;
+  &::after {
+    border: none;
+  }
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.nickInput {
+  flex: 1;
+  height: 64rpx;
+  padding: 0 $spacing-sm;
+  border-radius: $radius-sm;
+  background: $color-bg-page;
+  border: 1rpx solid $color-border;
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}

@@ -1,0 +1,89 @@
+疫苗安全性
+=====
+
+分类：感染；免疫系统；安全问题
+概要：疫苗可以保护你和家人免受疾病的侵害。了解美国疫苗安全的相关信息。这包括对疫苗进行彻底的测试和评估过程
+
+疫苗是什么？
+
+疫苗在保持我们健康方面发挥着重要作用。它们能保护我们免受严重甚至致命疾病的侵害。疫苗是通过注射（针剂）、液体、药片或鼻喷雾的形式摄入，来教导身体的免疫系统识别并防御有害病原体。这些病原体可能是病毒或细菌。
+
+某些类型的疫苗含有能引起疾病的病原体。但这些病原体已经被杀死或减弱到不会让你生病的程度。有些疫苗只含病原体的一部分。其他类型的疫苗则包含让细胞生成病原体蛋白质的指令。
+
+这些不同类型的疫苗都能引发免疫反应，帮助身体对抗病原体。你的免疫系统也会记住这种病原体，并在它再次入侵时进行攻击。这种对特定疾病的保护称为免疫力。
+
+这些疾病可能非常严重。因此，通过接种疫苗获得免疫力比患病后再获得免疫力要安全得多。而且对于某些疫苗来说，接种疫苗甚至能产生比患病更好的免疫反应。
+
+疫苗会引起副作用吗？
+
+就像药物一样，任何疫苗都可能引起副作用。大多数情况下，副作用轻微，如注射部位疼痛、疲乏或低热。这些通常在几天内消失。这些常见的副作用往往表明你的身体正在开始对抗疾病的免疫力。
+
+虽然严重的疫苗副作用可能发生，但这种情况非常罕见。这些副作用可能包括严重的过敏反应。其他可能的副作用因疫苗而异。如果你接种疫苗后担心自己的健康问题，请与医护人员讨论。
+
+有些人担心儿童疫苗会导致自闭症谱系障碍（ASD）。但许多科学研究已经对此进行了研究，并未发现疫苗和ASD之间存在联系。
+
+疫苗是如何进行安全性测试的？
+
+美国批准的每种疫苗都会经过严格的安全部分测试。在食品药品监督管理局（FDA）批准之前，会先在实验室中对疫苗进行测试和评估。这一过程通常需要几年时间。
+
+• 首先，疫苗会在实验室中进行测试。根据这些测试的结果，FDA决定是否要让人类参与疫苗测试。
+
+• 人类参与的测试是通过临床试验进行的。在这些试验中，疫苗会被志愿者使用。临床试验通常会从20到100名志愿者开始，但最终会包括数千名志愿者。
+
+• 临床试验分为三个阶段。试验旨在回答诸如
+
+• 疫苗是否安全？
+
+• 最佳剂量是多少？
+
+• 免疫系统对其有何反应？
+
+• 它的有效性如何？
+
+• 在这一过程中，FDA会与疫苗制造商密切合作，评估疫苗的安全性和有效性。如果疫苗被发现是安全有效的，它将由FDA批准并发放许可证。
+
+• 疫苗获批后，专家可能会考虑将其加入推荐的疫苗或免疫接种计划中。该计划来自疾病控制与预防中心（CDC），列出了不同人群应接种哪些疫苗。他们还列出了各个年龄段需要接种哪种疫苗、需要多少剂以及何时接种。
+
+在疫苗获批后，继续进行测试和监测：
+
+• 制造疫苗的公司会测试每一批次的疫苗以确保其质量和安全性。FDA会审查这些测试的结果，并检查生产疫苗的工厂。这些检查有助于确保疫苗符合质量与安全标准。
+
+• FDA、CDC和其他联邦机构继续监控疫苗的安全性，以观察可能出现的副作用。他们有系统来追踪疫苗的安全问题。
+
+这些高标准的安全性和测试措施有助于确保美国的疫苗是安全的。疫苗可以帮助预防严重的甚至致命的疾病。它们不仅保护你，还能帮助防止这些疾病传播给他人。
+
+MeSH：疫苗 / 毒性；疫苗 / 不良反应；疫苗 / 标准
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 新冠肺炎疫苗 (https://medlineplus.gov/covid19vaccines.html)
+  - 流感疫苗 (https://medlineplus.gov/flushot.html)
+  - 破伤风、白喉和百日咳疫苗 (https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+
+参考文献：
+  - 关于常见疫苗安全问题和疑虑: https://www.cdc.gov/vaccine-safety/about/
+  - 自闭症与疫苗: https://www.cdc.gov/vaccine-safety/about/autism.html
+  - ClinicalTrials.gov：疫苗不良反应: https://clinicaltrials.gov/search?term=vaccine+adverse+reactions&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：疫苗安全性: https://clinicaltrials.gov/search?cond=vaccine+safety&aggFilters=status:not%20rec
+  - 晕厥与疫苗接种: https://www.cdc.gov/vaccine-safety/about/fainting.html
+  - 疫苗如何测试？: https://www.nlm.nih.gov/oet/ed/ceal/how-are-vaccines-tested.html
+  - 疫苗与自闭症之间是否存在关联？: https://kidshealth.org/en/parents/autism-studies.html
+  - 疫苗可能的副作用: https://www.cdc.gov/vaccines/basics/possible-side-effects.html
+  - 妊娠与接种疫苗: https://www.cdc.gov/vaccines-pregnancy/
+  - 疫苗安全性: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaccines%2Fadverse+effects%22%5Bmajr%3Anoexp%5D+OR+%22Vaccines%2Fstandards%22%5Bmajr%3Anoexp%5D+OR+%22Vaccines%2Ftoxicity%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 为何接种疫苗: https://www.cdc.gov/vaccines-children/reasons/
+  - 婴儿猝死综合症 (SIDS) 与疫苗无关: https://www.cdc.gov/vaccine-safety/about/sids.html
+  - 疫苗中的甲醛与疫苗: https://www.cdc.gov/vaccine-safety/about/thimerosal.html
+  - 疫苗不良事件报告系统（VAERS）: https://vaers.hhs.gov/
+  - 疫苗成分: https://www.hhs.gov/immunization/basics/vaccine-ingredients/index.html
+  - 疫苗安全性: https://www.cdc.gov/vaccine-safety/
+  - 疫苗安全性: https://www.hhs.gov/immunization/basics/safety/index.html
+  - 孕妇接种疫苗的安全性: https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html
+  - 接种疫苗与怀孕: https://mothertobaby.org/fact-sheets/vaccines-pregnancy/
+  - 按疾病分类的疫苗: https://www.cdc.gov/vaccines/hcp/by-disease/
+  - 为您的孩子接种疫苗: https://www.cdc.gov/vaccines-children/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vaccinesafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

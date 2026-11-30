@@ -1,0 +1,104 @@
+剖宫产
+===
+
+又称：剖宫产
+分类：女性；妊娠与生殖；女性生殖系统
+概要：了解剖宫产（C-section），即通过母亲腹部进行的手术以分娩婴儿。当阴道分娩不安全时进行
+
+什么是剖宫产？
+
+剖宫产，又称剖腹产或C-section，是指通过手术方式分娩婴儿。婴儿会从你的腹部（肚子）被取出。在美国，大约三分之一的婴儿是通过这种方式出生的。有些剖宫产是计划好的，而有些则是紧急剖宫产，在分娩过程中遇到意外问题时进行。
+
+什么时候需要剖宫产？
+
+你可能需要进行剖宫产是因为：
+
+• 你有健康问题，包括感染
+
+• 你怀有多胞胎
+
+• 你的宝宝太大了
+
+• 你的宝宝位置不对
+
+• 你的宝宝的健康状况有危险
+
+• 分娩进展不顺利
+
+• 你的胎盘存在问题（胎盘是为宝宝提供氧气和营养的器官）
+
+并不是所有之前做过剖宫产的女性下次都需要再做剖宫产。你可能能够尝试阴道分娩（VBAC）。与医护人员讨论一下，看看适合你的情况是什么。
+
+剖宫产是如何进行的？
+
+手术前，你会被给予止痛药。根据你的具体情况，可能会给你：
+
+• 脊椎麻醉，通过脊柱注射使下半身麻木。
+
+• 硬膜外麻醉，通过直接向脊髓液注射使下半身麻木。
+
+• 全身麻醉，使你在手术过程中失去意识。这通常用于紧急剖宫产。
+
+在手术过程中，外科医生会：
+
+• 在你的腹部和子宫上做一个切口。切口通常是水平的，但在某些情况下可能是垂直的。
+
+• 打破羊膜囊并取出你的宝宝。
+
+• 切断脐带和胎盘。
+
+• 用会自行溶解的缝线关闭子宫和腹部。
+
+剖宫产有哪些风险？
+
+剖宫产对你和宝宝来说相对安全，但仍然是一项大手术，存在一定的风险。这些可能包括：
+
+• 感染
+
+• 出血
+
+• 下肢、盆腔器官或肺部的血栓
+
+• 对周围结构的损伤，如肠道或膀胱
+
+• 对使用药物或麻醉剂的反应
+
+这些风险也适用于阴道分娩。但是，剖宫产恢复所需的时间比阴道分娩长。而且，进行剖宫产会增加未来妊娠出现并发症的风险。你进行的剖宫产次数越多，这种风险就越高。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：产钳术
+相关主题：
+  - 分娩 (https://medlineplus.gov/childbirth.html)
+  - 分娩问题 (https://medlineplus.gov/childbirthproblems.html)
+参见：剖宫产
+
+参考文献：
+  - 剖宫产 - 在医院: https://medlineplus.gov/ency/patientinstructions/000620.htm
+  - 产后剖宫产后的母乳喂养: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Breastfeeding-After-Cesarean-Delivery.aspx
+  - 剖宫产: https://medlineplus.gov/ency/article/002911.htm
+  - 剖宫产 - 系列: https://medlineplus.gov/ency/presentations/100191_1.htm
+  - 剖宫产: https://medlineplus.gov/ency/anatomyvideos/000028.htm
+  - 剖宫产（C-Section）: https://kidshealth.org/en/parents/c-sections.html
+  - ClinicalTrials.gov: 剖宫产: https://clinicaltrials.gov/search?cond=%22Cesarean+Section%22&aggFilters=status:not%20rec
+  - 剖宫产分娩: https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/pages/Delivery-by-Cesarean-Section.aspx
+  - 快速统计：出生 - 分娩方式: https://www.cdc.gov/nchs/fastats/delivery.htm
+  - 剖宫产后出院: https://medlineplus.gov/ency/patientinstructions/000624.htm
+  - 剖宫产分娩: https://www.marchofdimes.org/find-support/topics/birth/having-c-section
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 分娩与产后护理（剖宫产）: https://www.mayoclinic.org/healthy-lifestyle/labor-and-delivery/in-depth/c-section-recovery/art-20047310?p=1
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 剖宫产的医学指征: https://www.marchofdimes.org/find-support/topics/birth/medical-reasons-c-section
+  - PeriStats（围产期统计）: https://www.marchofdimes.org/peristats/
+  - 剖宫产: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cesarean+Section%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 重复剖宫产：是否有上限？: https://www.mayoclinic.org/tests-procedures/c-section/expert-answers/c-sections/faq-20058380?p=1
+  - 既往剖宫产后阴道分娩: https://medlineplus.gov/ency/patientinstructions/000589.htm
+  - VBAC：了解其利弊: https://www.mayoclinic.org/healthy-lifestyle/labor-and-delivery/in-depth/vbac/art-20044869?p=1
+  - 什么是剖宫产？: https://www.nichd.nih.gov/health/topics/labor-delivery/topicinfo/c-section
+  - 既往剖宫产后阴道分娩（VBAC）是什么？: https://www.nichd.nih.gov/health/topics/labor-delivery/topicinfo/vbac
+  - 至少妊娠39周对宝宝最好: https://www.marchofdimes.org/find-support/topics/birth/why-least-39-weeks-best-your-baby
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cesareandelivery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

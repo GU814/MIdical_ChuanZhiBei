@@ -1,0 +1,95 @@
+肝癌
+===
+
+又称：肝细胞癌
+分类：癌症；消化系统
+概要：成人中最常见的肝癌类型是肝细胞癌。了解诊断、治疗及参与研究项目的信息
+
+你的肝脏是体内最大的器官。它帮助身体消化食物、储存能量并清除毒素。原发性肝癌起源于肝脏，而转移性肝癌则在其他部位开始并扩散到肝脏。
+
+原发性肝癌的危险因素包括：
+
+• 患有乙型或丙型肝炎
+
+• 重度饮酒
+
+• 患有肝硬化，即肝脏瘢痕化
+
+• 患有血色病，一种铁储存疾病
+
+• 肥胖和糖尿病
+
+症状可能包括右上腹部的肿块或疼痛以及皮肤发黄。然而，你可能直到癌症晚期才出现症状。这使得治疗更加困难。医生会使用检查肝脏和血液的测试来诊断肝癌。治疗选项包括手术、放疗、化疗或肝脏移植。
+
+NIH：美国国家癌症研究所
+
+MeSH：肝脏肿瘤
+相关主题：
+  - 肝脏疾病 (https://medlineplus.gov/liverdiseases.html)
+参见：肝母细胞瘤；肝细胞癌
+
+参考文献：
+  - 5'-核苷酸酶: https://medlineplus.gov/ency/article/003575.htm
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹腔探查: https://medlineplus.gov/ency/article/002928.htm
+  - 腹腔探查系列: https://medlineplus.gov/ency/presentations/100049_1.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 肝癌研究进展: https://www.cancer.gov/types/liver/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 甲胎蛋白: https://medlineplus.gov/ency/article/003573.htm
+  - 甲胎蛋白（AFP）肿瘤标志物检测: https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/
+  - 美国癌症协会: https://www.cancer.org/
+  - 美国肝脏基金会: https://liverfoundation.org/
+  - 胆道活检: https://medlineplus.gov/ency/article/003894.htm
+  - 肝癌可以早期发现吗？: https://www.cancer.org/cancer/types/liver-cancer/detection-diagnosis-staging/detection.html
+  - 肝内胆管癌统计数据事实: https://seer.cancer.gov/statfacts/html/livibd.html
+  - CEA试验: https://medlineplus.gov/lab-tests/cea-test/
+  - 儿童肝细胞癌: https://www.cancer.gov/types/liver/childhood-liver-cancer/hepatocellular-carcinoma
+  - 儿童肝癌: https://www.cancer.gov/types/liver/childhood-liver-cancer
+  - 儿童未分化胚胎性肝肉瘤: https://www.cancer.gov/types/liver/childhood-liver-cancer/undifferentiated-embryonal-sarcoma
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验资料库：肝细胞癌: https://clinicaltrials.gov/search?cond=%22Carcinoma,+Hepatocellular%22&aggFilters=status:not%20rec
+  - 临床试验资料库：肝母细胞瘤: https://clinicaltrials.gov/search?cond=%22Hepatoblastoma%22&aggFilters=status:not%20rec
+  - 临床试验资料库：肝肿瘤: https://clinicaltrials.gov/search?cond=%22Liver+Neoplasms%22&aggFilters=status:not%20rec
+  - 治疗癌症的冷冻手术: https://www.cancer.gov/about-cancer/treatment/types/surgery/cryosurgery
+  - 获准用于治疗肝癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/liver
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - γ-谷氨酰转移酶（GGT）血液检测: https://medlineplus.gov/ency/article/003458.htm
+  - 肝母细胞瘤: https://www.cancer.gov/types/liver/childhood-liver-cancer/hepatoblastoma
+  - 肝细胞癌: https://liverfoundation.org/liver-diseases/cancer/hepatocellular-carcinoma/
+  - 儿童肝内绒毛膜癌: https://www.cancer.gov/types/liver/childhood-liver-cancer/infantile-choriocarcinoma
+  - 肝癌关键统计数据: https://www.cancer.org/cancer/types/liver-cancer/about/what-is-key-statistics.html
+  - 了解乙型肝炎：亚洲及太平洋岛民应知的乙型肝炎与肝癌知识: https://med.stanford.edu/content/dam/sm/liver/documents/resources/brochures/KnowHBV-English-2018.pdf
+  - 肝脏活检: https://medlineplus.gov/ency/article/003895.htm
+  - 肝脏活检: https://www.niddk.nih.gov/health-information/diagnostic-tests/liver-biopsy
+  - 肝癌 - 肝细胞癌: https://medlineplus.gov/ency/article/000280.htm
+  - 肝癌病因、危险因素与预防: https://www.cancer.gov/types/liver/what-is-liver-cancer/causes-risk-factors
+  - 肝癌诊断: https://www.cancer.gov/types/liver/what-is-liver-cancer/diagnosis
+  - 肝癌筛查: https://www.cancer.gov/types/liver/what-is-liver-cancer/screening
+  - 肝癌分期: https://www.cancer.gov/types/liver/what-is-liver-cancer/stages
+  - 肝癌生存率: https://www.cancer.org/cancer/types/liver-cancer/detection-diagnosis-staging/survival-rates.html
+  - 肝癌治疗: https://www.cancer.gov/types/liver/what-is-liver-cancer/treatment
+  - 肝功能测试: https://medlineplus.gov/lab-tests/liver-function-tests/
+  - 肝转移: https://medlineplus.gov/ency/article/000277.htm
+  - 肝移植：梅林多健康主题: https://medlineplus.gov/livertransplantation.html
+  - 作为肝癌幸存者的生活: https://www.cancer.org/cancer/types/liver-cancer/after-treatment/follow-up.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 针吸活检: https://www.mayoclinic.org/tests-procedures/needle-biopsy/about/pac-20394749?p=1
+  - 肝癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Liver+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于肝癌的提问: https://www.cancer.org/cancer/types/liver-cancer/detection-diagnosis-staging/talking-with-doctor.html
+  - TACE肿瘤治疗: https://www.radiologyinfo.org/en/info/chemoembol
+  - 肝癌检测: https://www.cancer.org/cancer/types/liver-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 肿瘤热消融治疗: https://www.radiologyinfo.org/en/info/thermal-ablation-therapy
+  - 肿瘤标志物检测: https://medlineplus.gov/lab-tests/tumor-marker-tests/
+  - 肝癌的病因: https://www.cancer.org/cancer/types/liver-cancer/causes-risks-prevention/what-causes.html
+  - 什么是肝癌？: https://www.cancer.org/cancer/types/liver-cancer/about/what-is-liver-cancer.html
+  - 什么是肝癌？: https://www.cancer.gov/types/liver/what-is-liver-cancer
+  - 肝癌研究的新进展: https://www.cancer.org/cancer/types/liver-cancer/about/new-research.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/livercancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,70 @@
+儿童肥胖症
+=====
+
+分类：儿童与青少年；食品与营养；代谢问题
+概要：儿童肥胖难以识别，因为他们生长速度各不相同。找到一份可以帮助你监测孩子健康的提示清单
+
+肥胖意味着体内脂肪过多。它与超重不同，超重指的是体重过重。两个术语都表示一个人的体重超过其身高应有的健康范围。儿童生长速度各不相同，因此有时难以判断孩子是否肥胖或超重。请咨询医护人员检查孩子的体重和身高是否处于健康范围内。
+
+如果需要减肥计划，全家一起养成健康习惯，不要让孩子感到被区别对待。鼓励健康的饮食方式包括：
+
+• 多吃水果和蔬菜
+
+• 减少购买含糖饮料和高脂高热量零食
+
+• 确保孩子每天吃早餐
+
+• 少吃快餐
+
+• 不用食物作为奖励
+
+身体活动也很重要。孩子每天需要大约60分钟，不必一次完成。一天中多次进行较短时间的活动也同样有效。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：儿童肥胖；肥胖症
+相关主题：
+  - 体重 (https://medlineplus.gov/bodyweight.html)
+  - 儿童营养 (https://medlineplus.gov/childnutrition.html)
+  - 儿童和青少年高胆固醇 (https://medlineplus.gov/highcholesterolinchildrenandteens.html)
+  - 肥胖症 (https://medlineplus.gov/obesity.html)
+  - 体重管理 (https://medlineplus.gov/weightcontrol.html)
+参见：儿童肥胖
+
+参考文献：
+  - 儿童和青少年BMI计算器: https://www.cdc.gov/bmi/child-teen-calculator/index.html
+  - 儿童和青少年体重指数类别: https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html
+  - 儿童肥胖: https://www.mayoclinic.org/diseases-conditions/childhood-obesity/symptoms-causes/syc-20354827?p=1
+  - 儿童肥胖事实: https://www.cdc.gov/obesity/childhood-obesity-facts/childhood-obesity-facts.html
+  - ClinicalTrials.gov：儿童肥胖: https://clinicaltrials.gov/search?cond=obesity&aggFilters=ages:child,status:not%20rec
+  - 如何应对超重时的情绪问题: https://kidshealth.org/en/teens/feelings-overweight.html
+  - 肥胖的心理影响: https://www.healthychildren.org/English/health-issues/conditions/obesity/pages/The-Emotional-Toll-of-Obesity.aspx
+  - 快速统计：肥胖与超重: https://www.cdc.gov/nchs/fastats/obesity-overweight.htm
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 生长曲线: https://medlineplus.gov/ency/article/001910.htm
+  - 儿童的心脏健康生活: https://www.nhlbi.nih.gov/health/heart-healthy-living/children
+  - 帮助孩子保持健康体重: https://odphp.health.gov/myhealthfinder/health-conditions/obesity/help-your-child-stay-healthy-weight
+  - 帮助孩子建立健康积极的生活方式：AAP政策解读: https://www.healthychildren.org/English/health-issues/conditions/obesity/Pages/obesity-prevention-aap-policy-explained.aspx
+  - 帮助超重的孩子: https://www.niddk.nih.gov/health-information/weight-management/helping-your-child-who-is-overweight
+  - 如何诊断肥胖与超重？: https://www.nichd.nih.gov/health/topics/obesity/conditioninfo/diagnosed
+  - 儿童肥胖和2型糖尿病对儿童健康的影响: https://www.nemours.org/content/dam/nemours/shared/collateral/policy-briefs/impact-of-childhood-obesity-and-type-2-diabetes-on-child-health.pdf
+  - 减重手术是否适合我的孩子？: https://www.healthychildren.org/English/health-issues/conditions/obesity/Pages/Weight-Loss-Surgery.aspx
+  - 儿童健康: https://kidshealth.org/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 儿童肥胖: https://medlineplus.gov/ency/article/007508.htm
+  - 肥胖筛查: https://medlineplus.gov/lab-tests/obesity-screening/
+  - 肥胖与超重: https://kidshealth.org/en/parents/overweight-obesity.html?ref=
+  - 肥胖与超重统计数据: https://www.niddk.nih.gov/health-information/health-statistics/overweight-obesity
+  - 预防儿童肥胖：家庭可以做到的六件事: https://www.cdc.gov/obesity/family-action/
+  - 前脑啡肽缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/proopiomelanocortin-deficiency/
+  - 儿童肥胖症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pediatric+Obesity%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+OR+%22Obesity%22%5Bmajr%3Anoexp%5D+AND+child+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 年龄别身高与年龄别体重百分位数：男孩，2至20岁: https://www.cdc.gov/growthcharts/data/set1clinical/cj41c021.pdf
+  - 年龄别身高与年龄别体重百分位数：女孩，2至20岁: https://www.cdc.gov/growthcharts/data/set1clinical/cj41c022.pdf
+  - 掌控健康：青少年指南: https://www.niddk.nih.gov/health-information/weight-management/take-charge-health-guide-teenagers
+  - 体重控制：梅林戴尔健康主题: https://medlineplus.gov/weightcontrol.html
+  - 超重意味着什么: https://kidshealth.org/en/kids/overweight.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/obesityinchildren.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

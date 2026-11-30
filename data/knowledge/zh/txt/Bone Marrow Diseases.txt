@@ -1,0 +1,84 @@
+骨髓疾病
+====
+
+分类：免疫系统
+概要：骨髓疾病会影响你产生健康血细胞的能力。了解不同原因及可能的治疗方法
+
+骨髓是某些骨头，如髋骨和大腿骨内的多孔组织，含有干细胞。这些干细胞可以发育成携带氧气通过身体的红细胞、对抗感染的白细胞以及帮助血液凝固的血小板。
+
+在骨髓疾病中，干细胞或其发育存在问题：
+
+• 在白血病这种血液癌症中，骨髓会产生异常的白细胞
+
+• 在再生障碍性贫血中，骨髓无法产生红细胞
+
+• 在骨髓增生性疾病中，骨髓会产生过多的白细胞
+
+• 其他疾病，如淋巴瘤，可能会扩散到骨髓并影响血细胞的生成
+
+骨髓疾病的病因包括遗传学和环境因素。骨髓疾病的检查包括血液检查和骨髓检查。治疗方法取决于障碍类型及其严重程度，可能涉及药物治疗、输血或骨髓移植。
+
+MeSH：骨髓疾病
+相关主题：
+  - 淀粉样变 (https://medlineplus.gov/amyloidosis.html)
+  - 贫血 (https://medlineplus.gov/anemia.html)
+  - 再生障碍性贫血 (https://medlineplus.gov/aplasticanemia.html)
+  - 骨髓移植 (https://medlineplus.gov/bonemarrowtransplantation.html)
+  - 多发性骨髓瘤 (https://medlineplus.gov/multiplemyeloma.html)
+  - 骨髓增生异常综合征 (https://medlineplus.gov/myelodysplasticsyndromes.html)
+参见：骨髓增生性疾病
+
+参考文献：
+  - 8p11髓系增生综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/8p11-myeloproliferative-syndrome
+  - 粒细胞缺乏症: https://medlineplus.gov/ency/article/001295.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 病毒性共济失调-全血细胞减少综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ataxia-pancytopenia-syndrome/
+  - 不典型慢性粒细胞白血病: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_257
+  - 血液癌症联合组织: https://bloodcancerunited.org/
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 骨髓穿刺: https://medlineplus.gov/ency/article/003658.htm
+  - 骨髓活检: https://medlineplus.gov/ency/article/003934.htm
+  - 骨髓培养: https://medlineplus.gov/ency/article/003682.htm
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - ClinicalTrials.gov: 骨髓疾病: https://clinicaltrials.gov/search?cond=%22Bone+Marrow+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 骨髓增生性疾病的治疗: https://clinicaltrials.gov/search?cond=%22Myeloproliferative+Disorders%22&aggFilters=status:not%20rec
+  - 钻石-布莱夫贫血（给父母）: https://kidshealth.org/en/parents/diamond-blackfan-anemia.html
+  - Diamond-Blackfan 贫血: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/diamond-blackfan-anemia
+  - 用于治疗骨髓增生性疾病或骨髓增生异常综合征的药物: https://www.cancer.gov/about-cancer/treatment/drugs/myeloproliferative-neoplasms
+  - 红细胞生成素检测: https://medlineplus.gov/ency/article/003683.htm
+  - 原发性血小板增多症: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq#_245
+  - 原发性血小板增多症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/essential-thrombocythemia
+  - 弗南奇贫血：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fanconi-anemia
+  - 慢性骨髓增生性疾病的概述: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq#_1
+  - 骨髓增生异常/骨髓增生性疾病概述: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_1
+  - 少年粒单核细胞白血病（JMML）: https://kidshealth.org/en/parents/jmml.html
+  - 未分类的骨髓增生异常/骨髓增生性疾病: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_307
+  - 骨髓纤维化: https://www.mayoclinic.org/diseases-conditions/myelofibrosis/symptoms-causes/syc-20355057?p=1
+  - 骨髓纤维化: https://medlineplus.gov/ency/article/000531.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 周期性夜间性血红蛋白尿 (PNH): https://medlineplus.gov/ency/article/000534.htm
+  - 周期性夜间性血红蛋白尿: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/paroxysmal-nocturnal-hemoglobinuria
+  - 帕森斯骨髓-胰腺综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pearson-marrow-pancreas-syndrome
+  - 慢性粒细胞增多症: https://www.mayoclinic.org/diseases-conditions/polycythemia-vera/symptoms-causes/syc-20355850?p=1
+  - 多发性红细胞增多症: https://medlineplus.gov/ency/article/000589.htm
+  - 慢性粒细胞增多症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/polycythemia-vera
+  - 原发性骨髓纤维化: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq#_234
+  - 原发性骨髓纤维化: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/primary-myelofibrosis
+  - 骨髓疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bone+Marrow+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 嗜多色红细胞计数: https://medlineplus.gov/ency/article/003637.htm
+  - 嗜碱性点红细胞计数: https://medlineplus.gov/lab-tests/reticulocyte-count/
+  - 施瓦布-迪安德综合征: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/shwachman-diamond-syndrome
+  - 血小板增多症和血小板增生: https://www.nhlbi.nih.gov/health/thrombocythemia-thrombocytosis
+  - 慢性骨髓增殖性肿瘤治疗概览: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq#_28
+  - 骨髓增生异常/骨髓增殖性肿瘤治疗概览: https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq#_156
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bonemarrowdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

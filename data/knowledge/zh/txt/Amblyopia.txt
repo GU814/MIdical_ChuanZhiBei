@@ -1,0 +1,51 @@
+弱视
+===
+
+又称：弱视
+分类：眼与视觉
+概要：了解弱视或“懒惰眼”，这是儿童视觉问题最常见的原因。当一只眼睛无法与大脑正常工作时，就会发生这种情况
+
+弱视，或“懒惰眼”，是儿童视力障碍最常见的病因。当一只眼睛不能正常与脑部协同工作时就会发生这种情况。这只眼睛可能看起来很正常，但大脑会偏向另一只眼睛。在某些情况下，它也可能影响两只眼睛。病因包括：
+
+• 斜视——一种双眼不在同一方向的眼位异常
+
+• 视力屈光不正——一只眼睛因形状问题无法像另一只眼睛那样聚焦。这包括近视、远视和散光。
+
+• 白内障——眼球晶状体的混浊
+
+弱视很难诊断，通常是在常规视力检查中被发现。
+
+治疗弱视的方法是强迫孩子使用视力较弱的眼睛。常见的两种方法是：一种是让孩子每天遮盖好眼数小时，持续几周到几个月；另一种是使用滴眼液暂时模糊视力。每天，孩子会在较强的眼睛滴入一种名为阿托品的药物。有时还需要治疗潜在病因，这可能包括配戴眼镜或手术。
+
+NIH：美国国家眼科研究所
+
+MeSH：弱视
+相关主题：
+  - 眼部疾病 (https://medlineplus.gov/eyediseases.html)
+  - 视力损害和盲症 (https://medlineplus.gov/visionimpairmentandblindness.html)
+参见：弱视
+
+参考文献：
+  - 弱视: https://medlineplus.gov/ency/article/001014.htm
+  - 弱视: https://www.aapos.org/glossary/amblyopia
+  - 斜视（给家长的）: https://kidshealth.org/en/parents/amblyopia.html
+  - 斜视（懒眼）: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye
+  - 斜视（懒眼）治疗：遮盖疗法、滴眼液、数字疗法及其他: https://www.healthychildren.org/English/health-issues/conditions/eyes/Pages/Amblyopia-Lazy-Eye.aspx
+  - 懒眼是什么？: https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye
+  - ClinicalTrials.gov: 斜视: https://clinicaltrials.gov/search?cond=%22Amblyopia%22&aggFilters=status:not%20rec
+  - 散瞳滴眼液: https://www.aapos.org/glossary/dilating-eye-drops
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 寻找眼科医师: https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor
+  - 眼睛如何工作: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 营养性和毒性视神经病变: https://www.merckmanuals.com/home/eye-disorders/optic-nerve-disorders/nutritional-and-toxic-optic-neuropathies
+  - 视网膜筛查: https://www.aapos.org/glossary/photoscreening
+  - 弱视: https://pubmed.ncbi.nlm.nih.gov/?term=%22Amblyopia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 标准眼科检查: https://medlineplus.gov/ency/article/003434.htm
+  - 视力筛查: https://medlineplus.gov/lab-tests/vision-screening/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/amblyopia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

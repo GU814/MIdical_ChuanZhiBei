@@ -1,0 +1,77 @@
+胰腺疾病
+====
+
+分类：消化系统；内分泌系统
+概要：胰腺疾病包括胰腺炎、胰腺癌和囊性纤维化。胰腺在1型和2型糖尿病中也起着作用
+
+胰腺位于胃后方、脊柱前方，负责分泌帮助消化的液体和调节血糖水平的激素。胰腺出现问题可能导致多种健康障碍，包括：
+
+• 胰腺炎，即胰腺炎症：当消化酶开始消化胰腺本身时发生
+
+• 胰腺癌
+
+• 囊性纤维化，这是一种遗传障碍，其中浓稠、粘性的黏液也可能阻塞胰腺中的管道
+
+胰腺在糖尿病中也扮演着角色。在1型糖尿病中，由于身体的免疫系统攻击了胰腺中的β细胞，这些细胞不再产生胰岛素。而在2型糖尿病中，胰腺失去了对餐后分泌足够胰岛素的能力。
+
+MeSH：胰腺疾病
+相关主题：
+  - 囊性纤维化 (https://medlineplus.gov/cysticfibrosis.html)
+  - 胰腺移植 (https://medlineplus.gov/pancreastransplantation.html)
+  - 胰腺癌 (https://medlineplus.gov/pancreaticcancer.html)
+  - 胰腺炎 (https://medlineplus.gov/pancreatitis.html)
+
+参考文献：
+  - 黑人/非洲裔美国人的胰腺疾病指南: https://pancreasfoundation.org/wp-content/uploads/2025/02/BlackAfrican-American-Guide-2024.pdf
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹腔穿刺术: https://medlineplus.gov/ency/article/003896.htm
+  - 腹部超声: https://medlineplus.gov/ency/article/003777.htm
+  - 急性胰腺炎: https://medlineplus.gov/ency/article/000287.htm
+  - 血清淀粉酶: https://medlineplus.gov/ency/article/003464.htm
+  - 尿淀粉酶: https://medlineplus.gov/ency/article/003607.htm
+  - 淀粉酶检测: https://medlineplus.gov/lab-tests/amylase-test/
+  - 动画胰腺患者: https://www.animatedpancreaspatient.com/en-pancreas/home
+  - 胰腺环状畸形: https://medlineplus.gov/ency/article/001142.htm
+  - ASGE: 找医生: https://www.asge.org/find-a-doctor-results
+  - 粪便中胰凝乳蛋白酶: https://medlineplus.gov/lab-tests/chymotrypsin-in-stool/
+  - 临床试验：胰腺疾病: https://clinicaltrials.gov/search?cond=%22Pancreatic+Diseases%22&aggFilters=status:not%20rec
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 外分泌胰腺不足（EPI）: https://www.niddk.nih.gov/health-information/digestive-diseases/exocrine-pancreatic-insufficiency
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 寻找内分泌科医生: https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory
+  - 胰高血糖素检测: https://medlineplus.gov/ency/article/003716.htm
+  - 高胰岛素血症：是糖尿病吗？: https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/expert-answers/hyperinsulinemia/faq-20058488?p=1
+  - 胰岛细胞瘤: https://medlineplus.gov/ency/article/000387.htm
+  - 乳酸脱氢酶同工酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-isoenzymes-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/ency/article/003471.htm
+  - 血液乳酸脱氢酶同工酶检测: https://medlineplus.gov/ency/article/003499.htm
+  - 高脂血症: https://medlineplus.gov/lab-tests/lipase-tests/
+  - 脂肪酶试验: https://medlineplus.gov/ency/article/003465.htm
+  - 高淀粉酶血症: https://medlineplus.gov/ency/article/001216.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - NPF卓越中心: https://pancreasfoundation.org/patient-resources/npf-centers-of-excellence/
+  - 胰腺癌疼痛治疗与管理: https://pancreasfoundation.org/patient-resources/pain-management/
+  - 胰腺基础: https://pathology.jhu.edu/pancreas/basics
+  - 胰腺疾病: https://pancreasfoundation.org/pancreas-disease/
+  - 胰腺分裂: https://medlineplus.gov/ency/article/000247.htm
+  - 胰腺脓肿: https://medlineplus.gov/ency/article/000270.htm
+  - 胰腺囊肿: https://www.mayoclinic.org/diseases-conditions/pancreatic-cysts/symptoms-causes/syc-20375993?p=1
+  - 胰腺假性囊肿: https://medlineplus.gov/ency/article/000272.htm
+  - 经皮肝穿胆道造影: https://medlineplus.gov/ency/article/003820.htm
+  - 你的胰腺的力量：保持消化液畅通: https://newsinhealth.nih.gov/2017/02/power-your-pancreas
+  - 胰腺疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pancreatic+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胰泌素刺激试验: https://medlineplus.gov/ency/article/003892.htm
+  - 施瓦布-迪安德综合征: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/shwachman-diamond-syndrome
+  - 粪便弹性蛋白酶: https://medlineplus.gov/lab-tests/stool-elastase/
+  - 粪便中的胰蛋白酶和中性肽酶: https://medlineplus.gov/ency/article/003594.htm
+  - 胰蛋白酶原检测: https://medlineplus.gov/ency/article/003560.htm
+  - 哲洛宁-埃利森综合征: https://medlineplus.gov/ency/article/000325.htm
+  - 哲洛宁-埃利森综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/zollinger-ellison-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pancreaticdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

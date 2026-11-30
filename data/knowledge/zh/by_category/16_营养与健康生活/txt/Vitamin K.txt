@@ -1,0 +1,31 @@
+维生素K
+====
+
+分类：食品与营养
+概要：维生素K参与形成健康的骨组织和蛋白质。它还参与血液凝固过程。维生素K有不同的类型
+
+维生素是人体生长发育所必需的物质。维生素K有助于生成维持骨骼和组织健康的蛋白质，同时也参与血液凝固。如果你缺乏足够的维生素K，可能会出现出血过多的情况。
+
+新生儿体内维生素K含量很低。他们通常会在出生后不久接受一次维生素K注射。
+
+如果你服用抗凝药，需要小心摄入的维生素K量。同时，也需要谨慎使用维生素E补充剂，因为维生素E可能会影响维生素K在体内的作用。请咨询医护人员关于这些维生素的建议。
+
+维生素K有不同的类型。大多数人从绿叶蔬菜和深色浆果等植物中获取维生素K。肠道中的细菌也会生成少量另一种类型的维生素K。
+
+MeSH：维生素K
+
+参考文献：
+  - ClinicalTrials.gov：维生素K: https://clinicaltrials.gov/search?intr=%22Vitamin+K%22&aggFilters=status:not%20rec
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 保护婴儿免受出血: https://www.cdc.gov/vitamin-k-deficiency/fact-sheet/
+  - 维生素K: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vitamin+K%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罕见凝血因子缺陷: https://elearning.wfh.org/elearning-centres/rare-clotting-factor-deficiencies/
+  - 维生素K: https://ods.od.nih.gov/factsheets/VitaminK-Consumer/
+  - 维生素K: https://www.hsph.harvard.edu/nutritionsource/vitamin-k/
+  - 维生素K: https://medlineplus.gov/ency/article/002407.htm
+  - 新生儿维生素 K 缺乏出血: https://medlineplus.gov/ency/article/007320.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vitamink.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

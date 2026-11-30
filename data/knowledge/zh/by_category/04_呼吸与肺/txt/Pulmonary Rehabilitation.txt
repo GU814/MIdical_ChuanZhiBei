@@ -1,0 +1,70 @@
+肺康复
+===
+
+分类：肺与呼吸；外科与康复
+概要：肺康复是一种由医护人员监督的项目，帮助患有慢性呼吸系统疾病的人，如COPD或囊性纤维化。了解更多
+
+肺部康复是什么？
+
+肺部康复，也称为肺康复或PR，是一种针对患有慢性呼吸问题的人的项目。它可以帮助提高你的功能能力和生活质量。肺康复不会替代你的医疗治疗。相反，你会将它们结合起来使用。
+
+肺康复通常是一个门诊项目，你可以在医院或诊所进行。有些人则在家中接受肺康复。你会与医护人员团队合作，找到减轻症状、增加运动能力以及更轻松地完成日常活动的方法。
+
+谁需要肺部康复？
+
+如果你患有慢性肺疾病或其他导致呼吸困难并限制活动的状况，你的医护人员可能会推荐肺康复（PR）。例如，如果：
+
+• 你患有慢性阻塞性肺疾病（COPD），包括肺气肿和慢性支气管炎。在COPD中，你的气道（将空气吸入和呼出肺部的管道）部分受阻。这使得呼吸变得困难。
+
+• 你患有结节病或肺纤维化等间质性肺疾病。这些疾病随着时间的推移会导致肺部瘢痕化。这使得获取足够的氧气变得困难。
+
+• 你患有囊性纤维化（CF）。这是一种遗传性疾病，导致黏稠、粘性的黏液在肺部积聚并阻塞气道。
+
+• 需要进行肺部手术。你可能在手术前后接受肺康复以帮助你为手术做准备并从中恢复。
+
+• 你患有影响呼吸肌肉的肌肉萎缩障碍，例如肌营养不良症。
+
+如果你在疾病严重之前就开始肺康复，效果最佳。然而，即使患有晚期肺疾病的患者也能从肺康复中获益。
+
+肺部康复包括哪些内容？
+
+刚开始进行肺康复（PR）时，你的医护人员团队会想更多地了解你的健康状况。你可能会接受肺功能、运动以及可能的血液检查。他们会回顾你的病史和当前的治疗方案，并可能检查你的心理健康状况并询问你的饮食情况。然后他们会共同制定一个适合你的计划，可能包括：
+
+• 运动训练。你的团队会为你制定一个提高耐力和肌肉力量的运动计划。你可能会进行手臂和腿部的锻炼。你可能需要使用跑步机、固定自行车或哑铃等设备。刚开始时，你可能需要慢慢来，并随着身体变强逐渐增加运动量。
+
+• 营养咨询。体重过重或过轻都可能影响你的呼吸。一个营养均衡的饮食计划可以帮助你达到健康的体重。
+
+• 了解你的疾病及其管理方法。这包括学习如何避免加重症状的情况，如何避免感染，以及何时和如何服用药物。
+
+• 节省体力的方法。你的团队可能会教你一些更简单的方式来完成日常任务。例如，你可以学习避免伸展、提举或弯腰的动作。这些动作会使得呼吸更加困难，因为它们消耗了能量并使你紧缩腹部肌肉。你还可以学习如何更好地应对压力，因为压力也会消耗能量并影响呼吸。
+
+• 呼吸策略。你会学习一些提高呼吸质量的技术。这些技术可能有助于提高你的氧气水平、减少呼吸频率，并保持气道开放更长时间。
+
+• 心理咨询和/或团体支持。呼吸困难可能会让你感到害怕。如果你患有慢性肺部疾病，你更容易出现抑郁、焦虑或其他情绪问题。许多肺康复项目都包括心理咨询和/或支持小组。如果没有这些服务，你的肺康复团队可能能够将你转介给提供这些服务的组织。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：肺疾病 / 康复
+相关主题：
+  - 肺部疾病 (https://medlineplus.gov/lungdiseases.html)
+参见：胸部物理治疗；肺康复
+
+参考文献：
+  - 美国肺协会: https://www.lung.org/
+  - 呼吸与放松: https://www.nationaljewish.org/education/health-information/stress-and-relaxation/breathing-and-relaxation
+  - 胸部物理治疗: https://www.cff.org/managing-cf/chest-physical-therapy
+  - 临床试验资料：肺部疾病: https://clinicaltrials.gov/search?cond=%22Lung+Diseases%22&aggFilters=status:not%20rec
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 营养与慢性阻塞性肺疾病（COPD）: https://www.lung.org/lung-health-diseases/lung-disease-lookup/copd/living-with-copd/nutrition
+  - 氧疗：梅德林普健康主题: https://medlineplus.gov/oxygentherapy.html
+  - 体位引流: https://medlineplus.gov/ency/patientinstructions/000051.htm
+  - 近两年PubMed关于新主题的搜索结果。RLG: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lung+Diseases%2Frehabilitation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺康复: https://www.thoracic.org/patients/patient-resources/resources/pulmonary-rehab.pdf
+  - 肺康复: https://www.nhlbi.nih.gov/health/pulmonary-rehabilitation
+  - 呼吸康复：呼吸更顺畅的道路: https://www.nhlbi.nih.gov/resources/pulmonary-rehabilitation-path-breathing-better-infographic
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pulmonaryrehabilitation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

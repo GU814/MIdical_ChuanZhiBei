@@ -1,0 +1,45 @@
+异物
+===
+
+分类：损伤与创伤
+概要：如果你曾经被木刺扎过或沙子进了眼睛，你就有了与异物接触的经验。许多异物不会造成严重伤害。了解更多相关信息
+
+如果你曾经被木刺扎过，或者沙子进了眼睛，那你就有过与异物打交道的经历。异物是指那些不应该存在于你体内却卡在体内的东西。你可能会吸入或吞下异物，也可能因为身体任何部位的损伤而获得异物。异物在儿童中更为常见，尤其是小孩子们有时会把东西塞进嘴里、耳朵和鼻子里。
+
+一些异物，比如小小的木刺，通常不会造成严重的伤害。吸入或吞下的异物可能会导致窒息或肠梗阻，需要医疗干预。
+
+MeSH：异物
+相关主题：
+  - 儿童安全 (https://medlineplus.gov/childsafety.html)
+  - 窒息 (https://medlineplus.gov/choking.html)
+  - 急救 (https://medlineplus.gov/firstaid.html)
+  - 安全 (https://medlineplus.gov/safety.html)
+  - 创伤和伤口 (https://medlineplus.gov/woundsandinjuries.html)
+参见：木刺
+
+参考文献：
+  - 美国急诊医师学院: https://www.acep.org/
+  - 结石: https://medlineplus.gov/ency/article/001582.htm
+  - 按钮电池: https://medlineplus.gov/ency/article/002764.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料：异物: https://clinicaltrials.gov/search?cond=%22Foreign+Bodies%22&aggFilters=status:not%20rec
+  - 角膜异物: https://skinsight.com/skin-conditions/corneal-foreign-body/?Imiw9cApl=1
+  - 内镜下异物取出: https://gi.org/topics/endoscopic-foreign-body-removal/
+  - 眼部-异物存留: https://medlineplus.gov/ency/article/002084.htm
+  - 异物: https://www.virtualpediatrichospital.org/patients/cqqa/foreignbody.shtml
+  - 鼻腔异物: https://medlineplus.gov/ency/article/000037.htm
+  - 吸入异物: https://medlineplus.gov/ency/article/007738.htm
+  - 吞入或吞咽异物: https://medlineplus.gov/ency/article/000036.htm
+  - 眼或皮肤异物，急救措施: https://skinsight.com/skin-conditions/first-aid-foreign-objectin-eye-or-skin/?Imiw9cApl=1
+  - 外耳道异物：急救: https://www.mayoclinic.org/first-aid/first-aid/basics/art-20056709?p=1
+  - 眼部异物：急救: https://www.mayoclinic.org/first-aid/first-aid/basics/art-20056645?p=1
+  - 直肠内异物: https://www.merckmanuals.com/home/digestive-disorders/anal-and-rectal-disorders/foreign-objects-in-the-rectum
+  - 异物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Foreign+Bodies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 穿刺伤: https://www.foothealthfacts.org/conditions/puncture-wounds
+  - 木刺取出: https://medlineplus.gov/ency/article/002137.htm
+  - 皮肤中的木刺及其他异物: https://www.healthychildren.org/English/health-issues/conditions/skin/pages/Splinters-and-Other-Foreign-Bodies-in-the-Skin.aspx
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/foreignbodies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

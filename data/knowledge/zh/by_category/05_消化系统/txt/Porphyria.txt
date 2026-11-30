@@ -1,0 +1,45 @@
+卟啉病
+===
+
+分类：消化系统；皮肤、毛发与指甲
+概要：珀尔希尼娅是一组由体内生成血红素过程出现问题引起的遗传性疾病。了解更多类型及症状
+
+卟啉病是一组由身体合成血红素过程出现问题引起的遗传障碍。血红素遍布全身，尤其在血液和骨髓中含量较高，负责携带氧气。
+
+卟啉病主要有两种类型。一种影响皮肤，另一种影响神经系统。患有皮肤型卟啉病的人在阳光照射下会出现水疱、瘙痒和皮肤肿胀的症状。神经系统型称为急性卟啉病，症状包括胸痛、腹痛、四肢或背部疼痛；肌肉麻木、刺痛、瘫痪或痉挛；呕吐；便秘；以及性格改变或精神障碍。这些症状时有时无。
+
+某些诱因可能会引发发作，包括某些药物、吸烟、饮酒、感染、压力和日晒。发作通常在数小时到数天内发展，持续数天到数周不等。
+
+卟啉病诊断较为困难，需要进行血液、尿液和粪便检查。每种类型的卟啉病治疗方法不同。治疗可能包括避免诱因、通过静脉输注血红素、服用缓解症状的药物或抽血以减少体内铁含量。严重发作的人可能需要住院治疗。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：苯丙素血症
+
+参考文献：
+  - 美国卟啉病基金会: https://porphyriafoundation.org/
+  - 临床试验.gov：卟啉病: https://clinicaltrials.gov/search?cond=%22Porphyrias%22&aggFilters=status:not%20rec
+  - Delta-ALA尿液检测: https://medlineplus.gov/ency/article/003457.htm
+  - 卟啉病的饮食与营养: https://porphyriafoundation.org/for-patients/diet-and-nutrition/
+  - 急性卟啉病中的葡萄糖效应: https://porphyriafoundation.org/for-patients/diet-and-nutrition/the-glucose-effect-in-acute-porphyrias/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - PBG尿液检测: https://medlineplus.gov/ency/article/003596.htm
+  - 卟啉病: https://www.niddk.nih.gov/health-information/liver-disease/porphyria
+  - 卟啉病: https://www.mayoclinic.org/diseases-conditions/porphyria/symptoms-causes/syc-20356066?p=1
+  - 卟啉病: https://medlineplus.gov/ency/article/001208.htm
+  - 卟啉病性光敏性皮炎与越橘: https://www.publichealth.va.gov/exposures/agentorange/conditions/porphyria-cutanea-tarda.asp
+  - 卟啉病治疗选择: https://porphyriafoundation.org/for-patients/about-porphyria/treatment-options/
+  - 卟啉病：梅林普尔基因: https://medlineplus.gov/genetics/condition/porphyria/
+  - 嗜色素试验: https://medlineplus.gov/lab-tests/porphyrin-tests/
+  - 嗜色素与卟啉病诊断: https://porphyriafoundation.org/for-patients/about-porphyria/testing-for-porphyria/diagnosis/
+  - 嗜色素血液检测: https://medlineplus.gov/ency/article/003372.htm
+  - 嗜色素尿液检测: https://medlineplus.gov/ency/article/003614.htm
+  - 卟啉病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Porphyrias%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - TBG血液检测: https://medlineplus.gov/ency/article/003374.htm
+  - 卟啉病类型: https://porphyriafoundation.org/for-patients/types-of-porphyria/
+  - 减重与急性卟啉病: https://porphyriafoundation.org/for-patients/diet-and-nutrition/weight-loss-acute-porphyria/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/porphyria.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

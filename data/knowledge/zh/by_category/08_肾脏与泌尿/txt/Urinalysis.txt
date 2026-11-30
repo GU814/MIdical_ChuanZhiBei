@@ -1,0 +1,70 @@
+尿液分析
+====
+
+又称：UA；尿液分析；尿液检查
+分类：肾脏与泌尿系统；诊断检查
+概要：尿液分析是对尿液的检测。医生通过尿液测试来发现包括尿路感染和糖尿病在内的问题。了解这项测试及其检查内容
+
+尿液分析是一项检查你尿液的测试。它常用来检测泌尿道感染、肾脏问题或糖尿病。在常规体检、住院、手术前，或者怀孕时，你也可能会进行这项检查。尿液分析还可以监测某些医疗状况和治疗。
+
+尿液分析包括检查尿液的：
+
+• 颜色
+
+• 外观（是否清澈或浑浊）
+
+• 任何气味
+
+• pH值（酸碱度）
+
+• 是否含有尿液中不应有的物质，如血液、过多的蛋白质、葡萄糖、酮体和胆红素
+
+• 是否含有细胞、晶体和管型（管状蛋白质）
+
+• 是否含有细菌或其他微生物
+
+MeSH：尿液分析
+参见：血尿；蛋白尿；尿液检查
+
+参考文献：
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 尿液中胆红素: https://medlineplus.gov/ency/article/003595.htm
+  - 尿液中胆红素: https://medlineplus.gov/lab-tests/bilirubin-in-urine/
+  - 尿液中的血尿: https://kidshealth.org/en/teens/hematuria.html
+  - 尿液带血（血尿）（给家长的）: https://kidshealth.org/en/parents/hematuria.html
+  - 尿液中带血: https://medlineplus.gov/lab-tests/blood-in-urine/
+  - 清洁捕获尿样: https://medlineplus.gov/ency/article/007487.htm
+  - ClinicalTrials.gov：尿液分析: https://clinicaltrials.gov/search?cond=%22Urinalysis%22&aggFilters=status:not%20rec
+  - 尿液结晶: https://medlineplus.gov/lab-tests/crystals-in-urine/
+  - 尿液中的上皮细胞: https://medlineplus.gov/lab-tests/epithelial-cells-in-urine/
+  - 泡沫尿：意味着什么？: https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/foamy-urine/faq-20057871?p=1
+  - 如何进行尿液检测（为孩子而设）: https://kidshealth.org/en/kids/video-urtest.html
+  - 葡萄糖指数与糖尿病: https://medlineplus.gov/ency/article/003581.htm
+  - 尿酮体测试: https://medlineplus.gov/ency/article/003585.htm
+  - 尿液亮氨酸氨基肽酶 - Leucine Aminopeptidase - urine: https://medlineplus.gov/ency/article/003617.htm
+  - 尿液中性粒细胞酯酶试验: https://medlineplus.gov/ency/article/003584.htm
+  - 尿液中黏液: https://medlineplus.gov/lab-tests/mucus-in-urine/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 尿液中硝酸盐: https://medlineplus.gov/lab-tests/nitrites-in-urine/
+  - 尿液中蛋白质: https://medlineplus.gov/lab-tests/protein-in-urine/
+  - 尿液分析: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urinalysis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红细胞尿液检查: https://medlineplus.gov/ency/article/003582.htm
+  - 尿液分析: https://www.mayoclinic.org/tests-procedures/urinalysis/about/pac-20384907?p=1
+  - 尿液分析: https://medlineplus.gov/ency/article/003579.htm
+  - 尿中管型: https://medlineplus.gov/ency/article/003586.htm
+  - 尿液异常颜色: https://medlineplus.gov/ency/article/003139.htm
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 尿液颜色: https://www.mayoclinic.org/diseases-conditions/urine-color/symptoms-causes/syc-20367333?p=1
+  - 尿液气味: https://www.mayoclinic.org/symptoms/urine-odor/basics/definition/SYM-20050704?p=1
+  - 尿液气味: https://medlineplus.gov/ency/article/007298.htm
+  - 尿液pH值检测: https://medlineplus.gov/ency/article/003583.htm
+  - 尿蛋白试纸检测: https://medlineplus.gov/ency/article/003580.htm
+  - 尿比重检测: https://medlineplus.gov/ency/article/003587.htm
+  - 尿液检查：试纸法（供家长参考）: https://kidshealth.org/en/parents/dipstick.html
+  - 尿液检查（供家长参考）: https://kidshealth.org/en/parents/labtest7.html
+  - 尿液中尿胆原: https://medlineplus.gov/lab-tests/urobilinogen-in-urine/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/urinalysis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

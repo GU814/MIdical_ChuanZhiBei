@@ -1,0 +1,82 @@
+氧疗
+===
+
+分类：肺与呼吸；外科与康复
+概要：氧气疗法是一种提供额外氧气的治疗方法。另一种类型的氧疗称为高压氧疗法。了解更多
+
+什么是氧气？
+
+氧气是一种你的身体需要正常工作的气体。细胞需要氧气来产生能量。你的肺从你吸入的空气中吸收氧气。氧气从肺进入血液，并输送到你的器官和身体组织。
+
+某些医疗状况会导致你的血液中氧气含量过低。低氧可能会让你感到气短、疲劳和思维混乱，还可能损害你的身体。氧疗可以帮助你获得更多的氧气。
+
+什么是氧疗？
+
+氧疗是一种治疗方法，可以为你提供额外的氧气来呼吸。它又称为补充氧气。只有在你的医护人员开具处方后才能获得。你可能在医院、其他医疗场所或家中接受氧疗。有些人只需要短期使用。另一些人则需要长期氧疗。
+
+有不同的设备可以给你提供氧气。有些使用液氧或气态氧气罐，而另一些则使用氧气浓缩机，可以从空气中提取氧气。你将通过鼻导管、面罩或帐篷来吸入氧气。额外的氧气会与普通空气一起被吸入。
+
+现在有便携式的氧气罐和氧气浓缩器。它们可以帮助你在使用疗法的同时更方便地活动。
+
+谁需要氧疗？
+
+如果你患有导致血液中氧气含量低的疾病，可能需要氧疗，例如：
+
+• 慢性阻塞性肺疾病（COPD）
+
+• 肺炎
+
+• 新型冠状病毒感染（COVID-19）
+
+• 严重的哮喘发作
+
+• 心力衰竭晚期
+
+• 囊性纤维化
+
+• 睡眠呼吸暂停
+
+使用氧气疗法有哪些风险？
+
+氧疗一般较为安全，但可能会引起一些副作用，包括鼻腔干燥或出血、感到疲倦以及晨起头痛。
+
+氧气具有火灾风险，因此使用氧气时切勿吸烟或使用易燃物质。如果你使用氧气罐，请确保其固定稳妥且保持直立。如果氧气罐跌落破裂或顶部断裂，罐体会像导弹一样飞出。
+
+什么是高压氧疗法？
+
+高压氧疗法（HBOT）是一种不同于常规的氧气疗法。它涉及在加压舱或管中呼吸氧气，使你的肺部能吸入比正常大气压下多三倍的氧气。额外的氧气会通过血液到达你的器官和身体组织。
+
+HBOT 用于治疗某些严重的伤口、烧伤、损伤和感染。它还用于治疗气泡进入血液循环中的空气或气体栓塞、潜水员所患的减压病以及一氧化碳中毒。
+
+但有些治疗中心声称 HBOT 可以治疗几乎所有疾病，包括阿尔茨海默病、自闭症、癌症和莱姆病。美国食品药品监督管理局（FDA）尚未批准 HBOT 用于这些疾病的治疗。使用 HBOT 存在风险，因此在尝试之前一定要咨询你的医护人员。
+
+MeSH：吸氧疗法
+参见：高压氧治疗
+
+参考文献：
+  - 美国肺协会: https://www.lung.org/
+  - ClinicalTrials.gov: 高压氧治疗: https://clinicaltrials.gov/search?cond=%22Hyperbaric+Oxygenation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 吸氧疗法: https://clinicaltrials.gov/search?cond=%22Oxygen+Inhalation+Therapy%22&aggFilters=status:not%20rec
+  - 成功飞行五步法：携带氧气: https://www.lung.org/blog/flying-with-oxygen
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 高压氧治疗: https://www.mayoclinic.org/tests-procedures/hyperbaric-oxygen-therapy/about/pac-20394380?p=1
+  - 肺部疾病治疗: https://www.nhlbi.nih.gov/health/lung-treatments
+  - 机械通气: https://www.thoracic.org/patients/patient-resources/resources/mechanical-ventilation.pdf
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 使用便携式氧气浓缩器（POC）出行: https://www.nationaljewish.org/conditions/medications/on-the-go-with-oxygen/on-the-go-with-a-portable-oxygen-concentrator-poc
+  - 氧气安全: https://medlineplus.gov/ency/patientinstructions/000049.htm
+  - 氧疗: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/oxygen-therapy
+  - 氧疗: https://www.thoracic.org/patients/patient-resources/resources/oxygen-therapy.pdf
+  - 婴儿氧疗: https://medlineplus.gov/ency/article/007242.htm
+  - 旅行时的氧疗: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/oxygen-therapy/traveling-with-oxygen
+  - 氧疗：安全使用氧气: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/oxygen-therapy/using-oxygen-safely
+  - 氧疗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Oxygen+Inhalation+Therapy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血氧饱和度计和氧气浓缩器：家庭氧疗须知: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
+  - 带呼吸问题旅行: https://medlineplus.gov/ency/patientinstructions/000066.htm
+  - 家中使用氧气: https://medlineplus.gov/ency/patientinstructions/000048.htm
+  - 家中使用氧气 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000251.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/oxygentherapy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

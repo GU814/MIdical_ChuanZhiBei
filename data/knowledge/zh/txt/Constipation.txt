@@ -1,0 +1,74 @@
+便秘
+===
+
+分类：消化系统；症状
+概要：有“憋得慌”或“想上厕所”的感觉但又解不出来？了解一些可能的原因及预防方法
+
+便秘是指每周排便少于三次。大便（粪便）可能变得干硬，有时排便还会感到疼痛。几乎每个人在某个时候都会经历便秘。大多数情况下，便秘持续时间较短且不严重。
+
+你可以做很多事情来预防便秘，包括：
+
+• 增加摄入富含膳食纤维的水果、蔬菜和谷物
+
+• 多喝水和其他液体
+
+• 进行足够的运动
+
+• 当需要排便时，不要忽视去厕所
+
+• 只有在医护人员建议的情况下才使用缓泻剂
+
+• 咨询你的医护人员你正在服用的药物是否可能导致便秘
+
+每天排便并不重要。然而，如果你的排便习惯发生变化，请咨询你的医护人员。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：便秘
+相关主题：
+  - 膳食纤维 (https://medlineplus.gov/dietaryfiber.html)
+
+参考文献：
+  - 全美结肠直肠外科医师学会: https://fascrs.org/
+  - 大便重训练: https://medlineplus.gov/ency/article/003971.htm
+  - 临床试验.gov：便秘: https://clinicaltrials.gov/search?cond=%22Constipation%22&aggFilters=status:not%20rec
+  - 结肠镜检查：梅林戴尔健康主题: https://medlineplus.gov/colonoscopy.html
+  - 关于便秘的担忧？: https://www.nia.nih.gov/health/constipation/concerned-about-constipation
+  - 便秘: https://www.mayoclinic.org/diseases-conditions/constipation/symptoms-causes/syc-20354253?p=1
+  - 便秘（给父母的）: https://kidshealth.org/en/parents/constipation.html
+  - 便秘自我护理: https://medlineplus.gov/ency/patientinstructions/000120.htm
+  - 便秘：向医生提问的内容: https://medlineplus.gov/ency/patientinstructions/000214.htm
+  - 便秘与粪便失禁: https://gikids.org/wp-content/uploads/2020/02/Constipation_and_Fecal_Soiling.pdf
+  - 婴儿和儿童便秘: https://medlineplus.gov/ency/article/003125.htm
+  - 便秘定义与事实: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/definition-facts
+  - 儿童便秘定义与事实: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/definition-facts
+  - 便秘诊断: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/diagnosis
+  - 儿童便秘诊断: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/diagnosis
+  - 动力障碍性排便：慢性便秘的常见原因: https://iffgd.org/gi-disorders/lower-gi-disorders/dyssynergic-defecation/
+  - 便秘饮食、营养与膳食: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition
+  - 便秘儿童饮食、营养与膳食: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/eating-diet-nutrition
+  - 排泄问题或便秘: https://familydoctor.org/symptom/elimination-problems-or-constipation/
+  - 肠内容物嵌塞: https://medlineplus.gov/ency/article/000230.htm
+  - 寻找胃肠科医生（消化内科医生）: https://gi.org/patients/find-a-gastroenterologist/
+  - 亚麻籽和亚麻籽油: https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil
+  - 如何判断我的宝宝是否便秘？: https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Infant-Constipation.aspx
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 下消化道X线检查（钡灌肠）: https://www.radiologyinfo.org/en/info/lowergi
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 便秘非处方泻药：谨慎使用: https://www.mayoclinic.org/diseases-conditions/constipation/in-depth/laxatives/art-20045906?p=1
+  - 老年人营养需求：纤维: https://acl.gov/sites/default/files/nutrition/Nutrition-Needs_Fiber_FINAL-2.19-FINAL_508.pdf
+  - 孕期便秘：软便剂安全吗？: https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/pregnancy-constipation/faq-20058550?p=1
+  - 便秘: https://pubmed.ncbi.nlm.nih.gov/?term=%22Constipation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 直肠脱垂: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectal-Prolapse.aspx
+  - 单发性直肠溃疡综合征: https://www.mayoclinic.org/diseases-conditions/rectal-ulcer/symptoms-causes/syc-20377749?p=1
+  - 慢性便秘的症状与原因: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes
+  - 儿童慢性便秘的症状与原因: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/symptoms-causes
+  - 里急后重: https://medlineplus.gov/ency/article/003131.htm
+  - 全腹结肠切除术: https://medlineplus.gov/ency/article/007379.htm
+  - 慢性便秘的治疗: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment
+  - 儿童慢性便秘的治疗: https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/treatment
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/constipation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

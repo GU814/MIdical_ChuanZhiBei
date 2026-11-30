@@ -1,0 +1,43 @@
+汞
+===
+
+分类：中毒、毒理与环境健康
+概要：保护家人免受汞暴露非常重要。了解汞及其限制暴露的方法
+
+汞是一种存在于空气、水和土壤中的元素。它有多种形式。金属汞是一种闪亮的银白色、无味的液体。加热后，它可以变成无色无味的气体。汞还可以与其他元素结合形成粉末或晶体。汞被广泛用于多种产品中。金属汞用于玻璃体温计、银色牙科填充物和纽扣电池。汞盐可能用于皮肤霜和软膏中。它还被广泛应用于许多工业领域。
+
+空气中的汞会沉降到水中，并通过食物链积累在鱼类、贝类以及食用鱼类的动物体内。神经系统对所有形式的汞都十分敏感。暴露于高浓度汞可能会损害脑部和肾脏。孕妇可以通过自身将汞传递给胎儿。
+
+保护家人免受汞暴露非常重要：
+
+• 仔细处理并妥善处置含汞产品
+
+• 减少食用汞含量较高的鱼类
+
+有毒物质及疾病注册处
+
+MeSH：汞中毒；汞
+
+参考文献：
+  - 汞的基本信息: https://www.epa.gov/mercury/basic-information-about-mercury
+  - 银汞合金充填物: https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
+  - 环境保护署: https://www.epa.gov/
+  - 汞暴露的健康影响: https://www.epa.gov/mercury/health-effects-exposures-mercury
+  - 血液重金属检测: https://medlineplus.gov/lab-tests/heavy-metal-blood-test/
+  - 氯化汞中毒: https://medlineplus.gov/ency/article/002474.htm
+  - 氧化汞中毒: https://medlineplus.gov/ency/article/002475.htm
+  - 汞: https://www.niehs.nih.gov/health/topics/agents/mercury
+  - 汞: https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=113&toxid=24
+  - 妊娠与汞: https://www.marchofdimes.org/find-support/topics/pregnancy/mercury-and-pregnancy
+  - 汞中毒: https://medlineplus.gov/ency/article/002476.htm
+  - 皮肤护理产品中的汞中毒: https://www.fda.gov/consumers/consumer-updates/mercury-poisoning-linked-skin-products
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 汞: https://pubmed.ncbi.nlm.nih.gov/?term=%22Mercury%22%5Bmajr%3Anoexp%5D+OR+%22Mercury+Poisoning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 我是否应该担心食用鱼类和甲壳类动物？: https://www.epa.gov/choose-fish-and-shellfish-wisely/should-i-be-concerned-about-eating-fish-and-shellfish
+  - 家中汞的储存、运输和处置: https://www.epa.gov/mercury/storing-transporting-and-disposing-mercury
+  - 疫苗中的甲醛与疫苗: https://www.cdc.gov/vaccine-safety/about/thimerosal.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mercury.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

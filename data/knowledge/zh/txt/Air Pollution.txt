@@ -1,0 +1,55 @@
+空气污染
+====
+
+分类：中毒、毒理与环境健康
+概要：你知道室内和室外都可能发生空气污染吗？了解空气污染对健康的影响
+
+空气污染是由固体颗粒和气体组成的混合物。汽车排放、工厂化学物质、灰尘、花粉和霉菌孢子可能会悬浮为颗粒。臭氧，一种气体，是城市空气污染的主要成分。当臭氧形成空气污染时，也称为烟雾。
+
+一些空气污染物是有毒的。吸入它们会增加你患健康问题的风险。心脏病或肺病患者、老年人和儿童更容易受到空气污染的影响。空气污染不仅在外面，在建筑物内的空气中也可能被污染并影响你的健康。
+
+环境保护署
+
+MeSH：空气污染
+相关主题：
+  - 环境健康 (https://medlineplus.gov/environmentalhealth.html)
+  - 室内空气污染 (https://medlineplus.gov/indoorairpollution.html)
+  - 臭氧 (https://medlineplus.gov/ozone.html)
+参见：污染
+
+参考文献：
+  - 保护自己免受不良空气的10个建议: https://www.lung.org/clean-air/outdoors/10-tips-to-protect-yourself
+  - 空气质量简介: https://www.cdc.gov/air-quality/about/
+  - 酸雨: https://www.epa.gov/acidrain
+  - 空气污染物: https://www.cdc.gov/air-quality/pollutants/
+  - 空气污染与健康: https://www.niehs.nih.gov/health/topics/agents/air-pollution
+  - 旅行中的空气质量和电离辐射: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/air-quality-and-ionizing-radiation-during-travel.html
+  - 颗粒污染空气质量指南: https://document.airnow.gov/air-quality-guide-for-particle-pollution.pdf
+  - 空气质量指数（AQI）简介: https://www.airnow.gov/aqi/aqi-basics/
+  - 美国国家空气质量信息系统（AirNow.gov）: https://www.airnow.gov/
+  - 美国儿童与环境: https://www.epa.gov/americaschildrenenvironment
+  - 美国肺协会: https://www.lung.org/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 户外清新空气: https://www.lung.org/clean-air/outdoors
+  - 临床试验：空气污染: https://clinicaltrials.gov/search?term=%22Air+Pollution%22&aggFilters=status:not%20rec
+  - 空气污染影响的差异性: https://www.lung.org/clean-air/outdoors/who-is-at-risk/disparities
+  - 绿色车辆指南: https://www.epa.gov/greenvehicles
+  - 有害空气污染物: https://www.epa.gov/haps
+  - 健康心脏工具包与研究：您可采取的减少空气污染健康影响的步骤: https://www.epa.gov/air-research/healthy-heart-toolkit-and-research-steps-you-can-take
+  - 肺部问题与火山烟雾: https://medlineplus.gov/ency/article/007468.htm
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 颗粒物（PM）污染: https://www.epa.gov/pm-pollution
+  - 空气污染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Air+Pollution%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 空气污染健康效应研究: https://www.epa.gov/air-research/research-health-effects-air-pollution
+  - 呼吸道保护: https://www.osha.gov/respiratory-protection
+  - 风险评估（针对环境化学污染物和压力源）: https://www.epa.gov/risk
+  - 空气质量报告卡：各州与县市: https://www.lung.org/research/sota/city-rankings/states
+  - 交通、空气污染与气候变化: https://www.epa.gov/transportation-air-pollution-and-climate-change
+  - 火山气体可能对健康、植被和基础设施造成危害: https://www.usgs.gov/programs/VHP/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure
+  - 空气污染的健康成本是什么，我们能做些什么？: https://magazine.medlineplus.gov/article/what-are-the-health-costs-of-air-pollution-and-what-can-we-do-about-it
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/airpollution.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

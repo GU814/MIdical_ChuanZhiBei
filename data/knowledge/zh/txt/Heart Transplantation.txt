@@ -1,0 +1,47 @@
+心脏移植
+====
+
+分类：血液、心脏与循环；移植与捐献
+概要：心脏移植会移除受损或患病的心脏，并用一个健康的心脏替换。了解手术、风险及移植后的生活
+
+心脏移植会移除受损或患病的心脏，并植入一个健康的心脏。健康的供心来自已故的捐赠者。这是在所有其他治疗方法都失败后心脏病患者最后的选择。心脏病可能由冠状动脉疾病、心脏瓣膜损伤、心肌病变、先天性心脏缺陷或心脏病毒感染引起。
+
+虽然心脏移植手术可以挽救生命，但它存在许多风险。通过仔细监测、治疗和定期医疗护理，可以预防或帮助管理一些这些风险。
+
+术后，大多数心脏移植患者可以恢复到正常的生活水平。然而，只有不到30%的患者因各种原因返回工作岗位。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：心脏移植
+相关主题：
+  - 心脏康复 (https://medlineplus.gov/cardiacrehabilitation.html)
+  - 心力衰竭 (https://medlineplus.gov/heartfailure.html)
+  - 器官移植 (https://medlineplus.gov/organtransplantation.html)
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 心脏康复：梅林PLUS健康主题: https://medlineplus.gov/cardiacrehabilitation.html
+  - 临床试验资料库：心脏移植: https://clinicaltrials.gov/search?intr=%22heart+transplantation%22&aggFilters=status:not%20rec
+  - 获取新心脏: https://www.myast.org/uploads/files/general/Getting-a-new-heart.pdf
+  - 心脏: https://www.hrsa.gov/optn/patients/resources/heart
+  - 心脏解剖: https://www.texasheart.org/heart-health/heart-information-center/topics/heart-anatomy/
+  - 心脏移植: https://medlineplus.gov/ency/article/003003.htm
+  - 心脏移植 - 系列: https://medlineplus.gov/ency/presentations/100086_1.htm
+  - 心脏治疗: https://www.nhlbi.nih.gov/health/heart-treatments-procedures
+  - 心肺移植 - 系列: https://medlineplus.gov/ency/presentations/100147_1.htm
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 心肌活检: https://medlineplus.gov/ency/article/003873.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - OPTN/SRTR年度数据报告: https://srtr.hrsa.gov/transplant-professionals/optnsrtr-annual-data-report/
+  - 器官获取与移植网络: https://www.hrsa.gov/optn
+  - 器官获取与移植网络：会员数据库: https://www.hrsa.gov/optn/about/membership/optn-membership-database
+  - 心脏移植: https://pubmed.ncbi.nlm.nih.gov/?term=%22Heart+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 心室辅助装置: https://medlineplus.gov/ency/article/007268.htm
+  - 心室辅助装置（给父母的）: https://kidshealth.org/en/parents/vad.html
+  - 心室辅助装置（VADs）: https://www.texasheart.org/heart-health/heart-information-center/topics/ventricular-assist-devices/
+  - 什么是全人工心脏？: https://www.nhlbi.nih.gov/health/total-artificial-heart
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hearttransplantation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

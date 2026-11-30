@@ -1,0 +1,181 @@
+HIV
+===
+
+又称：AIDS 获得性免疫缺陷综合征；获得性免疫缺陷综合征；人类免疫缺陷病毒
+分类：感染；免疫系统
+概要：HIV（人类免疫缺陷病毒）攻击身体的免疫系统。目前尚无治愈方法，但可以通过药物进行治疗。要了解是否感染HIV，请进行检测
+
+HIV是什么？
+
+HIV是人类免疫缺陷病毒。HIV会损害你的免疫系统，通过破坏帮助身体抵抗感染的白细胞。这会使你更容易受到其他感染和疾病的侵袭。
+
+艾滋病是什么？
+
+艾滋病即获得性免疫缺陷综合征。它是HIV感染的最终阶段。当病毒严重破坏身体的免疫系统时就会发生这种情况。并不是所有HIV感染者都会发展成艾滋病。
+
+HIV是如何传播的？
+
+HIV可以通过某些体液从HIV感染者身上传播。这可以发生在以下情况：
+
+• 与HIV感染者进行无保护的阴道或肛交。"无保护"意味着没有使用避孕套或抗病毒药物来治疗或预防HIV。这是它最常见的传播方式。
+
+• 共用注射毒品的针头。
+
+• 与HIV感染者的血液接触。
+
+• 从母亲在怀孕期间传给胎儿。
+
+• 从母亲在分娩或母乳喂养时传给婴儿。
+
+哪些人容易感染HIV？
+
+任何人都可能感染HIV，但某些群体的感染风险更高：
+
+• 患有其他性传播感染（STI）的人。患有STI会增加你感染或传播HIV的风险。
+
+• 注射毒品时共用针头的人。
+
+• 同性恋和双性恋男性。
+
+• 黑人/非洲裔美国人和西班牙裔/拉丁裔美国人。他们新诊断出的HIV病例和HIV患者的比例高于其他种族和族裔。
+
+• 从事高风险性行为的人，例如不使用避孕套或抗病毒药物来预防或治疗HIV。
+
+诸如污名、歧视、收入、教育和地理区域等因素也会对人们的HIV感染风险产生影响。
+
+HIV的常见症状有哪些？
+
+HIV感染初期可能出现类似流感的症状：
+
+• 发热
+
+• 寒战
+
+• 皮疹
+
+• 夜间盗汗（睡眠中大量出汗）
+
+• 肌肉酸痛
+
+• 喉咙痛
+
+• 疲劳
+
+• 淋巴结肿大
+
+• 口腔溃疡
+
+这些症状可能在两到四周内时有时无。这一阶段称为急性HIV感染。
+
+如果不治疗，感染会发展为慢性HIV感染。通常，在这个阶段没有症状。如果不治疗，最终病毒会削弱你的免疫系统。然后感染会进展为艾滋病。这是HIV感染的晚期。因为你的免疫系统严重受损，你的身体无法抵抗其他感染，称为机会性感染（OIs）。OIs是指在免疫系统受损的人群中更频繁发生或更为严重的感染。
+
+在HIV感染的早期阶段，有些人可能感觉不到不适。所以唯一确定你是否感染了HIV的方法是进行检查。
+
+我如何知道自己是否感染了HIV？
+
+血液检查可以判断你是否感染了HIV。你的医护人员可以做这项测试，或者你可以使用家用检测套件。你也可以使用CDC检测定位器来查找免费的检测点。
+
+HIV感染的治疗方法是什么？
+
+目前没有治愈HIV感染的方法，但可以通过药物进行治疗。这被称为抗逆转录病毒疗法（ART）。ART可以使HIV感染成为可管理的慢性疾病，并降低传播病毒给他人风险。
+
+如果你尽快开始并持续使用ART，大多数HIV感染者可以过上长久而健康的生活。同时也要注意自我照顾。确保你有需要的支持，过健康的生活方式，并定期接受医疗护理，可以帮助你享受更好的生活质量。
+
+HIV感染可以预防吗？
+
+你可以通过以下方式降低感染或传播HIV的风险：
+
+• 进行HIV检测。
+
+• 选择更安全的性行为。这包括限制性伴侣的数量，并在每次性行为中使用乳胶避孕套。如果你或你的伴侣对乳胶过敏，可以使用聚氨酯避孕套。
+
+• 进行并治疗性传播感染（STIs）检测。
+
+• 不注射毒品。
+
+• 与医护人员讨论预防HIV的药物：
+
+• 预防性用药（PrEP，pre-exposure prophylaxis）是给那些尚未感染HIV但面临极高风险的人使用的。PrEP是一种每日服用的药物，可以降低这种风险。
+
+• PEP（暴露后预防）适用于可能感染了HIV的人群。它仅用于紧急情况。PEP必须在可能暴露于HIV后的72小时内开始。
+
+NIH：美国国立卫生研究院（NIH）
+
+MeSH：HIV 感染；获得性免疫缺陷综合征
+相关主题：
+  - HIV 与合并感染 (https://medlineplus.gov/hivandinfections.html)
+  - HIV 和妊娠 (https://medlineplus.gov/hivandpregnancy.html)
+  - 女性 HIV (https://medlineplus.gov/hivinwomen.html)
+  - HIV 药物 (https://medlineplus.gov/hivmedicines.html)
+  - HIV：暴露前预防和暴露后治疗 (https://medlineplus.gov/hivprepandpep.html)
+  - 卡波西肉瘤 (https://medlineplus.gov/kaposisarcoma.html)
+  - 携带HIV的生活 (https://medlineplus.gov/livingwithhiv.html)
+参见：AIDS 获得性免疫缺陷综合征；获得性免疫缺陷综合征；人类免疫缺陷病毒
+
+参考文献：
+  - 关于HIV: https://www.cdc.gov/hiv/about/
+  - 无症状HIV感染: https://medlineplus.gov/ency/article/000682.htm
+  - B和T细胞筛查: https://medlineplus.gov/ency/article/003329.htm
+  - 血源性病原体: https://medlineplus.gov/ency/patientinstructions/000453.htm
+  - CD4淋巴细胞计数: https://medlineplus.gov/lab-tests/cd4-lymphocyte-count/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床信息：HIV/AIDS治疗、预防与研究信息: https://clinicalinfo.hiv.gov/en
+  - ClinicalTrials.gov：HIV感染: https://clinicaltrials.gov/search?cond=%22HIV+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：HIV疫苗: https://clinicaltrials.gov/search?intr=%22HIV+vaccine%22&aggFilters=status:not%20rec
+  - 避孕套使用：概览: https://www.cdc.gov/condom-use/
+  - 快速事实：HIV与男同性恋及双性恋男性: https://www.cdc.gov/hiv/data-research/facts-stats/gay-bisexual-men.html
+  - 快速事实：HIV与跨性别者: https://www.cdc.gov/hiv/data-research/facts-stats/transgender-people.html
+  - 快速事实：美国的HIV: https://www.cdc.gov/hiv/data-research/facts-stats/
+  - 快速事实：按种族和族裔划分的美国HIV数据: https://www.cdc.gov/hiv/data-research/facts-stats/race-ethnicity.html
+  - 检测HIV: https://odphp.health.gov/myhealthfinder/health-conditions/hiv-and-other-stds/get-tested-hiv
+  - 了解HIV: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_WhatIsHIV_508c.pdf
+  - 了解HIV医疗护理: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_MedicalCare_508c_0.pdf
+  - 了解HIV药物: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_Medicines_508c.pdf
+  - 了解HIV检测: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_GetTested_508c.pdf
+  - 检测HIV: https://www.cdc.gov/hiv/testing/
+  - HIV与艾滋病: https://kidshealth.org/en/teens/std-hiv.html
+  - HIV与艾滋病: https://kidshealth.org/en/parents/hiv.html
+  - HIV与艾滋病临床试验: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-aids-clinical-trials
+  - HIV与艾滋病：基本知识: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-aids-basics
+  - 艾滋病毒和乙型肝炎: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-hepatitis-b
+  - 艾滋病毒与丙型肝炎: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-hepatitis-c
+  - HIV与老年人: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-older-people
+  - 艾滋病与物质使用: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-substance-use
+  - HIV与肺结核（TB）: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-tuberculosis-tb
+  - HIV数据: https://www.cdc.gov/hiv-data/
+  - 女性与HIV：梅德林普健康主题: https://medlineplus.gov/hivinwomen.html
+  - HIV生命周期: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-life-cycle
+  - HIV药物：梅德琳普勒健康主题: https://medlineplus.gov/hivmedicines.html
+  - HIV筛查试验: https://medlineplus.gov/lab-tests/hiv-screening-test/
+  - HIV病毒载量: https://medlineplus.gov/lab-tests/hiv-viral-load/
+  - HIV、艾滋病与老年人: https://www.nia.nih.gov/health/hiv-aids/hiv-aids-and-older-adults
+  - HIV.gov: https://www.hiv.gov/
+  - HIV/AIDS术语表: https://clinicalinfo.hiv.gov/en/glossary
+  - HIV：暴露前预防和暴露后预防：梅德琳普勒健康主题: https://medlineplus.gov/hivprepandpep.html
+  - HIVinfo: https://hivinfo.nih.gov/
+  - 人们是如何感染艾滋病的？: https://kidshealth.org/en/teens/aids.html
+  - 如何进行HIV检测: https://kidshealth.org/en/teens/hiv-tests.html
+  - 如何通过药物使用保护自己免受HIV感染: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_DrugUse_508c.pdf
+  - 如何通过性行为保护自己免受HIV感染: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_Sex_508c.pdf
+  - 携带HIV如何保持健康: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_StayHealthy_508c.pdf
+  - 携带HIV时如何维护心理健康: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_MentalHealth_508c.pdf
+  - 人类免疫缺陷病毒（HIV）初次感染: https://skinsight.com/skin-conditions/human-immunodeficiency-virus-primary-infection-hiv/?Imiw9cApl=1
+  - 关于OraQuick家用HIV检测的说明: https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/information-regarding-oraquick-home-hiv-test
+  - 微生物剂: https://www.hiv.gov/hiv-basics/hiv-prevention/potential-future-options/microbicides
+  - 预防HIV: https://www.cdc.gov/hiv/prevention/
+  - 艾滋病: https://pubmed.ncbi.nlm.nih.gov/?term=%22HIV+Infections%22%5Bmajr%3Anoexp%5D+OR+%22Acquired+Immunodeficiency+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - HIV筛查与诊断: https://medlineplus.gov/ency/article/003538.htm
+  - 艾滋病风险的药物使用: https://www.hiv.gov/hiv-basics/hiv-prevention/reducing-risk-from-alcohol-and-drug-use/substance-use-and-hiv-risk
+  - HIV的症状: https://www.hiv.gov/hiv-basics/overview/about-hiv-and-aids/symptoms-of-hiv
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - HIV预防的基本知识: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/basics-hiv-prevention
+  - 携带HIV感染者的成人疫苗接种: https://www.immunize.org/wp-content/uploads/catg.d/p4041.pdf
+  - 什么是HIV和艾滋病？: https://kidshealth.org/en/kids/hiv.html
+  - 预防性HIV疫苗是什么？: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-preventive-hiv-vaccine
+  - 治疗性HIV疫苗是什么？: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-therapeutic-hiv-vaccine
+  - 诊断为HIV阳性后应采取什么措施？: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_RecentlyDiagnosed_508c.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hiv.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

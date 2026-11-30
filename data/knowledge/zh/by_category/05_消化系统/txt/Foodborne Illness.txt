@@ -1,0 +1,94 @@
+食源性疾病
+=====
+
+又称：食物中毒
+分类：消化系统；食品与营养；中毒、毒理与环境健康
+概要：许多病原体和细菌可能污染我们吃的食物并导致食物中毒。了解与食源性疾病最相关的食品和病原体
+
+每年，大约有4800万人因食用受污染的食物而生病。常见病因包括细菌和病毒。较少见的原因可能是寄生虫或有害化学物质，例如高剂量的农药。食物中毒的症状取决于病因，可能轻微也可能严重，通常包括：
+
+• 恶心
+
+• 腹痛
+
+• 恶心和呕吐
+
+• 腹泻
+
+• 发热
+
+• 脱水
+
+大多数食物中毒是急性发作的。这意味着它们会突然发生并持续时间较短。
+
+从农场或渔业到餐桌，食物需要经过多个步骤才能到达。在这些步骤中的任何一个都可能发生污染。例如：
+
+• 生肉在屠宰过程中
+
+• 水果和蔬菜在生长或加工过程中
+
+• 冷藏食品在温暖天气下放置在装卸码头上
+
+如果食物在室温下放置超过2小时，也可能在厨房中发生污染。正确处理食物可以预防食物中毒。
+
+大多数食物中毒患者会自行康复。重要的是要补充丢失的体液和电解质以防止脱水。如果医护人员能够诊断出具体病因，你可能会得到抗生素等药物治疗。对于病情较重者，可能需要在医院接受治疗。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：食物污染；食源性疾病
+相关主题：
+  - 肉毒杆菌中毒 (https://medlineplus.gov/botulism.html)
+  - 弯曲菌感染 (https://medlineplus.gov/campylobacterinfections.html)
+  - 饮水 (https://medlineplus.gov/drinkingwater.html)
+  - 大肠杆菌感染 (https://medlineplus.gov/ecoliinfections.html)
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 甲型肝炎 (https://medlineplus.gov/hepatitisa.html)
+  - 李斯特菌感染 (https://medlineplus.gov/listeriainfections.html)
+  - 沙门氏菌感染 (https://medlineplus.gov/salmonellainfections.html)
+参见：食物中毒；埃希拉菌肠炎
+
+参考文献：
+  - 食品安全简介: https://www.cdc.gov/food-safety/about/
+  - 关于食品安全的四个步骤: https://www.cdc.gov/food-safety/prevention/
+  - 肠病毒诺如病毒简介: https://www.cdc.gov/norovirus/about/
+  - 旋毛虫病简介: https://www.cdc.gov/trichinellosis/about/
+  - 关于副溶血性弧菌感染: https://www.cdc.gov/vibrio/about/
+  - 阿米巴病: https://medlineplus.gov/ency/article/000298.htm
+  - 细菌培养试验: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+  - 美国食源性疾病负担: https://www.cdc.gov/food-safety/php/data-research/foodborne-illness-burden/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 鸡肉与食物中毒: https://www.cdc.gov/food-safety/foods/chicken.html
+  - ClinicalTrials.gov：食源性疾病: https://clinicaltrials.gov/search?cond=%22Foodborne+Diseases%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 沙门氏菌 Sakazakii: https://www.fda.gov/food/foodborne-pathogens/cronobacter-sakazakii
+  - 粪便培养: https://medlineplus.gov/ency/article/003758.htm
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物中毒: https://www.mayoclinic.org/diseases-conditions/food-poisoning/symptoms-causes/syc-20356230?p=1
+  - 食物中毒: https://www.foodsafety.gov/food-poisoning
+  - 食物中毒: https://medlineplus.gov/ency/article/001652.htm
+  - 食物中毒: https://kidshealth.org/en/kids/food-poisoning.html
+  - 食物中毒: https://www.niddk.nih.gov/health-information/digestive-diseases/food-poisoning
+  - 预防食物中毒: https://medlineplus.gov/ency/article/001981.htm
+  - 食品安全：梅德林普健康主题: https://medlineplus.gov/foodsafety.html
+  - 美国引起食物中毒的病原体：你需要了解什么: https://www.fda.gov/media/77727/download
+  - 食品安全.gov: https://www.foodsafety.gov/
+  - 胃炎: https://medlineplus.gov/ency/article/001150.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 粪便和寄生虫检查: https://medlineplus.gov/lab-tests/ova-and-parasite-test/
+  - 寄生虫与食物中毒: https://www.fsis.usda.gov/food-safety/foodborne-illness-and-disease/pathogens/parasites-and-foodborne-illness
+  - 易患食物中毒的人群: https://www.fda.gov/food/consumers/people-risk-foodborne-illness
+  - 免疫系统受损人群: https://www.foodsafety.gov/people-at-risk/people-with-weakened-immune-systems
+  - 毒鱼和贝类中毒: https://medlineplus.gov/ency/article/002851.htm
+  - 预防婴儿感染 Cronobacter: https://www.cdc.gov/cronobacter/prevention/
+  - 预防食物中毒: https://newsinhealth.nih.gov/2024/12/preventing-food-poisoning
+  - 食源性疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Foodborne+Diseases%22%5Bmajr%3Anoexp%5D+OR+%22Food+Contamination%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 痢疾（志贺菌感染）: https://kidshealth.org/en/parents/shigella.html
+  - 痢疾: https://medlineplus.gov/ency/article/000295.htm
+  - 痢疾: https://www.niaid.nih.gov/diseases-conditions/shigellosis
+  - 粪便革兰染色: https://medlineplus.gov/ency/article/003757.htm
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/foodborneillness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

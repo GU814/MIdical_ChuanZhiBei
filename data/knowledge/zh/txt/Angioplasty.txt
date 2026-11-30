@@ -1,0 +1,84 @@
+血管成形术
+=====
+
+又称：球囊扩张术；冠状动脉造影术；经皮冠状动脉介入治疗（PCI）
+分类：血液、心脏与循环；外科与康复
+概要：血管成形术是一种恢复狭窄或阻塞动脉血液流动的程序。了解支架和血管成形术如何工作
+
+什么是经皮冠状动脉介入治疗？
+
+经皮冠状动脉介入治疗是一种改善冠状动脉血流的程序，这些冠状动脉因变窄或堵塞而受到影响。你的冠状动脉向心脏供应富含氧气的血液。如果你患有冠状动脉疾病，一种名为斑块的粘性物质会在冠状动脉中堆积。斑块由胆固醇、钙和其他血液中的物质组成。随着时间推移，它可能会使动脉变窄或完全阻塞。当这种情况发生时，心脏的部分区域可能得不到足够的血液。
+
+经皮冠状动脉介入治疗会扩大动脉中堵塞的部分，使更多的血液可以通过。它又称为经皮冠状动脉介入（PCI）。
+
+经皮冠状动脉介入治疗可以治疗哪些疾病？
+
+医生（通常是心脏病专家，称为心脏科医生）使用经皮冠状动脉介入治疗来：
+
+• 减轻冠状动脉堵塞引起的胸痛。这种疼痛称为心绞痛。有不同类型的心绞痛。经皮冠状动脉介入治疗可以治疗某些类型。
+
+• 在心肌梗死发生或之后限制心脏损伤。在这种情况下，经皮冠状动脉介入治疗是一种急诊治疗。
+
+经皮冠状动脉介入治疗不能治愈冠状动脉疾病。为了预防更多的斑块阻塞，你需要按照医生的指示服用任何处方药物、吃健康的食物，并进行规律的运动。
+
+经皮冠状动脉介入治疗过程中会发生什么？
+
+大多数人在医院的一个特殊房间——心脏导管室（也称为导管室）中接受经皮冠状动脉介入治疗。你会保持清醒并平躺。你会通过静脉注射（IV）管线获得帮助放松的药物。这是一个小管，插入手或手臂的静脉。
+
+经皮冠状动脉介入治疗是通过手臂、手腕或腹股沟的血管进行的。医生会：
+
+• 在该区域做一个小切口，将一根细长的管子（导管）插入血管。
+
+• 使用X光作为引导，将导管穿过血管到达心脏。
+
+• 向动脉内注射对比剂。对比剂在X光中突出显示心脏和血管。
+
+• 用另一根带有小气球的导管替换最初的导管。
+
+• 引导气球进入堵塞部位并充气，以将斑块压平贴在动脉壁上。这使动脉变宽并改善了血液流动。
+
+• 有时会在动脉内放置一个小网状管子以帮助保持其通畅。这种管子称为支架。有些支架表面涂有药物，有助于防止血栓形成。
+
+冠状动脉成形术后会发生什么？
+
+如果你是因为胸痛做了冠状动脉成形术，你将在恢复室待几个小时。你可能会留院过夜。医生可能会给你开一些预防血栓形成的药物。大多数人可以在一周后恢复正常活动。
+
+如果你因心肌梗死而进行了急诊冠状动脉成形术，你可能需要在医院再待几天。
+
+冠状动脉成形术有哪些风险？
+
+冠状动脉成形术非常安全，但任何侵入性手术都存在一定的风险。你可能会出现淤青、疼痛或穿刺部位出血。更严重的并发症虽然不常见，但也可能发生，包括严重出血、血栓形成和动脉再次狭窄。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：血管成形术
+相关主题：
+  - 动脉粥样硬化 (https://medlineplus.gov/atherosclerosis.html)
+  - 冠状动脉旁路移植术 (https://medlineplus.gov/coronaryarterybypasssurgery.html)
+  - 冠状动脉疾病 (https://medlineplus.gov/coronaryarterydisease.html)
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 冠状动脉成形术和支架植入 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000091.htm
+  - 冠状动脉成形术和支架植入: https://medlineplus.gov/ency/article/007473.htm
+  - 冠状动脉成形术和血管支架植入: https://www.radiologyinfo.org/en/info/angioplasty
+  - 球囊冠状动脉成形术 - 短段: https://medlineplus.gov/ency/anatomyvideos/000008.htm
+  - 临床试验.gov：冠状动脉成形术: https://clinicaltrials.gov/search?intr=angioplasty&aggFilters=status:not%20rec
+  - 冠状动脉球囊成形术系列: https://medlineplus.gov/ency/presentations/100160_1.htm
+  - 冠状动脉疾病：冠状动脉成形术或搭桥手术？: https://www.mayoclinic.org/diseases-conditions/coronary-artery-disease/expert-answers/coronary-artery-disease/faq-20058302?p=1
+  - 药物洗脱支架：是否会增加心脏病发作风险？: https://www.mayoclinic.org/diseases-conditions/coronary-artery-disease/in-depth/drug-eluting-stents/art-20044911?p=1
+  - 心脏病信息中心: https://www.texasheart.org/heart-health/heart-information-center/
+  - 心脏手术和程序: https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/cardiac-procedures-and-surgeries
+  - 心脏治疗: https://www.nhlbi.nih.gov/health/heart-treatments-procedures
+  - 心脏如何工作: https://www.nhlbi.nih.gov/health/heart
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 经皮冠状动脉腔内成形术（PTCA）: https://medlineplus.gov/ency/anatomyvideos/000096.htm
+  - 血管成形术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Angioplasty%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 支架: https://medlineplus.gov/ency/article/002303.htm
+  - 支架是什么？: https://www.nhlbi.nih.gov/health/stents
+  - 什么是心脏导管检查: https://www.nhlbi.nih.gov/health/cardiac-catheterization
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/angioplasty.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

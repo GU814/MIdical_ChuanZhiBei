@@ -1,0 +1,157 @@
+肌营养不良症
+======
+
+又称：MD
+分类：骨骼、关节与肌肉；遗传与出生缺陷
+概要：肌营养不良症（MD）以进行性无力和肌肉损伤为特征。了解其影响人群及预后
+
+肌营养不良症（MD）是什么？
+
+肌营养不良症（MD）是一组超过30种的遗传性疾病。它们会导致肌肉无力。随着时间推移，这种无力会加重，可能导致行走困难和日常活动受限。某些类型的MD还可能影响其他器官。
+
+肌营养不良症（MD）有哪些类型？
+
+MD有很多不同的类型。其中一些较为常见的类型包括：
+
+•  Duchenne肌营养不良症，这是最常见的儿童形式。它较为严重，并且更常影响男孩而非女孩。症状通常在3至6岁之间开始。
+
+• Becker肌营养不良症，这种类型与Duchenne相似，但较不严重，进展也较慢。它通常在青少年时期开始。
+
+• 先天性肌营养不良症，这些疾病在出生前或两岁前就存在。它们可以是轻微的也可以是严重的。
+
+• 面肩肱型肌营养不良症，这种类型通常在青少年时期开始。最初，它会影响面部、肩膀和上臂的肌肉。
+
+每种类型的肌营养不良症在很多方面都可以不同，例如：
+
+• 谁更容易患病
+
+• 哪些肌肉受到影响
+
+• 它们何时出现，如婴儿期、儿童期、中年或晚年
+
+• 症状是什么
+
+• 症状有多严重
+
+• 它们恶化有多快
+
+• 它们是否会在家族中遗传
+
+• 它们是否影响其他器官
+
+即使在同一类型的肌营养不良症内，人们也可能有不同的症状。
+
+肌营养不良症（MD）的病因是什么？
+
+MD是遗传性的，意味着它由一个或多个基因的变化引起。基因变化也称为基因变异或突变。MD中的基因变化影响了增强和保护肌肉的蛋白质。
+
+导致每种类型MD的基因变化各不相同。有时，患有同一类型MD的人也可能有不同的基因变化。
+
+肌营养不良症可能在家族中遗传，或者你可能是家族中第一个出现肌营养不良症的人。
+
+肌营养不良症（MD）是如何诊断的？
+
+为了确定你或你的孩子是否患有MD，医护人员可能会使用以下方法：
+
+• 详细的病史和家族史
+
+• 体格检查
+
+• 血液和尿液检查，包括基因检测和某些酶的测试，这些酶可能在受损肌肉中释放
+
+• 肌肉活检
+
+• 通过电生理检查和神经传导速度测试来确定肌肉是否正确响应神经信号
+
+• 心脏检查，如心电图（EKG），因为某些类型的肌营养不良症可能会引起心脏问题。
+
+• 运动测试用于测量肌肉力量和呼吸功能，并检测运动后某些化学物质水平是否升高
+
+• 影像学检查如MRI，用于观察肌肉的质量和体积，并测量肌肉组织中脂肪的替代情况。
+
+肌营养不良症的治疗方法有哪些？
+
+肌营养不良症目前尚无根治方法。治疗可以帮助缓解症状并预防并发症。通常包括多种疗法的组合，如：
+
+• 物理治疗以帮助保持肌肉的柔韧性和力量
+
+• 物理治疗以重新学习失去的运动技能，并学会如何绕过虚弱的肌肉
+
+• 呼吸护理，如呼吸运动、氧疗和呼吸机
+
+言语疗法以帮助改善言语和吞咽问题
+
+• 辅助设备，如轮椅、夹板和支具，以及助行器
+
+• 有助于延缓肌肉损伤或减轻肌营养不良症症状的药物
+
+• 肌营养不良症（MD）相关的一些状况，如心脏问题、脊柱侧弯和白内障的治疗可能需要手术。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：肌营养不良
+参见：达乌纳肌营养不良症
+
+参考文献：
+  - Duchenne 肌营养不良简介: https://www.genome.gov/Genetic-Disorders/Duchenne-Muscular-Dystrophy
+  - 肌营养不良简介: https://www.cdc.gov/muscular-dystrophy/about/
+  - 强直性肌营养不良简介: https://www.genome.gov/Genetic-Disorders/Myotonic-Dystrophy
+  - 血清醛缩酶检测: https://medlineplus.gov/ency/article/003566.htm
+  - 贝克尔肌营养不良症: https://medlineplus.gov/ency/article/000706.htm
+  - Becker肌营养不良症 (BMD): https://www.mda.org/disease/becker-muscular-dystrophy
+  - Becker肌营养不良症（给父母的）: https://kidshealth.org/en/parents/becker-md.html
+  - CAV3相关的远端肌病：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/cav3-related-distal-myopathy
+  - ClinicalTrials.gov: 肌营养不良症: https://clinicaltrials.gov/search?cond=%22Muscular+Dystrophies%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: Duchenne肌营养不良症: https://clinicaltrials.gov/search?cond=%22Muscular+Dystrophy,+Duchenne%22&aggFilters=status:not%20rec
+  - CPK 同工酶检测: https://medlineplus.gov/ency/article/003504.htm
+  - 肌酸激酶: https://medlineplus.gov/lab-tests/creatine-kinase/
+  - 肌酸磷酸激酶检测: https://medlineplus.gov/ency/article/003503.htm
+  - 日常生活资源: https://www.parentprojectmd.org/care/for-families/community-resource-center/daily-life-resources/
+  - 肌营养不良症数据概要: https://www.cdc.gov/muscular-dystrophy/research/summary.html
+  - 远端肌病2型：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/distal-myopathy-2
+  - Duchenne和贝克尔肌营养不良症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/duchenne-and-becker-muscular-dystrophy
+  - Duchenne肌营养不良症诊断: https://www.parentprojectmd.org/about-duchenne/what-is-duchenne/duchenne-diagnosis/
+  - Duchenne肌营养不良症: https://medlineplus.gov/ency/article/000705.htm
+  - 达乌纳肌营养不良症: https://www.mda.org/sites/default/files/2020/10/MDA_DMD_Fact_Sheet_Oct_2020.pdf
+  - Duchenne肌营养不良症（给父母的）: https://kidshealth.org/en/parents/duchenne-md.html
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 埃利-德雷夫斯肌营养不良症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/emery-dreifuss-muscular-dystrophy
+  - 每个人都不同，没有完美: https://www.mda.org/sites/default/files/publications/EverybodysDifferent_full.pdf
+  - 面肩肱肌营养不良症: https://medlineplus.gov/ency/article/000707.htm
+  - 福克伊马先天性肌营养不良症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/fukuyama-congenital-muscular-dystrophy
+  - 肌营养不良症（MD）是如何诊断的？: https://www.nichd.nih.gov/health/topics/musculardys/conditioninfo/diagnosed
+  - 乳酸脱氢酶检测: https://medlineplus.gov/ency/article/003471.htm
+  - 拉因远端肌病：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/laing-distal-myopathy
+  - LAMA2相关的肌营养不良症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/lama2-related-muscular-dystrophy
+  - 血液乳酸脱氢酶同工酶检测: https://medlineplus.gov/ency/article/003499.htm
+  - 学习与行为: https://www.parentprojectmd.org/care/care-guidelines/by-area/learning-and-behavior/
+  - 臂丛肌营养不良症: https://medlineplus.gov/ency/article/000711.htm
+  - 臂丛肌营养不良症 (LGMD): https://www.mda.org/disease/limb-girdle-muscular-dystrophy
+  - 臂丛肌营养不良症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/limb-girdle-muscular-dystrophy
+  - 药物和补充剂（除皮质类固醇外）: https://www.parentprojectmd.org/care/care-guidelines/by-area/supplements-and-medications/
+  - 肌营养不良症: https://www.mayoclinic.org/diseases-conditions/muscular-dystrophy/symptoms-causes/syc-20375388?p=1
+  - 肌营养不良症: https://www.ninds.nih.gov/health-information/disorders/muscular-dystrophy
+  - 肌营养不良症: https://medlineplus.gov/ency/article/001190.htm
+  - 肌营养不良症（给父母的）: https://kidshealth.org/en/parents/muscular-dystrophy.html
+  - 肌营养不良症：其他常见问题: https://www.nichd.nih.gov/health/topics/musculardys/more_information/FAQs
+  - 肌纤维性肌病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/myofibrillar-myopathy
+  - 肌红蛋白血液检测: https://medlineplus.gov/ency/article/003663.htm
+  - 肌红蛋白尿液检测: https://medlineplus.gov/ency/article/003664.htm
+  - 迟发性肌营养不良症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/myotonic-dystrophy
+  - 迟发性肌营养不良症: https://www.mda.org/disease/myotonic-dystrophy
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 眼咽型肌营养不良症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/oculopharyngeal-muscular-dystrophy
+  - 面肩肱型肌营养不良症的物理治疗（FSHD）: https://www.fshdsociety.org/wp-content/uploads/2019/08/FSH-Society-PT-for-FSHD-Brochure.pdf
+  - 肌营养不良症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Muscular+Dystrophies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 僵硬脊柱肌营养不良症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/rigid-spine-muscular-dystrophy
+  - Duchenne 肌营养不良症的症状和体征: https://www.parentprojectmd.org/about-duchenne/what-is-duchenne/signs-and-symptoms/
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 小腿肌营养不良症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tibial-muscular-dystrophy
+  - 肌营养不良症的治疗方法有哪些？: https://www.nichd.nih.gov/health/topics/musculardys/conditioninfo/treatment
+  - 肌营养不良症的类型和症状有哪些？: https://www.nichd.nih.gov/health/topics/musculardys/conditioninfo/types
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/musculardystrophy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

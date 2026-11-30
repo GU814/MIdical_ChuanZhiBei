@@ -1,0 +1,93 @@
+肩部损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：肩部可能因扭伤、拉伤或肩袖撕裂等受伤而受到影响。了解如何治疗和预防肩痛及损伤
+
+你的肩关节由三块骨头组成：锁骨（clavicle）、肩胛骨（scapula）和肱骨（humerus）。你的肩膀是身体中最灵活的关节。由于上臂的球状头比容纳它的肩关节窝大，因此肩关节也容易不稳定。为了保持稳定或正常位置，肩关节必须由肌肉、肌腱和韧带固定。
+
+因为你的肩关节可能不稳定，所以容易受伤。常见问题包括：
+
+• 扭伤和拉伤
+
+• 脱位
+
+• 分离
+
+• 肌腱炎
+
+• 滑囊炎
+
+• 肩袖撕裂伤
+
+• 冻结肩
+
+• 骨折 (bone)
+
+• 关节炎
+
+医护人员通过询问你的病史、进行体格检查以及影像学检查来诊断肩部问题。
+
+肩部问题通常首先采用RICE治疗。RICE代表休息（Rest）、冰敷（Ice）、加压包扎（Compression）和抬高患肢（Elevation）。其他治疗方法包括运动和减轻疼痛与肿胀的药物。如果这些方法无效，你可能需要手术。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：肩部损伤；肩锁关节；肩部骨折
+相关主题：
+  - 上肢损伤和疾病 (https://medlineplus.gov/arminjuriesanddisorders.html)
+  - 臂丛神经损伤 (https://medlineplus.gov/brachialplexusinjuries.html)
+  - 肩关节脱位 (https://medlineplus.gov/dislocatedshoulder.html)
+  - 手部损伤和疾病 (https://medlineplus.gov/handinjuriesanddisorders.html)
+  - 肩袖损伤 (https://medlineplus.gov/rotatorcuffinjuries.html)
+  - 胸廓出口综合征 (https://medlineplus.gov/thoracicoutletsyndrome.html)
+参见：锁骨损伤；冻结肩；肩胛骨损伤
+
+参考文献：
+  - 肩关节关节炎: https://www.orthoinfo.org/diseases--conditions/arthritis-of-the-shoulder/
+  - 臂丛神经病变: https://medlineplus.gov/ency/article/001418.htm
+  - 肩锁骨折（锁骨骨折）: https://kidshealth.org/en/parents/collarbone-fracture.html
+  - 锁骨骨折 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000529.htm
+  - 慢性肩关节不稳定: https://www.orthoinfo.org/diseases--conditions/chronic-shoulder-instability
+  - 锁骨骨折（肩锁骨折）: https://www.orthoinfo.org/diseases--conditions/clavicle-fracture-broken-collarbone/
+  - 肩关节脱位临床试验信息：ClinicalTrials.gov: https://clinicaltrials.gov/search?cond=%22Shoulder+Dislocation%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肩部骨折: https://clinicaltrials.gov/search?cond=%22Shoulder+Fractures%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肩部损伤: https://clinicaltrials.gov/search?cond=%22Shoulder%22&aggFilters=status:not%20rec
+  - 可的松注射: https://www.mayoclinic.org/tests-procedures/cortisone-shots/about/pac-20384794?p=1
+  - 直接关节造影: https://www.radiologyinfo.org/en/info/arthrog
+  - 新生儿锁骨骨折: https://medlineplus.gov/ency/article/001588.htm
+  - 冻结肩: https://medlineplus.gov/ency/article/000455.htm
+  - 冻结肩: https://www.orthoinfo.org/diseases--conditions/frozen-shoulder/
+  - 冻结肩 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000550.htm
+  - 臂丛肌营养不良症 (LGMD): https://www.mda.org/disease/limb-girdle-muscular-dystrophy
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 肌肉骨骼超声检查: https://www.radiologyinfo.org/en/info/musculous
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 肩部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Shoulder+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Acromioclavicular+Joint%22%5Bmajr%3Anoexp%5D+OR+%22Shoulder+Fractures%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 逆向全肩关节置换术: https://medlineplus.gov/ency/article/007796.htm
+  - 逆向全肩关节置换术-出院指导: https://medlineplus.gov/ency/patientinstructions/000987.htm
+  - 肩袖康复锻炼: https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/rotator-cuff-pdf/
+  - 关节镜检查: https://medlineplus.gov/ency/article/007206.htm
+  - 关节镜检查: https://www.orthoinfo.org/treatment/shoulder-arthroscopy/
+  - 肩关节 CT 扫描: https://medlineplus.gov/ency/article/007346.htm
+  - 肩关节置换术: https://www.orthoinfo.org/treatment/shoulder-joint-replacement/
+  - 肩关节MRI: https://www.radiologyinfo.org/en/info/shouldermr
+  - 肩关节MRI扫描: https://medlineplus.gov/ency/article/007359.htm
+  - 肩痛: https://medlineplus.gov/ency/article/003171.htm
+  - 肩痛及常见肩部问题: https://www.orthoinfo.org/diseases--conditions/shoulder-pain-and-common-shoulder-problems/
+  - 肩痛：病因与治疗: https://familydoctor.org/shoulder-pain-causes-and-treatment/
+  - 肩部问题（症状自查）: https://familydoctor.org/symptom/shoulder-problems/
+  - 肩关节置换: https://medlineplus.gov/ency/article/007387.htm
+  - 肩关节置换术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000178.htm
+  - 锁骨分离 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000562.htm
+  - 肩部手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000179.htm
+  - 肩部创伤（骨折和脱位）: https://www.orthoinfo.org/diseases--conditions/shoulder-trauma-fractures-and-dislocations
+  - SLAP 损伤: https://www.orthoinfo.org/diseases--conditions/slap-tears/
+  - 腱鞘炎（滑膜炎）: https://rheumatology.org/patients/tendinitis-bursitis
+  - 测试您的肩痛知识: https://medlineplus.gov/ency/quiz/003171_17.htm
+  - 关节置换术后使用肩膀: https://medlineplus.gov/ency/patientinstructions/000176.htm
+  - 手术后的肩膀使用: https://medlineplus.gov/ency/patientinstructions/000175.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/shoulderinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

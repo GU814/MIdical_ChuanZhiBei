@@ -1,0 +1,66 @@
+动物疾病与健康
+=======
+
+又称：人畜共患病
+分类：感染
+概要：你可能知道某些动物疾病可以影响人类健康。了解更多关于动物疾病及其对你的影响
+
+人们可以从动物身上感染的疾病称为人畜共患病。许多影响人类的疾病都可以追溯到动物或动物产品。你可能会直接从动物身上感染疾病，也可能会间接通过环境感染。
+
+家养动物可以携带疾病。如果你触摸它们或者它们接触过的东西，比如围栏或水桶，请彻底洗手。成人应该确保访问农场或宠物动物园的孩子们也要洗手。
+
+尽管它们可能很可爱，野生动物也可能携带病原体、病毒和寄生虫。鹿和 Deer mice 会携带导致莱姆病的蜱虫。有些野生动物可能会携带狂犬病。请保持与野生动物的安全距离。
+
+宠物也可能让你生病。爬行动物尤其具有风险。乌龟、蛇和鬣蜥可以将沙门氏菌传给主人。你可能会从感染狂犬病的狗那里感染狂犬病，或者从处理携带寄生虫的猫的猫砂中感染弓形虫病。你的狗或猫让你生病的机会很小。通过保持良好的个人卫生、保持宠物区域清洁以及确保宠物按时接种疫苗，可以降低这种风险。
+
+MeSH：人畜共患病
+相关主题：
+  - 禽流感 (https://medlineplus.gov/birdflu.html)
+  - 猫抓病 (https://medlineplus.gov/catscratchdisease.html)
+  - 新型冠状病毒感染（COVID-19） (https://medlineplus.gov/covid19coronavirusdisease2019.html)
+  - 克雅氏病（CJD） (https://medlineplus.gov/creutzfeldtjakobdisease.html)
+  - H1N1流感（猪流感） (https://medlineplus.gov/h1n1fluswineflu.html)
+  - 莱姆病 (https://medlineplus.gov/lymedisease.html)
+  - 猴痘 (https://medlineplus.gov/mpox.html)
+  - 宠物健康 (https://medlineplus.gov/pethealth.html)
+  - 狂犬病 (https://medlineplus.gov/rabies.html)
+  - 弓形虫病 (https://medlineplus.gov/toxoplasmosis.html)
+  - 西尼罗河病毒 (https://medlineplus.gov/westnilevirus.html)
+参见：动物健康；人畜共患病
+
+参考文献：
+  - 关于蝙蝠流感: https://www.cdc.gov/flu-in-animals/about/bat-flu.html
+  - 关于兔热病: https://www.cdc.gov/tularemia/about/index.html
+  - 关于犬钩虫病: https://www.cdc.gov/zoonotic-hookworm/about/index.html
+  - 鸟流感: https://www.osha.gov/avian-flu
+  - 家禽养殖: https://www.cdc.gov/healthy-pets/about/backyard-poultry.html
+  - 禽流感: https://kidshealth.org/en/parents/bird-flu.html
+  - 鸟类（宠物）: https://www.cdc.gov/healthy-pets/about/birds.html
+  - 布鲁氏菌病: https://medlineplus.gov/ency/article/000597.htm
+  - 猫: https://www.cdc.gov/healthy-pets/about/cats.htmL
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 控制野生啮齿动物的侵扰: https://www.cdc.gov/healthy-pets/rodent-control/
+  - 渗入性皮炎: https://medlineplus.gov/ency/article/001454.htm
+  - 犬社交活动中的疾病风险: https://www.avma.org/resources/pet-owners/petcare/disease-risks-people-dog-social-events
+  - 犬: https://www.cdc.gov/healthy-pets/about/dogs.html
+  - 动物与人之间可传播疾病的事实: https://www.cdc.gov/healthy-pets/diseases/
+  - 农业动物: https://www.cdc.gov/healthy-pets/about/farm-animals.html
+  - 马: https://www.cdc.gov/healthy-pets/about/horses.html
+  - 宠物可传播的感染: https://kidshealth.org/en/parents/pet-infections.html
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 隐性感染者易感人群的弓形虫病: https://www.cdc.gov/toxoplasmosis/risk-factors/
+  - 宠物与巴斯特菌感染: https://www.healthychildren.org/English/health-issues/conditions/from-insects-animals/pages/Pets-and-Pasteurella-Infections.aspx
+  - 免疫功能低下者与宠物: https://medlineplus.gov/ency/article/003967.htm
+  - 预防蝙蝠狂犬病: https://www.cdc.gov/rabies/prevention/bats.html
+  - 鹦鹉热: https://medlineplus.gov/ency/article/000088.htm
+  - 动物疾病与健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22Zoonoses%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老鼠咬伤热: https://medlineplus.gov/ency/article/001348.htm
+  - 环形癣和真菌性甲炎基础: https://www.cdc.gov/ringworm/about/
+  - 都塔里亚病: https://medlineplus.gov/ency/article/000856.htm
+  - 内脏迁移性幼虫病: https://medlineplus.gov/ency/article/000633.htm
+  - 与动物接触时保持健康的方法: https://www.cdc.gov/healthy-pets/about/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/animaldiseasesandyourhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

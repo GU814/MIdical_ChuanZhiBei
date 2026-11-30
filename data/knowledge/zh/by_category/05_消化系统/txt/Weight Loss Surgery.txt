@@ -1,0 +1,64 @@
+减重手术
+====
+
+又称：胃旁路手术；Bypass surgery 血管搭桥手术；胃带手术；体重管理手术
+分类：消化系统；外科与康复；代谢问题
+概要：体重减轻手术适合你吗？了解包括减重手术、旁路手术、胃带手术等在内的各种手术类型
+
+减重手术有助于患有极端肥胖的人减轻体重。如果你通过饮食和运动无法减肥，或者因肥胖导致了严重的健康问题，那么减重手术可能是一个选择。
+
+减重手术有不同的类型。它们通常会限制你摄入的食物量。某些类型的手术还会改变你对食物的消化吸收。所有类型的手术都有风险和并发症，如感染、疝和血栓。
+
+许多接受过手术的人会迅速减轻体重，但之后可能会部分恢复体重。如果你遵循饮食和运动建议，可以保持大部分体重不反弹。你也需要终身进行医疗随访。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：胃肠减肥手术；肥胖 / 手术；重度肥胖 / 手术
+相关主题：
+  - 肥胖症 (https://medlineplus.gov/obesity.html)
+  - 体重管理 (https://medlineplus.gov/weightcontrol.html)
+参见：胃肠减肥手术；胃旁路手术；胃成形术；肥胖手术；胃绑带手术
+
+参考文献：
+  - ABSMS 会员目录: https://asmbs.users.membersuite.com/community/directory
+  - 可调节胃旁路术: https://asmbs.org/condition_procedures/adjustable-gastric-band/
+  - 成人体重指数计算器: https://www.cdc.gov/bmi/adult-calculator/index.html
+  - 减重手术后 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000258.htm
+  - 胃肠减肥手术: https://www.mayoclinic.org/tests-procedures/bariatric-surgery/about/pac-20394258?p=1
+  - 减重手术程序: https://asmbs.org/patients/bariatric-surgery-procedures/
+  - 减重手术与 GLP-1 受体激动剂：比较减重治疗: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/bariatric-surgery/bariatric-surgery-vs-glp1
+  - 减重手术前 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000259.htm
+  - 胆胰分流术与袖状胃切除术（BPD/DS）: https://www.mayoclinic.org/tests-procedures/biliopancreatic-diversion-with-duodenal-switch/about/pac-20385180?p=1
+  - 体形重塑：重大减重后的皮肤切除: https://www.plasticsurgery.org/cosmetic-procedures/body-contouring
+  - 计算您的BMI: https://www.nhlbi.nih.gov/calculate-your-bmi
+  - ClinicalTrials.gov: 减重手术: https://clinicaltrials.gov/search?intr=bariatric+surgery&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胃旁路术: https://clinicaltrials.gov/search?intr=%22gastric+bypass%22&aggFilters=status:not%20rec
+  - 胃带术后饮食: https://medlineplus.gov/ency/patientinstructions/000334.htm
+  - 减肥与胆结石: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting
+  - 倾倒综合征: https://www.mayoclinic.org/diseases-conditions/dumping-syndrome/symptoms-causes/syc-20371915?p=1
+  - 减重手术数量预估（2011-2023）: https://asmbs.org/resources/estimate-of-bariatric-surgery-numbers/
+  - 减重手术常见问题: https://asmbs.org/patients/faqs-of-bariatric-surgery/
+  - 胃旁路术（Roux-en-Y）: https://www.mayoclinic.org/tests-procedures/gastric-bypass-surgery/about/pac-20385189?p=1
+  - 胃旁路术后饮食：手术后吃什么: https://www.mayoclinic.org/tests-procedures/gastric-bypass-surgery/in-depth/gastric-bypass-diet/art-20048472?p=1
+  - 胃旁路术: https://medlineplus.gov/ency/article/007199.htm
+  - 胃旁路术出院指导: https://medlineplus.gov/ency/patientinstructions/000172.htm
+  - 袖状胃切除术: https://kidshealth.org/en/teens/gastric-sleeve.html
+  - 减重手术是否适合我的孩子？: https://www.healthychildren.org/English/health-issues/conditions/obesity/Pages/Weight-Loss-Surgery.aspx
+  - 腹腔镜胃带术: https://medlineplus.gov/ency/article/007388.htm
+  - 腹腔镜胃带术出院指导: https://medlineplus.gov/ency/patientinstructions/000180.htm
+  - 减重手术后的生活: https://medlineplus.gov/ency/patientinstructions/000350.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 减重手术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Obesity%2Fsurgery%22%5Bmajr%3Anoexp%5D+OR+%22Bariatric+Surgery%22%5Bmajr%3Anoexp%5D+OR+%22Obesity%2C+Morbid%2Fsurgery%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 单一吻合袖状胃切除与肠分流术: https://asmbs.org/condition_procedures/single-anastomosis-duodeno-ileal-bypass-with-sleeve-gastrectomy/
+  - 袖状胃切除术: https://www.mayoclinic.org/tests-procedures/sleeve-gastrectomy/about/pac-20385183?p=1
+  - 症状与关注问题: https://asmbs.org/for-patients/symptoms-and-concerns/
+  - 垂直袖状胃切除术: https://medlineplus.gov/ency/article/007435.htm
+  - 青少年减重手术（给家长的）: https://kidshealth.org/en/parents/wlsurgery.html
+  - 减重（代谢和减肥）手术: https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery
+  - 减重手术：对你来说是个选项吗？: https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/gastric-bypass-surgery/art-20046318?p=1
+  - 胃旁路术后饮食: https://medlineplus.gov/ency/patientinstructions/000173.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/weightlosssurgery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

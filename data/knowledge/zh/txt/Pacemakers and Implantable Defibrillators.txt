@@ -1,0 +1,52 @@
+心脏起搏器和植入式除颤器
+============
+
+分类：血液、心脏与循环
+概要：心脏起搏器和植入式除颤器是监测并帮助控制异常心律的装置。了解谁需要它们以及它们如何工作
+
+心律失常是指你的心率或节奏出现障碍。这意味着你的心跳过快、过慢或者节律不规则。大多数心律失常是由心脏的电系统出现问题引起的。如果你的心律失常比较严重，可能需要植入心脏起搏器或植入式心脏复律除颤器（ICD）。这些是植入胸部或腹部的设备。
+
+心脏起搏器有助于控制异常心律。它通过电脉冲促使心脏以正常速率跳动。它可以加快缓慢的心率、控制过快的心率，并协调心脏各腔室的工作。
+
+植入式心脏复律除颤器（ICD）监测心律。如果检测到危险的心律，它会发送电击进行治疗。这种治疗方法称为除颤。ICD 可以帮助控制可能导致猝死的心律失常，尤其是那些可以引起突发性心脏骤停（SCA）的心律失常。大多数新式 ICD 既可以作为起搏器使用，也可以作为除颤器使用。许多 ICD 还记录异常心律时的心电图模式，这有助于医生规划未来的治疗。
+
+植入心脏起搏器或 ICD 需要进行小手术。你通常需要住院一两天，以便医生确认设备运行良好。你可能在几天内就能恢复正常活动。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：植入式除颤器；人工起搏器
+相关主题：
+  - 心律失常 (https://medlineplus.gov/arrhythmia.html)
+  - 心力衰竭 (https://medlineplus.gov/heartfailure.html)
+参见：植入式除颤器；可植入型除颤器
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 心脏再同步化治疗 (CRT): https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/cardiac-resynchronization-therapy-crt
+  - 临床试验资料库：植入式除颤器: https://clinicaltrials.gov/search?intr=defibrillator&aggFilters=status:not%20rec
+  - 临床试验资料库：人工起搏器: https://clinicaltrials.gov/search?intr=artificial+pacemaker&aggFilters=status:not%20rec
+  - 应对伴侣植入式心脏复律除颤器和心脏病: https://scholar.google.com/scholar_url?url=https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.109.877613&hl=en&sa=T&oi=ucasa&ct=ufr&ei=2SWbaO_nN4rUieoPtfrKsAc&scisig=AAZF9b-MFwK1ysoHun5VNEOtXcNE
+  - 植入式心脏复律除颤器患者应对创伤和应激事件: https://scholar.google.com/scholar_url?url=https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.112.127563&hl=en&sa=T&oi=ucasa&ct=ufr&ei=FCObaOCOD-bTieoP6vy7uAY&scisig=AAZF9b9ikC4ZWbU3M0pUW922Prtg
+  - 可能干扰植入式心脏复律除颤器和起搏器的设备: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers
+  - 寻找专科医生: https://upbeat.org/connect-support/find-a-specialist/
+  - 心力衰竭的手术和装置治疗: https://medlineplus.gov/ency/patientinstructions/000363.htm
+  - 心脏起搏器: https://medlineplus.gov/ency/article/007369.htm
+  - 心脏起搏器-出院指导: https://medlineplus.gov/ency/patientinstructions/000097.htm
+  - 植入式心脏复律除颤器-出院指导: https://medlineplus.gov/ency/patientinstructions/000108.htm
+  - 植入式心脏复律除颤器: https://medlineplus.gov/ency/article/007370.htm
+  - 应对植入式心脏复律除颤器（ICD）: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/living-with-your-icd
+  - 我的孩子需要或已植入心脏复律除颤器：我该怎么办？: https://scholar.google.com/scholar_url?url=https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.112.098541&hl=en&sa=T&oi=ucasa&ct=ufr&ei=ISObaI2BJq2IieoPluzk4Ao&scisig=AAZF9b8TRVTALvdo2ZTJS714ppr1
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 起搏器: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pacemaker%2C+Artificial%22%5Bmajr%3Anoexp%5D+OR+%22Defibrillators%2C+Implantable%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问医生：植入式心脏复律除颤器（ICD）相关问题: https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/questions-to-ask-your-doctor--implantable-cardioverter-defibrillator-icd
+  - 植入式心脏复律除颤器患者的性健康: https://scholar.google.com/scholar_url?url=https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.110.949628&hl=en&sa=T&oi=ucasa&ct=ufr&ei=FyObaJWjK6WMieoPncLUyAs&scisig=AAZF9b-FFr1LaqvbdHAkdLSCx3Xh
+  - UpBeat.org: https://upbeat.org/
+  - 除颤器是什么？: https://www.nhlbi.nih.gov/health/defibrillators
+  - 什么是起搏器？: https://www.nhlbi.nih.gov/health/pacemakers
+  - 什么是无导线起搏器？: https://www.health.harvard.edu/heart-health/what-is-a-leadless-pacemaker
+  - 什么是起搏器？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-is-a-pacemaker.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pacemakersandimplantabledefibrillators.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

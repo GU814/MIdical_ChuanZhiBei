@@ -1,0 +1,49 @@
+霍乱
+===
+
+分类：感染
+概要：霍乱是由通常存在于受污染水中细菌引起的细菌感染，会导致腹泻。了解其症状和治疗方法
+
+霍乱是由细菌引起的腹泻性疾病。霍乱细菌通常存在于被粪便（排泄物）污染的水中或食物中。在美国，霍乱较为罕见。如果你前往卫生条件较差、污水处理不完善的地区旅行，可能会感染霍乱。在发生灾害后也可能出现霍乱暴发。该疾病一般不会直接从一个人传染给另一个人。
+
+霍乱感染通常症状较轻，有些人可能没有任何症状。如果你出现症状，通常会在感染后的2到3天内开始。最常见的症状是水样腹泻。
+
+在某些情况下，感染可能会变得严重，导致大量水样腹泻、呕吐和腿部抽筋。由于你很快会丢失体液，因此有脱水和休克的风险。未经治疗的话，你可能在数小时内死亡。如果你怀疑自己可能患有霍乱，应立即寻求医疗帮助。
+
+医生通过粪便样本或直肠拭子诊断霍乱。治疗方法是补充因腹泻而丢失的液体和盐分，通常通过口服补液溶液来实现。病情严重的患者可能需要静脉输液以补充体液。部分患者可能还需要使用抗生素。大多数能够及时接受补液治疗的人会康复。
+
+有预防霍乱的疫苗。其中一种在美国为成人提供。由于大多数美国人不会访问存在活跃霍乱暴发的地区，因此很少需要接种这种疫苗。
+
+你还可以采取一些简单措施来预防霍乱感染：
+
+• 只使用瓶装水或净化水饮用、洗碗、制作冰块和刷牙
+
+• 如果必须使用自来水，则要将其煮沸或使用碘片消毒
+
+• 经常用肥皂和清洁水洗手
+
+• 确保所吃的食物充分煮熟并热食
+
+• 避免食用未经清洗或未削皮的生果蔬菜
+
+疾病控制与预防中心（CDC）
+
+MeSH：霍乱
+
+参考文献：
+  - 霍乱: https://medlineplus.gov/ency/article/000303.htm
+  - 霍乱: https://www.cdc.gov/cholera/about/
+  - 霍乱: https://www.who.int/en/news-room/fact-sheets/detail/cholera
+  - 霍乱与霍乱疫苗：家庭需知: https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Cholera.aspx
+  - 美国的霍乱: https://www.cdc.gov/cholera/about/about-cholera-in-the-united-states.html
+  - 霍乱的原因及传播方式: https://www.cdc.gov/cholera/causes/index.html
+  - ClinicalTrials.gov：霍乱: https://clinicaltrials.gov/search?cond=%22Cholera%22&aggFilters=status:not%20rec
+  - 如何预防霍乱: https://www.cdc.gov/cholera/prevention/
+  - 霍乱: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cholera%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 霍乱的症状: https://www.cdc.gov/cholera/signs-symptoms/
+  - 霍乱的治疗: https://www.cdc.gov/cholera/treatment/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cholera.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

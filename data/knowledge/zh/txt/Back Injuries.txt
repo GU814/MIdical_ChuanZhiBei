@@ -1,0 +1,45 @@
+背部损伤
+====
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：背部损伤会影响你的活动范围。常见的背部损伤包括扭伤、拉伤、椎间盘突出和脊椎骨折
+
+你的背部由骨骼、肌肉和其他组织构成，从颈部延伸到骨盆。背部受伤可能源于运动伤害、家务或园艺活动中的扭伤，或是如汽车事故这样的突然冲击。下背部是背部受伤和疼痛最常见的部位。常见的背部损伤包括：
+
+• 扭伤和拉伤
+
+• 脱盘椎间盘突出
+
+• 骨折（断裂）
+
+这些伤害可能会引起疼痛并限制你的活动范围。治疗方法各不相同，可能包括药物治疗、冷敷、卧床休息、物理治疗或手术。通过保持健康体重、用腿部提举物体以及坐着时使用腰部支撑，你或许能够预防某些背部受伤。
+
+MeSH：背部损伤
+相关主题：
+  - 背痛 (https://medlineplus.gov/backpain.html)
+  - 椎间盘突出 (https://medlineplus.gov/herniateddisk.html)
+
+参考文献：
+  - 背痛: https://www.niams.nih.gov/health-topics/back-pain
+  - 背痛 - 返回工作: https://medlineplus.gov/ency/patientinstructions/000517.htm
+  - 背部安全: https://ehs.okstate.edu/site-files/documents/back_safety_factsheet.pdf
+  - 背部拉伤: https://www.texaschildrens.org/content/conditions/back-strain
+  - 背部手术：何时是个好主意？: https://www.mayoclinic.org/diseases-conditions/back-pain/in-depth/back-surgery/art-20048274?p=1
+  - ClinicalTrials.gov: 背部损伤: https://clinicaltrials.gov/search?cond=%22Back+Injuries%22&aggFilters=status:not%20rec
+  - 背部压缩性骨折: https://medlineplus.gov/ency/article/000443.htm
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 寻找您附近的物理治疗师: https://www.choosept.com/find-a-pt
+  - 胸椎和腰椎骨折: https://www.orthoinfo.org/diseases--conditions/fractures-of-the-thoracic-and-lumbar-spine/
+  - 正确的提重物和弯腰方式: https://medlineplus.gov/ency/patientinstructions/000414.htm
+  - 腰部拉伤: https://www.hopkinsmedicine.org/health/conditions-and-diseases/lumbar-strain-weight-lifters-back
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 预防：增强体能: https://www.spine.org/KnowYourBack/Prevention/Exercise/Strengthening
+  - 背部损伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Back+Injuries%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 背部受伤后重返运动: https://medlineplus.gov/ency/patientinstructions/000518.htm
+  - 脊柱康复锻炼: https://www.orthoinfo.org/recovery/spine-conditioning-program/spine-conditioning-program-pdf/
+  - vertebroplasty - 系列: https://medlineplus.gov/ency/presentations/100204_1.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/backinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

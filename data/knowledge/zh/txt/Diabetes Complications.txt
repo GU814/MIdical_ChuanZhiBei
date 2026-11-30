@@ -1,0 +1,98 @@
+糖尿病并发症
+======
+
+又称：糖尿病并发症
+分类：内分泌系统；代谢问题；糖尿病
+概要：糖尿病影响身体功能。并发症包括皮肤问题、消化问题、性功能障碍以及牙齿和牙龈问题
+
+糖尿病是什么？
+
+如果你患有糖尿病，你的血糖或血液中的糖水平过高。葡萄糖来自你吃的食物。一种叫做胰岛素的激素帮助葡萄糖进入细胞提供能量。
+
+1型糖尿病患者身体不产生胰岛素；2型糖尿病患者身体要么不能充分产生胰岛素，要么不能有效利用胰岛素。没有足够的胰岛素，葡萄糖就会留在血液中。
+
+糖尿病会引起哪些健康问题？
+
+长时间以来，血液中糖分过多会导致并发症，包括：
+
+• 眼部疾病，由于液体水平变化、组织肿胀以及眼睛血管受损引起。
+
+• 足部问题，由于神经损伤和足部血流减少引起。
+
+• 牙龈疾病和其他口腔问题，因为唾液中的糖分含量高有助于有害细菌在口腔中生长。这些细菌与食物结合形成一种软而粘的薄膜，称为牙菌斑。牙菌斑还来自含有糖或淀粉的食物。某些类型的牙菌斑会导致牙龈疾病和口臭；其他类型则导致蛀牙和龋齿。
+
+• 心脏病和卒中，由于血管和控制心脏及血管的神经受损引起。
+
+• 肾脏疾病，由于肾脏血管受损。许多糖尿病患者会发展为高血压。这也会损害肾脏。
+
+• 神经问题（糖尿病性神经病变），由于神经和滋养神经的微小血管受损引起。
+
+• 性功能和膀胱问题，由于生殖器和膀胱区域神经受损及血流减少引起。
+
+• 皮肤状况，其中一些是由微小血管变化和血液循环减少引起。糖尿病患者也更容易发生感染，包括皮肤感染。
+
+糖尿病患者还可能出现其他哪些问题？
+
+如果你患有糖尿病，需要留意血糖水平过高（高血糖）或过低（低血糖）。这些情况可能会迅速发生并变得危险。病因包括其他疾病或感染以及某些药物。也可能是因为没有正确服用糖尿病药物。为了尽量预防这些问题，请确保正确服用糖尿病药物、遵循糖尿病饮食，并定期检测血糖。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：糖尿病并发症
+相关主题：
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+  - 糖尿病与妊娠 (https://medlineplus.gov/diabetesandpregnancy.html)
+  - 儿童和青少年糖尿病 (https://medlineplus.gov/diabetesinchildrenandteens.html)
+  - 1型糖尿病 (https://medlineplus.gov/diabetestype1.html)
+  - 2型糖尿病 (https://medlineplus.gov/diabetestype2.html)
+  - 糖尿病眼病 (https://medlineplus.gov/diabeticeyeproblems.html)
+  - 糖尿病足 (https://medlineplus.gov/diabeticfoot.html)
+  - 糖尿病心脏病 (https://medlineplus.gov/diabeticheartdisease.html)
+  - 糖尿病肾病 (https://medlineplus.gov/diabetickidneyproblems.html)
+  - 糖尿病神经病变 (https://medlineplus.gov/diabeticnerveproblems.html)
+
+参考文献：
+  - 美国糖尿病协会: https://diabetes.org/
+  - 糖尿病相关的骨骼和关节问题: https://www.mayoclinic.org/diseases-conditions/diabetes/in-depth/diabetes/art-20049314?p=1
+  - ClinicalTrials.gov：糖尿病并发症: https://clinicaltrials.gov/search?cond=%22Diabetes+Complications%22&aggFilters=status:not%20rec
+  - 糖尿病与口腔健康: https://www.nidcr.nih.gov/health-info/diabetes
+  - 糖尿病预防心脏病和中风: https://medlineplus.gov/ency/patientinstructions/000080.htm
+  - 糖尿病——何时前往急诊室: https://www.emergencyphysicians.org/article/know-when-to-go/diabetes
+  - 糖尿病与高血压: https://diabetes.org/about-diabetes/complications/high-blood-pressure
+  - 糖尿病与皮肤并发症: https://diabetes.org/about-diabetes/complications/skin-complications
+  - 糖尿病与女性: https://www.cdc.gov/diabetes/risk-factors/diabetes-and-women-1.html
+  - 糖尿病护理：10种避免糖尿病并发症的方法: https://www.mayoclinic.org/diseases-conditions/diabetes/in-depth/diabetes-management/art-20045803?p=1
+  - 糖尿病并发症: https://www.cdc.gov/diabetes/complications/
+  - 糖尿病、牙周病及其他口腔问题: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems
+  - 糖尿病、心脏病及中风: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke
+  - 糖尿病、性功能及膀胱问题: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/sexual-bladder-problems
+  - 糖尿病的口腔保健提示: https://www.nidcr.nih.gov/sites/default/files/2021-01/Diabetes-Dental-Tips.pdf
+  - 糖尿病昏迷: https://www.mayoclinic.org/diseases-conditions/diabetic-coma/symptoms-causes/syc-20371475?p=1
+  - 糖尿病性皮肤病: https://skinsight.com/skin-conditions/diabetic-dermopathy/?Imiw9cApl=1
+  - 糖尿病高血糖高渗综合征: https://medlineplus.gov/ency/article/000304.htm
+  - 糖尿病低血糖: https://www.mayoclinic.org/diseases-conditions/diabetic-hypoglycemia/symptoms-causes/syc-20371525?p=1
+  - 糖尿病酮症酸中毒: https://medlineplus.gov/ency/article/000320.htm
+  - 糖尿病酮症酸中毒: https://www.mayoclinic.org/diseases-conditions/diabetic-ketoacidosis/symptoms-causes/syc-20371551?p=1
+  - 酮症酸中毒：症状、体征及治疗: https://diabetes.org/living-with-diabetes/dka
+  - 糖尿病与勃起功能障碍：今天掌握主动权: https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/in-depth/erectile-dysfunction/art-20043927?p=1
+  - 糖尿病性丘疹性荨麻疹: https://medlineplus.gov/ency/article/007746.htm
+  - 胃轻瘫: https://medlineplus.gov/ency/article/000297.htm
+  - 胃轻瘫: https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis
+  - 健康体重: https://www.cdc.gov/diabetes/living-with/healthy-weight.html
+  - 糖尿病高血糖: https://www.mayoclinic.org/diseases-conditions/hyperglycemia/symptoms-causes/syc-20373631?p=1
+  - 尿酮体检测: https://medlineplus.gov/ency/article/003498.htm
+  - 血液中的酮体: https://medlineplus.gov/lab-tests/ketones-in-blood/
+  - 尿液中的酮体: https://medlineplus.gov/lab-tests/ketones-in-urine/
+  - 尿酮体测试: https://medlineplus.gov/ency/article/003585.htm
+  - 糖尿病的长期并发症: https://medlineplus.gov/ency/patientinstructions/000327.htm
+  - 管理血糖: https://www.cdc.gov/diabetes/treatment/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 糖尿病性脂膜炎: https://medlineplus.gov/ency/article/007742.htm
+  - 钾尿检测: https://medlineplus.gov/ency/article/003600.htm
+  - 糖尿病并发症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diabetes+Complications%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 糖尿病性硬化症: https://medlineplus.gov/ency/article/007749.htm
+  - 预防或延缓神经损伤的步骤: https://diabetes.org/about-diabetes/complications/neuropathy/steps-prevent-or-delay-nerve-damage
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/diabetescomplications.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

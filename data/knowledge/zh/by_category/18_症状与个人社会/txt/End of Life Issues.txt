@@ -1,0 +1,65 @@
+生命末期问题
+======
+
+又称：死亡与临终；终末期护理
+分类：社会与家庭问题；个人健康问题
+概要：尽管这可能很难，但为生命的尽头做计划并作出相关决定很重要。提前做好这些可以减少你和家人面临的压力
+
+规划临终关怀可能会很困难。但在健康时决定适合你的临终照护方式，可以帮助你在需要的时候让亲近的人做出正确的选择。
+
+临终关怀规划通常包括以下几项选择：
+
+• 照护目标（例如，在生命的最后几天是否使用某些药物）
+
+• 你希望在生命的最后几天住在哪儿
+
+• 你希望接受哪些临终照护治疗
+
+• 你希望接受哪种姑息治疗和临终关怀服务
+
+预先指示可以帮助你的家人和医护人员了解你的意愿。
+
+MeSH：死亡
+相关主题：
+  - 预立医疗指令 (https://medlineplus.gov/advancedirectives.html)
+  - 丧亲 (https://medlineplus.gov/bereavement.html)
+  - 临终关怀 (https://medlineplus.gov/hospicecare.html)
+  - 器官捐献 (https://medlineplus.gov/organdonation.html)
+  - 自杀 (https://medlineplus.gov/suicide.html)
+参见：Death and Dying；终末期照护
+
+参考文献：
+  - 终末期疾病：坚持与放手: https://www.caregiver.org/resource/advanced-illness-holding-on-letting-go/
+  - 人工输液和营养: https://familydoctor.org/artificial-hydration-and-nutrition/
+  - 脑死亡: https://www.kidney.org/kidney-topics/brain-death
+  - ClinicalTrials.gov: 终末期照护: https://clinicaltrials.gov/search?cond=%22Terminal+Care%22&aggFilters=status:not%20rec
+  - 应对晚期癌症：临终前的护理选择: https://www.cancer.gov/publications/patient-education/advanced-cancer
+  - 关于延长生命的治疗决策: https://medlineplus.gov/ency/patientinstructions/000468.htm
+  - 不复苏医嘱: https://medlineplus.gov/ency/patientinstructions/000473.htm
+  - 生命终末期: https://www.nia.nih.gov/health/end-life
+  - 临终关怀: https://www.healthinaging.org/age-friendly-healthcare-you/care-what-matters-most/end-life-care
+  - 儿童和青少年的生命终末期照护: https://bloodcancerunited.org/blood-cancer-care/children-teens/caring-for-child-blood-cancer-treatment/end-of-life-care
+  - 癌症患者的生命终末期照护: https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/care-fact-sheet
+  - 生命最后的日子: https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/last-days-pdq
+  - 严重疾病中的积极生活: https://www.acponline.org/sites/default/files/documents/patients_families/end_of_life_issues/peace/serious_ill.pdf
+  - 为临终者做决策: https://www.nia.nih.gov/health/end-life/making-decisions-someone-end-life
+  - 国家居家护理联盟: https://allianceforcareathome.org/
+  - 美国国家护理研究所: https://www.ninr.nih.gov/
+  - 临终或严重痴呆患者的营养支持: https://www.merckmanuals.com/home/disorders-of-nutrition/nutritional-support/nutritional-support-for-people-who-are-dying-or-have-severe-dementia
+  - 临终关怀——最终几天的情况: https://medlineplus.gov/ency/patientinstructions/000533.htm
+  - 自行规划葬礼: https://consumer.ftc.gov/articles/planning-your-own-funeral
+  - 接近生命终末期的准备: https://www.cancer.org/cancer/end-of-life-care/nearing-the-end-of-life.html
+  - 终末期提供护理与安慰: https://www.nia.nih.gov/health/end-life/providing-care-and-comfort-end-life
+  - 生命终末期照护: https://pubmed.ncbi.nlm.nih.gov/?term=%22Death%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 购买殡葬服务: https://consumer.ftc.gov/articles/shopping-funeral-services
+  - 与孩子谈论父母的绝症: https://medlineplus.gov/ency/patientinstructions/000848.htm
+  - 葬礼类型: https://consumer.ftc.gov/articles/types-funerals
+  - 有人去世后的事项: https://www.nia.nih.gov/health/grief-and-mourning/what-do-after-someone-dies
+  - 你的癌症治疗失效了: https://medlineplus.gov/ency/patientinstructions/000851.htm
+  - 当孩子癌症治疗不再有效时: https://medlineplus.gov/ency/patientinstructions/000852.htm
+  - 面临生命终末期照护决策的年轻人: https://www.cancer.gov/types/aya/end-of-life
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/endoflifeissues.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

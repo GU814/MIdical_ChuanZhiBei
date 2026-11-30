@@ -1,0 +1,93 @@
+维生素D
+====
+
+又称：维生素 D3；麦角钙化醇
+分类：食品与营养
+概要：维生素D有助于身体吸收钙。你可以通过以下三种方式获得维生素D：皮肤、饮食和补充剂
+
+我为什么需要维生素 D？
+
+维生素是身体生长发育所必需的物质。维生素 D 对你的身体很重要，因为：
+
+• 它有助于身体吸收钙。钙是骨骼的主要构建块之一。维生素D缺乏可能导致骨质疏松症或佝偻病等骨疾病。
+
+它还在你的神经、肌肉和免疫系统中发挥作用：
+
+• 你的肌肉需要它来运动
+
+• 你的神经需要它来在大脑和身体之间传递信息
+
+• 你的免疫系统需要维生素 D 来对抗细菌和病毒
+
+我是怎么获得维生素D的？
+
+你可以在三种方式中获得维生素D：通过皮肤、饮食以及膳食补充剂。你的身体在阳光照射后会自然形成维生素D。不过，过度的日晒会导致皮肤老化和皮肤癌，因此很多人尝试从其他途径摄取维生素D。
+
+很少有食物天然含有维生素 D。大多数人的维生素 D 是通过食用添加了维生素 D 的食物从饮食中获得的，这些食物可能包括牛奶、谷物和酸奶。天然含有维生素 D 的食物包括蛋黄、盐水鱼和肝脏。
+
+维生素 D 可以通过补充剂获得。它也包含在许多多种维生素中。补充剂中的维生素 D 有两种形式：D2 和 D3。这两种类型都能增加血液中的维生素 D，但 D3 可能会使其水平更高且持续时间更长。维生素 D 是脂溶性的，你可以在进餐或吃含脂肪的食物时服用补充剂，这样吸收效果更好。
+
+我需要多少维生素D？
+
+你每天需要的维生素D剂量取决于你的年龄。建议的摄入量，以国际单位（IU）计算为：
+
+• 0 至 12 个月：400 IU
+
+• 1-13岁儿童：600 IU
+
+• 14-18岁青少年：600 IU
+
+• 19-70岁成人：600 IU
+
+• 71岁及以上的成人：800 IU
+
+• 如果你怀孕或正在母乳喂养：600 IU
+
+但某些人可能需要额外的维生素 D，例如：
+
+• 老年人
+
+• 母乳喂养的婴儿
+
+• 皮肤较深的人
+
+• 某些影响脂肪吸收的疾病患者，如克罗恩病、乳糜泻和溃疡性结肠炎患者
+
+• 体重超标或曾接受胃旁路手术的人
+
+咨询医护人员，看看是否需要服用维生素D补充剂，以及应该服用多少。医护人员可能首先会做一项维生素D检测，以确定你是否摄取足够。
+
+NIH：美国国立卫生研究院膳食补充剂办公室
+
+MeSH：维生素D
+相关主题：
+  - 佝偻病 (https://medlineplus.gov/rickets.html)
+  - 维生素D缺乏 (https://medlineplus.gov/vitaminddeficiency.html)
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+
+参考文献：
+  - 25-羟基维生素D检测: https://medlineplus.gov/ency/article/003569.htm
+  - 钙与维生素D：对骨骼健康重要: https://www.niams.nih.gov/health-topics/calcium-and-vitamin-d-important-bone-health
+  - 钙、维生素D与骨骼健康: https://medlineplus.gov/ency/patientinstructions/000490.htm
+  - ClinicalTrials.gov：维生素D: https://clinicaltrials.gov/search?intr=%22Vitamin+D%22&aggFilters=status:not%20rec
+  - 探索维生素D：关于“阳光”维生素的全部信息: https://newsinhealth.nih.gov/2023/04/digging-into-vitamin-d
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 维生素D过量: https://medlineplus.gov/ency/article/001594.htm
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 维生素D: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vitamin+D%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 测试您的骨健康饮食知识: https://medlineplus.gov/ency/quiz/000490_11.htm
+  - 维生素D: https://medlineplus.gov/ency/article/002405.htm
+  - 维生素D: https://kidshealth.org/en/parents/vitamin-d.html
+  - 维生素D: https://ods.od.nih.gov/factsheets/VitaminD-Consumer/
+  - 哺乳期维生素D补充: https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/vitamin-d.html
+  - 维生素D与癌症: https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/vitamin-d-fact-sheet
+  - 维生素D与多发性硬化症：是否有联系？: https://www.mayoclinic.org/diseases-conditions/multiple-sclerosis/expert-answers/vitamin-d-and-ms/faq-20058258?p=1
+  - 维生素D检测: https://medlineplus.gov/lab-tests/vitamin-d-test/
+  - 维生素D中毒：如果摄入过多会怎样？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/vitamin-d-toxicity/faq-20058108?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vitamind.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

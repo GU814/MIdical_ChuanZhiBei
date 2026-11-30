@@ -1,0 +1,83 @@
+胎儿酒精谱系障碍
+========
+
+又称：FASD
+分类：物质使用与相关障碍；妊娠与生殖；遗传与出生缺陷
+概要：妊娠期间饮酒可能导致胎儿酒精谱系障碍，最严重的是胎儿酒精综合症。了解风险及可用的治疗和疗法
+
+酒精在怀孕的任何阶段都可能对胎儿造成伤害，包括你尚未知道自己怀孕的最早阶段。孕期饮酒可能导致一组称为胎儿酒精谱系障碍（FASDs）的状况。患有FASD的儿童可能会出现多种问题，如医疗、行为、教育和社会方面的问题。这些问题的具体表现取决于他们所患的具体类型。这些问题可能包括：
+
+• 面部特征异常，如鼻梁与上唇之间的突起平坦
+
+• 头围小
+
+• 身高低于平均水平
+
+• 体重低
+
+• 协调能力差
+
+• 过度活跃的行为
+
+• 注意力和记忆力困难
+
+• 学习障碍和在学校表现不佳
+
+• 语言和说话延迟
+
+• 智力障碍或智商低
+
+• 推理和判断能力差
+
+• 婴儿时期的睡眠和吸吮问题
+
+• 视力或听力问题
+
+• 心脏、肾脏或骨骼的问题
+
+胎儿酒精综合征（FAS）是最严重的FASD类型。患有FAS的人会出现面部异常，包括宽眼距和窄眼，生长问题以及神经系统异常。
+
+诊断FASD较为困难，因为没有像血液检查这样的医学检测手段。医护人员会通过观察孩子的体征和症状，并询问母亲在怀孕期间是否饮酒来做出诊断。
+
+FASD是一生的状况。目前尚无治愈FASD的方法，但治疗方法可以帮助改善症状。这些方法包括用于缓解某些症状的药物、针对健康问题的医疗护理、行为和教育疗法以及家长培训。一个良好的治疗计划应针对孩子的具体问题量身定制，并包括密切监测、定期复查和必要时的调整。
+
+某些“保护因素”可以减轻FASD的影响，并帮助患有这些障碍的人充分发挥潜力，包括：
+
+• 6岁前诊断
+
+• 学校期间充满爱、关怀和支持的家庭环境
+
+• 周围没有暴力
+
+• 参与特殊教育和社会服务
+
+怀孕期间没有已知的安全饮酒量。为了预防胎儿酒精谱系障碍（FASDs），你不应该在怀孕期间或可能怀孕时饮酒。
+
+疾病控制与预防中心（CDC）
+
+MeSH：胎儿酒精谱系障碍
+相关主题：
+  - 酒精使用障碍（AUD） (https://medlineplus.gov/alcoholusedisorderaud.html)
+  - 妊娠与物质使用 (https://medlineplus.gov/pregnancyandsubstanceuse.html)
+参见：FAS；胎儿酒精综合征
+
+参考文献：
+  - 关于胎儿酒精谱系障碍（FASDs）: https://www.cdc.gov/fasd/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 婴儿酒精谱系障碍: https://clinicaltrials.gov/search?cond=%22Fetal+Alcohol+Spectrum+Disorders%22&aggFilters=status:not%20rec
+  - 胎儿酒精谱系障碍（FASD）的数据与统计: https://www.cdc.gov/fasd/data/
+  - 婴儿酒精谱系障碍（FASD）: https://familydoctor.org/condition/fetal-alcohol-spectrum-disorders-fasd/?adree=true
+  - 婴儿酒精谱系障碍（FASD）筛查: https://medlineplus.gov/lab-tests/fetal-alcohol-spectrum-disorders-fasd-screening/
+  - 婴儿酒精综合征: https://medlineplus.gov/ency/article/000911.htm
+  - 胎儿酒精综合征: https://www.aapos.org/glossary/fetal-alcohol-syndrome
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 美国国家酒精滥用与酒精中毒研究所: https://www.niaaa.nih.gov/
+  - 胎儿酒精谱系障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Fetal+Alcohol+Spectrum+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 婴儿酒精谱系障碍（FASD）的治疗: https://www.cdc.gov/fasd/treatment/
+  - 了解婴儿酒精谱系障碍: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-fetal-alcohol-spectrum-disorders
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fetalalcoholspectrumdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

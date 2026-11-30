@@ -1,0 +1,18 @@
+@use '@/styles/compat.scss';
+@use '@/styles/variables.scss' as *;
+
+// 全局样式
+// 只做三件事：定字族、定基准字号/行高、定底色。
+// 具体组件的字号一律走变量，不在这里堆选择器——否则页面样式和全局样式
+// 会互相覆盖，改一处坏一片。
+page {
+  font-family: $font-family-base;
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  color: $color-text-primary;
+  background-color: $color-bg-page;
+  // 中文在部分安卓机默认会用"伪粗体"渲染 600/700，字口发毛。
+  // 关掉字体平滑以外的合成加粗，让字重更干净。
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

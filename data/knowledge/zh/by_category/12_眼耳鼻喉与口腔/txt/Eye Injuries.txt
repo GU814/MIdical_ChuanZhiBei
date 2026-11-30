@@ -1,0 +1,65 @@
+眼部损伤
+====
+
+分类：眼与视觉；损伤与创伤
+概要：眼部损伤可能导致眼疲劳，也可能严重到损害视力。阅读常见原因、预防措施、急救及其他治疗方法
+
+你的面部结构有助于保护眼睛免受损伤。然而，眼睛仍然可能受到伤害，有时甚至严重到可能导致你失明。大多数眼部损伤是可以预防的。如果你从事体育活动或某些工作，你可能需要保护措施。
+
+最常见的损伤发生在一些东西刺激你眼睛的外表面时。某些工作如工业工作或爱好如木工，会增加这种类型的损伤风险。如果你佩戴隐形眼镜，风险也会更高。
+
+化学品或热量可以烧伤你的眼睛。对于化学品来说，疼痛可能会让你闭上眼睛。这会让刺激物紧贴着眼睛，并可能导致更多损害。你应该立即用清水冲洗眼睛，等待医疗帮助。
+
+MeSH：眼部损伤
+相关主题：
+  - 视网膜脱离 (https://medlineplus.gov/retinaldetachment.html)
+参见：保护性眼镜
+
+参考文献：
+  - 关于眼睛: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/about-eye
+  - 视力全书：术语表: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/glossary
+  - 黑眼：急救措施: https://www.mayoclinic.org/first-aid/first-aid-black-eye/basics/art-20056675?p=1
+  - 黑眼（给父母的）: https://kidshealth.org/en/parents/black-eyes.html
+  - 眨眼: https://medlineplus.gov/ency/anatomyvideos/000010.htm
+  - 颅底骨折: https://aapos.org/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=ab52b814-680f-84d5-9e36-18d112c6b6bb&forceDialog=0
+  - 眼部化学溅伤：急救措施: https://www.mayoclinic.org/first-aid/first-aid-eye-emergency/basics/art-20056647?p=1
+  - ClinicalTrials.gov: 眼部损伤: https://clinicaltrials.gov/search?cond=%22Eye+Injuries%22&aggFilters=status:not%20rec
+  - 角膜擦伤: https://skinsight.com/skin-conditions/corneal-abrasion/?Imiw9cApl=1
+  - 角膜擦伤: https://www.aapos.org/glossary/corneal-abrasions
+  - 角膜擦伤（给父母的）: https://kidshealth.org/en/parents/corneal-abrasions.html
+  - 角膜异物: https://skinsight.com/skin-conditions/corneal-foreign-body/?Imiw9cApl=1
+  - 角膜损伤: https://medlineplus.gov/ency/article/001017.htm
+  - 角膜损伤: https://medlineplus.gov/ency/anatomyvideos/000035.htm
+  - 散瞳滴眼液: https://www.aapos.org/glossary/dilating-eye-drops
+  - 去除眼球: https://www.aapos.org/glossary/enucleation
+  - 眼部-异物存留: https://medlineplus.gov/ency/article/002084.htm
+  - 眼部紧急情况: https://medlineplus.gov/ency/article/000054.htm
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 眼部安全: https://aapos.org/glossary/eye-injury-and-safety
+  - 预防眼部损伤: https://www.aao.org/eye-health/tips-prevention/preventing-injuries
+  - 家中预防眼部损伤的安全措施: https://www.aao.org/eye-health/tips-prevention/injuries-in-home
+  - 眼部问题: https://www.aao.org/eye-health/symptoms-list
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 荧光素眼染色: https://medlineplus.gov/ency/article/003845.htm
+  - 眼或皮肤异物，急救措施: https://skinsight.com/skin-conditions/first-aid-foreign-objectin-eye-or-skin/?Imiw9cApl=1
+  - 如何安全地观看日食？: https://kidshealth.org/en/parents/solar-eclipse-safety.html
+  - 眼睛如何工作: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+  - 眼内出血: https://medlineplus.gov/ency/article/001021.htm
+  - 黄斑皱褶: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/macular-pucker
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 严禁未经处方购买装饰性隐形眼镜: https://www.aao.org/eye-health/news/scary-lenses
+  - 预防工作场所眼部损伤: https://www.aao.org/eye-health/tips-prevention/injuries-work
+  - 预防眼部损伤（给父母的建议）: https://kidshealth.org/en/parents/eye-injury.html
+  - 眼部损伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Eye+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 识别和治疗眼部损伤: https://www.aao.org/eye-health/tips-prevention/injuries
+  - 安全眼镜：如何预防致盲性眼伤: https://www.aao.org/eye-health/tips-prevention/injuries-protective-eyewear
+  - 直接前房镜检查: https://medlineplus.gov/ency/article/003880.htm
+  - 运动与眼部安全：家长和教师的建议: https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/sports-and-eye-safety-tips-parents-and-teachers
+  - 眼睑挫伤是什么？: https://www.aao.org/eye-health/diseases/black-eye
+  - 角膜裂伤是什么？: https://www.aao.org/eye-health/diseases/what-is-corneal-laceration
+  - 什么是虹膜血肿？: https://www.aao.org/eye-health/diseases/what-is-hyphema
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/eyeinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

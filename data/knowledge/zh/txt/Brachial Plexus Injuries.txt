@@ -1,0 +1,36 @@
+臂丛神经损伤
+======
+
+分类：脑与神经；损伤与创伤
+概要：臂丛神经损伤因肩部创伤、肿瘤或炎症引起。一些损伤无需治疗可自愈，其他可能需要物理治疗或手术
+
+臂丛是由神经组成的网络，将脊柱的信号传递到肩膀、手臂和手部。臂丛受损可能会引起以下症状：
+
+• 肢体无力或瘫痪
+
+• 上肢、手或腕部肌肉控制缺失
+
+• 上肢或手部感觉丧失或减退
+
+臂丛损伤可能由于肩部创伤、肿瘤或炎症引起。有时在分娩过程中，婴儿肩膀卡住导致神经拉伸或撕裂也会引发此类损伤。
+
+一些臂丛损伤可能无需治疗即可自愈。许多出生时受伤的儿童在3到4个月大时会有所改善或恢复。治疗方法包括物理治疗，在某些情况下还需要手术。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：腋神经丛神经病变
+
+参考文献：
+  - 臂丛神经病变: https://medlineplus.gov/ency/article/001418.htm
+  - 臂丛: https://medlineplus.gov/ency/article/002239.htm
+  - 臂丛损伤: https://www.ninds.nih.gov/health-information/disorders/brachial-plexus-injury
+  - 臂丛损伤（电击样痛或刺痛）（给家长）: https://kidshealth.org/en/parents/burners-stingers.html
+  - 新生儿臂丛神经损伤: https://medlineplus.gov/ency/article/001395.htm
+  - 电击样痛: https://familydoctor.org/condition/burners/
+  - ClinicalTrials.gov: 臂丛损伤: https://clinicaltrials.gov/search?cond=%22Brachial+Plexus+Neuropathies%22+OR+%22Brachial+Plexus+Injuries%22&aggFilters=status:not%20rec
+  - 臂丛神经损伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Brachial+Plexus+Neuropathies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/brachialplexusinjuries.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

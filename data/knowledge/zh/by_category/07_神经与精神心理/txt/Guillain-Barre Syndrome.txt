@@ -1,0 +1,41 @@
+吉兰-巴雷综合征
+========
+
+又称：急性特发性多神经炎；急性炎症性多神经病；感染性多神经炎；兰德里-吉兰-巴雷综合征
+分类：脑与神经
+概要：格林-巴利综合征（GBS）会导致免疫系统攻击周围神经系统。了解病因、症状及治疗方法
+
+吉兰-巴雷综合征是一种罕见障碍，会导致你的免疫系统攻击周围神经系统（PNS）。周围神经连接大脑和脊髓与身体其他部位。这些神经受损后难以传递信号，导致肌肉难以响应大脑的指令。目前尚不清楚该综合征的具体病因。有时感染、手术或疫苗接种会引发此病。
+
+最初的症状通常是腿部无力或有刺痛感，这种感觉可能会蔓延至上半身。在严重情况下，你可能会几乎完全瘫痪，这可能是致命的。你可能需要呼吸机辅助呼吸。症状通常会在几周内逐渐恶化，然后趋于稳定。
+
+吉兰-巴雷综合征诊断较为困难。可能需要进行神经检查和腰穿等检查。大多数患者可以康复，恢复期从几周到几年不等。治疗可以帮助缓解症状，包括使用药物或一种称为血浆置换的程序。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：吉兰-巴雷综合征
+相关主题：
+  - 自身免疫性疾病 (https://medlineplus.gov/autoimmunediseases.html)
+  - 瘫痪 (https://medlineplus.gov/paralysis.html)
+  - 周围神经疾病 (https://medlineplus.gov/peripheralnervedisorders.html)
+
+参考文献：
+  - 自身免疫协会: https://autoimmune.org/
+  - 脑脊液（CSF）采集: https://medlineplus.gov/ency/article/003428.htm
+  - 脑脊液（CSF）分析: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/
+  - GBS患儿: https://www.gbs-cidp.org/gbs/children-gbs/
+  - 慢性炎性脱髓鞘多神经病: https://medlineplus.gov/ency/article/000777.htm
+  - 临床试验网：吉兰-巴雷综合征: https://clinicaltrials.gov/search?cond=%22Guillain-Barre+Syndrome%22&aggFilters=status:not%20rec
+  - 格林-巴利综合征: https://medlineplus.gov/ency/article/000684.htm
+  - 吉兰-巴雷综合征: https://www.mayoclinic.org/diseases-conditions/guillain-barre-syndrome/symptoms-causes/syc-20362793?p=1
+  - 格林-巴利综合征: https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome
+  - 格林-巴利综合征与疫苗: https://www.cdc.gov/vaccine-safety/about/guillain-barre.html
+  - 格林-巴利综合征：梅林普尔基因遗传学: https://medlineplus.gov/genetics/condition/guillain-barre-syndrome
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 吉兰-巴雷综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Guillain-Barre+Syndrome%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 米勒-费舍综合征是什么？: https://www.gbs-cidp.org/related-conditions/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/guillainbarresyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

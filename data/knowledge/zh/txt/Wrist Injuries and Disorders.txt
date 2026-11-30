@@ -1,0 +1,126 @@
+腕部损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：手腕疼痛可能是由于重复动作、受伤或其他问题引起的。了解各种手腕疾病和损伤
+
+你的手腕连接着手和前臂。它并不是一个大的关节，而是由几个小关节组成。这使得它具有灵活性，可以让你的手以不同的方式移动。手腕有两个大的前臂骨和八个称为腕骨的小骨头。此外，还有肌腱和韧带，这些都是结缔组织。肌腱将肌肉连接到骨头，而韧带则将骨头连接在一起。
+
+手腕的损伤和障碍有哪些类型？
+
+一些常见的手腕损伤和障碍类型包括：
+
+• 腕管综合征，当从前臂延伸到手掌的一条神经在手腕处受压时发生
+
+• 腱鞘囊肿，这是一种非癌性肿块或肿胀
+
+• 痛风，这是一种由关节中尿酸积聚引起的关节炎
+
+• 骨折 (bone)
+
+• 骨关节炎，这是最常见的关节炎类型。它是由关节磨损造成的。
+
+• 扭伤和拉伤，这是韧带的损伤或肌肉或肌腱的损伤
+
+• 肌腱炎，肌腱的炎症，通常是由于过度使用引起的
+
+哪些人容易发生手腕损伤和障碍？
+
+某些因素会增加你患手腕问题的风险，包括：
+
+• 进行体育活动，这可能会让你受伤并对手腕施加压力。例如，当你滑冰或滑雪时，你可能伸出双手摔倒。在接触性运动中，你的手腕可能会受伤。其他运动如体操和篮球也会拉伸你的手腕。
+
+• 重复手腕动作，比如在键盘上打字、流水线工作或使用电动工具。
+
+• 患有某些疾病。例如，类风湿关节炎可以引起手腕疼痛。
+
+手腕损伤和障碍的症状有哪些？
+
+手腕问题的症状因问题而异。一个常见的症状是手腕疼痛。其他可能的症状包括肿胀、手腕力量减弱以及突然的麻木或刺痛感。
+
+如何诊断手腕损伤和障碍？
+
+医护人员可能会使用多种工具进行诊断：
+
+• 询问你的症状以获取病史
+
+• 体格检查，包括检查手腕的力量和活动范围
+
+• X线或其他影像学检查
+
+• 血液检查
+
+腕部损伤和障碍的治疗方法有哪些？
+
+腕部疼痛的治疗方法取决于损伤或障碍的类型，可能包括：
+
+• 休息腕部
+
+• 配戴腕托或石膏
+
+• 止痛药
+
+• 激素注射
+
+• 物理治疗
+
+• 手术
+
+腕部损伤和障碍可以预防吗？
+
+为了尽量预防腕部问题，你可以：
+
+• 进行体育活动时佩戴护腕，以减少腕部受伤的风险
+
+在工作中，进行伸展运动并经常休息。你也应该注意工作环境的工效学，确保在工作时保持正确的腕部姿势。
+
+确保摄入足够的钙和维生素D，以保持骨骼健康
+
+MeSH：腕部损伤
+相关主题：
+  - 上肢损伤和疾病 (https://medlineplus.gov/arminjuriesanddisorders.html)
+  - 腕管综合征 (https://medlineplus.gov/carpaltunnelsyndrome.html)
+  - 肘部损伤与疾病 (https://medlineplus.gov/elbowinjuriesanddisorders.html)
+  - 手部损伤和疾病 (https://medlineplus.gov/handinjuriesanddisorders.html)
+  - 肩部损伤和疾病 (https://medlineplus.gov/shoulderinjuriesanddisorders.html)
+参见：腱鞘囊肿
+
+参考文献：
+  - 上臂MRI扫描: https://medlineplus.gov/ency/article/007358.htm
+  - 腕关节炎: https://www.orthoinfo.org/diseases--conditions/arthritis-of-the-wrist/
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - ClinicalTrials.gov: 腱鞘囊肿: https://clinicaltrials.gov/search?cond=%22Ganglion+Cysts%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 手腕损伤: https://clinicaltrials.gov/search?cond=%22Wrist+Injuries%22&aggFilters=status:not%20rec
+  - 科雷氏骨折术后护理: https://medlineplus.gov/ency/patientinstructions/000896.htm
+  - 计算机工作站电子工具：键盘: https://www.osha.gov/etools/computer-workstations/components/keyboards
+  - 计算机工作站e工具：指针/鼠标: https://www.osha.gov/etools/computer-workstations/components/pointer-mouse
+  - 计算机工作站电子工具：腕/掌支撑: https://www.osha.gov/etools/computer-workstations/components/wrist-palm-support
+  - 德奎尔凡肌腱炎: https://medlineplus.gov/ency/patientinstructions/000537.htm
+  - 德奎尔凡腱鞘炎: https://www.mayoclinic.org/diseases-conditions/de-quervain-tenosynovitis/symptoms-causes/syc-20371332?p=1
+  - 德奎尔凡腱鞘炎: https://www.orthoinfo.org/diseases--conditions/de-quervains-tendinosis/
+  - 直接关节造影: https://www.radiologyinfo.org/en/info/arthrog
+  - 桡骨远端骨折（腕部骨折）: https://www.orthoinfo.org/diseases--conditions/distal-radius-fractures-broken-wrist/
+  - 寻找手外科医生: https://www.assh.org/handcare/fahs
+  - 手腕和手部腱鞘囊肿: https://www.orthoinfo.org/diseases--conditions/ganglion-cyst-of-the-wrist-and-hand/
+  - 腱鞘囊肿（给家长）: https://kidshealth.org/en/parents/ganglion-cysts.html
+  - 手腕/手臂问题: https://familydoctor.org/symptom/hand-wrist-arm-problems/
+  - 基恩鲍克氏病: https://www.orthoinfo.org/diseases--conditions/kienbocks-disease/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 腕部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Wrist+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 尺骨发育不良: https://kidshealth.org/en/parents/radial-dysplasia.html
+  - 手腕舟状骨骨折: https://www.orthoinfo.org/diseases--conditions/scaphoid-fracture-of-the-wrist/
+  - 桡骨发育不良: https://kidshealth.org/en/parents/ulnar-dysplasia.html
+  - 什么是手外科医生？: https://www.orthoinfo.org/treatment/what-is-a-hand-surgeon/
+  - 腕关节镜检查: https://medlineplus.gov/ency/article/007585.htm
+  - 腕关节镜检查: https://www.orthoinfo.org/treatment/wrist-arthroscopy/
+  - 腕痛: https://www.mayoclinic.org/diseases-conditions/wrist-pain/symptoms-causes/syc-20366213?p=1
+  - 手腕疼痛: https://medlineplus.gov/ency/article/003175.htm
+  - 手腕扭伤 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000568.htm
+  - 手腕扭伤: https://www.orthoinfo.org/diseases--conditions/wrist-sprains/
+  - 手腕X线检查（给家长）: https://kidshealth.org/en/parents/xray-exam-wrist.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/wristinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

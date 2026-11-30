@@ -1,0 +1,28 @@
+地震
+===
+
+分类：灾害
+概要：了解如何保护家人和家园免受地震的影响
+
+地震发生时，地球上的两个板块会突然滑过对方。地震可能在任何时间、任何地点突然、剧烈且毫无预警地发生。如果地震发生在人口密集地区，可能会造成财产损失、人员受伤甚至死亡。如果你住在沿海地区，还存在海啸的可能性。地震造成的损害也可能引发洪水或火灾。
+
+虽然地震期间的安全无法保证，但你可以采取措施保护自己。你应该制定一个灾难计划。做好准备可以帮助减少恐惧、焦虑和损失。如果你确实经历了灾难，感到压力是正常的。你可能需要帮助找到应对的方法。
+
+美国联邦紧急事务管理局
+
+MeSH：地震
+参见：自然灾害
+
+参考文献：
+  - DisasterAssistance.gov: https://www.disasterassistance.gov/
+  - 地震灾害风险项目: https://www.usgs.gov/programs/earthquake-hazards
+  - 地震：事前、事中和事后: https://www.cdc.gov/earthquakes/about/
+  - 美国联邦紧急事务管理局: https://www.fema.gov/
+  - 滑坡和泥石流及您的安全: https://www.cdc.gov/landslides-and-mudslides/about/
+  - 地震: https://pubmed.ncbi.nlm.nih.gov/?term=%22Earthquakes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 地震为什么会引发海啸: https://www.usgs.gov/faqs/what-it-about-earthquake-causes-a-tsunami
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/earthquakes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

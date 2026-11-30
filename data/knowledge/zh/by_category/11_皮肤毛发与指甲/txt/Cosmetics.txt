@@ -1,0 +1,88 @@
+化妆品
+===
+
+又称：Makeup 化妆品
+分类：皮肤、毛发与指甲
+概要：化妆品是用于清洁、美化或改变外观的体用产品。例如，化妆品。了解安全使用化妆品的方法
+
+化妆品是你涂抹在身体上用于清洁、美化或改变外观的产品。它们包括：
+
+• 发用染剂
+
+• 化妆品
+
+• 香水
+
+• 皮肤护理霜
+
+治疗或预防疾病的化妆品也是药物。例如去头屑洗发水、含氟牙膏和止汗除臭剂既是化妆品又是药物。判断你购买的是否为具有药效的化妆品，可以查看其成分表，看第一个列出的成分是否为“活性成分”。活性成分是使产品有效发挥作用的化学物质。制造商必须证明其安全适用于预期用途。
+
+化妆品可能导致过敏反应。最常见的体征是皮肤发红和刺激。香料和防腐剂是最常见的引起皮肤问题的原因。
+
+要了解你使用的化妆品中包含的所有成分，可以查看容器上的标签。制造商必须列出这些成分。标有“天然”和“低敏性”的标签并无官方定义，公司可以根据自己的意思使用这些标签。
+
+食品和药物管理局
+
+MeSH：化妆品
+参见：Makeup 化妆品
+
+参考文献：
+  - 化妆品中的过敏原: https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 抗汗剂与乳腺癌风险: https://www.cancer.org/cancer/risk-prevention/chemicals/antiperspirants-and-breast-cancer-risk.html
+  - 泡沫浴皂中毒: https://medlineplus.gov/ency/article/002762.htm
+  - 如何选择最佳皮肤护理产品: https://www.asds.net/skin-experts/skin-care/choosing-the-best-skin-care-products
+  - 冷霜中毒: https://medlineplus.gov/ency/article/002693.htm
+  - 香水中毒: https://medlineplus.gov/ency/article/002694.htm
+  - 色素和装饰性隐形眼镜：必须有处方: https://www.fda.gov/consumers/consumer-updates/colored-and-decorative-contact-lenses-prescription-must
+  - 接触性皮炎: https://medlineplus.gov/ency/article/000869.htm
+  - 化妆品与癌症风险: https://www.cancer.org/cancer/risk-prevention/chemicals/cosmetics.html
+  - 化妆品与妊娠: https://www.fda.gov/cosmetics/resources-consumers-cosmetics/cosmetics-pregnancy
+  - 化妆品与健康: https://www.niehs.nih.gov/health/topics/agents/cosmetics
+  - 指甲油去除剂中毒: https://medlineplus.gov/ency/article/002695.htm
+  - 消除剂中毒: https://medlineplus.gov/ency/article/002696.htm
+  - 眼部化妆品安全: https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety
+  - 胉粉中毒: https://medlineplus.gov/ency/article/002700.htm
+  - 食品和药物管理局: https://www.fda.gov/
+  - 发直产品中的甲醛：你应该了解的事项: https://www.fda.gov/consumers/consumer-updates/formaldehyde-hair-smoothing-products-what-you-should-know
+  - 化妆品中的香料: https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics
+  - 漂白剂中毒: https://medlineplus.gov/ency/article/002702.htm
+  - 发染剂和发软化剂: https://www.fda.gov/consumers/free-publications-women/hair-dye-and-hair-relaxers
+  - 发染剂中毒: https://medlineplus.gov/ency/article/002703.htm
+  - 染发剂及其他护发产品与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/hair-dyes-fact-sheet
+  - 发胶中毒: https://medlineplus.gov/ency/article/002705.htm
+  - 发直产品中毒: https://medlineplus.gov/ency/article/002706.htm
+  - 发用营养液中毒: https://medlineplus.gov/ency/article/002707.htm
+  - 手霜中毒: https://medlineplus.gov/ency/article/002708.htm
+  - 颜料添加剂的安全性如何？: https://www.fda.gov/consumers/consumer-updates/how-safe-are-color-additives
+  - 如何报告与化妆品有关的投诉: https://www.fda.gov/cosmetics/cosmetics-compliance-enforcement/how-report-cosmetic-product-related-complaint
+  - 它是化妆品、药物还是两者兼有？（或者它是肥皂吗？）: https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap
+  - 真的是FDA批准的吗？: https://www.fda.gov/consumers/consumer-updates/it-really-fda-approved
+  - 科尔、卡贾尔、阿-卡哈尔、苏尔玛、提罗、托扎利或库瓦利：不论名称如何，谨防铅中毒: https://www.fda.gov/cosmetics/cosmetic-products/kohl-kajal-al-kahal-surma-tiro-tozali-or-kwalli-any-name-beware-lead-poisoning
+  - 化妆品中的铅: https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/lead-cosmetics
+  - 限制口红及其他化妆品中的铅含量: https://www.fda.gov/cosmetics/cosmetic-products/limiting-lead-lipstick-and-other-cosmetics
+  - 润唇膏中毒: https://medlineplus.gov/ency/article/002723.htm
+  - 皮肤护理产品中的汞中毒: https://www.fda.gov/consumers/consumer-updates/mercury-poisoning-linked-skin-products
+  - 口腔冲洗液过量: https://medlineplus.gov/ency/article/002666.htm
+  - 护甲产品: https://www.fda.gov/cosmetics/cosmetic-products/nail-care-products
+  - 指甲油中毒: https://medlineplus.gov/ency/article/002722.htm
+  - 新奇化妆品: https://www.fda.gov/cosmetics/cosmetic-products/novelty-makeup
+  - 化妆品中的对苯二酚: https://www.fda.gov/cosmetics/cosmetic-ingredients/parabens-cosmetics
+  - 全氟烷基和多氟烷基物质（PFAS）在化妆品中的应用: https://www.fda.gov/cosmetics/cosmetic-ingredients/and-polyfluoroalkyl-substances-pfas-cosmetics
+  - 探索个人护理产品：警惕有害成分: https://newsinhealth.nih.gov/2022/08/probing-personal-care-products
+  - 禁用和限制使用的化妆品成分: https://www.fda.gov/cosmetics/cosmetics-laws-regulations/prohibited-restricted-ingredients-cosmetics
+  - 化妆品: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cosmetics%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 洗发水误吞: https://medlineplus.gov/ency/article/002737.htm
+  - 剃须泡沫中毒: https://medlineplus.gov/ency/article/002717.htm
+  - 化妆品的保质期及失效日期标注: https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics
+  - 吞咽肥皂: https://medlineplus.gov/ency/article/002739.htm
+  - 石墨粉: https://www.fda.gov/cosmetics/cosmetic-ingredients/talc
+  - 文身与永久化妆：事实概要: https://www.fda.gov/cosmetics/cosmetic-products/tattoos-permanent-makeup-fact-sheet
+  - 临时文身、胡桃夹和“黑胡桃”纹身: https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet
+  - 牙膏过量摄入: https://medlineplus.gov/ency/article/002745.htm
+  - 孕期使用染发剂和颜色: https://kidshealth.org/en/parents/hair-color-pregnancy.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cosmetics.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

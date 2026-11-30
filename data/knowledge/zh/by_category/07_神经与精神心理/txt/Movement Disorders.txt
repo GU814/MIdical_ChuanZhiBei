@@ -1,0 +1,131 @@
+运动障碍
+====
+
+分类：骨骼、关节与肌肉；脑与神经
+概要：运动障碍可由神经疾病、自身免疫性疾病、感染等引起。许多运动障碍是遗传的
+
+运动障碍是一类神经系统疾病，会导致运动方面的问题，例如：
+
+• 增加的运动，可以是自愿（有意图的）或不自愿（无意图的）
+
+• 减少或缓慢的自愿运动
+
+运动障碍种类繁多。一些较为常见的类型包括：
+
+• 病态性共济失调（ataxia），即肌肉协调能力丧失
+
+• 肌张力障碍（dystonia），不自主收缩导致扭曲和重复动作，这些动作可能会引起疼痛
+
+• 亨廷顿病（Huntington's disease），一种遗传性疾病，导致大脑特定区域的神经细胞退化，包括控制自愿运动的神经细胞
+
+• 帕金森病（Parkinson's disease），一种逐渐恶化的疾病，会导致震颤、动作迟缓和行走困难
+
+• 抽动秽语综合征（Tourette syndrome），一种导致人们做出突然抽搐、动作或声音（tics）的状况
+
+• 震颤和原发性震颤（tremor and essential tremor），会导致不自主的颤抖或摇晃动作，这些动作可能发生在身体的一个或多个部位
+
+运动障碍的病因包括：
+
+• 遗传学
+
+• 感染
+
+• 药物
+
+• 脑部、脊髓或周围神经损伤
+
+• 代谢障碍
+
+• 卒中和血管疾病
+
+• 毒素
+
+治疗方式因病而异。某些疾病可以通过药物治愈。其他疾病在基础疾病得到治疗后会有所好转。然而，很多时候没有根治的方法。在这种情况下，治疗的目标是改善症状并缓解疼痛。
+
+MeSH：运动障碍
+相关主题：
+  - 共济失调毛细血管扩张症 (https://medlineplus.gov/ataxiatelangiectasia.html)
+  - 小脑疾病 (https://medlineplus.gov/cerebellardisorders.html)
+  - 肌张力障碍 (https://medlineplus.gov/dystonia.html)
+  - 肌肉疾病 (https://medlineplus.gov/muscledisorders.html)
+  - 神经肌肉疾病 (https://medlineplus.gov/neuromusculardisorders.html)
+  - 帕金森病 (https://medlineplus.gov/parkinsonsdisease.html)
+  - 进行性核上性麻痹 (https://medlineplus.gov/progressivesupranuclearpalsy.html)
+  - 抽动秽语综合征 (https://medlineplus.gov/tourettesyndrome.html)
+  - 震颤 (https://medlineplus.gov/tremor.html)
+  - 行走障碍 (https://medlineplus.gov/walkingproblems.html)
+参见：前庭失调；舞蹈病；运动障碍；迟发性运动障碍
+
+参考文献：
+  - 动作肌阵挛-肾功能衰竭综合征：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/action-myoclonus-renal-failure-syndrome/
+  - ADCY5 相关运动障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/adcy5-related-dyskinesia
+  - 阿兰-赫尔南多-杜德利综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/allan-herndon-dudley-syndrome
+  - Alpers-Huttenlocher 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alpers-huttenlocher-syndrome/
+  - 安格尔曼综合征: https://www.ninds.nih.gov/health-information/disorders/angelman-syndrome
+  - 安格尔曼综合征: https://medlineplus.gov/ency/article/007616.htm
+  - 安格尔曼综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/angelman-syndrome
+  - 维生素 E 缺乏性共济失调：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ataxia-with-vitamin-e-deficiency
+  - 布歇-纽哈user: https://medlineplus.gov/genetics/condition/boucher-neuhauser-syndrome
+  - 舞蹈病: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#chorea
+  - 克里斯塔森综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/christianson-syndrome
+  - 慢性运动或发声抽动障碍: https://medlineplus.gov/ency/article/000745.htm
+  - CLCN2相关的脑白质病：梅奥医疗国际遗传学百科: https://medlineplus.gov/genetics/condition/clcn2-related-leukoencephalopathy
+  - 临床试验数据库：共济失调: https://clinicaltrials.gov/search?cond=%22Ataxia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 舞蹈病: https://clinicaltrials.gov/search?cond=%22Chorea%22&aggFilters=status:not%20rec
+  - 临床试验数据库：运动障碍: https://clinicaltrials.gov/search?cond=%22Movement+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 帕金森病迟发性运动障碍: https://clinicaltrials.gov/search?cond=%22Tardive+Dyskinesia%22&aggFilters=status:not%20rec
+  - 临床试验网：斜颈: https://clinicaltrials.gov/search?cond=%22Torticollis%22&aggFilters=status:not%20rec
+  - 先天性镜像运动障碍: MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/congenital-mirror-movement-disorder
+  - 深部脑刺激: https://medlineplus.gov/ency/article/007453.htm
+  - 深部脑刺激（DBS）: https://www.ninds.nih.gov/health-information/disorders/deep-brain-stimulation-dbs
+  - 治疗帕金森病及其他运动障碍的脑深部电刺激(DBS): https://www.ninds.nih.gov/about-ninds/what-we-do/impact/ninds-contributions-approved-therapies/deep-brain-stimulation-dbs-treatment-parkinsons-disease-and-other-movement-disorders
+  - 尾状核-苍白球-路易体萎缩症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/dentatorubral-pallidoluysian-atrophy/
+  - 穿衣轻松、时尚又舒适: https://www.als.org/navigating-als/resources/fyi-dressing-ease-style-and-comfort
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 肌电图（EMG）（给父母）: https://kidshealth.org/en/parents/emg.html
+  - 必需性震颤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/essential-tremor
+  - 面部抽搐: https://medlineplus.gov/ency/article/001410.htm
+  - 遗传性发作性非运动诱发性舞蹈症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/familial-paroxysmal-nonkinesigenic-dyskinesia
+  - 弗ragile X相关震颤/共济失调综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/fragile-x-associated-tremor-ataxia-syndrome/
+  - 高锰血症伴肌张力障碍：梅林PLUS基因: https://medlineplus.gov/genetics/condition/hypermanganesemia-with-dystonia/
+  - 脑干和脊髓受累伴有乳酸升高型白质脑病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/leukoencephalopathy-with-brainstem-and-spinal-cord-involvement-and-lactate-elevation/
+  - McLeod神经棘红细胞增多症综合征：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/mcleod-neuroacanthocytosis-syndrome
+  - 线粒体膜蛋白相关神经退行性变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/mitochondrial-membrane-protein-associated-neurodegeneration
+  - 运动 - 无法控制: https://medlineplus.gov/ency/article/003201.htm
+  - 运动 - 不自主或缓慢: https://medlineplus.gov/ency/article/003197.htm
+  - 运动 - 协调不良: https://medlineplus.gov/ency/article/003198.htm
+  - 运动 - 不可预测或抽搐: https://medlineplus.gov/ency/article/003196.htm
+  - 肌阵挛性癫痫肌病感觉共济失调：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/myoclonic-epilepsy-myopathy-sensory-ataxia/
+  - 阵挛: https://www.ninds.nih.gov/health-information/disorders/myoclonus
+  - 肌阵挛-肌张力障碍：梅林PLUS基因: https://medlineplus.gov/genetics/condition/myoclonus-dystonia/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 神经棘红细胞综合征: https://www.ninds.nih.gov/health-information/disorders/neuroacanthocytosis-syndromes
+  - 铁沉积伴神经退行性变: https://www.ninds.nih.gov/health-information/disorders/neurodegeneration-brain-iron-accumulation
+  - 铁沉积神经退行性疾病（NBIA）: https://medlineplus.gov/ency/article/001225.htm
+  - 运动障碍概述: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/movement-disorders/overview-of-movement-disorders
+  - 腭肌阵挛: https://medlineplus.gov/ency/article/001637.htm
+  - 泊谷酸激酶相关神经退行性变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pantothenate-kinase-associated-neurodegeneration
+  - 发作性舞蹈症: https://www.ninds.nih.gov/health-information/disorders/paroxysmal-choreoathetosis
+  - 发作性肌张力障碍和舞蹈症: https://dystonia-foundation.org/types-of-dystonia/paroxysmal-dystonia-dyskinesias/
+  - Perry 综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/perry-syndrome
+  - PRICKLE1 相关进行性肌阵挛共济失调癫痫：梅林PLUS基因: https://medlineplus.gov/genetics/condition/prickle1-related-progressive-myoclonus-epilepsy-with-ataxia
+  - 试验性抽动障碍: https://medlineplus.gov/ency/article/000747.htm
+  - 运动障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Movement+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 急发性肌张力障碍帕金森病：梅林PLUS基因: https://medlineplus.gov/genetics/condition/rapid-onset-dystonia-parkinsonism/
+  - 苯丙氨酸还原酶缺乏症：梅林PLUS基因: https://medlineplus.gov/genetics/condition/sepiapterin-reductase-deficiency
+  - 小脑性共济失调1型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-1/
+  - 小脑性共济失调2型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-2/
+  - 脊髓小脑共济失调36型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-36
+  - 小脑性共济失调3型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-3/
+  - 小脑性共济失调6型：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spinocerebellar-ataxia-type-6/
+  - 草酰琥珀酸脱氢酶缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/succinic-semialdehyde-dehydrogenase-deficiency/
+  - 斯迪文舞蹈病: https://medlineplus.gov/ency/article/001358.htm
+  - 斯迪文舞蹈病: https://www.ninds.nih.gov/health-information/disorders/sydenham-chorea
+  - 迟发性运动障碍: https://medlineplus.gov/ency/article/000685.htm
+  - 托瑞斯综合征：并非令人恐惧的诊断: https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/pages/Tics-Tourette-Syndrome-and-OCD.aspx
+  - X连锁肌张力障碍-帕金森病：梅林PLUS基因: https://medlineplus.gov/genetics/condition/x-linked-dystonia-parkinsonism/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/movementdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

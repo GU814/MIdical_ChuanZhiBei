@@ -1,0 +1,60 @@
+农村健康问题
+======
+
+分类：卫生体系
+概要：农村和偏远地区的人们可能会面临不同于城镇和城市居民的不同健康问题，例如甚至难以获得医疗服务
+
+大约15%的美国人居住在农村地区。你可能出于多种原因选择生活在农村社区，比如希望生活成本较低、节奏较慢。你可能喜欢拥有大片开阔空间供休闲娱乐。农村地区不那么拥挤，能提供更多的隐私。你可能为了靠近家人和朋友而选择住在农村。
+
+但生活在农村地区也有挑战，尤其是在照顾健康方面。与城市地区相比，农村社区往往有以下特点：
+
+• 较高的贫困率。
+
+• 较多的老年人口，他们更容易患有慢性疾病。
+
+• 更多没有医疗保险的居民。
+
+• 较少的医疗资源。例如，诊所和医院可能距离较远。
+
+• 较高的某些物质滥用率，如吸烟、阿片类药物和甲基苯丙胺滥用。
+
+• 较高的慢性疾病发病率，如高血压和肥胖。
+
+• 更多接触环境危害的机会，比如用于农业的化学品。
+
+这些问题有解决办法。一些例子包括：
+
+• 诊所提供远程医疗服务，为居住在远离专家或难以到达医生办公室的人提供服务。
+
+• 地方公共卫生机构与社区合作推广健康生活方式。他们可以提供健身和运动课程，并开设农贸市场。
+
+• 地方政府增加自行车道和步道，鼓励人们骑车和步行。
+
+• 农村学校可以为学生提供咨询和心理健康服务。
+
+MeSH：农村卫生服务；农村人口；农村卫生
+相关主题：
+  - 远程医疗 (https://medlineplus.gov/telehealth.html)
+
+参考文献：
+  - 为原居安老提供社区支持及独立生活: https://www.ruralhealthinfo.org/topics/community-living
+  - 重症接入医院（CAH）: https://www.ruralhealthinfo.org/topics/critical-access-hospitals
+  - 寻找健康中心: https://findahealthcenter.hrsa.gov/
+  - 美国农村健康：连接医疗服务: https://newsinhealth.nih.gov/2022/03/health-rural-america
+  - 农村社区口腔健康: https://www.ruralhealthinfo.org/topics/oral-health
+  - 农村健康问题: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rural+Health+Services%22%5Bmajr%3Anoexp%5D+OR+%22Rural+Health%22%5Bmajr%3Anoexp%5D+OR+%22Rural+Population%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 农村农业健康与安全: https://www.ruralhealthinfo.org/topics/agricultural-health-and-safety
+  - 农村紧急医疗服务（EMS）与创伤: https://www.ruralhealthinfo.org/topics/emergency-medical-services
+  - 农村健康诊所（RHCs）: https://www.ruralhealthinfo.org/topics/rural-health-clinics
+  - 农村医疗差异: https://www.ruralhealthinfo.org/topics/rural-health-disparities
+  - 农村健康政策: https://www.ruralhealthinfo.org/topics/rural-health-policy
+  - 农村健康促进与疾病预防工具包: https://www.ruralhealthinfo.org/toolkits/health-promotion
+  - 农村地区物质使用与误用: https://www.ruralhealthinfo.org/topics/substance-use
+  - 远程医疗：MedlinePlus 健康主题: https://medlineplus.gov/telehealth.html
+  - 农村地区的暴力与虐待: https://www.ruralhealthinfo.org/topics/violence-and-abuse
+  - 什么是农村？: https://www.nal.usda.gov/rural-development-communities/what-is-rural
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ruralhealthconcerns.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

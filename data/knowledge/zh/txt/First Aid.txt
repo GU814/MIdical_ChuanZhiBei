@@ -1,0 +1,137 @@
+急救
+===
+
+分类：损伤与创伤；安全问题
+概要：事故时有发生！你准备好了吗？了解你需要在急救包中准备什么以及如何在有人受伤时提供帮助
+
+什么是急救？
+
+意外时有发生。有人开始窒息、被蜜蜂蜇伤、扭伤了脚踝，或者在烹饪时被轻微烧伤或割伤。急救是你在专业医疗帮助到达前立即给予的对受伤或突发疾病的护理。了解基本的急救知识以及何时拨打911，可以帮助你保持冷静并迅速行动。
+
+什么时候需要拨打911？
+
+对于可能危及生命的紧急情况，如有人突然倒地、呼吸困难或无反应时，应立即拨打911。在等待帮助的同时，你可能能够挽救生命：
+
+• 心肺复苏（CPR）可以帮助心脏或呼吸停止的人。自动体外除颤器（AED）也可以使用。它通常与CPR一起用于心脏骤停的人。你经常可以在健身房、机场和办公室等公共场所找到它们。
+
+• 背部拍击和腹部冲击（海姆立克急救法）可以帮助窒息的人。
+
+常见的伤害有哪些治疗方法？
+
+考虑参加心肺复苏或急救课程，以掌握在紧急情况下可以使用的实际技能。你还可以学习处理许多常见伤害的方法，包括：
+
+• 切割和擦伤
+
+• 用清水冲洗受伤区域。
+
+• 使用纱布施加坚实的压力来止血。
+
+• 如果血液渗透了纱布，可以在上面再加一层而不是移除第一层，并继续施压。
+
+• 如果在持续10分钟的坚实压力后出血仍未停止，或者伤口较深、张开或由脏物或生锈的物体造成，请寻求医疗护理。
+
+• 中毒
+
+如果有人吞下了危险物品，应拨打中毒控制中心电话1-800-222-1222。他们可以提供帮助，包括是否需要拨打911或前往急诊室。
+
+• 热相关疾病
+
+了解如何识别和应对热相关疾病以及其他常见紧急情况，以防它们变得严重。
+
+基本急救包里应该装些什么？
+
+在家里和车上准备一个急救包是个好主意。急救包种类繁多，大小不一。有些是为特定需求设计的，比如旅行、工作场所或运动，包含的基本用品更多。你可以根据自己的需要自制一个急救包，包括个人物品如紧急联系电话或药品。
+
+一个基本的急救包应包括：
+
+• 粘合创可贴
+
+• 无菌纱布垫
+
+• 粘合胶带
+
+• 消毒湿巾
+
+• 一次性手套
+
+• 剪刀
+
+• 急救指南，以便你知道如何使用每一样物品
+
+定期检查急救包，更换过期的物品。
+
+MeSH：急救
+相关主题：
+  - 动物咬伤 (https://medlineplus.gov/animalbites.html)
+  - 烧伤 (https://medlineplus.gov/burns.html)
+  - 窒息 (https://medlineplus.gov/choking.html)
+  - 心肺复苏术 (https://medlineplus.gov/cpr.html)
+  - 灾难准备与恢复 (https://medlineplus.gov/disasterpreparationandrecovery.html)
+  - 急救医疗服务 (https://medlineplus.gov/emergencymedicalservices.html)
+  - 异物 (https://medlineplus.gov/foreignbodies.html)
+  - 热相关疾病 (https://medlineplus.gov/heatillness.html)
+  - 低体温症 (https://medlineplus.gov/hypothermia.html)
+  - 昆虫叮咬与蜇伤 (https://medlineplus.gov/insectbitesandstings.html)
+  - 休克 (https://medlineplus.gov/shock.html)
+参见：事故
+
+参考文献：
+  - 腹部冲击法: https://medlineplus.gov/ency/article/000047.htm
+  - 美国急诊医师学院: https://www.acep.org/
+  - 美国红十字会: https://www.redcross.org/
+  - 过敏性休克急救: https://www.mayoclinic.org/first-aid/first-aid-anaphylaxis/basics/art-20056608?p=1
+  - 出血: https://medlineplus.gov/ency/article/000045.htm
+  - 呼吸困难急救: https://medlineplus.gov/ency/article/000007.htm
+  - 毛细血管甲床充盈试验: https://medlineplus.gov/ency/article/003394.htm
+  - 心源性休克: https://medlineplus.gov/ency/article/000185.htm
+  - 心肺复苏术（CPR）：急救: https://www.mayoclinic.org/first-aid/first-aid-cpr/basics/art-20056600?p=1
+  - 成人或一岁以上儿童窒息: https://medlineplus.gov/ency/article/000049.htm
+  - 一岁以下婴儿窒息: https://medlineplus.gov/ency/article/000048.htm
+  - 成人或一岁以上儿童无意识窒息: https://medlineplus.gov/ency/article/000051.htm
+  - 窒息急救: https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637?p=1
+  - ClinicalTrials.gov：急救: https://clinicaltrials.gov/search?cond=%22First+Aid%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：休克: https://clinicaltrials.gov/search?cond=%22Shock%22&aggFilters=status:not%20rec
+  - 制作吊带 - 系列: https://medlineplus.gov/ency/presentations/100137_1.htm
+  - 药物中毒急救: https://medlineplus.gov/ency/article/000016.htm
+  - 耳部紧急情况: https://medlineplus.gov/ency/article/000052.htm
+  - 2023年儿童火灾和烧伤伤害: https://www.mayoclinic.org/first-aid/first-aid-electrical-burns/basics/art-20056687?p=1
+  - ER101: https://www.emergencyphysicians.org/article/er101/er-101
+  - 急救与安全: https://kidshealth.org/en/parents/firstaid-safe/
+  - 急救箱: https://medlineplus.gov/ency/article/001958.htm
+  - 急救提示: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/first-aid-tips
+  - 急救箱：可救命的标准配备: https://www.mayoclinic.org/first-aid/first-aid-kits/basics/art-20056673?p=1
+  - 鱼钩取出: https://medlineplus.gov/ency/article/000055.htm
+  - 鼻腔异物：急救处理: https://www.mayoclinic.org/first-aid/first-aid/basics/art-20056610?p=1
+  - 皮肤异物：急救处理: https://www.mayoclinic.org/first-aid/first-aid/basics/art-20056604?p=1
+  - 冻伤：急救处理: https://www.mayoclinic.org/first-aid/first-aid-frostbite/basics/art-20056653?p=1
+  - 手部夹板 - 系列: https://medlineplus.gov/ency/presentations/100142_1.htm
+  - 头部创伤：急救处理: https://www.mayoclinic.org/first-aid/first-aid-head-trauma/basics/art-20056626?p=1
+  - 心肌梗死：急救处理: https://www.mayoclinic.org/first-aid/first-aid-heart-attack/basics/art-20056679?p=1
+  - 中暑与热射病: https://familydoctor.org/condition/heat-exhaustion-and-heat-stroke/
+  - 徒步旅行急救箱：内容与清单: https://www.redcross.org/take-a-class/resources/articles/hiking-first-aid-kit-checklist
+  - 如何处理医疗紧急情况（给孩子的指南）: https://kidshealth.org/en/kids/emergency.html
+  - 如何制作吊带: https://medlineplus.gov/ency/article/000017.htm
+  - 如何制作夹板: https://medlineplus.gov/ency/article/000040.htm
+  - 低血容量性休克: https://medlineplus.gov/ency/article/000167.htm
+  - 知道何时前往急诊室: https://www.emergencyphysicians.org/article/know-when-to-go/know-when-to-go-overview
+  - 擦伤 - 液体敷料: https://medlineplus.gov/ency/patientinstructions/000497.htm
+  - 鼻出血: https://familydoctor.org/condition/nosebleeds/
+  - 中毒急救: https://medlineplus.gov/ency/article/007579.htm
+  - 急救处理: https://pubmed.ncbi.nlm.nih.gov/?term=%22First+Aid%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 红十字会移动应用程序: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/mobile-apps.html
+  - 擦伤: https://medlineplus.gov/ency/article/007212.htm
+  - 癫痫发作（给家长）: https://kidshealth.org/en/parents/seizure.html
+  - 休克: https://medlineplus.gov/ency/article/000039.htm
+  - 休克：急救处理: https://www.mayoclinic.org/first-aid/first-aid-shock/basics/art-20056620?p=1
+  - 木刺取出: https://medlineplus.gov/ency/article/002137.htm
+  - 教会孩子如何拨打911: https://kidshealth.org/en/parents/911.html
+  - 牙齿损伤：急救处理（给家长）: https://kidshealth.org/en/parents/tooth-sheet.html
+  - 昏迷 - 急救处理: https://medlineplus.gov/ency/article/000022.htm
+  - 昏迷，急救处理: https://skinsight.com/skin-conditions/first-aid-unconsciousness/?Imiw9cApl=1
+  - 我的急救包里需要什么？: https://familydoctor.org/what-do-i-need-in-my-first-aid-kit/
+  - 紧急情况须知（给家长）: https://kidshealth.org/en/parents/healthin.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/firstaid.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

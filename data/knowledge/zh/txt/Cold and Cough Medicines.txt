@@ -1,0 +1,85 @@
+感冒和咳嗽药物
+=======
+
+分类：药物治疗
+概要：市面上有许多不同种类的感冒和咳嗽药物，它们的作用各不相同。了解不同的治疗方法及其使用时机
+
+感冒和咳嗽药是什么？
+
+感冒和咳嗽药可以帮助缓解普通感冒的症状。感冒的症状可能包括咽喉痛、鼻塞或流鼻涕、打喷嚏和咳嗽。
+
+通常不需要治疗感冒或由感冒引起的咳嗽。感冒无法治愈，抗生素也不会帮助你恢复。但有时症状可能会让你难以入睡或感到非常不适。在这种情况下，感冒和咳嗽药有时会有所帮助。
+
+感冒和咳嗽药有哪些不同种类？
+
+感冒和咳嗽药有很多种类，它们的作用各不相同：
+
+• 鼻腔去充血剂 - 解除鼻塞
+
+• 咳嗽抑制剂 - 抑制咳嗽
+
+• 祛痰剂 - 软化肺部的黏液，使你更容易咳出
+
+• 抗组胺药 - 停止流鼻涕和打喷嚏
+
+• 止痛药 - 缓解发热、头痛和其他轻微疼痛
+
+服用感冒和咳嗽药需要注意什么？
+
+在服用这些药物之前，请仔细阅读说明书并遵循指示。许多感冒和咳嗽药含有相同的活性成分。例如，其中一些可能包括止痛药。如果你同时服用这些药物和单独的止痛药，可能会摄入过量的止痛药。
+
+不要给两岁以下的儿童或给儿童服用阿司匹林。
+
+还有其他什么方法可以缓解感冒或咳嗽？
+
+如果你决定不想服用感冒和咳嗽药，还有其他方法可以感觉好些：
+
+• 多喝水
+
+• 充分休息
+
+• 使用加湿器
+
+• 使用生理盐水鼻滴或喷雾
+
+• 使用吸鼻器吸鼻，这对一岁以下的儿童非常有帮助
+
+疾病控制与预防中心（CDC）
+
+MeSH：喘息剂；复方感冒、流感和过敏药物；鼻用去充血剂；止咳药；组胺拮抗剂
+相关主题：
+  - 普通感冒 (https://medlineplus.gov/commoncold.html)
+  - 咳嗽 (https://medlineplus.gov/cough.html)
+参见：止咳药
+
+参考文献：
+  - 5条提示：流感和感冒的天然产品—科学怎么说？: https://www.nccih.nih.gov/health/tips/tips-natural-products-for-the-flu-and-colds-what-does-the-science-say
+  - 对乙酰氨基酚水平: https://medlineplus.gov/lab-tests/acetaminophen-level/
+  - 布洛芬伪麻片过量: https://medlineplus.gov/ency/article/002601.htm
+  - ClinicalTrials.gov: 感冒药和补充剂: https://clinicaltrials.gov/search?cond=%22Common+Cold%22&intr=Drug+OR+%22Dietary+Supplement%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 咳嗽药和补充剂: https://clinicaltrials.gov/search?cond=Cough&intr=%22Antitussive+Agents%22+OR+Expectorants+OR+%22Dietary+Supplement%22&aggFilters=status:not%20rec
+  - 感冒药物与儿童: https://medlineplus.gov/ency/patientinstructions/000942.htm
+  - 感冒疗法：什么有效，什么无效，什么不会有害: https://www.mayoclinic.org/diseases-conditions/common-cold/in-depth/cold-remedies/art-20046403?p=1
+  - 重感灵片过量: https://medlineplus.gov/ency/article/002616.htm
+  - 咳嗽和感冒药物滥用（为家长）: https://kidshealth.org/en/parents/cough-cold-medicine-abuse.html
+  - 镇咳药：了解你的非处方药选择: https://familydoctor.org/cough-medicine-understanding-your-otc-options/
+  - 咳嗽和感冒：药物治疗还是家庭疗法？: https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx
+  - 缩窄剂：非处方药缓解充血: https://familydoctor.org/decongestants-otc-relief-for-congestion/
+  - 右美沙芬过量: https://medlineplus.gov/ency/article/002628.htm
+  - 东莨菪碱过量: https://medlineplus.gov/ency/article/002634.htm
+  - 异丙嗪过量: https://medlineplus.gov/ency/article/002636.htm
+  - 不要滥用对乙酰氨基酚: https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen
+  - 银杏叶: https://www.nccih.nih.gov/health/echinacea
+  - 银杏叶：我需要了解什么？: https://familydoctor.org/echinacea-what-should-i-know-about-it/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 高血压与感冒药物：哪些安全？: https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/expert-answers/high-blood-pressure/faq-20058281?p=1
+  - 氯苯那敏过量: https://medlineplus.gov/ency/article/002654.htm
+  - 盐酸苯海拉明过量: https://medlineplus.gov/ency/article/002529.htm
+  - 感冒和咳嗽药物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Expectorants%22%5Bmajr%3Anoexp%5D+OR+%22Multi-Ingredient+Cold%2C+Flu%2C+and+Allergy+Medications%22%5Bmajr%3Anoexp%5D+OR+%22Nasal+Decongestants%22%5Bmajr%3Anoexp%5D+OR+%22Antitussive+Agents%22%5Bmajr%3Anoexp%5D+OR+%22Histamine+Antagonists%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 给孩子服用咳嗽和感冒药是否合适？: https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds
+  - 锌治疗感冒：最终结论？: https://www.mayoclinic.org/diseases-conditions/common-cold/expert-answers/zinc-for-colds/faq-20057769?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/coldandcoughmedicines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

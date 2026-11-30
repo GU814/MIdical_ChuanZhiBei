@@ -1,0 +1,102 @@
+单核细胞增多症
+=======
+
+又称：淋巴腺热；接吻病；单核细胞增多症
+分类：感染；免疫系统
+概要：感染性单核细胞增多症（mono），或“接吻病”，是一种病毒感染。通常由Epstein-Barr病毒（EBV）引起，该病毒可通过唾液传播
+
+传染性单核细胞增多症（mono）是什么？
+
+传染性单核细胞增多症（mono）是由病毒引起的疾病。最常见的原因是Epstein-Barr病毒（EBV）。mono具有传染性，这意味着它可以人传人。这种疾病在青少年和年轻成人中较为常见，尤其是大学生。
+
+传染性单核细胞增多症（mono）的病因是什么？
+
+mono可以由多种不同的病毒引起。但最常见的原因是Epstein-Barr病毒（EBV）。EBV遍布全球。大多数人一生中都会感染EBV，但只有部分人会出现mono的症状。EBV感染通常发生在儿童时期或年轻成人时期。儿童的EBV感染通常不会引起症状。即使有症状，也很难区分mono和其他常见的儿童疾病如流感的症状。青少年和年轻成人感染EBV后更容易出现典型的mono症状。
+
+引起mono的EBV以及其他病毒通常通过体液传播，尤其是唾液。这意味着你可以通过接吻感染它。因此，mono有时被称为“接吻病”。但你也可以通过与患有mono的人共享食物、饮料、叉子、勺子或润唇膏而感染这些病毒。其他较少见的感染途径包括输血、器官移植以及性接触中的血液和精液。
+
+传染性单核细胞增多症（mono）的症状有哪些？
+
+mono的症状通常在感染后四到六周开始出现。但在年幼的孩子中，症状可能提前出现。这些症状往往逐渐发展，并不一定同时出现，包括：
+
+• 极度疲乏
+
+• 发热
+
+• 喉咙痛
+
+• 头痛和身体疼痛
+
+• 颈部和腋下淋巴结肿大
+
+• 皮疹
+
+• 肝脏或脾脏肿大（这些症状较为少见）
+
+大多数人会在两到四周内好转。然而，有些人可能会感到疲劳数周甚至更长时间。偶尔，症状可以持续六个月或更久。
+
+传染性单核细胞增多症（mono）如何诊断？
+
+你的医疗保健提供者可能会根据你的症状和体格检查来诊断单核细胞增多症。体检将包括检查淋巴结、扁桃体、肝脏或脾脏是否肿大。在某些情况下，提供者还可能要求进行单核细胞增多症检测以确认诊断。
+
+传染性单核细胞增多症（单核细胞增多症）的治疗方法有哪些？
+
+• 多喝水以避免脱水。
+
+• 充分休息。
+
+• 服用非处方药缓解疼痛和发热。但不要给儿童或青少年服用阿司匹林，因为这可能会导致瑞氏综合征。这种综合征是一种罕见且严重的疾病，可能会影响大脑和肝脏。
+
+如果你的症状严重，提供者可能会根据你的身体哪些器官受到影响来建议额外的治疗方法。
+
+抗生素不能治疗病毒感染，所以对单核细胞增多症没有帮助。有些人确实会同时感染细菌性咽喉炎等细菌感染。在这种情况下，你可能需要服用抗生素来治疗细菌感染。但你不应该服用青霉素类抗生素如氨苄西林或阿莫西林，因为这些抗生素可能会引起有单核细胞增多症的人出现皮疹。
+
+单核细胞增多症可能导致脾脏肿大，这可能会破裂并引发医疗紧急情况。为了保护脾脏，提供者建议在完全恢复（大约一个月）之前避免剧烈运动和接触性运动。
+
+传染性单核细胞增多症（单核细胞增多症）可以预防吗？
+
+目前没有针对单核细胞增多症的疫苗。为了降低感染或传播单核细胞增多症的风险：
+
+• 不要与任何人共用餐食、饮料、叉子、勺子或润唇膏，特别是如果你或对方有单核细胞增多症。
+
+• 如果你或对方有单核细胞增多症，不要接吻。
+
+• 经常用肥皂和水洗手。
+
+疾病控制与预防中心（CDC）
+
+MeSH：单核细胞增多症
+参见：EBV 感染；埃博拉病毒病感染；淋巴结热；单核细胞增多症
+
+参考文献：
+  - 乙型疱疹病毒（EBV）简介: https://www.cdc.gov/epstein-barr/about/
+  - 传染性单核细胞增多症（单核病）简介: https://www.cdc.gov/epstein-barr/about/mononucleosis.html
+  - 平滑肌抗体: https://medlineplus.gov/ency/article/003531.htm
+  - Antibody Serology Tests: 抗体血清学检测: https://medlineplus.gov/lab-tests/antibody-serology-tests/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：乙型疱疹病毒感染: https://clinicaltrials.gov/search?cond=%22Epstein-Barr+Virus+Infections%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：传染性单核细胞增多症: https://clinicaltrials.gov/search?cond=%22Infectious+Mononucleosis%22&aggFilters=status:not%20rec
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - 埃博拉病毒抗体检测: https://medlineplus.gov/ency/article/003513.htm
+  - 淋巴瘤是如何传播的？: https://kidshealth.org/en/teens/expert-mono.html
+  - 淋巴瘤传染多久？: https://kidshealth.org/en/teens/mono-long.html
+  - 乳酸脱氢酶同工酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-isoenzymes-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/
+  - 乳酸脱氢酶检测: https://medlineplus.gov/ency/article/003471.htm
+  - 血液乳酸脱氢酶同工酶检测: https://medlineplus.gov/ency/article/003499.htm
+  - 单核细胞增多症: https://medlineplus.gov/ency/article/000591.htm
+  - 单核细胞增多症: https://familydoctor.org/condition/mononucleosis/
+  - 单核细胞增多症（单核细胞增多症）（给父母）: https://kidshealth.org/en/parents/mono.html
+  - 单核细胞增多症（单核细胞增多症）检查: https://medlineplus.gov/lab-tests/mononucleosis-mono-tests/
+  - 单核细胞增多症斑点试验: https://medlineplus.gov/ency/article/003454.htm
+  - 单核细胞增多症：是否会复发？: https://www.mayoclinic.org/diseases-conditions/mononucleosis/expert-answers/mononucleosis/faq-20058564?p=1
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 单核细胞增多症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infectious+Mononucleosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 量化散射比浊试验: https://medlineplus.gov/ency/article/003545.htm
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - X连锁淋巴增生综合征（XLP）: https://www.niaid.nih.gov/diseases-conditions/x-linked-lymphoproliferative
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infectiousmononucleosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,42 @@
+安全
+===
+
+又称：事故预防
+分类：安全问题
+概要：你无法从生活中消除所有安全隐患，但可以减少它们。了解如何避免许多主要的安全隐患并为紧急情况做好准备
+
+你无法消除生活中的所有安全隐患，但可以减少它们。为了避开许多主要的危险并做好应急准备：
+
+• 电话旁保留紧急联系电话
+
+• 准备家庭急救包
+
+• 制定家庭应急计划
+
+• 安装并维护烟雾报警器和一氧化碳探测器
+
+• 枪支未上膛且上锁存放。弹药单独锁好。
+
+• 使用工具或设备时要仔细遵循说明书
+
+儿童，尤其是幼儿，特别容易受到伤害。监督是最好的保护方式。对房屋进行儿童安全防护也能有所帮助。
+
+MeSH：安全
+参见：事故预防
+
+参考文献：
+  - 美国红十字会: https://www.redcross.org/
+  - 儿童安全：梅林戴尔健康主题: https://medlineplus.gov/childsafety.html
+  - 预防犯罪和提高个人及社区安全的提示: https://www.ncpc.org/resources/home-neighborhood-safety/
+  - 家中枪支：让孩子安全的方法: https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Handguns-in-the-Home.aspx
+  - 行人安全: https://www.nhtsa.gov/road-safety/pedestrian-safety
+  - 消费者杀虫剂安全与防治: https://www.epa.gov/safepestcontrol/home-safe-home
+  - 预防电器、加热和冷却系统造成的伤害: https://kidshealth.org/en/parents/safety-electric.html
+  - 消费产品安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Safety%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 老年消费者安全：家庭安全检查清单: https://www.cpsc.gov/s3fs-public/701.pdf
+  - 宅家安全: https://medlineplus.gov/ency/patientinstructions/000924.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/safety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

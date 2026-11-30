@@ -1,0 +1,90 @@
+出血性疾病
+=====
+
+又称：凝血障碍
+分类：血液、心脏与循环
+概要：在出血障碍中，血液凝固存在问题。可能难以止血。了解出血障碍及其治疗方法
+
+通常，当你受伤时，身体会形成血栓以止血。为了血液能够凝固，身体需要称为血小板的细胞和称为凝血因子的蛋白质。如果你有出血性疾病，可能是血小板或凝血因子不足，或者它们的功能不正常。
+
+出血性疾病可能是其他疾病的结果，比如严重的肝病或维生素K缺乏。它们也可能遗传而来。血友病是一种遗传性出血性疾病。出血性疾病还可能是抗凝药等药物的副作用。
+
+各种血液检查可以检测出血性疾病。你还会接受体格检查和病史询问。治疗方法取决于病因，可能包括药物治疗、输血、输注血小板或凝血因子。
+
+MeSH：血液凝固障碍
+相关主题：
+  - 出血 (https://medlineplus.gov/bleeding.html)
+  - 血液 (https://medlineplus.gov/blood.html)
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+  - 抗凝药 (https://medlineplus.gov/bloodthinners.html)
+  - 血友病 (https://medlineplus.gov/hemophilia.html)
+参见：血液凝固障碍
+
+参考文献：
+  - 维生素 K 缺乏性出血简介: https://www.cdc.gov/vitamin-k-deficiency/about/
+  - 巴尔纳德-苏利耶综合征：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/bernard-soulier-syndrome
+  - 出血障碍: https://medlineplus.gov/ency/article/001304.htm
+  - 出血性疾病: https://womenshealth.gov/a-z-topics/bleeding-disorders
+  - 皮肤内出血: https://medlineplus.gov/ency/article/003235.htm
+  - 出血时间: https://medlineplus.gov/ency/article/003656.htm
+  - 凝血功能: https://medlineplus.gov/ency/anatomyvideos/000011.htm
+  - 血小板活化因子活性检测: https://kidshealth.org/en/parents/test-factor8.html
+  - 凝血酶原时间检测: https://kidshealth.org/en/parents/test-pt.html
+  - 抗凝药物：梅林PLUS健康主题: https://medlineplus.gov/bloodthinners.html
+  - 输血（针对青少年）: https://kidshealth.org/en/teens/transfusions.html
+  - 瘀青与出血: https://www.merckmanuals.com/home/blood-disorders/blood-clotting-process/bruising-and-bleeding
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 血液凝固障碍临床试验：ClinicalTrials.gov: https://clinicaltrials.gov/search?cond=%22Blood+Coagulation+Disorders%22&aggFilters=status:not%20rec
+  - 凝血因子检测: https://medlineplus.gov/lab-tests/coagulation-factor-tests/
+  - 完全纤溶酶原激活剂抑制剂1缺乏症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/complete-plasminogen-activator-inhibitor-1-deficiency
+  - 先天性纤维蛋白原缺乏症: https://medlineplus.gov/ency/article/001313.htm
+  - D-二聚体试验: https://medlineplus.gov/lab-tests/d-dimer-test/
+  - 弥散性血管内凝血（DIC）: https://medlineplus.gov/ency/article/000573.htm
+  - 弥散性血管内凝血（DIC）: https://www.nhlbi.nih.gov/health/disseminated-intravascular-coagulation
+  - 因子II（凝血酶原）测定: https://medlineplus.gov/ency/article/003674.htm
+  - 因子V测定: https://medlineplus.gov/ency/article/003675.htm
+  - 因子V缺乏症: https://medlineplus.gov/ency/article/000550.htm
+  - 因子V缺乏症：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/factor-v-deficiency
+  - 因子VII测定: https://medlineplus.gov/ency/article/003676.htm
+  - 因子VII缺乏症: https://medlineplus.gov/ency/article/000548.htm
+  - 因子 VII 缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/factor-vii-deficiency
+  - 因子 X 检测: https://medlineplus.gov/ency/article/003680.htm
+  - 因子 X 缺陷: https://medlineplus.gov/ency/article/000553.htm
+  - 因子 X 缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/factor-x-deficiency
+  - 因子 XI 缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/factor-xi-deficiency
+  - 因子 XII（哈马因子）缺陷: https://medlineplus.gov/ency/article/000545.htm
+  - 因子 XII 检测: https://medlineplus.gov/ency/article/003681.htm
+  - 因子 XIII 缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/factor-xiii-deficiency
+  - 纤维蛋白降解产物血液检测: https://medlineplus.gov/ency/article/003655.htm
+  - 纤维蛋白原血液检测: https://medlineplus.gov/ency/article/003650.htm
+  - 凝血酶原激活 - 原发性或继发性: https://medlineplus.gov/ency/article/000577.htm
+  - 纤维肽A血液检测: https://medlineplus.gov/ency/article/003373.htm
+  - 寻找血液科医生: https://www.hematology.org/education/patients/find-a-hematologist
+  - 糖蛋白 VI 缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/glycoprotein-vi-deficiency
+  - 血红蛋白尿检测: https://medlineplus.gov/ency/article/003363.htm
+  - 遗传性出血性毛细血管扩张症: https://medlineplus.gov/ency/article/000837.htm
+  - MPV 血液检测: https://medlineplus.gov/lab-tests/mpv-blood-test/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 部分活化部分凝血活酶时间（PTT）: https://medlineplus.gov/ency/article/003653.htm
+  - 前钙蛋白酶缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/prekallikrein-deficiency
+  - 血清蛋白质电泳: https://medlineplus.gov/ency/article/003540.htm
+  - 凝血酶原缺陷: https://medlineplus.gov/ency/article/000549.htm
+  - 凝血酶原缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/prothrombin-deficiency
+  - 凝血酶原时间（PT）: https://medlineplus.gov/ency/article/003652.htm
+  - 凝血酶原时间试验和 INR（PT/INR）: https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/
+  - 出血障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Blood+Coagulation+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罕见凝血因子缺陷: https://elearning.wfh.org/elearning-centres/rare-clotting-factor-deficiencies/
+  - 女性出血障碍的临床表现: https://www.cdc.gov/female-blood-disorders/signs-symptoms/
+  - 斯特姆罗肯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/stormorken-syndrome
+  - 血小板减少-缺如放射骨发育不良综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/thrombocytopenia-absent-radius-syndrome
+  - 血液疾病治疗: https://www.nhlbi.nih.gov/health/blood-bone-marrow-treatments
+  - 新生儿维生素 K 缺乏出血: https://medlineplus.gov/ency/article/007320.htm
+  - 什么是出血障碍: https://www.nhlbi.nih.gov/health/bleeding-disorders
+  - 什么是凝血障碍？: https://www.nhlbi.nih.gov/health/clotting-disorders
+  - 如何献血: https://www.aabb.org/for-donors-patients/give-blood
+  - Wiskott-Aldrich 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/wiskott-aldrich-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bleedingdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

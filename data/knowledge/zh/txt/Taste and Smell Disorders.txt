@@ -1,0 +1,55 @@
+味觉和嗅觉障碍
+=======
+
+分类：老年人；耳鼻喉；口腔与牙齿
+概要：味觉和嗅觉障碍可能由感冒、头部受伤等多种原因引起。某些药物也可能影响味觉和嗅觉
+
+我们的味觉和嗅觉给我们带来极大的愉悦。味觉帮助我们享受食物和饮料。嗅觉让我们能够感受玫瑰或咖啡的香气。味觉和嗅觉还能保护我们，让我们知道食物是否变质或是否有气体泄漏。它们促使我们进食，确保我们获得所需的营养。
+
+患有味觉障碍的人可能会尝到不存在的味道，或者无法分辨味道的不同，甚至完全丧失味觉。患有嗅觉障碍的人可能会失去嗅觉，或者闻到不同的气味。他们曾经喜欢的气味现在可能闻起来很糟糕。
+
+许多疾病和伤害都可能导致味觉和嗅觉障碍，包括感冒和头部受伤。某些药物也可能影响味觉和嗅觉。大多数人随着年龄增长会逐渐丧失部分味觉和嗅觉能力。治疗方法因问题及其原因而异。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：味觉障碍；味觉感知；嗅觉障碍
+相关主题：
+  - 口腔疾病 (https://medlineplus.gov/mouthdisorders.html)
+  - 鼻部损伤和疾病 (https://medlineplus.gov/noseinjuriesanddisorders.html)
+参见：嗅觉丧失；嗅觉缺失；嗅觉异常；嗅觉障碍
+
+参考文献：
+  - 感觉随年龄变化: https://medlineplus.gov/ency/article/004013.htm
+  - 克利夫兰医学中心: https://www.american-rhinologic.org/
+  - Bosma 无鼻小眼畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bosma-arhinia-microphthalmia-syndrome
+  - ClinicalTrials.gov：味觉异常: https://clinicaltrials.gov/search?cond=%22Dysgeusia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：嗅觉障碍: https://clinicaltrials.gov/search?cond=%22Olfaction+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：味觉障碍: https://clinicaltrials.gov/search?cond=%22Taste+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：味觉感知: https://clinicaltrials.gov/search?cond=%22Taste+Perception%22&aggFilters=status:not%20rec
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 术语表: https://www.nidcd.nih.gov/glossary
+  - 我们是如何品尝的……以及为何会出错？: https://magazine.medlineplus.gov/article/how-do-we-tasteand-why-does-it-go-wrong
+  - 随着年龄增长嗅觉和味觉的变化: https://www.nia.nih.gov/health/teeth-and-mouth/how-smell-and-taste-change-you-age
+  - 卡兰姆综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/kallmann-syndrome
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 嗅觉和味觉障碍概述: https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/overview-of-smell-and-taste-disorders
+  - 味觉与味觉障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Taste+Disorders%22%5Bmajr%3Anoexp%5D+OR+%22Olfaction+Disorders%22%5Bmajr%3Anoexp%5D+OR+%22Taste+Perception%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于味觉和嗅觉的快速统计数据: https://www.nidcd.nih.gov/health/statistics/quick-statistics-taste-smell
+  - 瑞斯曼病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/refsum-disease
+  - 鼻窦 MRI 扫描: https://medlineplus.gov/ency/article/007356.htm
+  - 嗅觉减退: https://medlineplus.gov/ency/article/003052.htm
+  - 嗅觉和味觉障碍: https://www.hopkinsmedicine.org/health/conditions-and-diseases/smell-and-taste-disorders
+  - 嗅觉障碍: https://www.nidcd.nih.gov/health/smell-disorders
+  - 闻到: https://medlineplus.gov/ency/anatomyvideos/000145.htm
+  - 味觉 - 减退: https://medlineplus.gov/ency/article/003050.htm
+  - 味觉障碍: https://www.nidcr.nih.gov/health-info/taste-disorders
+  - 味觉障碍: https://www.nidcd.nih.gov/health/taste-disorders
+  - 品尝: https://medlineplus.gov/ency/anatomyvideos/000148.htm
+  - 什么是味蕾？: https://kidshealth.org/en/kids/taste-buds.html
+  - 你的鼻子: https://kidshealth.org/en/kids/nose.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tasteandsmelldisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

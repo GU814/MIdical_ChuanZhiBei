@@ -1,0 +1,70 @@
+清洁、消毒与杀菌
+========
+
+分类：感染；安全问题
+概要：为了防止通过表面和物体感染病菌，经常洗手很重要。定期清洁和消毒表面和物体也很重要。了解清洁、消毒和杀菌的区别
+
+病原体存在于哪里？
+
+病原体是日常生活的一部分。其中一些是有益的，但另一些是有害的，会引发疾病。它们无处不在——在我们的空气中、土壤中和水中。它们存在于皮肤上和体内。病原体也存在于我们触摸到的表面和物体上。
+
+有时这些病原体会传播给你并让你生病。例如，电视遥控器上可能有病原体。如果你触摸了遥控器然后揉眼睛或鼻子或用手吃东西，就可能会被感染。
+
+如何避免从表面和物体上获取病原体？
+
+为了避免通过表面和物体上的病原体被感染，经常洗手非常重要。但你不可能每次接触东西后都洗手。因此，定期清洁和消毒表面和物体也很重要。
+
+清洁、消毒和杀菌有什么区别？
+
+有些人认为消毒与清洁或消毒是一样的。但实际上它们是不同的：
+
+• 清洁是从表面上去除污垢、灰尘、碎屑和病原体。当你清洁时，你可能会使用肥皂（或洗涤剂）和水来物理地清洁表面和物体。这不一定能杀死病原体。但因为你去除了部分病原体，传播感染的风险就降低了。
+
+• 消毒是使用化学物质（消毒剂）杀死表面和物体上的病原体。常见的消毒剂有漂白剂和酒精溶液。你通常需要让消毒剂在表面上停留一段时间才能杀死病原体。消毒不一定能清洁脏表面或去除病原体。
+
+• 消毒可以通过清洁、消毒或两者兼而有之的方式进行。消毒意味着降低细菌的数量至安全水平。所谓安全水平取决于公共卫生标准或工作场所、学校等的要求。例如，餐馆和其他准备食物的设施有消毒程序。你如何进行消毒会根据你的需求有所不同。你可能需要用拖把、化学物质和水拖地，或者用洗碗机消毒餐具，或者使用抗菌湿巾擦拭电视遥控器。
+
+如果你同时清洁和消毒表面或物体，可以进一步降低传播感染的风险。市面上有既清洁又消毒的产品。
+
+我需要清洁和消毒哪些表面和物体？
+
+为了防止感染的传播，你应该定期清洁和消毒经常触摸的表面和物体。例如，在家里，这包括台面、门把手、水龙头和马桶盖、开关以及遥控器和玩具。
+
+如何安全地清洁和消毒？
+
+使用清洁和消毒产品时要注意安全：
+
+• 将它们存放在原包装中。始终遵循说明书上的指示并注意标签上的警告。
+
+• 除非标签上说明可以混合，否则不要将清洁剂和消毒剂混合使用。某些产品的组合（如氯漂白剂和氨清洁剂）可能会造成严重伤害甚至死亡。
+
+• 查看标签以确定是否需要戴手套保护手部以及/或佩戴眼部防护
+
+• 如果吞咽、吸入或接触皮肤，请按照说明书上的指示操作或寻求医疗帮助
+
+• 将它们放在儿童触及不到的地方
+
+MeSH：灭菌
+相关主题：
+  - 新型冠状病毒感染（COVID-19） (https://medlineplus.gov/covid19coronavirusdisease2019.html)
+  - 病原体与卫生 (https://medlineplus.gov/germsandhygiene.html)
+  - 家庭用品 (https://medlineplus.gov/householdproducts.html)
+  - 感染控制 (https://medlineplus.gov/infectioncontrol.html)
+
+参考文献：
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 清洁剂、消毒剂和杀菌剂: https://www.healthychildren.org/English/health-issues/conditions/prevention/Pages/Cleaners-Sanitizers-Disinfectants.aspx
+  - 清洁用品和设备: https://medlineplus.gov/ency/patientinstructions/000443.htm
+  - 预防病菌传播的清洁: https://medlineplus.gov/ency/patientinstructions/000454.htm
+  - 家用清洁剂DIY基础配方: https://www.turi.org/household-solutions/
+  - 环境保护署: https://www.epa.gov/
+  - 如何安全使用漂白剂清洁和消毒: https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html
+  - 如何消毒您的手机和其他设备: https://www.fcc.gov/consumers/guides/how-sanitize-your-phone-and-other-devices
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 消毒、杀菌和清洁表面的产品有何不同？: https://www.epa.gov/coronavirus-and-disinfectants/whats-difference-between-products-disinfect-sanitize-and-clean
+  - 何时以及如何清洁和消毒您的家庭: https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cleaningdisinfectingandsanitizing.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

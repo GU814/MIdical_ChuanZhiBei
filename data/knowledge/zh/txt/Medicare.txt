@@ -1,0 +1,49 @@
+Medicare（美国老年医保）
+================
+
+分类：老年人；卫生体系
+概要：医疗保险是美国政府为65岁及以上人群提供的健康保险计划。医疗保险有四个部分（A、B、C 和 D）。了解更多
+
+Medicare是美国政府为65岁及以上人群提供的健康保险计划。一些未满65岁的人员也可以获得Medicare，包括残疾人士、永久性肾衰竭患者或肌萎缩侧索硬化症患者。
+
+Medicare帮助支付医疗费用，但不涵盖所有医疗开支或大部分长期护理费用。该计划分为四个部分：
+
+• 部分A是住院保险
+
+• 部分B帮助支付部分A未涵盖的医疗服务费用
+
+• 部分C称为Medicare Advantage。如果你拥有部分A和部分B，可以选择此选项，通过提供组织（如HMO）获得所有医疗服务。
+
+• 部分D是处方药保险。它帮助支付某些药物的费用。
+
+MeSH：联邦医疗保险 D 部分；Medicare（美国老年医保）
+相关主题：
+  - 经济援助 (https://medlineplus.gov/financialassistance.html)
+  - 健康保险 (https://medlineplus.gov/healthinsurance.html)
+参见：保险
+
+参考文献：
+  - 中央医疗保险与医疗补助服务中心: https://www.cms.gov/
+  - 医疗保险索赔、申诉和投诉: https://www.medicare.gov/providers-services/claims-appeals-complaints
+  - 药物计划规则: https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover/plan-rules
+  - 持续性医疗设备（DME）覆盖范围: https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage
+  - 资格与保费计算器: https://www.medicare.gov/eligibilitypremiumcalc
+  - 医疗保险与其他保险如何结合: https://www.medicare.gov/health-drug-plans/coordination
+  - 医疗保险下的药品费用是多少: https://www.medicare.gov/health-drug-plans/part-d/basics/costs
+  - 住院医疗服务: https://www.medicare.gov/coverage/inpatient-hospital-care
+  - Medicare（美国老年医保）: https://www.ssa.gov/pubs/EN-05-10043.pdf
+  - 医疗保险.gov: https://www.medicare.gov/
+  - 医疗保险：查找和比较附近的医疗服务提供者: https://www.medicare.gov/care-compare/
+  - 如何联系医疗保险: https://www.medicare.gov/talk-to-someone
+  - 医疗保险的组成部分: https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare
+  - 预防性就诊和年度健康检查: https://www.medicare.gov/coverage/welcome-to-medicare-preventive-visit
+  - Medicare（美国老年医保）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Medicare%22%5Bmajr%3Anoexp%5D+OR+%22Medicare+Part+D%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 了解医疗保险: https://medlineplus.gov/ency/patientinstructions/000945.htm
+  - 原则医疗保险涵盖内容: https://www.medicare.gov/providers-services/original-medicare
+  - 医疗保险药品覆盖（部分D）: https://www.medicare.gov/health-drug-plans/part-d
+  - 您的医疗保险：高压氧治疗（HBO）: https://www.medicare.gov/coverage/hyperbaric-oxygen-therapy
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/medicare.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

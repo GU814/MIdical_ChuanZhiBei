@@ -1,0 +1,128 @@
+妊娠感染
+====
+
+分类：感染；妊娠与生殖；女性生殖系统
+概要：如果孕妇感染，可能会对你和胎儿造成危险。了解避免感染的建议及治疗选项
+
+感染如何影响你的妊娠？
+
+怀孕期间，一些常见的感染如普通感冒或皮肤感染通常不会引起严重问题。但像流感这样的某些感染，在怀孕期间可能会更严重。其他一些感染则可能对你、胎儿或两者都有害。
+
+怀孕期间某些感染可能会导致或引起胎儿的并发症或健康问题，例如：
+
+• 早产
+
+• 低出生体重
+
+• 严重疾病
+
+• 出生缺陷
+
+• 终身残疾，如听力损失或学习障碍
+
+哪些感染在怀孕期间可能有害？
+
+一些可能在怀孕期间造成危害的感染包括：
+
+• 细菌性阴道病（BV）
+
+• B群链球菌（GBS）
+
+• 巨细胞病毒
+
+• 肝炎
+
+• 性传播感染（STIs）
+
+• 弓形虫病
+
+• 泌尿道感染
+
+• 念珠菌感染
+
+• 寨卡病毒
+
+怀孕期间感染的症状有哪些？
+
+有时，怀孕期间很难分辨什么是正常的。不同感染的症状可能有所不同。与医护人员讨论需要关注的症状，并保持健康。但如果有什么让你担心的地方，请向医护人员报告以尽早发现并治疗感染。
+
+怀孕期间感染的治疗方法是什么？
+
+如果你在怀孕期间确实感染了，应联系医护人员咨询最安全的治疗方法。并非所有药物在怀孕期间都是安全的。
+
+怀孕期间可以预防感染吗？
+
+照顾好自己并定期接受孕期检查可能有助于早期发现和治疗感染。
+
+为了降低某些感染的风险或预防其他感染：
+
+• 不要食用生或未煮熟的肉。
+
+• 不要与他人共用餐食或饮料。
+
+• 经常洗手。
+
+• 不要清理猫砂盆。猫可能会传播弓形虫病。
+
+• 与医护人员讨论疫苗接种。
+
+• 如果有性行为，请每次使用避孕套。
+
+美国卫生与人类服务部，妇女健康办公室
+
+MeSH：妊娠并发症，感染性
+相关主题：
+  - HIV 和妊娠 (https://medlineplus.gov/hivandpregnancy.html)
+  - 妊娠 (https://medlineplus.gov/pregnancy.html)
+  - 妊娠与药物 (https://medlineplus.gov/pregnancyandmedicines.html)
+  - 产前护理 (https://medlineplus.gov/prenatalcare.html)
+参见：孕期感染
+
+参考文献：
+  - 关于寨卡病毒和妊娠的五件事: https://kidshealth.org/en/parents/5-zika.html
+  - 梅毒和妊娠: https://www.cdc.gov/sti/about/about-stis-and-pregnancy.html
+  - ClinicalTrials.gov：感染与妊娠: https://clinicaltrials.gov/search?cond=pregnancy+infection+OR+maternal+infection&aggFilters=status:not%20rec
+  - 新生儿巨细胞病毒: https://www.cdc.gov/cytomegalovirus/congenital-infection/
+  - 先天性 Zika 综合征和其他出生缺陷: https://www.cdc.gov/zika/czs/
+  - 巨细胞病毒（CMV）与妊娠: https://mothertobaby.org/fact-sheets/cytomegalovirus-cmv-pregnancy/pdf/
+  - 大肠埃希菌（E. coli）与妊娠: https://mothertobaby.org/fact-sheets/e-coli-pregnancy/
+  - 流感与妊娠: https://www.cdc.gov/flu/highrisk/pregnant.htm
+  - 流感疫苗与妊娠: https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html
+  - 妊娠期间的食物中毒: https://www.marchofdimes.org/find-support/topics/pregnancy/food-poisoning-during-pregnancy
+  - B群链球菌感染: https://www.marchofdimes.org/find-support/topics/planning-baby/group-b-strep-infection
+  - 新生儿B群链球菌败血症: https://medlineplus.gov/ency/article/001366.htm
+  - B群链球菌与妊娠: https://medlineplus.gov/ency/patientinstructions/000511.htm
+  - 如何找到妇产科医生: https://www.acog.org/womens-health/find-an-ob-gyn
+  - 人乳头瘤病毒（HPV）疫苗: https://mothertobaby.org/fact-sheets/hpv-vaccine-pregnancy/
+  - 列斯利菌感染（列斯利菌病）: https://mothertobaby.org/fact-sheets/listeriosis-pregnancy/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 孕妇和哺乳期妇女的麻疹、风疹和腮腺炎疫苗: https://mothertobaby.org/fact-sheets/measles-mumps-and-rubella-mmr-vaccine/
+  - 流脑疫苗与妊娠: https://mothertobaby.org/fact-sheets/meningococcal-disease-bacterial-meningitis-vaccine-pregnancy/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 妊娠期第五病病毒: https://www.cdc.gov/parvovirus-b19/about/parvovirus-b19-in-pregnancy.html
+  - 隐性感染者易感人群的弓形虫病: https://www.cdc.gov/toxoplasmosis/risk-factors/
+  - 妊娠风险人群: https://www.foodsafety.gov/people-at-risk/pregnant-women
+  - 妊娠合并疱疹: https://medlineplus.gov/ency/article/001368.htm
+  - 孕妇与流感: https://medlineplus.gov/ency/article/007443.htm
+  - 妊娠与接种疫苗: https://www.cdc.gov/vaccines-pregnancy/
+  - 妊娠并发症: https://womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications
+  - 妊娠期间的旅行者: https://www.cdc.gov/yellow-book/hcp/family-travel/pregnant-travelers.html
+  - 妊娠期间需要流感疫苗注射: https://www.cdc.gov/flu-resources/php/resources/infographic-pregnant-women.html
+  - 预防新生儿B群链球菌疾病: https://www.cdc.gov/group-b-strep/prevention/
+  - 妊娠感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pregnancy+Complications%2C+Infectious%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 性传播感染: https://www.marchofdimes.org/find-support/topics/pregnancy/sexually-transmitted-infections
+  - 性传播感染、妊娠与哺乳: https://womenshealth.gov/a-z-topics/stis-pregnancy-and-breastfeeding
+  - 金黄色葡萄球菌（Staph感染）与妊娠: https://mothertobaby.org/fact-sheets/staphylococcus-aureus-pregnancy/
+  - B群链球菌检测: https://medlineplus.gov/lab-tests/strep-b-test/
+  - 白喉、破伤风和百日咳（Tdap）疫苗与妊娠: https://mothertobaby.org/fact-sheets/tetanus-diphtheria-pertussis-tdap-vaccine-pregnancy/
+  - 妊娠期间的结核病临床护理与治疗: https://www.cdc.gov/tb/hcp/clinical-care/pregnancy.html
+  - 妊娠期结核病: https://www.cdc.gov/tb/about/pregnancy.html
+  - 妊娠前、妊娠中及妊娠后的疫苗接种建议: https://www.cdc.gov/vaccines-pregnancy/recommended-vaccines/index.html
+  - 沙门氏菌: https://mothertobaby.org/fact-sheets/vibrio-pregnancy/
+  - 妊娠期间的酵母菌感染：非处方药物治疗是否安全？: https://www.mayoclinic.org/diseases-conditions/vaginitis/expert-answers/yeast-infection-during-pregnancy/faq-20058355?p=1
+  - 霍乱病毒：旅行者和海外居民的建议: https://www.cdc.gov/zika/travel/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infectionsandpregnancy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

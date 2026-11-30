@@ -1,0 +1,49 @@
+退役军人及军人家庭健康
+===========
+
+分类：人群
+概要：军人及其家属面临一些独特的挑战，如育儿中断。了解家庭可能受到的影响
+
+军人和退伍军人可能会面临一些不同于普通民众的健康问题。他们的家人也可能面临一些独特的挑战，例如：
+
+• 与亲人分离。
+
+• 担心亲人在战区的安全。
+
+• 在伴侣部署期间作为单亲家长应对压力。
+
+• 频繁搬家。
+
+• 帮助亲人应对战争带来的疾病和伤残，包括残疾。这可能导致照料者压力。
+
+• 帮助亲人应对军事服务的心理健康影响，这些可能包括抑郁和创伤后应激障碍（PTSD）。
+
+应对这些挑战可能会很困难。一些可能的帮助来源包括：
+
+• 从家人和社区获得支持
+
+• 使用军事外展项目，帮助家庭感到不再孤立
+
+• 专业咨询
+
+MeSH：军人家庭；退伍军人；家庭健康；军人
+
+参考文献：
+  - 当心爱之人参军时的应对方法（针对青少年）: https://kidshealth.org/en/teens/leave-military.html
+  - ClinicalTrials.gov：军人家庭: https://clinicaltrials.gov/search?cond=%22Military+Family%22&aggFilters=status:not%20rec
+  - 替代疗法对美国军人、退伍军人及其家属的意义: https://www.nccih.nih.gov/health/complementary-health-practices-for-us-military-veterans-and-families
+  - 联邦退役军人事务部: https://www.va.gov/
+  - 军人家庭资源: https://www.militaryonesource.mil/deployment/pre-deployment/deployment-resources-for-families/
+  - 就医指南: https://www.tricare.mil/GettingCare/FindDoctor
+  - 帮助家庭应对军事部署: https://kidshealth.org/en/parents/cope-military-deployment.html
+  - 军人家庭: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Families-In-The-Military-088.aspx
+  - 军人家庭：回家: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Coming-Home-Adjustments-For-Military-Families-089.aspx
+  - 心理健康中心卓越中心: https://health.mil/Military-Health-Topics/Centers-of-Excellence/Psychological-Health-Center-of-Excellence
+  - 退役军人及军人家庭健康: https://pubmed.ncbi.nlm.nih.gov/?term=%28+%22Veterans%22%5Bmajr%3Anoexp%5D+AND+%22Family+Health%22%5Bmajr%3Anoexp%5D+%29+OR+%28+%22Military+Personnel%22%5Bmajr%3Anoexp%5D+AND+%22Family+Health%22%5Bmajr%3Anoexp%5D+%29+OR+%22Military+Family%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 退役军人事务部对家庭和护理者的福利: https://www.va.gov/family-and-caregiver-benefits/
+  - 美国退伍军人照顾者支持计划: https://www.caregiver.va.gov/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/veteransandmilitaryfamilyhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

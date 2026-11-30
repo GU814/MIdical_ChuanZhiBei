@@ -1,0 +1,48 @@
+临终关怀
+====
+
+又称：临终关怀
+分类：卫生体系
+概要：临终关怀是生命末期的护理。医疗专业人员和志愿者提供医学、心理和精神支持。了解更多
+
+临终关怀是针对生命末期的照护。由医疗专业人员和志愿者组成的团队提供服务，给予医学、心理和精神上的支持。照护的目标是帮助即将离世的人保持平静、舒适和尊严。护理人员会尽力控制疼痛和其他症状，让病人尽可能保持清醒和舒适。临终关怀项目还会为病人的家属提供支持服务。
+
+通常，临终关怀的患者预期寿命不超过6个月。临终关怀可以在以下地点进行：
+
+• 在家
+
+• 在临终关怀中心
+
+• 在医院
+
+• 在护养院
+
+NIH：美国国家癌症研究所
+
+MeSH：临终关怀机构
+相关主题：
+  - 生命末期问题 (https://medlineplus.gov/endoflifeissues.html)
+  - 居家护理服务 (https://medlineplus.gov/homecareservices.html)
+  - 姑息治疗 (https://medlineplus.gov/palliativecare.html)
+参见：临终关怀
+
+参考文献：
+  - 治疗无望时的癌症照护选择: https://www.cancer.gov/about-cancer/advanced-cancer/care-choices
+  - ClinicalTrials.gov：临终关怀: https://clinicaltrials.gov/search?intr=%22Hospice+Care%22&aggFilters=status:not%20rec
+  - 数据分析显示长期住院后认知和身体状况不佳: https://www.nia.nih.gov/news/data-analysis-shows-poor-long-term-cognitive-physical-outcomes-after-prolonged-hospitalization
+  - 临终时的不同照护环境: https://www.nia.nih.gov/health/end-life/different-care-settings-end-life
+  - 临终关怀快数据: https://www.cdc.gov/nchs/fastats/hospice-care.htm
+  - 寻找医疗服务提供者: https://allianceforcareathome.org/find-a-provider/
+  - 临终关怀: https://medlineplus.gov/ency/patientinstructions/000467.htm
+  - 临终关怀：生命尽头的舒适护理: https://newsnetwork.mayoclinic.org/discussion/hospice-care-comforting-the-terminally-ill/
+  - 如何选择临终关怀提供者: https://hospicefoundation.org/how-to-choose-a-hospice-provider/
+  - 国家居家护理联盟: https://allianceforcareathome.org/
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 临终关怀: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hospices%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是姑息照护和临终关怀？: https://www.nia.nih.gov/health/hospice-and-palliative-care/what-are-palliative-care-and-hospice-care
+  - 什么是姑息治疗？我们请教了专业人士: https://magazine.medlineplus.gov/article/what-is-palliative-care-we-asked-a-professional
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hospicecare.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

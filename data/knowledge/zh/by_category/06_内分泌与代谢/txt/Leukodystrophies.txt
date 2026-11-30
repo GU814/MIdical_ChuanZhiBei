@@ -1,0 +1,137 @@
+白质脑病
+====
+
+分类：脑与神经；遗传与出生缺陷；代谢问题
+概要：白质营养不良是一类罕见的疾病，影响大脑细胞，通常具有遗传性。了解更多关于这些进行性疾病的信息
+
+什么是白质营养不良？
+
+白质营养不良是一组罕见的遗传性疾病，影响中枢神经系统（CNS）。中枢神经系统由你的大脑和脊髓组成。白质营养不良损害了中枢神经系统的白质。白质包括：
+
+• 神经纤维，也称为轴突，连接你的神经细胞
+
+• 神经鞘，一层蛋白质和脂肪材料包裹并保护神经纤维。它还能帮助加快神经元之间的信号传递速度。
+
+当白质受损时，可能会减慢或阻断神经元之间的信号传递。这可能导致许多不同的症状，包括运动、视力、听力和思维方面的问题。
+
+已知有超过50种类型的白质营养不良。有些类型出生时就存在，而其他类型可能直到孩子成为幼儿才出现症状。少数类型主要影响成人。大多数类型会随着时间的推移逐渐恶化。
+
+白质营养不良的原因是什么？
+
+白质营养不良是由基因变化引起的。这些变化通常是遗传的，意味着它们会从父母传给子女。
+
+白质营养不良的症状有哪些？
+
+不同类型的白质营养不良症状各不相同，可能包括逐渐丧失：
+
+• 肌肉张力
+
+• 平衡和移动能力
+
+• 行走能力
+
+• 说话能力
+
+• 进食能力
+
+• 视力
+
+• 听力
+
+• 行为
+
+还可能出现其他症状，如：
+
+• 学习障碍
+
+• 膀胱问题
+
+• 呼吸问题
+
+• 发育迟缓
+
+• 肌肉控制障碍
+
+• 癫痫发作
+
+如何诊断白质营养不良？
+
+由于白质营养不良有多种类型且症状各异，因此诊断起来可能比较困难。医护人员可能会使用多种工具来做出诊断：
+
+• 身体和神经系统检查
+
+• 医疗史，包括询问家族病史
+
+• 影像学检查，如MRI或CT扫描
+
+• 基因检测以寻找可能导致白质营养不良的基因变化
+
+• 实验室检查
+
+白质营养不良的治疗方法有哪些？
+
+目前没有治愈白质营养不良的方法。治疗主要集中在缓解症状和支持治疗上，可能包括：
+
+• 用于管理肌肉张力、癫痫和肌张力障碍（肌肉僵硬）的药物
+
+• 物理疗法、职业疗法和言语疗法以改善活动能力、功能和认知问题
+
+• 营养疗法以应对进食和吞咽困难
+
+• 教育和娱乐项目
+
+某些类型的白质营养不良可以通过干细胞或骨髓移植得到帮助。
+
+一种名为CTX的白质营养不良，如果早期诊断可以治疗。这种病通过胆固醇酸（CDCA）替代疗法进行治疗。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：阿米三脂白质沉积病；卡纳文病；球状细胞白质病
+相关主题：
+  - 退行性神经疾病 (https://medlineplus.gov/degenerativenervediseases.html)
+参见：肾上腺脑白质营养不良；卡纳文病
+
+参考文献：
+  - 肾上腺脑白质营养不良: https://medlineplus.gov/ency/article/001182.htm
+  - 成人发病的以轴突球状体和色素胶质细胞为特征的脱髓鞘疾病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/adult-onset-leukoencephalopathy-with-axonal-spheroids-and-pigmented-glia
+  - Aicardi-Goutières综合征: https://www.ninds.nih.gov/health-information/disorders/aicardi-goutieres-syndrome
+  - Aicardi-Goutières综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/aicardi-goutieres-syndrome
+  - Alexander病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/alexander-disease
+  - 伴自主神经病变的常染色体显性白质营养不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-leukodystrophy-with-autonomic-disease
+  - CADASIL（伴皮质下梗死和白质脑病的常染色体显性遗传性脑动脉病）: https://www.ninds.nih.gov/health-information/disorders/cadasil
+  - Canavan病: https://medlineplus.gov/ency/article/001586.htm
+  - Canavan病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/canavan-disease
+  - ClinicalTrials.gov: 肾上腺脑白质营养不良: https://clinicaltrials.gov/search?cond=%22Adrenoleukodystrophy%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 卡纳万病: https://clinicaltrials.gov/search?cond=%22Canavan+Disease%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 蓝氏贾第鞭毛虫病性脑白质营养不良: https://clinicaltrials.gov/search?cond=%22Leukodystrophy,+Globoid+Cell%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 酯酶A-B缺陷性脑白质营养不良: https://clinicaltrials.gov/search?cond=%22Leukodystrophy,+Metachromatic%22&aggFilters=status:not%20rec
+  - D-二元功能蛋白缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/d-bifunctional-protein-deficiency
+  - 遗传与罕见疾病信息中心: https://rarediseases.info.nih.gov/
+  - 低髓鞘形成及先天性白内障：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypomyelination-and-congenital-cataract
+  - 髓鞘生成障碍伴脑干和脊髓受累及下肢痉挛：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypomyelination-with-brainstem-and-spinal-cord-involvement-and-leg-spasticity
+  - 克拉贝病: https://medlineplus.gov/ency/article/001198.htm
+  - 克拉贝病（GLD）: https://www.nmdp.org/patients/understanding-transplant/diseases-treated-by-transplant/krabbe-disease
+  - 克拉贝病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/krabbe-disease
+  - 脑白质营养不良: https://www.ninds.nih.gov/health-information/disorders/leukodystrophy
+  - 伴有丘脑和脑干受累及高乳酸血症的髓鞘形成不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/leukoencephalopathy-with-thalamus-and-brainstem-involvement-and-high-lactate
+  - 伴有消失性白质的髓鞘形成不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/leukoencephalopathy-with-vanishing-white-matter
+  - 脂质沉积病: https://www.ninds.nih.gov/health-information/disorders/lipid-storage-diseases
+  - 巨脑畸形伴下部脑室囊肿性髓鞘形成不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/megalencephalic-leukoencephalopathy-with-subcortical-cysts
+  - 酯酶A缺陷性脑白质营养不良: https://medlineplus.gov/ency/article/001205.htm
+  - 酯酶A缺陷性脑白质营养不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/metachromatic-leukodystrophy
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 梅利泽-梅尔兹病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pelizaeus-merzbacher-disease
+  - 梅利泽-梅尔兹类似病1型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pelizaeus-merzbacher-like-disease-type-1
+  - 过氧化物酶体酰基辅酶A氧化酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/peroxisomal-acyl-coa-oxidase-deficiency
+  - Pol III相关性脑白质营养不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pol-iii-related-leukodystrophy
+  - 白质脑病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Leukodystrophy%2C+Globoid+Cell%22%5Bmajr%3Anoexp%5D+OR+%22Leukodystrophy%2C+Metachromatic%22%5Bmajr%3Anoexp%5D+OR+%22Canavan+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - RNAse T2缺陷性髓鞘形成不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/rnase-t2-deficient-leukoencephalopathy
+  - TUBB4A相关性脑白质营养不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tubb4a-related-leukodystrophy
+  - 脑白质营养不良是什么？: https://ulf.org/leukodystrophies/what-is-leukodystrophy/
+  - X连锁肾上腺-脑白质营养不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/x-linked-adrenoleukodystrophy
+  - Zellweger谱系障碍：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/zellweger-spectrum-disorder
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/leukodystrophies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

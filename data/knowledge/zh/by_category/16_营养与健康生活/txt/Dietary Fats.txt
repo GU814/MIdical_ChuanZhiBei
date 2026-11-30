@@ -1,0 +1,62 @@
+膳食脂肪
+====
+
+又称：脂肪；单不饱和脂肪；多不饱和脂肪；饱和脂肪
+分类：食品与营养
+概要：脂肪并非总是有害的。事实上，你需要在饮食中摄入一些脂肪。了解健康脂肪及其应避免的内容
+
+脂肪是一种营养素。你需要在饮食中摄入适量的脂肪，但不要过多。脂肪可以提供能量，并帮助你的身体吸收维生素。膳食脂肪在你的胆固醇水平上也起着重要作用。
+
+但是并非所有的脂肪都一样。你应该尽量避免：
+
+• 饱和脂肪，如黄油、固体植物油和猪油
+
+• 人造反式脂肪。这些脂肪存在于植物油、某些人造黄油、饼干、饼干、零食食品以及其他使用或用部分氢化油（PHO）油炸的食物中。到2018年，大多数美国公司将不再允许在食品中添加PHO。
+
+尽量用橄榄油、菜籽油、芝麻油或向日葵油等植物油来替代它们。当然，摄入过多的脂肪会导致体重增加。脂肪的热量是蛋白质或碳水化合物的两倍。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：膳食脂肪
+相关主题：
+  - 胆固醇 (https://medlineplus.gov/cholesterol.html)
+  - 如何预防心脏病 (https://medlineplus.gov/howtopreventheartdisease.html)
+  - 脂质代谢障碍 (https://medlineplus.gov/lipidmetabolismdisorders.html)
+  - 营养 (https://medlineplus.gov/nutrition.html)
+  - 甘油三酯 (https://medlineplus.gov/triglycerides.html)
+参见：饮食脂肪；亚麻酸；反式脂肪
+
+参考文献：
+  - 关于Omega-3脂肪酸的7件事: https://www.nccih.nih.gov/health/tips/things-to-know-about-omega-fatty-acids
+  - 美国心脏协会: https://www.heart.org/en/
+  - 黄油 vs. 人造黄油：哪一种对心脏更好？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/butter-vs-margarine/faq-20058152?p=1
+  - 黄油、人造黄油和烹饪用油: https://medlineplus.gov/ency/patientinstructions/000095.htm
+  - ClinicalTrials.gov：膳食脂肪: https://clinicaltrials.gov/search?term=%22dietary+fats%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：脂肪酸: https://clinicaltrials.gov/search?intr=%22Fatty+Acids%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：脂肪酸，Omega-3: https://clinicaltrials.gov/search?intr=%22Fatty+Acids,+Omega-3%22&aggFilters=status:not%20rec
+  - 膳食脂肪与胆固醇: https://youngwomenshealth.org/guides/dietary-fat-and-cholesterol/
+  - 膳食脂肪解释: https://medlineplus.gov/ency/patientinstructions/000104.htm
+  - 单不饱和脂肪酸事实: https://medlineplus.gov/ency/patientinstructions/000785.htm
+  - 多不饱和脂肪酸事实: https://medlineplus.gov/ency/patientinstructions/000747.htm
+  - 饱和脂肪酸事实: https://medlineplus.gov/ency/patientinstructions/000838.htm
+  - 人造反式脂肪酸事实: https://medlineplus.gov/ency/patientinstructions/000786.htm
+  - 脂肪（给父母的）: https://kidshealth.org/en/parents/fat.html
+  - 食物中的脂肪: https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fats-in-foods
+  - 认识脂肪与热量: https://kidshealth.org/en/teens/fat-calories.html
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 健康食谱：低脂: https://medlineplus.gov/recipes/low-fat/
+  - 如何追踪饱和脂肪摄入: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/fat-grams/faq-20058496?p=1
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - Omega-3脂肪酸 - 对心脏有益: https://medlineplus.gov/ency/patientinstructions/000767.htm
+  - Omega-3补充剂：您需要了解的内容: https://www.nccih.nih.gov/health/omega3-supplements-what-you-need-to-know
+  - 膳食脂肪: https://pubmed.ncbi.nlm.nih.gov/?term=%22Dietary+Fats%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脂肪真相：好、坏与未知: https://newsinhealth.nih.gov/2019/07/skinny-fat
+  - 脂肪类型: https://nutritionsource.hsph.harvard.edu/what-should-you-eat/fats-and-cholesterol/types-of-fat/
+  - 什么是奇亚籽？: https://www.eatright.org/food/food-groups/fats/what-are-chia-seeds
+  - 脂肪在人体中的作用: https://nigms.nih.gov/biobeat/2024/01/what-do-fats-do-in-the-body
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dietaryfats.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

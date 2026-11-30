@@ -1,0 +1,49 @@
+乳糖不耐受
+=====
+
+又称：乳制品不耐受；乳糖酶缺乏；乳糖不耐受
+分类：消化系统；代谢问题
+概要：乳糖不耐受意味着你无法消化含有乳糖的食物。乳糖是牛奶和用牛奶制成的食物中的糖分。了解更多相关信息
+
+乳糖不耐受意味着你不能消化含有乳糖的食物。乳糖是牛奶和奶制品中含有的糖。进食含有乳糖的食物后，你可能会感到胃部不适。你还可能有：
+
+• 肠胀气
+
+• 腹泻
+
+• 胃部肿胀
+
+医生可能会进行血液、呼气或粪便检查来确定你的问题是否由乳糖不耐受引起。
+
+乳糖不耐受并不严重。减少摄入含有乳糖的食物，或者服用帮助消化乳糖的药片或滴剂通常会有帮助。如果你从饮食中摄取的钙不足，可能需要补充钙剂，因为牛奶和奶制品是大多数人获取钙的主要来源。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：乳糖不耐受
+相关主题：
+  - 食物过敏 (https://medlineplus.gov/foodallergy.html)
+参见：乳糖不耐受
+
+参考文献：
+  - 对牛奶过敏？一些标称为无乳制品的深色巧克力可能仍含有牛奶: https://www.fda.gov/consumers/consumer-updates/allergic-milk-some-dark-chocolate-labeled-dairy-free-may-still-contain-milk
+  - ClinicalTrials.gov：乳糖不耐症: https://clinicaltrials.gov/search?cond=%22Lactose+Intolerance%22&aggFilters=status:not%20rec
+  - 无乳制品饮食（供家长使用）: https://kidshealth.org/en/parents/dairy-free-diet.html
+  - 食物过敏检测: https://medlineplus.gov/lab-tests/food-allergy-testing/
+  - 食物不耐受与食物过敏的区别: https://www.mayoclinic.org/diseases-conditions/food-allergy/expert-answers/food-allergy/faq-20058538?p=1
+  - 乳糖不耐受: https://womenshealth.gov/healthy-eating/food-allergies-and-sensitivities/lactose-intolerance
+  - 乳糖不耐受: https://youngwomenshealth.org/guides/lactose-intolerance/
+  - 乳糖不耐受: https://www.mayoclinic.org/diseases-conditions/lactose-intolerance/symptoms-causes/syc-20374232?p=1
+  - 乳糖不耐受: https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance
+  - 乳糖不耐症: https://medlineplus.gov/ency/article/000276.htm
+  - 乳糖不耐症（为家长而设）: https://kidshealth.org/en/parents/lactose.html
+  - 乳糖不耐症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lactose-intolerance/
+  - 乳糖耐受性测试: https://medlineplus.gov/lab-tests/lactose-tolerance-tests
+  - 乳糖耐受性测试: https://medlineplus.gov/ency/article/003500.htm
+  - 乳糖不耐受: https://www.mayoclinic.org/diseases-conditions/milk-allergy/symptoms-causes/syc-20375101?p=1
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 乳糖不耐受: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lactose+Intolerance%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lactoseintolerance.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

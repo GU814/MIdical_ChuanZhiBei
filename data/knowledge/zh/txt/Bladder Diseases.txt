@@ -1,0 +1,94 @@
+膀胱疾病
+====
+
+分类：肾脏与泌尿系统
+概要：许多状况会影响你的膀胱并增加患膀胱疾病的风险。了解一些常见的膀胱疼痛，包括膀胱炎
+
+膀胱是位于下腹部的一个空腔器官，用于储存尿液。许多情况都可能影响膀胱，一些常见的情况包括：
+
+• 膀胱炎 - 膀胱的炎症，通常由感染引起
+
+• 尿失禁 - 丧失对膀胱的控制
+
+• 膀胱过度活动症 - 一种膀胱在错误的时间收缩并排出尿液的状况
+
+• 间质性膀胱炎 - 一种慢性问题，会导致膀胱疼痛和频繁、急迫地排尿
+
+• 膀胱癌
+
+医生会使用不同的检查来诊断膀胱疾病。这些包括尿液检查、X 线检查以及通过称为膀胱镜的内窥镜检查膀胱壁。治疗方法取决于病因，可能包括药物治疗，在严重情况下还可能需要手术。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：膀胱疾病
+相关主题：
+  - 膀胱癌 (https://medlineplus.gov/bladdercancer.html)
+  - 间质性膀胱炎 (https://medlineplus.gov/interstitialcystitis.html)
+  - 膀胱过度活动症 (https://medlineplus.gov/overactivebladder.html)
+  - 盆底功能障碍 (https://medlineplus.gov/pelvicfloordisorders.html)
+  - 输尿管疾病 (https://medlineplus.gov/ureteraldisorders.html)
+  - 尿道疾病 (https://medlineplus.gov/urethraldisorders.html)
+  - 尿失禁 (https://medlineplus.gov/urinaryincontinence.html)
+  - 尿路感染 (https://medlineplus.gov/urinarytractinfections.html)
+  - 尿液与排尿 (https://medlineplus.gov/urineandurination.html)
+参见：神经源性膀胱
+
+参考文献：
+  - 膀胱活检: https://medlineplus.gov/ency/article/003902.htm
+  - 膀胱外翻修复: https://medlineplus.gov/ency/article/002997.htm
+  - 膀胱出口梗阻: https://medlineplus.gov/ency/article/002238.htm
+  - 男性膀胱出口梗阻的原因？: https://www.mayoclinic.org/diseases-conditions/benign-prostatic-hyperplasia/expert-answers/bladder-outlet-obstruction/faq-20058537?p=1
+  - 膀胱结石: https://familydoctor.org/condition/bladder-stone/
+  - 膀胱结石: https://medlineplus.gov/ency/article/001275.htm
+  - 尿液带血（血尿）（给家长的）: https://kidshealth.org/en/parents/hematuria.html
+  - ClinicalTrials.gov：泌尿膀胱疾病: https://clinicaltrials.gov/search?cond=%22Urinary+Bladder+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：神经源性膀胱: https://clinicaltrials.gov/search?cond=%22Urinary+Bladder,+Neurogenic%22&aggFilters=status:not%20rec
+  - 非感染性膀胱炎: https://medlineplus.gov/ency/article/000514.htm
+  - 膀胱膨出（膀胱脱垂）: https://www.niddk.nih.gov/health-information/urologic-diseases/cystocele
+  - 膀胱容量测定: https://medlineplus.gov/ency/article/003904.htm
+  - 膀胱镜检查: https://medlineplus.gov/ency/article/003903.htm
+  - 膀胱镜和输尿管镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy
+  - 频繁或急迫性尿意: https://medlineplus.gov/ency/article/003140.htm
+  - 新生儿肾盂积水: https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns
+  - 留置导尿管护理: https://medlineplus.gov/ency/patientinstructions/000140.htm
+  - 静脉肾盂造影: https://medlineplus.gov/ency/article/003782.htm
+  - 静脉肾盂造影（IVP）: https://medlineplus.gov/lab-tests/intravenous-pyelogram-ivp/
+  - 坎贝尔凯吉锻炼 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000141.htm
+  - 体外冲击波碎石术: https://medlineplus.gov/ency/article/007113.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 神经源性膀胱: https://medlineplus.gov/ency/article/000754.htm
+  - 尿道旁窦修复: https://medlineplus.gov/ency/article/002993.htm
+  - 尿道旁窦修复 - 系列: https://medlineplus.gov/ency/presentations/100130_1.htm
+  - 儿童排尿性膀胱尿道造影 (VCUG): https://www.radiologyinfo.org/en/info/voidcysto
+  - 盆腔CT扫描: https://medlineplus.gov/ency/article/007362.htm
+  - 腹部超声检查 - 盆腔: https://medlineplus.gov/ency/article/007667.htm
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 膀胱疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urinary+Bladder+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 放射性核素膀胱造影: https://medlineplus.gov/ency/article/003832.htm
+  - 逆行膀胱造影: https://medlineplus.gov/ency/article/003783.htm
+  - 女性自我导尿: https://medlineplus.gov/ency/patientinstructions/000144.htm
+  - 男性自我导尿: https://medlineplus.gov/ency/patientinstructions/000143.htm
+  - 腹股沟导尿管护理: https://medlineplus.gov/ency/patientinstructions/000145.htm
+  - 泌尿系统与肾脏: https://kidshealth.org/en/teens/kidneys.html
+  - 膀胱和尿道创伤: https://medlineplus.gov/ency/article/001063.htm
+  - 膀胱超声检查（给家长）: https://kidshealth.org/en/parents/ultrasound-bladder.html
+  - 肾脏超声检查（包括肾、输尿管、膀胱）（给家长）: https://kidshealth.org/en/parents/renal-ultrasound.html
+  - 导尿管: https://medlineplus.gov/ency/article/003981.htm
+  - 尿管 - 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000230.htm
+  - 尿流改道术: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion
+  - 尿失禁产品 - 自我护理: https://medlineplus.gov/ency/patientinstructions/000146.htm
+  - 尿潴留: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention
+  - 泌尿系统及其功能: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+  - 泌尿系统成像: https://www.niddk.nih.gov/health-information/diagnostic-tests/urinary-tract-imaging
+  - 排尿疼痛: https://medlineplus.gov/ency/article/003145.htm
+  - 排尿问题: https://familydoctor.org/symptom/urination-problems/
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 尿液颜色: https://www.mayoclinic.org/diseases-conditions/urine-color/symptoms-causes/syc-20367333?p=1
+  - 尿液引流袋: https://medlineplus.gov/ency/patientinstructions/000142.htm
+  - 肾盂造口术 - 瘘管和皮肤护理: https://medlineplus.gov/ency/patientinstructions/000477.htm
+  - 排尿性膀胱尿道造影: https://medlineplus.gov/ency/article/003784.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bladderdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

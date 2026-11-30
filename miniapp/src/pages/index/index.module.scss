@@ -1,0 +1,368 @@
+@use '@/styles/variables.scss' as *;
+
+// 首页版式说明
+// ---------------------------------------------------------------------------
+// 这一屏的观感由三件事决定：顶部留白、主视觉卡片的重量、功能块的密度。
+// 上一版的问题不是"不好看"，而是"太像工具 App"：
+//   蓝色渐变从顶部大面积铺开 → 视觉上一直亮着，没有安静的地方；
+//   主卡片纯渐变 + 重投影        → 像广告位，不像医疗产品的主操作；
+//   四张卡片各自浮起             → 卡片之间没有"关系"，整屏碎。
+// 这一版把"亮"集中到一处（主操作），其余全部压成"纸面"：
+//   暖白底 + 1rpx 描边 + 极淡投影，让内容本身成为主体。
+
+.container {
+  min-height: 100vh;
+  padding: 0 $page-padding $spacing-2xl;
+  // 顶部一抹暖雾，34% 处就落到页面底色。
+  // 作用不是装饰，是让状态栏/刘海区域不与内容"硬切"，观感更整。
+  background: linear-gradient(180deg, $color-bg-wash 0%, $color-bg-page 26%);
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: $spacing-lg 0 $spacing-md;
+}
+
+// 头像：不再是"主色→青色"的双色渐变（那组配色偏互联网产品），
+// 改成同一色相的深浅渐变，稳，且在暖底上不跳。
+.avatar {
+  width: 84rpx;
+  height: 84rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(150deg, $color-primary-light 0%, $color-primary-dark 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+  // 内描边模拟"上亮下暗"的边缘受光，比外投影更耐看
+  box-shadow: inset 0 0 0 1rpx rgba(255, 255, 255, 0.28);
+}
+
+.avatarText {
+  font-size: $font-size-lg;
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+  letter-spacing: $tracking-wide;
+}
+
+.headerInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  // 两行文字之间给一点缝，避免"您好"和名字黏成一行
+  gap: 2rpx;
+}
+
+// 问候语弱化：它是"语气词"，不该和姓名抢注意力
+.greeting {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  letter-spacing: $tracking-wide;
+}
+
+.userName {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  line-height: $line-height-tight;
+}
+
+// 品牌标识：从"一行彩色文字"改成徽标式的细描边标签。
+// 这是很典型的"机构感"处理——资质、科室、认证都用这种形制。
+.brand {
+  flex-shrink: 0;
+  font-size: $font-size-xs;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  letter-spacing: $tracking-wide;
+  padding: 6rpx $spacing-sm;
+  border: 1rpx solid rgba($color-primary, 0.28);
+  border-radius: $radius-round;
+  background: rgba($color-primary, 0.04);
+}
+
+// ==================== 主视觉卡片 ====================
+// 全屏唯一的深色块。渐变两端都压到深色，白字才"压得住"；
+// 投影用主色同源色相，不用黑色，避免在暖底上泛灰边。
+.heroCard {
+  background: linear-gradient(152deg, $color-primary 0%, $color-primary-dark 58%, $color-primary-deep 100%);
+  border-radius: $radius-xl;
+  padding: $spacing-xl;
+  margin: $spacing-sm 0 $spacing-xl;
+  box-shadow: $shadow-primary;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+
+  // 右上角一圈极淡的光晕：让纯色块有"体积"，不至于像一张色纸
+  &::after {
+    content: '';
+    position: absolute;
+    top: -120rpx;
+    right: -80rpx;
+    width: 320rpx;
+    height: 320rpx;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 70%);
+    pointer-events: none;
+  }
+}
+
+.heroTitle {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+  letter-spacing: $tracking-tight;
+  line-height: $line-height-tight;
+  margin-bottom: $spacing-xs;
+}
+
+.heroDesc {
+  font-size: $font-size-sm;
+  color: $color-text-on-primary;
+  line-height: $line-height-normal;
+  margin-bottom: $spacing-lg;
+  // 说明文字限宽，避免在宽屏上拉成很长一行
+  max-width: 480rpx;
+}
+
+// 主按钮：白底 + 主色字，圆角矩形而非胶囊。
+// 高度从 80rpx 提到 88rpx——大一号的点击目标，在"稳重"和"好按"之间更好平衡。
+.heroBtn {
+  @include button-reset;
+  align-self: flex-start;
+  height: 88rpx;
+  padding: 0 44rpx;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  color: $color-primary;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  letter-spacing: $tracking-wide;
+  transition: all $transition-base;
+
+  &:active {
+    background: #f6f2ea;
+    transform: translateY(1rpx);
+  }
+}
+
+// 电话式语音问诊入口:主按钮下方一条轻量二级入口,
+// 用半透明底而不是第二个实心按钮,避免和「开始咨询」抢主次。
+.voiceEntry {
+  align-self: flex-start;
+  margin-top: $spacing-sm;
+  padding: 12rpx 24rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1rpx solid rgba(255, 255, 255, 0.28);
+}
+
+.voiceEntryText {
+  font-size: $font-size-sm;
+  color: #fff;
+  line-height: 1.5;
+}
+
+// ==================== 栏目头 ====================
+// 标题 + 一条从右延伸的细线。细线把标题"钉"在版面上，
+// 也是中文排版里最常见的分栏手法，比单独一行粗体标题更有秩序感。
+.sectionHead {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: $spacing-lg 0 $spacing-md;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  flex-shrink: 0;
+}
+
+.sectionRule {
+  flex: 1;
+  height: 1rpx;
+  margin-left: $spacing-md;
+  background: $color-border;
+}
+
+.grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 0 -6rpx;
+}
+
+.gridItem {
+  width: 50%;
+  padding: 6rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  @include surface;
+  height: 100%;
+  padding: $spacing-lg;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: background $transition-base, box-shadow $transition-base;
+
+  // 按压反馈用"底色变深"而不是整体缩小：
+  // scale 会让相邻卡片之间露出一道缝，密度高的网格里很跳。
+  &:active {
+    background: #fdfbf7;
+    box-shadow: $shadow-card-hover;
+  }
+}
+
+// 图标容器：从"彩色圆角方块"改成"几乎无色的浅底"。
+// 四块彩色底并排会互相抢，压到 8% 透明度后图标本身的颜色才是主角。
+.cardIcon {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-md;
+}
+
+.cardIconImg {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+.cardTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  margin-bottom: $spacing-2xs;
+}
+
+.cardDesc {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  line-height: $line-height-normal;
+  letter-spacing: 0.2rpx;
+}
+
+// ==================== 问诊阶段说明 ====================
+.phaseSection {
+  @include surface;
+  margin-top: $spacing-xl;
+  padding: $spacing-lg;
+}
+
+.phaseTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  letter-spacing: $tracking-tight;
+  margin-bottom: $spacing-xs;
+}
+
+.phaseItem {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: $spacing-md 0;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+// 序号：细描边圆圈 + 主色数字。实心色块会变成三个"点点"，
+// 描边圈更像目录编号，克制且不抢眼。
+.phaseNum {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: $radius-round;
+  background: rgba($color-primary, 0.06);
+  border: 1rpx solid rgba($color-primary, 0.2);
+  color: $color-primary;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+  @include numeric;
+}
+
+.phaseInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.phaseName {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  letter-spacing: 0.2rpx;
+}
+
+.phaseText {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 6rpx;
+  line-height: $line-height-normal;
+}
+
+// ============================================
+// 今日用药提醒条
+// ============================================
+// 位置在 heroCard 与「常用功能」之间。heroCard 自身的下边距是 $spacing-xl(48rpx),
+// 若再叠加一条卡片会显得空;这里用负上边距(-24rpx)把两者拉近,
+// 让"今天要吃药"紧贴主行动区,而不是飘在中间。
+.medBar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin: -24rpx 0 $spacing-md;
+  padding: $spacing-md $spacing-lg;
+  border-radius: $radius-lg;
+  background: rgba(42, 93, 124, 0.06);
+  border: 1rpx solid rgba(42, 93, 124, 0.16);
+}
+
+.medBarMain {
+  flex: 1;
+  min-width: 0;
+}
+
+.medBarTitle {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+  letter-spacing: 0.2rpx;
+}
+
+.medBarDesc {
+  display: block;
+  margin-top: 2rpx;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.medBarAction {
+  flex-shrink: 0;
+  margin-left: $spacing-sm;
+  font-size: $font-size-sm;
+  color: $color-primary;
+}

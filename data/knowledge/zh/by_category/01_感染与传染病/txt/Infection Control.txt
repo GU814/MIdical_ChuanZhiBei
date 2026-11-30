@@ -1,0 +1,67 @@
+感染控制
+====
+
+分类：感染；安全问题
+概要：每年都有生命因医院感染传播而丧失。了解可以采取的预防措施，如正确洗手等
+
+每年，因医院内感染传播而失去的生命本可以避免。医护人员可以采取措施防止传染性疾病的传播。这些措施是感染控制的一部分。
+
+正确的手部清洁是最有效的预防医院内感染的方法。如果你是病人，请不要害怕提醒朋友、家人和医护人员在接近你之前洗手。
+
+医护人员还可以采取的其他步骤包括：
+
+• 咳嗽和打喷嚏时遮掩口鼻
+
+• 保持疫苗接种更新
+
+• 使用手套、口罩和防护服
+
+• 提供纸巾和手部清洁用品
+
+• 遵循医院处理血液或污染物品的指导方针
+
+MeSH：感染控制
+相关主题：
+  - 肝炎 (https://medlineplus.gov/hepatitis.html)
+  - HIV (https://medlineplus.gov/hiv.html)
+  - 耐甲氧西林金黄色葡萄球菌（MRSA） (https://medlineplus.gov/mrsa.html)
+参见：血液传播病原体；交叉感染；医院感染；通用防护措施
+
+参考文献：
+  - 关于碳青霉烯类耐药肠杆菌科细菌: https://www.cdc.gov/cre/about/
+  - 关于铜绿假单胞菌: https://www.cdc.gov/pseudomonas-aeruginosa/about/
+  - 关于耐万古霉素金黄色葡萄球菌: https://www.cdc.gov/staphylococcus-aureus/about/vancomycin-resistant-staph.html
+  - 锐器或体液暴露后的处理: https://medlineplus.gov/ency/patientinstructions/000442.htm
+  - 血源性病原体: https://medlineplus.gov/ency/patientinstructions/000453.htm
+  - 导尿管相关尿路感染基础知识: https://www.cdc.gov/uti/about/cauti-basics.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 导管相关血流感染 - 医院: https://medlineplus.gov/ency/patientinstructions/000474.htm
+  - 导管相关血流感染（CLABSI）基础知识: https://www.cdc.gov/clabsi/about/
+  - 洁净双手计数: https://www.youtube.com/watch?v=MzkNSzqmUSY&feature=youtu.be
+  - 清洁用品和设备: https://medlineplus.gov/ency/patientinstructions/000443.htm
+  - 预防病菌传播的清洁: https://medlineplus.gov/ency/patientinstructions/000454.htm
+  - ClinicalTrials.gov: 交叉感染: https://clinicaltrials.gov/search?cond=%22Cross+Infection%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 感染控制: https://clinicaltrials.gov/search?term=%22infection+control%22&aggFilters=status:not%20rec
+  - 感染控制中的眼部保护: https://www.cdc.gov/niosh/ppe/eye-safety/infection-control.html
+  - 第一响应者：鼓励您的员工报告血液传播病原体暴露: https://www.cdc.gov/niosh/publications/numbered/2008-118.html
+  - 医院相关感染（HAIs）: https://www.cdc.gov/healthcare-associated-infections/
+  - 医院相关感染 HAIs：报告与数据: https://www.cdc.gov/healthcare-associated-infections/php/data/
+  - 院内生物危害：传染病: https://www.osha.gov/etools/hospitals/hospital-wide-hazards/biological-hazards
+  - 感染控制基础: https://www.cdc.gov/infection-control/about/
+  - 隔离预防措施: https://medlineplus.gov/ency/patientinstructions/000446.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 个人防护装备: https://medlineplus.gov/ency/patientinstructions/000447.htm
+  - 探视医院病人时预防感染: https://medlineplus.gov/ency/patientinstructions/000448.htm
+  - 感染控制: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infection+Control%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 安全注射实践与您的健康: https://www.cdc.gov/injection-safety/about/
+  - 医院内的金黄色葡萄球菌感染: https://medlineplus.gov/ency/patientinstructions/000449.htm
+  - 牙科诊疗场所感染预防实践概述：基本期望: https://www.cdc.gov/dental-infection-control/hcp/summary/
+  - 术后感染基础知识: https://www.cdc.gov/surgical-site-infections/about/
+  - 成为安全患者的提示: https://www.cdc.gov/patient-safety/about/
+  - 通气相关肺炎基础: https://www.cdc.gov/ventilator-associated-pneumonia/about/
+  - 世界卫生组织: https://www.who.int/en/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/infectioncontrol.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

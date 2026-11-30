@@ -1,0 +1,50 @@
+弗里德赖希共济失调
+=========
+
+分类：脑与神经；遗传与出生缺陷
+概要：弗里德赖希共济失调（FA）是一种遗传性疾病，会损害神经系统。症状通常在5至15岁之间开始。了解其症状
+
+弗里德赖希共济失调是一种遗传性疾病，会损害神经系统。这种损害影响脊髓以及控制手臂和腿部肌肉运动的神经。症状通常在5至15岁之间开始。主要症状是共济失调，即协调动作困难。具体症状包括：
+
+• 行走困难
+
+• 肌肉无力
+
+• 说话问题
+
+• 不自主的眼球运动
+
+• 脊柱侧弯（脊柱向一侧弯曲）
+
+• 心脏早搏，这是弗里德赖希共济失调可能伴随的心脏病症状
+
+患有弗里德赖希共济失调的人通常在症状首次出现后的15至20年需要使用轮椅。在严重情况下，人们可能会丧失生活自理能力。目前没有治愈方法。可以通过药物、矫形器、手术和物理治疗来治疗症状。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：弗里德赖希共济失调
+相关主题：
+  - 退行性神经疾病 (https://medlineplus.gov/degenerativenervediseases.html)
+参见：前庭失调
+
+参考文献：
+  - 批准的治疗方法: https://www.curefa.org/understanding-fa/managing-fa/approved-treatment/
+  - ClinicalTrials.gov: 弗里德赖希共济失调: https://clinicaltrials.gov/search?cond=%22Friedreich+Ataxia%22&aggFilters=status:not%20rec
+  - 电生理检查（EMG）和神经传导研究: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+  - 弗里德赖希共济失调: https://www.ninds.nih.gov/health-information/disorders/friedreich-ataxia
+  - 弗里德赖希共济失调: https://medlineplus.gov/ency/article/001411.htm
+  - 弗里德赖希共济失调：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/friedreich-ataxia/
+  - 弗里德赖希共济失调（FRDA）: https://www.mda.org/disease/friedreichs-ataxia
+  - 弗里德赖希共济失调（FRDA）：诊断: https://www.mda.org/disease/friedreichs-ataxia/diagnosis
+  - 功能性磁共振成像（fMRI）: https://www.radiologyinfo.org/en/info/fmribrain
+  - 弗里德赖希共济失调的管理: https://www.curefa.org/understanding-fa/managing-fa/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 新诊断: https://www.curefa.org/understanding-fa/newly-diagnosed/
+  - 弗里德赖希共济失调: https://pubmed.ncbi.nlm.nih.gov/?term=%22Friedreich+Ataxia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 需了解的术语（词汇表）: https://www.curefa.org/understanding-fa/terms-to-know-glossary/
+  - 治疗管线: https://www.curefa.org/drug-development/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/friedreichataxia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

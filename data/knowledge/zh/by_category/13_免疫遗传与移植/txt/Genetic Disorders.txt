@@ -1,0 +1,151 @@
+遗传性疾病
+=====
+
+分类：遗传与出生缺陷
+概要：个人基因中的突变可导致称为遗传性疾病的医疗状况。了解其类型以及如何检测
+
+什么是遗传障碍？
+
+遗传障碍是由基因（也称为突变或变异）变化引起的健康状况。基因是细胞内DNA的一部分，携带了身体生长、发育和功能的指令。许多基因告诉身体如何制造蛋白质，而蛋白质对于身体正常运作是必需的。
+
+遗传障碍的病因是什么？
+
+遗传障碍发生时，基因变异会改变蛋白质的生成方式。这种变异可能导致蛋白质功能不良或根本不被生成。如果基因不能生成正确的蛋白质或生成错误的蛋白质，就可能引发遗传障碍。
+
+并非所有基因变化都会导致疾病。很多时候，这些变化没有影响。但有时，DNA中的微小变化也可能会影响蛋白质的生成。
+
+基因变异可以分为两大类：
+
+• 遗传性变异（也称为胚系变异）是由父母遗传下来的。它们来自卵子或精子细胞。
+
+• 非遗传性变异（也称为体细胞变异）不是由父母遗传的。它们发生在你的一生中。这些变化可能由有害化学物质或紫外线（UV）辐射等引起。
+
+遗传障碍有哪些类型？
+
+遗传障碍可能由以下原因引起：
+
+• 单基因障碍是由一个基因的变化引起的。例如，镰状细胞贫血症就是由于一个基因的变化导致的状况；而腓骨肌萎缩症则是由于多个不同基因中的变异导致的。
+
+• 染色体障碍是由缺失、额外或改变的染色体引起的。染色体是携带基因的结构。这些障碍涉及染色体数量的变化或一个或多个染色体结构的变化。例如，唐氏综合征就是由于多了一条第21号染色体而引起的。
+
+• 复杂（多因素）障碍是由许多基因的变化引起的。单独一个变化可能不会导致疾病，但它们共同作用会增加患病风险。生活方式和环境因素，如运动、饮食或接触污染物，也起着作用。结肠癌就是一个例子。
+
+遗传障碍是如何遗传的？
+
+一些遗传性疾病会通过家族遗传，具体遗传模式取决于涉及的特定基因。
+
+遗传模式包括：
+
+显性遗传意味着只需要一个改变的基因就能导致该状况。
+
+隐性遗传则需要两个改变的基因副本（一个来自每位父母）才能引发该状况。
+
+X连锁遗传涉及位于X染色体上的基因。这类疾病通常更常影响男性。
+
+线粒体遗传是由母亲遗传给后代的。
+
+如何诊断遗传障碍？
+
+医护人员可能会根据以下情况检查遗传性疾病：
+
+体格检查。
+
+个人病史。
+
+家族健康史。
+
+实验室检查，包括基因检测。
+
+NIH：美国国家医学图书馆
+
+MeSH：先天性遗传性疾病
+相关主题：
+  - 出生缺陷 (https://medlineplus.gov/birthdefects.html)
+  - 脑畸形 (https://medlineplus.gov/brainmalformations.html)
+  - 乳糜泻 (https://medlineplus.gov/celiacdisease.html)
+  - 唇裂和腭裂 (https://medlineplus.gov/cleftlipandpalate.html)
+  - 囊性纤维化 (https://medlineplus.gov/cysticfibrosis.html)
+  - 唐氏综合征（21-三体综合征） (https://medlineplus.gov/downsyndrome.html)
+  - 矮小症 (https://medlineplus.gov/dwarfism.html)
+  - 脆性X综合征 (https://medlineplus.gov/fragilexsyndrome.html)
+  - 遗传性脑部疾病 (https://medlineplus.gov/geneticbraindisorders.html)
+  - 遗传咨询 (https://medlineplus.gov/geneticcounseling.html)
+  - 基因检测 (https://medlineplus.gov/genetictesting.html)
+  - 血色病 (https://medlineplus.gov/hemochromatosis.html)
+  - 白质脑病 (https://medlineplus.gov/leukodystrophies.html)
+  - 成骨不全 (https://medlineplus.gov/osteogenesisimperfecta.html)
+  - 普拉德-威利综合征 (https://medlineplus.gov/praderwillisyndrome.html)
+  - 罕见疾病 (https://medlineplus.gov/rarediseases.html)
+  - 镰状细胞病 (https://medlineplus.gov/sicklecelldisease.html)
+参见：早老性硬化症
+
+参考文献：
+  - 关于波兰畸形: https://www.genome.gov/Genetic-Disorders/Poland-Anomaly
+  - 关于普罗杰里亚症: https://www.genome.gov/Genetic-Disorders/Progeria
+  - 阿尔斯特朗综合征: https://medlineplus.gov/ency/article/001665.htm
+  - 维生素B1缺乏症: https://medlineplus.gov/ency/article/000339.htm
+  - 钩状腿畸形（给家长）: https://kidshealth.org/en/parents/campomelic-dysplasia.html
+  - 软骨毛发发育不良（给家长）: https://kidshealth.org/en/parents/cartilage-hair-hypoplasia.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 染色体异常: https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet
+  - 临床试验：遗传性疾病，先天性: https://clinicaltrials.gov/search?cond=%22Genetic+Diseases,+Inborn%22&aggFilters=status:not%20rec
+  - 临床试验：普罗杰里亚症: https://clinicaltrials.gov/search?cond=%22Progeria%22&aggFilters=status:not%20rec
+  - CLOVES 综合征（为家长提供）: https://kidshealth.org/en/parents/cloves-syndrome.html
+  - 冷吡erin相关自身炎症综合征（CAPS）: https://rheumatology.org/patients/cryopyrin-associated-autoinflammatory-syndromes-caps
+  - 胱氨酸尿症: https://medlineplus.gov/ency/article/000346.htm
+  - 埃利斯-范克雷维尔德发育不良（给家长）: https://kidshealth.org/en/parents/ellis-dysplasia.html
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 遗传性疾病常见问题: https://www.genome.gov/For-Patients-and-Families/Health-FAQ
+  - 基因改变（突变）: https://kidshealth.org/en/parents/gene-mutations.html
+  - 基因与遗传学（为家长提供）: https://kidshealth.org/en/parents/genetic-passed-down.html
+  - 遗传和染色体条件: https://www.marchofdimes.org/find-support/topics/planning-baby/genetic-and-chromosomal-conditions
+  - 遗传与罕见疾病信息中心: https://rarediseases.info.nih.gov/
+  - 遗传性疾病: https://www.genome.gov/For-Patients-and-Families/Genetic-Disorders
+  - 遗传性疾病与妊娠: https://www.acog.org/womens-health/faqs/genetic-disorders
+  - 遗传测试注册: https://www.ncbi.nlm.nih.gov/gtr/
+  - 遗传检测：梅德琳普尔健康专题: https://medlineplus.gov/genetictesting.html
+  - 遗传学: https://medlineplus.gov/ency/article/002048.htm
+  - 遗传学（为父母）: https://kidshealth.org/en/parents/about-genetics.html
+  - 遗传学：梅林普斯遗传学: https://medlineplus.gov/genetics/
+  - 未确诊医疗状况患者的帮助: https://rarediseases.org/understanding-rare-disease/undiagnosed-diseases/
+  - 遗传性椭圆形红细胞增多症: https://medlineplus.gov/ency/article/000563.htm
+  - 遗传性卵圆形红细胞增多症: https://medlineplus.gov/ency/article/000566.htm
+  - 如何命名遗传条件和基因：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/naming/
+  - 如何诊断遗传条件：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/consult/diagnosis/
+  - 如何治疗或管理遗传条件：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/consult/treatment/
+  - 基因变异如何影响健康和发展：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/mutationscausedisease/
+  - 我如何在本地找到遗传学专业人士：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/consult/findingprofessional/
+  - 人类基因组计划: https://www.genome.gov/human-genome-project
+  - 婴儿神经轴突变性: https://www.ninds.nih.gov/health-information/disorders/infantile-neuroaxonal-dystrophy
+  - 核型分析: https://medlineplus.gov/ency/article/003935.htm
+  - 脂肪酶试验: https://medlineplus.gov/ency/article/003465.htm
+  - 镶嵌症: https://medlineplus.gov/ency/article/001317.htm
+  - 多发性骨骺发育不良（给家长）: https://kidshealth.org/en/parents/multiple-epiphyseal-dysplasia.html
+  - 美国国家人类基因组研究所: https://www.genome.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 毛母质细胞痣综合征: https://medlineplus.gov/ency/article/001452.htm
+  - 新生儿筛查: MedlinePlus 健康主题: https://medlineplus.gov/newbornscreening.html
+  - 午那综合征: https://www.mayoclinic.org/diseases-conditions/noonan-syndrome/symptoms-causes/syc-20354422?p=1
+  - 午那综合征: https://medlineplus.gov/ency/article/001656.htm
+  - 多发性雀斑样痣普兰诺综合征: https://medlineplus.gov/ency/article/001473.htm
+  - 彭茨-杰赫综合征: https://medlineplus.gov/ency/article/000244.htm
+  - 早老性硬化症: https://medlineplus.gov/ency/article/001657.htm
+  - 普罗杰里亚研究基金会诊断测试项目: https://www.progeriaresearch.org/the-prf-diagnostic-testing-program/
+  - 遗传性疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Genetic+Diseases%2C+Inborn%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 罕见 Dx 为家长：导航罕见疾病诊断指南: https://rarediseases.org/pediatric-rare-diagnosis-for-caregivers/
+  - 基因组与遗传学词汇手册: https://www.genome.gov/genetics-glossary
+  - 三体 X 综合征：症状与成因: https://www.mayoclinic.org/diseases-conditions/triple-x-syndrome/symptoms-causes/syc-20350977?p=1
+  - VEXAS 综合征: https://www.niams.nih.gov/labs/grayson-lab/vexas
+  - 复杂或多因素遗传病是什么：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/
+  - 遗传条件的不同遗传方式是什么：梅德琳普尔遗传学: https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/
+  - 如果某种疾病似乎在我家系中遗传，这意味着什么？: MedlinePlus 遗传学: https://medlineplus.gov/genetics/understanding/inheritance/runsinfamily/
+  - 基因是什么？: https://kidshealth.org/en/kids/what-is-gene.html
+  - 什么是儿科遗传学家？: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Geneticist.aspx
+  - 什么是遗传学？: https://nigms.nih.gov/biobeat/2024/04/what-is-genetics
+  - 威廉斯综合征: https://medlineplus.gov/ency/article/001116.htm
+  - 威廉斯综合征: https://rarediseases.info.nih.gov/diseases/7891/williams-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/geneticdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,71 @@
+热相关疾病
+=====
+
+又称：中暑；日射病
+分类：损伤与创伤；症状
+概要：在高温天气，尤其是高湿度情况下，仅靠出汗可能不足以降温，体温会上升并导致中暑等疾病
+
+你的身体通常通过出汗来散热。在炎热的天气，尤其是湿度很高的情况下，仅靠出汗可能无法使你降温。你的体温可能会升高到危险水平，并可能导致热相关疾病。
+
+大多数热相关疾病发生在你在高温下待得太久的时候。在高温下进行运动和户外工作也可能导致热相关疾病。老年人、儿童以及生病或超重的人风险最高。服用某些药物或饮酒也会增加你的风险。
+
+热相关疾病包括：
+
+• 热射病 - 一种危及生命的疾病，体温可能在几分钟内升至106°F（41°C）以上。症状包括干燥的皮肤、快速而强烈的脉搏、头晕、恶心和混乱。如果你看到这些任何迹象，请立即寻求医疗帮助。
+
+• 热衰竭 - 在数天暴露于高温且缺乏足够水分的情况下可能发生的一种疾病。症状包括大量出汗、呼吸急促和快速而虚弱的脉搏。如果不治疗，它可能会发展成热射病。
+
+• 热痉挛 - 在剧烈运动期间发生的肌肉疼痛或抽搐。通常发生在腹部、手臂或腿部。
+
+• 热疹 - 因过度出汗引起的皮肤刺激。在儿童中更为常见。
+
+通过饮水预防脱水、补充流失的盐分和矿物质，并限制在高温下的时间，可以降低热相关疾病的风险。
+
+疾病控制与预防中心（CDC）
+
+MeSH：热射病
+相关主题：
+  - 脱水 (https://medlineplus.gov/dehydration.html)
+  - 日光暴露 (https://medlineplus.gov/sunexposure.html)
+参见：中暑；高温；日射病
+
+参考文献：
+  - 关于高温与健康: https://www.cdc.gov/heat-health/about/
+  - 美国红十字会: https://www.redcross.org/
+  - 高温来袭：夏季安全指南: https://newsinhealth.nih.gov/2021/06/beat-heat
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料库：脱水: https://clinicaltrials.gov/search?cond=%22Dehydration%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：高温压力障碍: https://clinicaltrials.gov/search?cond=%22Heat+Stress+Disorders%22&aggFilters=status:not%20rec
+  - 户外锻炼：老年人的安全提示: https://www.nia.nih.gov/health/exercise-and-physical-activity/safety-tips-exercising-outdoors-older-adults
+  - 极端高温: https://www.ready.gov/heat
+  - 极端高温与健康: https://www.cdc.gov/extreme-heat/about/
+  - 高温防护: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html
+  - 热衰竭急救处理: https://skinsight.com/skin-conditions/first-aid-heat-exhaustion/?Imiw9cApl=1
+  - 老年人（65岁以上）的高温问题: https://www.cdc.gov/heat-health/risk-factors/heat-and-older-adults-aged-65.html
+  - 热痉挛，急救处理: https://skinsight.com/skin-conditions/first-aid-heat-cramps/?Imiw9cApl=1
+  - 高温紧急情况: https://medlineplus.gov/ency/article/000056.htm
+  - 中暑与热射病: https://familydoctor.org/condition/heat-exhaustion-and-heat-stroke/
+  - 对高温不耐受: https://medlineplus.gov/ency/article/003094.htm
+  - 汗疱疹或针刺感（Miliaria rubra）: https://skinsight.com/skin-conditions/miliaria-rubra/?Imiw9cApl=1
+  - 工作场所的高温压力: https://www.cdc.gov/niosh/heat-stress/about/
+  - 热射病与热车: https://www.emergencyphysicians.org/article/health--safety-tips/heat-stroke-and-hot-cars
+  - 与高温相关的疾病: https://www.emergencyphysicians.org/article/know-when-to-go/heat-related-illnesses
+  - 热射病，急救处理: https://skinsight.com/skin-conditions/first-aid-heatstroke/?Imiw9cApl=1
+  - 老年人在炎热天气中的安全: https://www.nia.nih.gov/health/safety/hot-weather-safety-older-adults
+  - 更高的气温威胁人类健康: https://magazine.medlineplus.gov/article/hotter-days-put-human-health-at-risk
+  - 如何避免锻炼时过热: https://medlineplus.gov/ency/patientinstructions/000865.htm
+  - 保护孩子免受热车危险: https://kidshealth.org/en/parents/hot-car-dangers.html
+  - 国家环境健康中心: https://www.cdc.gov/nceh/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 美国国家老龄化研究所: https://www.nia.nih.gov/
+  - 高温中保护心脏: https://www.heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease/protect-your-heart-in-the-heat
+  - 防范高温压力: https://www.cdc.gov/niosh/docs/2010-114/
+  - 热相关疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Heat+Stress+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 疱疹或红疹（Miliaria Rubra）: https://skinsight.com/skin-conditions/miliaria-rubra/child/?Imiw9cApl=1
+  - 高温天气锻炼安全提示: https://newsnetwork.mayoclinic.org/discussion/mayoqahot-weather-exercise/
+  - 高温工作：了解风险: https://www.osha.gov/sites/default/files/publications/OSHA4401.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/heatillness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

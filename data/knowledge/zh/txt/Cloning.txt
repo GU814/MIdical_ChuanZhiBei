@@ -1,0 +1,32 @@
+克隆
+===
+
+分类：遗传与出生缺陷
+概要：克隆是创建细胞、组织或有机体的精确遗传复制品的过程。了解克隆的类型及其在医学中的应用
+
+克隆是指用于创建另一个细胞、组织或生物体的精确基因复制品的过程。复制的材料与原始材料具有相同的遗传构成，被称为克隆。最著名的克隆是一个名为多莉的苏格兰羊。
+
+有三种不同的克隆类型：
+
+• 基因克隆，即创建基因或DNA片段的副本
+
+• 生殖克隆，即复制整个动物个体
+
+• 治疗性克隆，是指通过克隆技术生成胚胎干细胞。研究人员希望利用这些细胞在人体内生长健康的组织，以替换受损或患病的组织。
+
+NIH：美国国家人类基因组研究所
+
+MeSH：生物体克隆
+
+参考文献：
+  - 克隆: https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet
+  - 克隆的误区: https://www.fda.gov/animal-veterinary/animal-cloning/myths-about-cloning
+  - 克隆: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cloning%2C+Organism%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 关于克隆的声明: https://www.aaas.org/resources/american-association-advancement-science-statement-human-cloning
+  - 克隆是什么？: https://learn.genetics.utah.edu/content/cloning/whatiscloning/
+  - 为什么要克隆？: https://learn.genetics.utah.edu/content/cloning/whyclone/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cloning.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

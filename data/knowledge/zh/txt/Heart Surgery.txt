@@ -1,0 +1,147 @@
+心脏手术
+====
+
+又称：心脏手术
+分类：血液、心脏与循环；外科与康复
+概要：心脏手术用于修复某些心脏问题。了解不同的手术类型及其必要性
+
+什么是心脏手术？
+
+当其他治疗方法无效或无法使用时，心外科手术可以纠正某些心脏问题。
+
+在某些情况下，心外科手术可能是一种医疗紧急情况。例如，严重的心肌梗死可能需要立即进行手术。而在其他情况下，你可以提前计划心外科手术。有些心外科手术是大手术，比如用于治疗心脏动脉阻塞的心脏搭桥手术。其他手术则是较小的心脏程序，比如植入心脏起搏器。
+
+心外科手术能治疗哪些疾病？
+
+不同类型的手术可以治疗多种心脏疾病：
+
+心外科手术能治疗哪些疾病？
+
+心外科手术做了什么？
+
+冠状动脉疾病（CAD）——当一种黏性物质称为斑块在供应心脏肌肉的动脉中狭窄或阻塞时。
+
+为心脏中的堵塞部分创建一个新的血液流动路径。这被称为冠状动脉旁路移植术（CABG），或心脏搭桥手术，是成人中最常见的手术类型。
+
+心脏瓣膜疾病——控制心脏内血液流动的心脏瓣膜问题。
+
+修复心脏瓣膜。
+
+用机械瓣膜或猪、牛或人的心脏组织制成的生物瓣膜替换心脏瓣膜。
+
+心律失常——心跳速率或节律的问题。它们是由控制心跳的电信号变化引起的。
+
+在胸部植入起搏器或植入式心脏复律除颤器（ICD）来纠正心跳。
+
+治疗心房颤动，通过在心脏肌肉上做小切口形成疤痕，使心脏电信号形成路径（迷宫手术）。
+
+心力衰竭——当心脏太弱或太僵硬无法泵出足够的富含氧气的血液以满足身体需求时。
+
+在胸部植入一个装置，可能包括：
+
+• 安装植入式心律转复除颤器（ICD），以预防突发性心脏骤停。
+• 双室起搏器，协调心脏的泵血动作，使其更有力。
+• 腔静脉辅助装置，帮助心脏泵血。
+• 全人工心脏，替代心脏泵血。（又称全人工心脏移植）
+
+动脉瘤 - 动脉壁上的一个类似气球样的膨出。如果动脉瘤破裂或撕裂，可能会危及生命。
+
+使用补片或织物管修复或替换心脏动脉的薄弱部分。
+
+心绞痛 - 冠状动脉疾病引起的胸部疼痛。
+
+使用激光在心脏肌肉的部分位置开凿小通道（经皮激光心肌打孔术）。
+
+受损和异常的心脏结构，包括先天性心脏病 - 你出生时就存在的心脏结构问题。
+
+修复心脏损伤或心脏和血管形成方面的问题。修复方式取决于缺陷或损伤的类型。
+
+外科医生采用哪些方法进行心脏手术？
+
+外科医生选择哪种方法进行心脏手术取决于你的病情、整体健康状况及其他因素。心脏手术的方法包括：
+
+• 开胸手术（又称传统心脏手术）是外科医生通过切开胸部来接近心脏。由于在跳动的心脏上操作困难，会使用药物使心脏停止跳动。在此过程中，心肺旁路机维持富含氧气的血液继续流向全身。
+
+• 无心肺旁路开胸手术是在跳动的心脏上进行的开胸手术，不使用心肺旁路机。外科医生用装置稳定心脏。外科医生可能会在某些情况下使用无心肺旁路开胸手术来进行冠状动脉旁路移植术（CABG）。
+
+• 小切口心脏手术通过肋间的小切口进行。这些切口可能只有2到3英寸长。外科医生通过这些切口插入工具。这种心脏手术可能使用也可能不使用心肺旁路机。
+
+• 机器人辅助手术是一种微创手术。外科医生使用计算机来控制机器手臂上的工具。这使得外科医生在进行复杂手术时能够非常精确。
+
+心脏手术有哪些风险？
+
+尽管心脏手术的结果通常很好，但所有手术都有风险。这些风险包括：
+
+• 出血
+
+• 感染、发热和肿胀
+
+• 麻醉并发症（手术期间使你入睡的药物）
+
+• 心律失常
+
+• 心脏、肾脏、肝脏和肺部损伤
+
+• 卒中
+
+心脏手术的风险通常更高，如果：
+
+• 手术是紧急情况。
+
+• 你有其他健康状况，包括：
+
+• 糖尿病
+
+• 肾脏疾病
+
+• 肺部疾病
+
+• 周围动脉疾病（PAD）
+
+NIH：美国国家心肺血液研究所
+
+MeSH：心脏手术
+相关主题：
+  - 血管成形术 (https://medlineplus.gov/angioplasty.html)
+  - 心脏康复 (https://medlineplus.gov/cardiacrehabilitation.html)
+  - 先天性心脏病 (https://medlineplus.gov/congenitalheartdefects.html)
+  - 冠状动脉旁路移植术 (https://medlineplus.gov/coronaryarterybypasssurgery.html)
+  - 心肌梗死 (https://medlineplus.gov/heartattack.html)
+  - 心脏疾病 (https://medlineplus.gov/heartdiseases.html)
+  - 心力衰竭 (https://medlineplus.gov/heartfailure.html)
+  - 心脏移植 (https://medlineplus.gov/hearttransplantation.html)
+  - 心脏瓣膜疾病 (https://medlineplus.gov/heartvalvediseases.html)
+  - 心脏起搏器和植入式除颤器 (https://medlineplus.gov/pacemakersandimplantabledefibrillators.html)
+参见：心脏手术；开胸手术
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 主动脉瓣手术 - 开放手术: https://medlineplus.gov/ency/article/007408.htm
+  - 心脏康复：梅林PLUS健康主题: https://medlineplus.gov/cardiacrehabilitation.html
+  - 临床试验资料库：心脏手术: https://clinicaltrials.gov/search?intr=%22heart+surgery%22&aggFilters=status:not%20rec
+  - Dressler 综合征: https://www.mayoclinic.org/diseases-conditions/dresslers-syndrome/symptoms-causes/syc-20371811?p=1
+  - 心脏手术和程序: https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/cardiac-procedures-and-surgeries
+  - 心脏瓣膜手术: https://medlineplus.gov/ency/article/002954.htm
+  - 心脏瓣膜手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000291.htm
+  - 有限入路心脏手术: https://www.texasheart.org/heart-health/heart-information-center/topics/limited-access-heart-surgery/
+  - 迷宫手术: https://www.texasheart.org/heart-health/heart-information-center/topics/maze-surgery/
+  - 二尖瓣手术 - 小切口: https://medlineplus.gov/ency/article/007411.htm
+  - 二尖瓣手术 - 开放手术: https://medlineplus.gov/ency/article/007412.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 开胸手术: https://medlineplus.gov/ency/article/002950.htm
+  - 儿科心脏手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000015.htm
+  - 心脏手术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cardiac+Surgical+Procedures%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 胸骨探查或缝合: https://medlineplus.gov/ency/article/007626.htm
+  - 心肌内激光血运重建: https://www.texasheart.org/heart-health/heart-information-center/topics/transmyocardial-laser-revascularization/
+  - 瓣膜修复或置换: https://www.texasheart.org/heart-health/heart-information-center/topics/valve-repair-or-replacement/
+  - 心室辅助装置（给父母的）: https://kidshealth.org/en/parents/vad.html
+  - 什么是儿科心脏外科医生？: https://www.healthychildren.org/English/family-life/health-management/pediatric-specialists/Pages/What-is-a-Pediatric-Heart-Surgeon.aspx
+  - 什么是全人工心脏？: https://www.nhlbi.nih.gov/health/total-artificial-heart
+  - 什么是心脏手术？: https://www.nhlbi.nih.gov/health/heart-surgery
+  - 心脏手术后预期情况: https://www.sts.org/sites/default/files/AHSBrochureFinal.pdf
+  - 我为什么需要心脏瓣膜手术？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-is-heart-valve-surgery.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/heartsurgery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

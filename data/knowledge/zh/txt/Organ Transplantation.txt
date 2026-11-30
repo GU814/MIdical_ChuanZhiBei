@@ -1,0 +1,60 @@
+器官移植
+====
+
+分类：移植与捐献
+概要：当你接受器官移植时，医生会从另一人体内取出一个器官并植入你的体内。了解常见的器官移植类型
+
+如果你的某个器官功能衰竭，可能需要进行器官移植。这可能是由于疾病或损伤导致的。当你接受器官移植时，医生会从另一人身上取出一个器官并植入你的体内。这个器官可能来自活体捐赠者或已故捐赠者。
+
+可以进行移植的器官包括：
+
+• 心脏
+
+• 肠
+
+• 肾脏
+
+• 肝脏
+
+• 肺
+
+• 胰腺
+
+你往往需要等待很长时间才能进行器官移植。医生必须匹配捐赠者和接受者以降低移植排斥的风险。排斥反应是指你的免疫系统攻击新植入的器官。如果你进行了移植手术，你需要终生服用药物来帮助防止身体排斥新的器官。
+
+MeSH：器官移植
+相关主题：
+  - 心脏移植 (https://medlineplus.gov/hearttransplantation.html)
+  - 肾移植 (https://medlineplus.gov/kidneytransplantation.html)
+  - 肝移植 (https://medlineplus.gov/livertransplantation.html)
+  - 肺移植 (https://medlineplus.gov/lungtransplantation.html)
+  - 器官捐献 (https://medlineplus.gov/organdonation.html)
+  - 胰腺移植 (https://medlineplus.gov/pancreastransplantation.html)
+参见：移植
+
+参考文献：
+  - 关于移植安全: https://www.cdc.gov/transplant-safety/about/index.html
+  - ClinicalTrials.gov：器官移植: https://clinicaltrials.gov/search?cond=%22Organ+Transplantation%22&aggFilters=status:not%20rec
+  - 组织相容性抗原检测: https://medlineplus.gov/ency/article/003550.htm
+  - HLA-B27抗原: https://medlineplus.gov/ency/article/003551.htm
+  - 器官分配机制: https://www.hrsa.gov/optn/patients/organ-transplants/how-organ-allocation-works
+  - 我们如何匹配器官: https://unos.org/transplant/how-we-match-organs/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - OPTN/SRTR年度数据报告: https://srtr.hrsa.gov/transplant-professionals/optnsrtr-annual-data-report/
+  - 器官获取与移植网络: https://www.hrsa.gov/optn
+  - 器官获取与移植网络数据和计算器: https://www.hrsa.gov/optn/data-calculators
+  - 器官获取与移植网络：会员数据库: https://www.hrsa.gov/optn/about/membership/optn-membership-database
+  - 器官移植流程: https://www.organdonor.gov/learn/process/transplant-process
+  - 器官移植：常见问题解答: https://unos.org/transplant/frequently-asked-questions/
+  - 器官移植：每个孩子都需要了解的内容: https://unos.org/wp-content/uploads/unos/Brochure-113k-What-every-kid-needs-to-know.pdf
+  - 与移植团队合作：患者移植指南: https://www.unos.org/wp-content/uploads/unos/PartneringWithTransplantTeam.pdf
+  - 器官移植: https://pubmed.ncbi.nlm.nih.gov/?term=%22Organ+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 谈论移植：每个患者都需要了解的内容: https://unos.org/wp-content/uploads/Brochure-113-What-every-patient-needs-to-know.pdf
+  - 移植排斥反应: https://medlineplus.gov/ency/article/000815.htm
+  - 移植服务: https://medlineplus.gov/ency/article/007457.htm
+  - 异种移植: https://www.fda.gov/vaccines-blood-biologics/xenotransplantation
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/organtransplantation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

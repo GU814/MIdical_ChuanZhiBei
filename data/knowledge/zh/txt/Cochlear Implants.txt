@@ -1,0 +1,38 @@
+耳蜗植入物
+=====
+
+分类：耳鼻喉
+概要：听力植入器可以帮助严重听力障碍或聋哑的人士。听力植入器不能恢复正常的听力
+
+耳蜗植入是一种小型复杂的电子装置，可以帮助提供听觉感受。对于重度或极重度听力障碍的人来说，它可以提供帮助。该植入物由两部分组成。一部分位于体外，置于耳后；另一部分则通过手术植入皮肤下。
+
+植入物并不能恢复正常的听力，但它可以帮助人们理解言语。儿童和成人都可以从植入物中受益。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：耳蜗植入物
+相关主题：
+  - 助听器 (https://medlineplus.gov/hearingaids.html)
+  - 听力障碍和耳聋 (https://medlineplus.gov/hearingdisordersanddeafness.html)
+  - 儿童听力问题 (https://medlineplus.gov/hearingproblemsinchildren.html)
+
+参考文献：
+  - 鼓室植入物的益处与风险: https://www.fda.gov/medical-devices/cochlear-implants/benefits-and-risks-cochlear-implants
+  - 鼓室植入物: https://medlineplus.gov/ency/article/007203.htm
+  - 耳蜗植入物: https://www.nidcd.nih.gov/health/cochlear-implants
+  - 耳蜗植入物: https://www.fda.gov/medical-devices/implants-and-prosthetics/cochlear-implants
+  - 鼓室植入物（为家长）: https://kidshealth.org/en/parents/cochlear.html
+  - 听力减退的鼓室植入物：工作原理及适用人群: https://www.ncoa.org/article/cochlear-implants-for-hearing-loss/
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 寻找耳鼻喉科医生: https://members.audiology.org/cvweb/cgi-bin/memberdll.dll/info?wrp=find-an-audiologist.htm
+  - 听觉与耳蜗: https://medlineplus.gov/ency/anatomyvideos/000063.htm
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 耳蜗植入物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cochlear+Implants%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 听力、平衡与眩晕快速统计数据: https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing
+  - 预防接种与鼓室植入物（为家长）: https://kidshealth.org/en/parents/cochlear-immunizations.html
+  - 鼓室植入物患者的预防接种: https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/cochlearimplants.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

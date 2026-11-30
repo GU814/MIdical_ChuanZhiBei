@@ -1,0 +1,46 @@
+淤青
+===
+
+又称：挫伤；瘀斑
+分类：皮肤、毛发与指甲；损伤与创伤；症状
+概要：了解瘀伤或挫伤是如何形成的。当你受到打击或受伤导致皮肤下小血管破裂时，就会发生瘀伤
+
+淤青是皮肤下的血液积聚形成的痕迹。当受伤导致小血管受损但未破皮时，这些血管破裂并在皮肤下渗出血液。
+
+淤青通常会疼痛并肿胀。你可能会有皮肤、肌肉或骨骼的淤青。骨骼淤青最为严重。
+
+淤青消退可能需要几个月的时间，但大多数情况下会持续约两周。它们最初呈红色，然后变成蓝紫色和绿色，最后恢复正常。为了减少淤青，可以对受伤部位冷敷并抬高该部位。如果你无缘无故容易淤青或淤青看起来有感染迹象，应咨询医护人员。
+
+MeSH：损伤
+相关主题：
+  - 出血 (https://medlineplus.gov/bleeding.html)
+  - 出血性疾病 (https://medlineplus.gov/bleedingdisorders.html)
+  - 血小板疾病 (https://medlineplus.gov/plateletdisorders.html)
+参见：损伤
+
+参考文献：
+  - 黑眼：急救措施: https://www.mayoclinic.org/first-aid/first-aid-black-eye/basics/art-20056675?p=1
+  - 黑眼（给父母的）: https://kidshealth.org/en/parents/black-eyes.html
+  - 皮肤内出血: https://medlineplus.gov/ency/article/003235.htm
+  - 淤青: https://medlineplus.gov/ency/article/007213.htm
+  - 淤青愈合-系列: https://medlineplus.gov/ency/presentations/100207_1.htm
+  - 淤青: https://kidshealth.org/en/teens/bruises.html
+  - 淤青急救: https://skinsight.com/skin-conditions/first-aid-bruises/?Imiw9cApl=1
+  - 手臂和上臂瘀伤: https://drive.google.com/file/d/1UzKb6mFdrt7N1T3IpP6N6U4S76Q50eAH/view
+  - 淤青问题：淤青的什么、为什么和如何处理: https://newsinhealth.nih.gov/2022/01/bruising-questions
+  - ClinicalTrials.gov：挫伤: https://clinicaltrials.gov/search?cond=%22Contusions%22&aggFilters=status:not%20rec
+  - 国家临床试验数据库：血肿: https://clinicaltrials.gov/search?cond=%22Hematoma%22&aggFilters=status:not%20rec
+  - 容易出现淤青：为什么会这样？: https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/easy-bruising/art-20045762?p=1
+  - 免疫性血小板减少症（给父母的）: https://kidshealth.org/en/parents/immune-thrombocytopenia.html
+  - 免疫性血小板减少症（ITP）: https://www.nhlbi.nih.gov/health/immune-thrombocytopenia
+  - 肌肉挫伤（淤青）: https://www.orthoinfo.org/diseases--conditions/muscle-contusion-bruise/
+  - 淤青: https://pubmed.ncbi.nlm.nih.gov/?term=%22Contusions%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 股四头肌挫伤: https://kidshealth.org/en/teens/quad-contusions.html
+  - 球结膜下出血（给父母的）: https://kidshealth.org/en/parents/subconjunctival-hemorrhage.html
+  - 眼睑挫伤是什么？: https://www.aao.org/eye-health/diseases/black-eye
+  - 瘀青是什么？: https://kidshealth.org/en/kids/bruise.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bruises.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

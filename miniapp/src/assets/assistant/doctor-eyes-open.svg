@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <g transform="translate(60 64) scale(1.12) translate(-60 -64)">
+  <!-- 睁眼:深瞳 + 左上高光。高光是"活人"和"贴纸"的分界 -->
+  <ellipse cx="50" cy="52.2" rx="3.7" ry="4.35" fill="#39415a"/>
+  <ellipse cx="70" cy="52.2" rx="3.7" ry="4.35" fill="#39415a"/>
+  <circle cx="48.6" cy="50.4" r="1.35" fill="#ffffff" opacity="0.95"/>
+  <circle cx="68.6" cy="50.4" r="1.35" fill="#ffffff" opacity="0.95"/>
+  <circle cx="51.4" cy="54.2" r="0.7" fill="#ffffff" opacity="0.4"/>
+  <circle cx="71.4" cy="54.2" r="0.7" fill="#ffffff" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,134 @@
+牙齿疾病
+====
+
+分类：口腔与牙齿
+概要：牙齿疾病如蛀牙和感染相关的问题多种多样。了解相关的症状，例如牙痛
+
+牙齿是什么？
+
+你的牙齿是由一种类似骨头的坚硬材料构成的。牙齿有四个部分：
+
+• 牙釉质，牙齿的硬表面
+
+• 釉质下的硬黄色部分——牙本质
+
+• 牙骨质，覆盖在牙根上并固定牙齿的硬组织
+
+• 牙髓，位于牙齿中心的软结缔组织。它包含神经和血管。
+
+你需要牙齿来进行许多你可能习以为常的活动，包括进食、说话甚至微笑。
+
+什么是牙齿障碍？
+
+牙齿可能会受到多种问题的影响，包括：
+
+• 牙齿龋坏——牙齿表面的损害，可能导致蛀牙
+
+• 根尖脓肿——由牙齿感染引起的脓液积聚形成的囊袋
+
+• 颌骨阻生牙——未能在应该长出的时间内突破牙龈的牙齿。通常是智齿，但有时其他牙齿也会发生这种情况。
+
+• 牙齿排列不齐（错颌）
+
+• 牙齿损伤，如折断或裂开的牙齿
+
+牙齿障碍的原因是什么？
+
+牙齿障碍的原因因问题而异。有时原因是你没有很好地照顾牙齿。在其他情况下，你可能天生就有这个问题，或者原因是意外。
+
+牙齿障碍的症状是什么？
+
+症状会因问题而异。一些常见的症状包括：
+
+• 牙齿颜色或形状异常
+
+• 牙齿疼痛
+
+• 牙齿磨损
+
+如何诊断牙齿障碍？
+
+牙医会询问你的症状，检查你的牙齿，并用牙科器械探查。在某些情况下，你可能需要进行牙科X光检查。
+
+牙齿障碍的治疗方法是什么？
+
+治疗方法取决于问题。一些常见的治疗方法包括：
+
+• 蛀牙填充
+
+• 根管治疗，用于蛀牙或影响牙髓（牙齿内部）的感染
+
+• 拔牙，用于阻生且引起问题或损坏严重的牙齿。你可能还会因为口腔拥挤而拔掉牙齿。
+
+牙齿障碍可以预防吗？
+
+预防牙齿障碍的主要方法是好好照顾你的牙齿：
+
+• 每天刷牙两次，使用含氟牙膏
+
+• 每天清洁牙齿间隙，使用牙线或其他类型的牙间清洁工具
+
+• 限制含糖零食和饮料的摄入
+
+• 不要吸烟或嚼烟草
+
+• 定期看牙医或口腔健康专业人员
+
+MeSH：牙齿疾病
+相关主题：
+  - 儿童口腔健康 (https://medlineplus.gov/childdentalhealth.html)
+  - 口腔健康 (https://medlineplus.gov/dentalhealth.html)
+  - 牙周病 (https://medlineplus.gov/gumdisease.html)
+  - 正畸学 (https://medlineplus.gov/orthodontia.html)
+  - 龋齿 (https://medlineplus.gov/toothdecay.html)
+参见：磨牙症；阻生牙；根管治疗；牙齿
+
+参考文献：
+  - 牙釉质发育不全: https://medlineplus.gov/ency/article/001578.htm
+  - 牙釉质发育不全：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/amelogenesis-imperfecta
+  - 脱位或脱落的牙齿: https://medlineplus.gov/ency/article/000058.htm
+  - 磨牙症: https://www.nidcr.nih.gov/health-info/bruxism
+  - 磨牙症: https://medlineplus.gov/ency/article/001413.htm
+  - 磨牙或紧咬牙关（家长版）: https://kidshealth.org/en/parents/bruxism.html
+  - 柯瑞伯氏病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cherubism
+  - ClinicalTrials.gov：磨牙症: https://clinicaltrials.gov/search?cond=%22Bruxism%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：根管治疗: https://clinicaltrials.gov/search?intr=root+canal&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：睡眠磨牙症: https://clinicaltrials.gov/search?cond=%22Sleep+Bruxism%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：牙齿疾病: https://clinicaltrials.gov/search?cond=%22Tooth+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：阻生牙: https://clinicaltrials.gov/search?cond=%22Tooth,+Impacted%22&aggFilters=status:not%20rec
+  - 银汞合金充填物: https://www.fda.gov/medical-devices/dental-devices/dental-amalgam-fillings
+  - 牙冠: https://medlineplus.gov/ency/article/007631.htm
+  - 种植牙手术: https://myoms.org/what-we-do/dental-implant-surgery/
+  - 家庭识别牙菌斑: https://medlineplus.gov/ency/article/003426.htm
+  - 牙科X光检查: https://medlineplus.gov/ency/article/003801.htm
+  - 牙本质发育不全：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dentinogenesis-imperfecta
+  - 糖尿病、牙周病及其他口腔问题: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/gum-disease-dental-problems
+  - 干槽症: https://medlineplus.gov/ency/patientinstructions/000780.htm
+  - 寻找牙医: https://www.agd.org/practice/tools/patient-resources/find-an-agd-dentist
+  - 寻找口腔颌面外科医生: https://myoms.org/find-a-surgeon/
+  - 无汗腺外胚层发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypohidrotic-ectodermal-dysplasia
+  - 阻生牙: https://medlineplus.gov/ency/article/001057.htm
+  - 智齿阻生: https://www.mayoclinic.org/diseases-conditions/wisdom-teeth/symptoms-causes/syc-20373808?p=1
+  - 美国国家牙科与颅面研究所: https://www.nidcr.nih.gov/
+  - 眼牙数字发育异常：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/oculodentodigital-dysplasia
+  - 牙齿疾病的概述: https://www.merckmanuals.com/home/mouth-and-dental-disorders/tooth-disorders/overview-of-tooth-disorders
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 牙齿疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tooth+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 根管治疗: https://medlineplus.gov/ency/article/007275.htm
+  - 牙齿损伤：急救处理（给家长）: https://kidshealth.org/en/parents/tooth-sheet.html
+  - 牙齿异常颜色: https://medlineplus.gov/ency/article/003065.htm
+  - 牙齿异常形态: https://medlineplus.gov/ency/article/003064.htm
+  - 牙齿脓肿: https://medlineplus.gov/ency/article/001060.htm
+  - 牙齿解剖结构: https://medlineplus.gov/ency/article/002214.htm
+  - 牙齿拔除: https://medlineplus.gov/ency/article/007630.htm
+  - 牙齿发育延迟或缺失: https://medlineplus.gov/ency/article/003061.htm
+  - 牙齿问题: https://familydoctor.org/symptom/tooth-problems/
+  - 牙痛：急救措施: https://www.mayoclinic.org/first-aid/first-aid-toothache/basics/art-20056628?p=1
+  - 牙痛: https://medlineplus.gov/ency/article/003067.htm
+  - 孕期使用牙齿美白产品: https://kidshealth.org/en/parents/tooth-whitening-pregnancy.html
+  - 牙齿间距过大: https://medlineplus.gov/ency/article/003063.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/toothdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

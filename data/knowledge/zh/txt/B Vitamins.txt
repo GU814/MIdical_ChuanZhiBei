@@ -1,0 +1,80 @@
+B族维生素
+=====
+
+分类：食品与营养
+概要：你饮食中摄取足够的维生素B吗？缺乏维生素B12或维生素B6会导致贫血。了解维生素B对身体的作用
+
+维生素B包括：
+
+• B1（硫胺素）
+
+• B2（核黄素）
+
+• B3（烟酸）
+
+• B5（泛酸）
+
+• B6
+
+• B7（生物素）
+
+• B12
+
+• 叶酸
+
+这些维生素有助于你身体从食物中获取或生成能量的过程，还能帮助形成红血球。你可以从鱼、禽、肉、蛋和乳制品等蛋白质中获取维生素B。叶绿蔬菜、豆类和豌豆也含有维生素B。许多谷物和一些面包中添加了维生素B。
+
+缺乏某些维生素B可能会导致疾病。维生素B12或B6不足会导致贫血。
+
+MeSH：维生素B复合物
+相关主题：
+  - 叶酸 (https://medlineplus.gov/folicacid.html)
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+参见：生物素；维生素B12；尼克酸；辅酶A；吡哆醇；核黄素；硫胺素；维生素B
+
+参考文献：
+  - 维生素B1缺乏症: https://medlineplus.gov/ency/article/000339.htm
+  - 临床试验.gov: 生物素: https://clinicaltrials.gov/search?intr=%22Biotin%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 尼克酸: https://clinicaltrials.gov/search?intr=%22Niacin%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 核黄素: https://clinicaltrials.gov/search?intr=%22Riboflavin%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 硫胺素: https://clinicaltrials.gov/search?intr=%22Thiamine%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 维生素B复合物: https://clinicaltrials.gov/search?intr=%22Vitamin+B+Complex%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 维生素B12: https://clinicaltrials.gov/search?intr=%22Vitamin+B12%22&aggFilters=status:not%20rec
+  - 临床试验.gov: 维生素B6: https://clinicaltrials.gov/search?intr=%22Vitamin+B6%22&aggFilters=status:not%20rec
+  - 寻找营养专家: https://www.eatright.org/find-a-nutrition-expert
+  - 食品和药物管理局: https://www.fda.gov/
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 同型半胱氨酸检测: https://medlineplus.gov/lab-tests/homocysteine-test/
+  - 甲基丙二酸检测: https://medlineplus.gov/lab-tests/methylmalonic-acid-mma-test/
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 尼克酸: https://medlineplus.gov/ency/article/002409.htm
+  - 尼克酸: https://ods.od.nih.gov/factsheets/Niacin-Consumer/
+  - 尼克酸用于降低胆固醇: https://medlineplus.gov/ency/patientinstructions/000788.htm
+  - 尼克酸改善胆固醇水平: https://www.mayoclinic.org/diseases-conditions/high-blood-cholesterol/in-depth/niacin/art-20046208?p=1
+  - 辅酶A: https://ods.od.nih.gov/factsheets/PantothenicAcid-Consumer/
+  - 泛酸和生物素: https://medlineplus.gov/ency/article/002410.htm
+  - 栗粒病: https://medlineplus.gov/ency/article/000342.htm
+  - 恶性贫血: https://medlineplus.gov/ency/article/000569.htm
+  - B族维生素: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vitamin+B+Complex%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 核黄素: https://ods.od.nih.gov/factsheets/Riboflavin-Consumer/
+  - 核黄素: https://medlineplus.gov/ency/article/002411.htm
+  - 施金林试验: https://medlineplus.gov/ency/article/003572.htm
+  - 蔓状红细胞试验: https://medlineplus.gov/ency/article/000723.htm
+  - 核黄素: https://ods.od.nih.gov/factsheets/Thiamin-Consumer/
+  - 核黄素: https://medlineplus.gov/ency/article/002401.htm
+  - 转钴胺缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/transcobalamin-deficiency
+  - 维生素 B 检测: https://medlineplus.gov/lab-tests/vitamin-b-test/
+  - 维生素 B-12 和抑郁：它们有关联吗？: https://www.mayoclinic.org/diseases-conditions/depression/expert-answers/vitamin-b12-and-depression/faq-20058077?p=1
+  - 维生素 B12: https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/
+  - 维生素 B12: https://medlineplus.gov/ency/article/002403.htm
+  - 维生素 B12 缺乏性贫血: https://medlineplus.gov/ency/article/000574.htm
+  - 维生素 B12 水平: https://medlineplus.gov/ency/article/003705.htm
+  - 维生素 B12-缺乏性贫血: https://www.nhlbi.nih.gov/health/anemia/vitamin-b12-deficiency-anemia
+  - 维生素 B6: https://ods.od.nih.gov/factsheets/VitaminB6-Consumer/
+  - 维生素 B6: https://medlineplus.gov/ency/article/002402.htm
+  - 维生素缺乏性贫血: https://www.mayoclinic.org/diseases-conditions/vitamin-deficiency-anemia/symptoms-causes/syc-20355025?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bvitamins.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

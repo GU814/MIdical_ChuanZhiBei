@@ -1,0 +1,61 @@
+肢体缺失
+====
+
+分类：骨骼、关节与肌肉
+概要：四肢丧失和截肢可能由多种原因引起，包括先天缺陷、癌症和损伤。物理治疗和咨询可能有助于康复
+
+人们可能会因为多种原因失去全部或部分手臂或腿部。常见原因包括：
+
+• 血液流动问题，这可能是动脉硬化或糖尿病的结果。严重情况下可能导致截肢（手术切除肢体）。
+
+• 伤害，包括交通事故和军事冲突造成的伤害。
+
+• 癌症。
+
+• 出生缺陷。
+
+一些截肢者会经历幻肢痛，即感觉缺失肢体仍然存在并感到疼痛。其他身体问题可能包括穿戴假肢时出现的手术并发症和皮肤问题。许多截肢者都会使用假肢。学会使用假肢需要时间。物理治疗可以帮助适应。
+
+失去肢体后的恢复过程可能会很艰难。悲伤、愤怒和挫败感很常见。如果你感觉难以应对，可以与医护人员交谈。药物或咨询治疗可能有所帮助。
+
+MeSH：截肢者
+相关主题：
+  - 人工肢体 (https://medlineplus.gov/artificiallimbs.html)
+参见：截肢；幻肢感
+
+参考文献：
+  - 截肢: https://www.osha.gov/sites/default/files/publications/AMPUTATION-FACTSHEET.pdf
+  - 上肢再植: https://www.assh.org/handcare/condition/hand-arm-finger-replantation
+  - 在截肢前：向外科医生提问: https://amputee-coalition.org/resources/questions-to-ask/
+  - 开始您的新旅程：膝上截肢: https://amputee-coalition.org/wp-content/uploads/Above-Knee-Amputation-2025.pdf
+  - 开始您的新旅程：膝下截肢: https://amputee-coalition.org/wp-content/uploads/Below-Knee-Amputation-2025.pdf
+  - 开始您的新旅程：上肢截肢: https://amputee-coalition.org/wp-content/uploads/Upper-Limb-Amputation-2025.pdf
+  - 截肢手术后伤口护理: https://amputee-coalition.org/resources/care-of-your-wounds-after-amputation-surgery-fs/
+  - ClinicalTrials.gov: 截肢: https://clinicaltrials.gov/search?cond=amputation&aggFilters=status:not%20rec
+  - 临床试验资料库：创伤性截肢: https://clinicaltrials.gov/search?cond=%22Amputation,+Traumatic%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 截肢患者: https://clinicaltrials.gov/search?cond=%22Amputees%22&aggFilters=status:not%20rec
+  - 临床试验资料库：假肢: https://clinicaltrials.gov/search?term=prosthetic+limbs&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 幻肢痛: https://clinicaltrials.gov/search?cond=%22Phantom+Limb%22&aggFilters=status:not%20rec
+  - 糖尿病并发症与截肢预防: https://www.foothealthfacts.org/conditions/diabetic-complications-and-amputation-prevention
+  - 情绪恢复: https://amputee-coalition.org/resources/emotional-recovery/
+  - 第一步——适应肢体缺失的指南: https://amputee-coalition.org/wp-content/uploads/First-Step-Guide-2025.pdf
+  - 足部截肢 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000013.htm
+  - 膝上截肢出院指导: https://medlineplus.gov/ency/patientinstructions/000014.htm
+  - 腿或足部截肢: https://medlineplus.gov/ency/article/007365.htm
+  - 腿或足部截肢 - 敷料更换: https://medlineplus.gov/ency/patientinstructions/000018.htm
+  - 与幻肢痛共存: https://amputee-coalition.org/resources/living-with-phantom-limb-pain-fs/
+  - 缺失或发育不全的肢体: https://www.merckmanuals.com/home/children-s-health-issues/birth-defects-of-the-bones-joints-and-muscles/missing-or-incompletely-formed-limbs
+  - 儿童肢体缺失和肢体差异：父母指南: https://amputee-coalition.org/resources/pediatric-limb-loss-and-limb-difference-an-introduction-for-parents/
+  - 幻肢痛: https://medlineplus.gov/ency/patientinstructions/000050.htm
+  - 准备和接受截肢手术时需了解的要点: https://amputee-coalition.org/resources/points-to-know/
+  - 肢体缺失: https://pubmed.ncbi.nlm.nih.gov/?term=%22Amputees%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 截肢后的康复: https://www.merckmanuals.com/home/special-subjects/rehabilitation/rehabilitation-after-limb-amputation
+  - 剩余肢体疼痛: https://www.mayoclinic.org/diseases-conditions/residual-limb-pain/symptoms-causes/syc-20541403?p=1
+  - 创伤性截肢: https://medlineplus.gov/ency/article/000006.htm
+  - 父母失去肢体时如何帮助孩子应对: https://amputee-coalition.org/resources/when-a-parent-loses-a-limb-helping-children-cope/
+  - 伤口护理：预防感染: https://amputee-coalition.org/resources/wound-care-preventing-infection/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/limbloss.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

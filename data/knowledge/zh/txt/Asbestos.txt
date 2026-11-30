@@ -1,0 +1,46 @@
+石棉
+===
+
+分类：肺与呼吸；中毒、毒理与环境健康
+概要：石棉是一组具有细纤维的矿物名称。吸入高浓度石棉可导致间皮瘤或肺癌
+
+石棉是一组具有细长纤维的矿物质。它曾广泛用作隔热材料，也存在于环境中。石棉纤维非常细小，肉眼看不见。如果你破坏了石棉，这些纤维会悬浮在空气中，容易被吸入，部分可能沉积在肺部。
+
+如果你长时间吸入高浓度的石棉，纤维会在肺部积累，导致瘢痕和炎症，影响呼吸。最终可能会引发以下疾病：
+
+• 肺间质纤维化，或肺部瘢痕化，使呼吸困难
+
+• 间皮瘤，一种影响肺部或腹膜衬里罕见的癌症
+
+• 肺癌
+
+与石棉相关的肺部疾病通常需要多年时间才会发展。因石棉患病的人通常是长期在工作场所暴露于石棉中。吸烟会增加患病风险。
+
+有毒物质及疾病注册处
+
+MeSH：石棉；石棉肺
+相关主题：
+  - 间皮瘤 (https://medlineplus.gov/mesothelioma.html)
+参见：石棉肺
+
+参考文献：
+  - 石棉: https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=29&toxid=4
+  - 石棉: https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants/asbestos
+  - 石棉暴露与癌症风险: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/asbestos/asbestos-fact-sheet
+  - 石棉肺: https://www.mayoclinic.org/diseases-conditions/asbestosis/symptoms-causes/syc-20354637?p=1
+  - 石棉肺: https://medlineplus.gov/ency/article/000118.htm
+  - 环境保护署: https://www.epa.gov/
+  - 了解间皮瘤: https://www.lung.org/lung-health-diseases/lung-disease-lookup/mesothelioma/learn-about-mesothelioma
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 职业安全与健康国家研究所: https://www.cdc.gov/niosh/index.html
+  - 职业安全与健康管理局: https://www.osha.gov/
+  - 保护家人免受石棉暴露: https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos
+  - 石棉: https://pubmed.ncbi.nlm.nih.gov/?term=%22Asbestosis%22%5Bmajr%3Anoexp%5D+OR+%22Asbestos%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 安全与健康主题：石棉: https://www.osha.gov/asbestos
+  - 石墨粉: https://www.fda.gov/cosmetics/cosmetic-ingredients/talc
+  - 间质性肺疾病是什么？: https://www.nhlbi.nih.gov/health/interstitial-lung-diseases
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/asbestos.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

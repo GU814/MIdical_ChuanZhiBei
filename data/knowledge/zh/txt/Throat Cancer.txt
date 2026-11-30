@@ -1,0 +1,81 @@
+咽喉癌
+===
+
+又称：喉咽癌；喉癌；鼻咽癌；口咽癌；咽癌
+分类：癌症；耳鼻喉
+概要：喉癌根据受影响的喉部部分（如咽部）有不同的名称。了解不同的症状及治疗方法
+
+咽喉癌是一种头颈部癌症。根据受累的部位不同，咽喉癌有不同的名称。你的咽喉可以分为口咽、梨状窝、鼻咽和喉（声门）。
+
+咽喉癌的主要危险因素是吸烟和过量饮酒。某些类型的咽喉癌还有其他危险因素。例如，感染 HPV 是口咽癌的一个危险因素。
+
+咽喉癌的症状可能包括：
+
+• 咽喉痛持续不退
+
+• 颈部出现肿块
+
+• 耳痛或耳鸣
+
+• 吞咽困难
+
+• 耳痛
+
+为了诊断咽喉癌，医生可能会进行体格检查和病史询问、影像学检查以及活检。根据癌症的类型，你可能还需要其他检查。治疗方法包括手术、放射治疗和化疗。某些类型的咽喉癌还可能需要靶向治疗。靶向治疗使用药物或其他物质攻击特定的癌细胞，同时对正常细胞的损害较小。
+
+NIH：美国国家癌症研究所
+
+MeSH：咽部肿瘤
+相关主题：
+  - 头颈部癌 (https://medlineplus.gov/headandneckcancer.html)
+  - 口腔癌 (https://medlineplus.gov/oralcancer.html)
+  - 咽喉疾病 (https://medlineplus.gov/throatdisorders.html)
+参见：喉咽癌；喉癌；鼻咽癌；口咽癌；咽癌
+
+参考文献：
+  - 喉癌和咽部癌治疗后: https://www.cancer.org/cancer/types/laryngeal-and-hypopharyngeal-cancer/after-treatment.html
+  - 鼻咽癌治疗后: https://www.cancer.org/cancer/types/nasopharyngeal-cancer/after-treatment.html
+  - 美国耳鼻喉头颈外科学会: https://www.entnet.org/
+  - 美国癌症协会: https://www.cancer.org/
+  - 喉癌和咽部癌可以早期发现吗？: https://www.cancer.org/cancer/types/laryngeal-and-hypopharyngeal-cancer/detection-diagnosis-staging.html#can-laryngeal-and-hypopharyngeal-cancers-be-found-early?
+  - 喉或咽部癌症: https://medlineplus.gov/ency/anatomyvideos/000020.htm
+  - 癌症统计事实：喉癌: https://seer.cancer.gov/statfacts/html/laryn.html
+  - 癌症统计事实：口腔和咽部癌: https://seer.cancer.gov/statfacts/html/oralcav.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 儿童喉肿瘤: https://www.cancer.gov/types/head-and-neck/patient/child/laryngeal-treatment-pdq
+  - 儿童鼻咽癌: https://www.cancer.gov/types/head-and-neck/patient/child/nasopharyngeal-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 喉咽部肿瘤: https://clinicaltrials.gov/search?cond=%22Hypopharyngeal+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 喉部肿瘤: https://clinicaltrials.gov/search?cond=%22Laryngeal+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 鼻咽部肿瘤: https://clinicaltrials.gov/search?cond=%22Nasopharyngeal+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 口咽部肿瘤: https://clinicaltrials.gov/search?cond=%22Oropharyngeal+Neoplasms%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 咽部肿瘤: https://clinicaltrials.gov/search?cond=%22Pharyngeal+Neoplasms%22&aggFilters=status:not%20rec
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 人乳头瘤病毒与口咽癌: https://www.cdc.gov/cancer/hpv/oropharyngeal-cancer.html
+  - 喉咽部癌症治疗: https://www.cancer.gov/types/head-and-neck/patient/adult/hypopharyngeal-treatment-pdq
+  - 喉癌和喉咽部癌症统计数据: https://www.cancer.org/cancer/types/laryngeal-and-hypopharyngeal-cancer/key-statistics.html
+  - 口腔癌和口咽癌主要统计数据: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/key-statistics.html
+  - 喉癌和喉咽部癌症病因、危险因素及预防: https://www.cancer.org/cancer/types/laryngeal-and-hypopharyngeal-cancer/causes-risks-prevention.html
+  - 喉癌治疗: https://www.cancer.gov/types/head-and-neck/patient/adult/laryngeal-treatment-pdq
+  - 喉切除术: https://medlineplus.gov/ency/article/007398.htm
+  - 喉癌或喉咽部癌症治疗决策: https://www.cancer.org/cancer/types/laryngeal-and-hypopharyngeal-cancer/treating.html#making-treatment-decisions
+  - 口腔干燥或浓稠唾液: https://www.cancer.org/cancer/side-effects/eating-problems/dry-mouth.html
+  - 鼻咽部癌症早期发现、诊断与分期: https://www.cancer.org/cancer/types/nasopharyngeal-cancer/detection-diagnosis-staging.html
+  - 鼻咽部癌症治疗: https://www.cancer.gov/types/head-and-neck/patient/adult/oropharyngeal-treatment-pdq
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 口腔（口）和口咽（喉）癌: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer.html
+  - 口腔癌和口咽癌病因、风险因素及预防: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/causes-risks-prevention.html
+  - 口咽部癌症治疗: https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq
+  - 口咽病变活检: https://medlineplus.gov/ency/article/003850.htm
+  - 咽喉癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pharyngeal+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 咽喉癌: https://www.mayoclinic.org/diseases-conditions/throat-cancer/symptoms-causes/syc-20366462?p=1
+  - 喉或声门癌: https://medlineplus.gov/ency/article/001042.htm
+  - 不同分期口腔癌的治疗选择: https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer/treating/oral-cavity-options-by-stage.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/throatcancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

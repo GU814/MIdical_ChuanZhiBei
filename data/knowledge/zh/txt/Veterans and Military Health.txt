@@ -1,0 +1,123 @@
+退役军人及军人健康
+=========
+
+分类：卫生体系；人群
+概要：军人及其家属面临生命威胁的伤害、心理健康问题以及接触环境危害的问题
+
+服役人员和退伍军人为国家做出了牺牲，他们可能会面临多种健康问题。最常见的健康问题包括慢性疼痛、睡眠障碍和心理健康障碍。
+
+但他们也可能面临一些不同于普通公民的健康风险。保护国家是一项特殊的工作，随之而来的是特殊的风险和工作中的危险。这些风险包括因暴露而引发的不同类型的伤害和健康问题。
+
+服役人员会遇到哪些类型的伤害？
+
+在服役期间，成员们可能会遭受各种伤害。这些伤害可能发生在训练中或战斗中。有时这些伤害是致命的或严重的，足以导致残疾。其他伤害可能不那么严重，但可能会引起疼痛并影响日常生活。
+
+服役人员可能会面临的具体类型伤害包括：
+
+• 踝关节和膝关节扭伤和拉伤。这些伤害通常是由运动和跑步引起的。
+
+• 背部和肩部受伤，通常是由于举重和搬运造成的。
+
+• 耳鸣和听力损失，通常是由于噪音暴露造成的。
+
+• 头部损伤和创伤性脑损伤（TBI）。
+
+• 碎片和枪伤。
+
+• 截肢。
+
+服役人员还会面临哪些其他特殊健康问题？
+
+还可能因接触环境危害，如受污染的水、化学物质、感染和燃烧坑等引发健康问题。有时由暴露引起的健康问题会在几年后才显现出来。
+
+一些服役人员经历过军事性创伤（MST），这包括性侵犯和性骚扰。
+
+服役人员和退伍军人会面临哪些心理健康问题？
+
+在战斗中和与家人分离可能会带来压力。退伍后重新适应平民生活也会带来压力。所有这些压力都会使服役人员和退伍军人面临心理健康问题的风险，包括：
+
+• 抑郁
+
+• 创伤后应激障碍（PTSD）
+
+• 焦虑
+
+• 酒精和药物滥用障碍
+
+还存在自杀风险。处于危机中的退伍军人可以从退伍军人危机热线获得帮助，方法是：
+
+• 拨打988然后按1
+
+• 发送短信至838255
+
+• 在线与他们聊天
+
+军人和退伍军人可以获得哪些健康医疗服务？
+
+通过以下服务，军人和退伍军人可以获得特别的健康医疗服务：
+
+• TRICARE，这是国防部的健康计划。它为全球的现役军人、退役军人及其家属提供保险计划和其他服务。
+
+• VHA（退伍军人健康管理局），隶属于退伍军人事务部（VA）。它为符合条件的退伍军人提供医疗和社会支持服务。
+
+• VHA为接触过烧蚀坑、橙剂及其他有毒物质的退伍军人提供的扩展医疗服务和福利。
+
+为了更好地理解并治疗未来退役军人的健康需求，VA创建了百万退役军人计划（MVP）。该研究项目旨在探讨基因、生活方式、军事经历及暴露因素如何影响退役军人的健康和福祉。
+
+MeSH：被俘人员；战争暴露；退伍军人健康；战争相关伤残；军人
+相关主题：
+  - 创伤后应激障碍 (https://medlineplus.gov/posttraumaticstressdisorder.html)
+  - 退役军人及军人家庭健康 (https://medlineplus.gov/veteransandmilitaryfamilyhealth.html)
+参见：二恶英；海湾战争综合征；军事健康；海湾战争；退伍军人健康
+
+参考文献：
+  - 暴力、创伤与心理健康: https://womenshealth.gov/mental-health/abuse-trauma-and-mental-health
+  - 二恶英: https://www.publichealth.va.gov/exposures/agentorange/
+  - 空中危害及烧坑暴露: https://www.publichealth.va.gov/exposures/burnpits/
+  - 空中危害及开放烧坑登记处: https://www.publichealth.va.gov/exposures/burnpits/registry.asp
+  - 酒精使用障碍识别测试（AUDIT-C）: https://www.mentalhealth.va.gov/coe/cih-visn2/Documents/Provider_Education_Handouts/AUDIT-C_Version_3.pdf
+  - 妇女退伍军人中心: https://department.va.gov/center-for-women-veterans/
+  - 检查抑郁症状: https://www.mirecc.va.gov/visn19/treatmentworksforvets/depression/check-for-symptoms.asp
+  - 检查物质使用障碍症状: https://www.mirecc.va.gov/visn19/treatmentworksforvets/substance-use/check-for-symptoms.asp
+  - ClinicalTrials.gov：现役军人: https://clinicaltrials.gov/search?cond=%22Military+Personnel%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：海湾战争综合征: https://clinicaltrials.gov/search?cond=%22Persian+Gulf+Syndrome%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 退役军人: https://clinicaltrials.gov/search?cond=%22Veterans%22&aggFilters=status:not%20rec
+  - 联邦退役军人事务部: https://www.va.gov/
+  - 疾病与状况: https://www.publichealth.va.gov/diseases-conditions.asp
+  - 就医指南: https://www.tricare.mil/GettingCare/FindDoctor
+  - 如何提交VA残疾索赔: https://www.va.gov/disability/how-to-file-claim/
+  - 感染性疾病：与海湾战争、伊拉克和阿富汗服役相关的疾病: https://www.publichealth.va.gov/exposures/infectious-diseases/index.asp
+  - 为军人和退伍军人连接医疗：视频和信息: https://www.maketheconnection.net/
+  - 使用MyHealtheVet管理您的医疗服务: https://www.va.gov/health-care/manage-health/
+  - 无法解释的症状: https://www.warrelatedillness.va.gov/WARRELATEDILLNESS/education/factsheets/medically-unexplained-symptoms.pdf
+  - 军人和退伍军人的心理健康问题: https://www.nami.org/service-members-and-veterans/
+  - 军事暴露: https://www.publichealth.va.gov/exposures/
+  - 军事性创伤: https://www.mentalhealth.va.gov/msthome/index.asp
+  - 军事性创伤: https://www.mentalhealth.va.gov/docs/mst_general_factsheet.pdf
+  - 百万退役军人计划: https://www.mvp.va.gov/pwa/
+  - 国家促进健康预防疾病中心: https://www.prevention.va.gov/
+  - PACT法案与您的VA福利: https://www.va.gov/resources/the-pact-act-and-your-va-benefits/
+  - 患者权利: https://department.va.gov/vha/patient-rights/
+  - 创伤后应激障碍：梅林戴尔健康主题: https://medlineplus.gov/posttraumaticstressdisorder.html
+  - 打印您的VA欢迎礼包: https://www.va.gov/welcome-kit/
+  - 假肢和感觉辅助服务（PSAS）: https://www.prosthetics.va.gov/psas/index.asp
+  - 心理健康中心卓越中心: https://health.mil/Military-Health-Topics/Centers-of-Excellence/Psychological-Health-Center-of-Excellence
+  - 退役军人的健康: https://pubmed.ncbi.nlm.nih.gov/?term=%22War+Exposure%22%5Bmajr%3Anoexp%5D+OR+%22Veterans+Health%22%5Bmajr%3Anoexp%5D+OR+%22Military+Personnel%22%5Bmajr%3Anoexp%5D+OR+%22War-Related+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Prisoners+of+War%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 服务犬兽医保健福利: https://www.prosthetics.va.gov/serviceandguidedogs.asp
+  - 睡眠: https://www.health.mil/Military-Health-Topics/Mental-Health/Mental-Health-Topics/Sleep
+  - 军事生活与物质使用: https://nida.nih.gov/publications/drugfacts/substance-use-military-life
+  - 预防自杀: https://www.mentalhealth.va.gov/suicide_prevention/
+  - 创伤性脑损伤：梅林戴尔健康主题: https://medlineplus.gov/traumaticbraininjury.html
+  - VA资源导航器: https://www.prevention.va.gov/PCL/PCL-VA-Navigator.asp
+  - 退伍军人危机热线: https://www.veteranscrisisline.net/
+  - 退役军人卫生管理局: https://department.va.gov/vha/
+  - 视频 - 创伤后应激障碍：国家创伤后应激障碍中心: https://www.ptsd.va.gov/appvid/video/index.asp
+  - 病毒性肝炎和肝脏疾病: https://www.hepatitis.va.gov/
+  - 女性退役军人保健：常见问题: https://www.womenshealth.va.gov/faq.asp
+  - 妇女退伍军人健康护理：军事性创伤: https://www.womenshealth.va.gov/WOMENSHEALTH/topics/military-sexual-trauma.asp
+  - 你的VA初级保健提供者和PACT团队: https://www.va.gov/resources/your-va-primary-care-provider-and-PACT-team/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/veteransandmilitaryhealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

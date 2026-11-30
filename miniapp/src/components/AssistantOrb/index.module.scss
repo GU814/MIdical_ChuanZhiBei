@@ -1,0 +1,582 @@
+@use '@/styles/variables.scss' as *;
+
+// ============================================
+// 语音精灵「小医」—— 灵动岛式悬浮组件
+//
+// 两条布局铁律:
+// 1) host 用 position: fixed,z-index 90:
+//    - 必须低于 family 页半屏弹层(100)和 PrivacyConsent(9999),
+//      否则"添加成员"弹层会被浮球压住/穿透;
+//    - 原生 tabBar 是原生组件层,CSS 盖不住它,只能靠 bottom 偏移避让。
+// 2) 只在 transform / opacity / box-shadow 上做动画。width/height 过渡在
+//    iOS 微信 webview 上会掉帧,展开态直接用固定尺寸换 class。
+// ============================================
+
+.host {
+  position: fixed;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+}
+
+// ---- 底部偏移:三种页面形态 ----
+// tab 页:原生 tabBar 约 100rpx
+.hostTab {
+  bottom: calc(124rpx + env(safe-area-inset-bottom));
+}
+
+// 普通页:仅安全区
+.hostPlain {
+  bottom: calc(48rpx + env(safe-area-inset-bottom));
+}
+
+// 问诊页:底部固定输入栏更高,要让开
+.hostConsult {
+  bottom: calc(152rpx + env(safe-area-inset-bottom));
+}
+
+// 收起态:贴右侧
+.hostOrb {
+  right: 24rpx;
+  justify-content: flex-end;
+}
+
+// 展开态:整宽居中(用左右 0 + center 而不是 left:50% + translateX,
+// 因为 keyframes 里也用了 translateX,两者会打架)
+.hostIsland {
+  left: 0;
+  right: 0;
+  justify-content: center;
+  padding: 0 24rpx;
+  box-sizing: border-box;
+}
+
+.orbWrap {
+  display: flex;
+  align-items: center;
+}
+
+// ---- 呼吸小球 ----
+.orbHit {
+  width: 96rpx;
+  height: 96rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // 视觉 96rpx,点击热区 112rpx(老人/单手操作更好点)
+  padding: 8rpx;
+  box-sizing: content-box;
+}
+
+.orb {
+  position: relative;
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(150deg, #3f7794 0%, $color-primary 48%, $color-primary-dark 100%);
+  box-shadow: 0 8rpx 22rpx rgba($color-primary, 0.26);
+  // 注意:这里不用 overflow:hidden 兜底。人物肩部超圆的部分是 doctor-body.svg
+  // 自己 clipPath 裁的;改用 CSS 裁剪 + transform 动画在 iOS webview 上偶发失效,
+  // 会把肩膀"漏"到圆外面。
+  animation: orbBreathe 3.8s ease-in-out infinite;
+  transition: background $transition-base;
+}
+
+.orbEmergency {
+  background: linear-gradient(135deg, #c0675e 0%, $color-error 100%);
+  animation: emergencyPulse 1.2s ease-in-out infinite;
+}
+
+// ---- 人物形象(5 层 PNG 叠放) ----
+// 五个图层都是同一套 120×120 viewBox 栅格化的,所以这里只需要"叠满同一个盒子"，
+// 不需要任何单独定位。
+.doctor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.docLayer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+// 头:绕脖子根部(120 坐标里的 60,80)轻微摆动,像在"看来看去"
+.docHead {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  // 旋转轴 = 脖子根(120 坐标里的 60,80;图层内部还叠了一次 1.12 缩放,
+  // 所以实际位置是 60,82 —— 82/120 ≈ 68.3%)
+  transform-origin: 50% 68.3%;
+  animation: docHeadBob 5.6s ease-in-out infinite;
+}
+
+// 听诊器:绕领口(60,84)摆,相位与头错开 —— 主运动 + 次级运动错相,
+// 是"活物"和"循环动画"的区别所在
+.docSteth {
+  // 旋转轴 = 领口(60,84 → 缩放后 86.4,86.4/120 ≈ 72%)
+  transform-origin: 50% 72%;
+  animation: docStethSwing 3.8s ease-in-out -1.1s infinite;
+}
+
+// 眨眼:两张图同位置互换(睁眼淡出 / 闭眼淡入)。
+// 5.6s 一次,闭眼窗口约 0.17s —— 再长就像犯困了。
+.eyesOpen {
+  animation: docBlinkOpen 5.6s linear infinite;
+}
+
+.eyesClosed {
+  animation: docBlinkClosed 5.6s linear infinite;
+}
+
+// 左上角柔光:让球看起来是"被打光"的,而不是一块平色
+.orbGlow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: $radius-round;
+  background: radial-gradient(
+    circle at 32% 14%,
+    rgba(255, 255, 255, 0.34) 0%,
+    rgba(255, 255, 255, 0.08) 44%,
+    rgba(255, 255, 255, 0) 72%
+  );
+  pointer-events: none;
+}
+
+// ---- 打字入口(语音不可用时的等价路径) ----
+.textChip {
+  height: 56rpx;
+  padding: 0 20rpx;
+  margin-right: 12rpx;
+  border-radius: $radius-round;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1rpx solid rgba($color-primary, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: $shadow-card;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.textChipLabel {
+  font-size: $font-size-xs;
+  color: $color-primary;
+  line-height: 1;
+}
+
+// ---- 招呼气泡 ----
+.bubble {
+  max-width: 380rpx;
+  min-height: 64rpx;
+  margin-right: 16rpx;
+  padding: 12rpx 20rpx;
+  border-radius: $radius-lg;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1rpx solid $color-border;
+  box-shadow: $shadow-float;
+  display: flex;
+  align-items: center;
+  animation: bubbleIn 0.24s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.bubbleText {
+  font-size: $font-size-sm;
+  line-height: 1.4;
+  color: $color-text-secondary;
+}
+
+// ---- 展开的岛 ----
+.island {
+  width: 100%;
+  max-width: 620rpx;
+  border-radius: 32rpx;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1rpx solid $color-border;
+  box-shadow: 0 12rpx 40rpx rgba(43, 39, 35, 0.16);
+  animation: islandIn 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  overflow: hidden;
+}
+
+.islandDanger {
+  border-color: rgba($color-error, 0.35);
+  box-shadow: 0 12rpx 40rpx rgba($color-error, 0.22);
+}
+
+.panel {
+  padding: 24rpx 28rpx;
+}
+
+.panelDanger {
+  background: rgba(255, 241, 240, 0.96);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.rowEnd {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8rpx;
+}
+
+.title {
+  flex: 1;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  line-height: 1.4;
+}
+
+.titleOk {
+  color: $color-success;
+}
+
+.dangerTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-error;
+  line-height: 1.4;
+}
+
+.timer {
+  margin-left: 12rpx;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  font-variant-numeric: tabular-nums;
+}
+
+.content {
+  display: block;
+  margin-top: 10rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+.reason {
+  display: block;
+  margin-top: 8rpx;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  line-height: 1.4;
+  @include text-ellipsis-multi(2);
+}
+
+.actions {
+  display: flex;
+  margin-top: 20rpx;
+}
+
+.btn {
+  flex: 1;
+  height: 80rpx;
+  border-radius: $radius-button;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn + .btn {
+  margin-left: 16rpx;
+}
+
+.btnGhost {
+  background: $color-text-white;
+  border: 1rpx solid $color-border;
+}
+
+.btnPrimary {
+  background: linear-gradient(150deg, $color-primary-light 0%, $color-primary 100%);
+}
+
+.btnDanger {
+  background: linear-gradient(135deg, #c0675e 0%, $color-error 100%);
+}
+
+.btnText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+}
+
+.btnTextLight {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+}
+
+.linkBtn {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  padding: 8rpx 0 0;
+}
+
+.linkBtnCenter {
+  display: block;
+  margin-top: 16rpx;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+// ---- 声波 ----
+.wave {
+  display: flex;
+  align-items: center;
+  height: 40rpx;
+  margin-right: 16rpx;
+}
+
+.bar {
+  width: 6rpx;
+  height: 12rpx;
+  margin-right: 5rpx;
+  border-radius: 3rpx;
+  background: $color-primary;
+  transform-origin: center;
+  animation: waveBar 0.9s ease-in-out infinite;
+
+  &:nth-child(2) {
+    animation-delay: 0.12s;
+  }
+  &:nth-child(3) {
+    animation-delay: 0.24s;
+  }
+  &:nth-child(4) {
+    animation-delay: 0.36s;
+  }
+  &:nth-child(5) {
+    animation-delay: 0.48s;
+    margin-right: 0;
+  }
+}
+
+.waveDanger .bar {
+  background: $color-error;
+}
+
+// ---- 思考点 ----
+.dots {
+  display: flex;
+  align-items: center;
+  margin-right: 16rpx;
+}
+
+.dot {
+  width: 10rpx;
+  height: 10rpx;
+  margin-right: 8rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  animation: dotPulse 1.1s ease-in-out infinite;
+
+  &:nth-child(2) {
+    animation-delay: 0.16s;
+  }
+  &:nth-child(3) {
+    animation-delay: 0.32s;
+    margin-right: 0;
+  }
+}
+
+// ---- 结果图标 ----
+.tick {
+  width: 36rpx;
+  height: 36rpx;
+  margin-right: 14rpx;
+  border-radius: $radius-round;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tickOk {
+  background: rgba($color-success, 0.12);
+}
+
+.tickBad {
+  background: rgba($color-error, 0.12);
+}
+
+// 用两条边框拼一个勾
+.tickCheck {
+  width: 14rpx;
+  height: 7rpx;
+  border-left: 3rpx solid $color-success;
+  border-bottom: 3rpx solid $color-success;
+  transform: rotate(-45deg) translate(1rpx, -2rpx);
+}
+
+.tickCross {
+  position: relative;
+  width: 16rpx;
+  height: 16rpx;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    left: 7rpx;
+    top: 0;
+    width: 3rpx;
+    height: 16rpx;
+    background: $color-error;
+    border-radius: 2rpx;
+  }
+  &::before {
+    transform: rotate(45deg);
+  }
+  &::after {
+    transform: rotate(-45deg);
+  }
+}
+
+// ---- 紧急态脉冲点 ----
+.pulseDot {
+  width: 16rpx;
+  height: 16rpx;
+  margin-right: 14rpx;
+  border-radius: $radius-round;
+  background: $color-error;
+  animation: pulseDot 1s ease-in-out infinite;
+}
+
+// ============================================
+// 关键帧
+// ============================================
+@keyframes orbBreathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+// 头像钟摆:幅度必须小。超过 3° 在 48px 下会读成"图标歪了",而不是"在动"
+@keyframes docHeadBob {
+  0%,
+  100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+// 听诊器:比头再小一点,而且周期不同,两者不会同步,看着才不机械
+@keyframes docStethSwing {
+  0%,
+  100% {
+    transform: rotate(-1.8deg);
+  }
+  50% {
+    transform: rotate(1.8deg);
+  }
+}
+
+@keyframes docBlinkOpen {
+  0%,
+  94.5%,
+  100% {
+    opacity: 1;
+  }
+  95.5%,
+  97.5% {
+    opacity: 0;
+  }
+}
+
+@keyframes docBlinkClosed {
+  0%,
+  94.5%,
+  100% {
+    opacity: 0;
+  }
+  95.5%,
+  97.5% {
+    opacity: 1;
+  }
+}
+
+@keyframes emergencyPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba($color-error, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 18rpx rgba($color-error, 0);
+  }
+}
+
+@keyframes bubbleIn {
+  from {
+    opacity: 0;
+    transform: translateX(16rpx) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes islandIn {
+  from {
+    opacity: 0;
+    transform: translateY(16rpx) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes waveBar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(2.8);
+  }
+}
+
+@keyframes dotPulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(1.4);
+  }
+}

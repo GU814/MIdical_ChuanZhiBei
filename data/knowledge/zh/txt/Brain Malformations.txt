@@ -1,0 +1,78 @@
+脑畸形
+===
+
+又称：头部疾病
+分类：脑与神经；遗传与出生缺陷
+概要：脑畸形是大脑和神经系统损伤或异常发育。始于胎儿出生前。了解类型和治疗方法
+
+大多数脑畸形在胎儿未出生前就已经开始。某些因素损害了正在发育的神经系统或导致其异常发育。有时可能是基因问题。而在其他情况下，妊娠期间接触某些药物、感染或辐射会干扰大脑发育。大脑的部分区域可能缺失、异常小或大，或者未能充分发育。
+
+治疗取决于具体的问题。在许多情况下，治疗只能缓解症状。这可能包括抗癫痫药物、分流器以排出脑内液体以及物理治疗。
+
+并非所有头部畸形都涉及大脑。颅面障碍是由面部和头部软组织及骨骼的异常生长导致的。新生儿头部轻微不对称很常见，但父母应留意宝宝头部的形状，以防出现问题。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：神经系统畸形
+相关主题：
+  - 出生缺陷 (https://medlineplus.gov/birthdefects.html)
+  - 脑部疾病 (https://medlineplus.gov/braindiseases.html)
+  - 小脑疾病 (https://medlineplus.gov/cerebellardisorders.html)
+  - 颅面异常 (https://medlineplus.gov/craniofacialabnormalities.html)
+  - 脑积水 (https://medlineplus.gov/hydrocephalus.html)
+  - 神经管缺陷 (https://medlineplus.gov/neuraltubedefects.html)
+参见：头面部疾病
+
+参考文献：
+  - 奈奇里综合征: https://medlineplus.gov/ency/article/001664.htm
+  - 奈奇里综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/aicardi-syndrome
+  - 阿米什致命性小头畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/amish-lethal-microcephaly
+  - 安德拉曼综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/andermann-syndrome
+  - 自主型原发性小头畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-recessive-primary-microcephaly
+  - 巴莱瑟-温特综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/baraitser-winter-syndrome
+  - 脑和脊髓的出生缺陷: https://www.ninds.nih.gov/health-information/disorders/birth-disorders-brain-and-spinal-cord
+  - 头部MRI（脑部MRI）: https://www.radiologyinfo.org/en/info/mri-brain
+  - 脑外科手术: https://medlineplus.gov/ency/article/003018.htm
+  - 脑外科手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000124.htm
+  - 脑海绵状血管瘤：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cerebral-cavernous-malformation
+  - 临床试验网：神经系统畸形: https://clinicaltrials.gov/search?cond=%22Nervous+System+Malformations%22&aggFilters=status:not%20rec
+  - 先天性脑和脊髓畸形: https://www.hopkinsmedicine.org/health/conditions-and-diseases/congenital-brain-and-spine-malformations
+  - 先天性 Zika 综合征和其他出生缺陷: https://www.cdc.gov/zika/czs/
+  - 颅部超声检查: https://www.radiologyinfo.org/en/info/ultrasound-cranial
+  - Dandy-Walker 畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dandy-walker-malformation/
+  - Hartsfield 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hartsfield-syndrome
+  - 头部CT（计算机断层扫描，CT 扫描）: https://www.radiologyinfo.org/en/info/headct
+  - 头部CT扫描: https://medlineplus.gov/ency/article/003786.htm
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 头围增大: https://medlineplus.gov/ency/article/003305.htm
+  - 单纯性无裂皮质发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isolated-lissencephaly-sequence
+  - 伴有小脑发育不全的无裂皮质发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lissencephaly-with-cerebellar-hypoplasia
+  - Meckel 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/meckel-syndrome
+  - 巨脑-毛细血管畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/megalencephaly-capillary-malformation-syndrome
+  - 巨脑-多微沟-多指-脑积水综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/megalencephaly-polymicrogyria-polydactyly-hydrocephalus-syndrome/
+  - 小头畸形: https://medlineplus.gov/ency/article/003272.htm
+  - 小头畸形: https://www.cdc.gov/birth-defects/about/microcephaly.html
+  - 小头畸形: https://www.mayoclinic.org/diseases-conditions/microcephaly/symptoms-causes/syc-20375051?p=1
+  - 小头畸形、癫痫和发育迟缓：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/microcephaly-seizures-and-developmental-delay
+  - 小头畸形-毛细血管畸形综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/microcephaly-capillary-malformation-syndrome
+  - Miller-Dieker 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/miller-dieker-syndrome
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 非综合征性全前脑：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/nonsyndromic-holoprosencephaly
+  - Opitz G/BBB 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/opitz-g-bbb-syndrome/
+  - Pallister-Hall 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pallister-hall-syndrome
+  - 胼胝体下异位：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/periventricular-heterotopia
+  - 多微沟：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/polymicrogyria
+  - 脑畸形: https://pubmed.ncbi.nlm.nih.gov/?term=%22Nervous+System+Malformations%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - opticospinal 混合畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/septo-optic-dysplasia/
+  - 颅骨X线检查: https://medlineplus.gov/ency/article/003802.htm
+  - 胼胝体下带异位：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/subcortical-band-heterotopia
+  - 颅缝分离: https://medlineplus.gov/ency/article/003307.htm
+  - 三体13：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/trisomy-13
+  - Vici 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/vici-syndrome/
+  - X-连锁无裂皮质发育不良伴生殖器异常：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/x-linked-lissencephaly-with-abnormal-genitalia
+  - 您的脑和神经系统: https://kidshealth.org/en/kids/brain.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/brainmalformations.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

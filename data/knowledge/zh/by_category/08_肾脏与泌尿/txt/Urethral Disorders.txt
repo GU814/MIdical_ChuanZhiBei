@@ -1,0 +1,59 @@
+尿道疾病
+====
+
+分类：肾脏与泌尿系统
+概要：尿道障碍可能导致疼痛或排尿能力下降。尿道问题可能由于老化、疾病或受伤引起。了解更多详情
+
+尿道是尿液从体内排出的管道。在男性中，它是一根较长的管道，穿过阴茎。男性尿道还输送精液。女性尿道较短，位于阴道上方。尿道问题可能由于年龄、疾病或损伤引起，包括：
+
+• 尿道癌 - 一种较为罕见的癌症，在男性中更为常见
+
+• 尿道狭窄 - 尿道开口处变窄
+
+• 尿道炎 - 尿道发炎，有时由感染引起
+
+尿道问题可能导致排尿疼痛或困难。你可能还会出现尿道出血或分泌物。
+
+医生会通过不同的检查诊断尿道问题，包括尿液检查、X 线检查以及使用称为膀胱镜的仪器对尿道进行检查。治疗取决于问题的原因，可能包括药物治疗，在严重情况下可能需要手术。
+
+MeSH：尿道疾病
+相关主题：
+  - 膀胱疾病 (https://medlineplus.gov/bladderdiseases.html)
+  - 尿液与排尿 (https://medlineplus.gov/urineandurination.html)
+参见：尿道癌
+
+参考文献：
+  - 尿道阻塞瓣膜: https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/pages/Blocked-Urethral-Valves.aspx
+  - 沙眼感染 - 男性: https://medlineplus.gov/ency/article/000659.htm
+  - 临床试验数据库：尿道疾病: https://clinicaltrials.gov/search?cond=%22Urethral+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验资料库：尿道肿瘤: https://clinicaltrials.gov/search?cond=%22Urethral+Neoplasms%22&aggFilters=status:not%20rec
+  - 肾和尿路先天异常: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-anomalies-of-kidney-and-urinary-tract/
+  - 膀胱镜和输尿管镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/cystoscopy-ureteroscopy
+  - 赫特勒氏上皮内瘤变: https://medlineplus.gov/ency/article/001285.htm
+  - 尿道癌一般信息: https://www.cancer.gov/types/urethral/patient/urethral-treatment-pdq#_1
+  - 新生儿肾盂积水: https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns
+  - 留置导尿管护理: https://medlineplus.gov/ency/patientinstructions/000140.htm
+  - 狄斯卡氏狭窄: https://medlineplus.gov/ency/article/001599.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 儿童排尿性膀胱尿道造影 (VCUG): https://www.radiologyinfo.org/en/info/voidcysto
+  - 尿道疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Urethral+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 女性自我导尿: https://medlineplus.gov/ency/patientinstructions/000144.htm
+  - 男性自我导尿: https://medlineplus.gov/ency/patientinstructions/000143.htm
+  - 尿道癌分期: https://www.cancer.gov/types/urethral/patient/urethral-treatment-pdq#_28
+  - 膀胱和尿道创伤: https://medlineplus.gov/ency/article/001063.htm
+  - 尿道癌治疗概览: https://www.cancer.gov/types/urethral/patient/urethral-treatment-pdq#_52
+  - 尿道缺陷: https://www.merckmanuals.com/home/children-s-health-issues/birth-defects-of-the-urinary-tract-and-genitals/urethra-defects
+  - 尿道分泌物培养: https://medlineplus.gov/ency/article/003750.htm
+  - 尿道损伤: https://www.merckmanuals.com/home/injuries-and-poisoning/injury-to-the-urinary-tract-and-genitals/urethral-injuries
+  - 尿道狭窄: https://medlineplus.gov/ency/article/001271.htm
+  - 尿道狭窄: https://www.mayoclinic.org/diseases-conditions/urethral-stricture/symptoms-causes/syc-20362330?p=1
+  - 尿道炎: https://medlineplus.gov/ency/article/000439.htm
+  - 导尿管: https://medlineplus.gov/ency/article/003981.htm
+  - 尿潴留: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention
+  - 泌尿系统及其功能: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+  - 泌尿系统成像: https://www.niddk.nih.gov/health-information/diagnostic-tests/urinary-tract-imaging
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/urethraldisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,34 @@
+破伤风
+===
+
+分类：感染
+概要：破伤风疫苗可以预防破伤风。它作为儿童常规免疫接种的一部分给予。成人每十年应接种一次破伤风疫苗或加强针
+
+破伤风是由梭状芽孢杆菌引起的严重疾病。这种细菌存在于土壤、唾液、灰尘和粪便中。细菌可以通过深部伤口进入体内，比如踩到钉子造成的伤口或烧伤。
+
+感染会导致肌肉疼痛性收缩，通常全身都会受到影响。它可能导致“锁颌”，即无法张口或吞咽。破伤风是一种医疗紧急情况。你需要在医院接受治疗。
+
+疫苗可以预防破伤风。它作为常规儿童疫苗的一部分进行接种。成年人每十年应接种一次破伤风疫苗加强剂。如果你受了严重的割伤或烧伤，应去看医生——你可能需要接种加强剂。立即并正确处理伤口可以防止破伤风感染。
+
+MeSH：破伤风
+相关主题：
+  - 破伤风、白喉和百日咳疫苗 (https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+参见：破伤风
+
+参考文献：
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov：破伤风: https://clinicaltrials.gov/search?cond=%22Tetanus%22&aggFilters=status:not%20rec
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 破伤风: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tetanus%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 破伤风: https://medlineplus.gov/ency/article/000615.htm
+  - 破伤风: https://www.cdc.gov/tetanus/
+  - 破伤风（给家长）: https://kidshealth.org/en/parents/tetanus.html
+  - 破伤风监测与趋势: https://www.cdc.gov/tetanus/php/surveillance/
+  - 白喉、破伤风和百日咳疫苗：梅林PLUS健康主题: https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html
+  - 破伤风：常见问题解答: https://www.immunize.org/wp-content/uploads/catg.d/p4220.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tetanus.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

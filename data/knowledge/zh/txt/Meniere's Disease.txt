@@ -1,0 +1,46 @@
+梅尼埃病
+====
+
+分类：耳鼻喉
+概要：莱恩氏病是一种内耳疾病。症状包括严重的眩晕、耳鸣、听力下降以及耳部压力或疼痛。了解更多
+
+梅尼埃病是一种内耳障碍。它会引起严重的头晕、耳鸣、听力时好时坏以及耳部压力或疼痛的感觉。通常只影响一只耳朵。它是导致听力下降的常见原因之一。
+
+头晕发作可能突然来临，也可能在耳鸣或听力减退后不久出现。有些人偶尔会有一次头晕发作。另一些人则可能在几天内连续多次发作。患有梅尼埃病的人可能会经历“跌倒发作”，在这些发作中，头晕非常严重以至于他们会失去平衡并摔倒。
+
+科学家目前还不知道病因。他们认为这与内耳管道中的液体水平或液体混合有关。医生会根据体格检查和症状来诊断此病。听力检查可以评估它对听力的影响。
+
+目前没有根治方法。治疗方法包括控制头晕的药物、限制饮食中的盐分以及服用利尿剂。外耳装置可以向中耳输送气脉冲，有助于缓解症状。严重病例可能需要手术治疗。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：Meniere病
+相关主题：
+  - 头晕与眩晕 (https://medlineplus.gov/dizzinessandvertigo.html)
+  - 耳部疾病 (https://medlineplus.gov/eardisorders.html)
+  - 听力障碍和耳聋 (https://medlineplus.gov/hearingdisordersanddeafness.html)
+参见：前庭疾病
+
+参考文献：
+  - 平衡测试: https://medlineplus.gov/lab-tests/balance-tests/
+  - 热刺激试验: https://medlineplus.gov/ency/article/003429.htm
+  - ClinicalTrials.gov：梅尼埃病: https://clinicaltrials.gov/search?cond=%22Meniere+Disease%22&aggFilters=status:not%20rec
+  - 临床试验资料：前庭疾病: https://clinicaltrials.gov/search?cond=%22Vestibular+Diseases%22&aggFilters=status:not%20rec
+  - 组织名录: https://www.nidcd.nih.gov/directory
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 术语表: https://www.nidcd.nih.gov/glossary
+  - 梅尼埃病: https://www.mayoclinic.org/diseases-conditions/menieres-disease/symptoms-causes/syc-20374910?p=1
+  - 梅尼埃病: https://www.enthealth.org/conditions/menieres-disease/
+  - Ménière 病: https://medlineplus.gov/ency/article/000702.htm
+  - 梅尼埃病 - 自我管理: https://medlineplus.gov/ency/patientinstructions/000709.htm
+  - 梅尼埃病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/meniere-disease
+  - 梅尼埃病: https://www.nidcd.nih.gov/health/menieres-disease
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 梅尼埃病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Meniere+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 支持小组目录: https://vestibular.org/support-groups/
+  - 视频眼震图（VNG）: https://medlineplus.gov/lab-tests/videonystagmography-vng/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/menieresdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

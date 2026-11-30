@@ -1,0 +1,186 @@
+水与电解质平衡
+=======
+
+分类：食品与营养
+概要：你如何知道体液和电解质是否平衡？了解更多信息
+
+电解质是什么？
+
+电解质是一些在水中或体液中溶解后带有电荷的矿物质。这些电荷可以是正的也可以是负的。你的血液、尿液（小便）、组织和其他体液中都含有电解质。
+
+电解质很重要，因为它们有助于：
+
+• 维持体内水分平衡
+
+• 维持体内的酸碱平衡（pH值）
+
+• 将营养物质运入细胞
+
+• 将废物从细胞中排出
+
+• 支持肌肉和神经功能
+
+• 保持心率和节律稳定
+
+• 维持血压稳定
+
+• 维护骨骼和牙齿健康
+
+你的体内有哪些不同类型的电解质？
+
+你体内的主要电解质包括：
+
+• 碳酸氢盐，它有助于维持体内的酸碱平衡（pH值）。此外，它还参与二氧化碳在血液中的运输。
+
+• 钙，它有助于使骨骼和牙齿保持强壮。
+
+• 氯化物，它也有助于控制体内液体量。此外，它还有助于维持健康的血容量和血压。
+
+• 镁，它有助于肌肉、神经和心脏正常运作。它还帮助控制血压和血糖（血液中的糖）。
+
+• 磷酸盐，它与钙一起工作，共同构建强壮的骨骼和牙齿。
+
+• 钾，它有助于细胞、心脏和肌肉正常运作。
+
+• 钠，它有助于控制体内液体量。此外，它还有助于神经和肌肉正常运作。
+
+你从食物中摄取这些电解质，并通过饮水来补充它们。
+
+什么是电解质失衡？
+
+电解质失衡意味着你的体内一种或多种电解质的水平过高或过低。这可能发生在体内的水分发生变化时。你摄入的水量应该等于你失去的水量。如果某些因素破坏了这种平衡，你可能会出现缺水（脱水）或过度饮水（过量补水）。导致体内水分失衡的一些常见原因包括：
+
+• 某些药物
+
+• 严重呕吐和/或腹泻
+
+• 大量出汗
+
+• 心脏、肝脏或肾脏问题
+
+• 不喝足够的液体，尤其是在进行剧烈运动或天气非常炎热的时候。
+
+• 喝水过多
+
+不同类型的电解质失衡有哪些？
+
+不同类型的电解质紊乱的名称是：
+
+电解质 |
+
+血糖过低 |
+
+血糖过高 |
+
+碳酸氢盐 |
+
+酸中毒 |
+
+碱中毒 |
+
+钙 |
+
+低钙血症 |
+
+高钙血症 |
+
+氯化物 |
+
+低氯血症 |
+
+高氯血症 |
+
+镁 |
+
+低镁血症 |
+
+高镁血症 |
+
+磷酸盐 |
+
+低磷血症 |
+
+高磷血症 |
+
+钾 |
+
+低钾血症 |
+
+高钾血症 |
+
+钠 |
+
+低钠血症 |
+
+高钠血症 |
+
+电解质失衡如何被诊断？
+
+一个称为电解质面板的检查可以检测你体内主要电解质的水平。相关检查，阴离子间隙血液检查，则会检查你的电解质是否失衡，或者你的血液是否过于酸性或不够酸性。
+
+电解质失衡的治疗方法有哪些？
+
+电解质失衡的治疗取决于哪些电解质失衡、失衡程度以及失衡的原因。在轻度情况下，你可能只需要调整一下饮食。而在其他情况下，你可能需要其他治疗方法。例如：
+
+• 如果你的电解质不足，你可能需要进行电解质补充疗法。这包括给你补充更多的该种电解质，可能是口服或静脉注射的药物或补充剂。
+
+• 如果你体内电解质过多，医生可能会给你开药或通过口服或静脉注射补充液来帮助排出体内的多余电解质。在严重情况下，你可能需要进行透析以过滤掉多余的电解质。
+
+MeSH：水电解质平衡；水电解质失衡
+相关主题：
+  - 脱水 (https://medlineplus.gov/dehydration.html)
+参见：电解质
+
+参考文献：
+  - 关于体液: https://www.merckmanuals.com/home/kidney-disorders/water-balance/about-body-water
+  - 醛固酮检测: https://medlineplus.gov/ency/article/003704.htm
+  - 阴离子间隙血液检测: https://medlineplus.gov/lab-tests/anion-gap-blood-test/
+  - 抗利尿激素血液检测: https://medlineplus.gov/ency/article/003702.htm
+  - 常染色体显性低钙血症：MedlinePlus遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-hypocalcemia
+  - 为父母提供的基本血液化学检查: https://kidshealth.org/en/parents/labtest5.html
+  - 基本代谢面板: https://medlineplus.gov/ency/article/003462.htm
+  - 基本代谢面板（BMP）: https://medlineplus.gov/lab-tests/basic-metabolic-panel-bmp/
+  - 毛细血管甲床充盈试验: https://medlineplus.gov/ency/article/003394.htm
+  - 血液中的二氧化碳: https://medlineplus.gov/lab-tests/carbon-dioxide-co2-in-blood/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 尿氯检测: https://medlineplus.gov/ency/article/003601.htm
+  - 血液氯化物检测: https://medlineplus.gov/lab-tests/chloride-blood-test/
+  - 血液氯化物检测: https://medlineplus.gov/ency/article/003485.htm
+  - Water-Electrolyte Imbalance临床试验：MedlinePlus: https://clinicaltrials.gov/search?cond=%22Water-Electrolyte+Imbalance%22&aggFilters=status:not%20rec
+  - 血液中的二氧化碳检测: https://medlineplus.gov/ency/article/003469.htm
+  - 全面代谢面板 (CMP): https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/
+  - 电解质面板: https://medlineplus.gov/lab-tests/electrolyte-panel/
+  - 电解质: https://medlineplus.gov/ency/article/002350.htm
+  - 液体失衡: https://medlineplus.gov/ency/article/001187.htm
+  - 食物与营养信息中心: https://www.nal.usda.gov/programs/fnic
+  - 水与健康老龄化: https://magazine.medlineplus.gov/article/h20-for-healthy-aging
+  - 健康补水：饮水为何如此重要: https://newsinhealth.nih.gov/2023/05/hydrating-health
+  - 低镁血症伴继发性低钙血症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypomagnesemia-with-secondary-hypocalcemia
+  - 低磷血症: https://medlineplus.gov/ency/article/000307.htm
+  - 单纯高氯性汗症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/isolated-hyperchlorhidrosis
+  - 低血钠: https://medlineplus.gov/ency/article/000394.htm
+  - 血清镁检测: https://medlineplus.gov/ency/article/003487.htm
+  - 血清镁测试: https://medlineplus.gov/lab-tests/magnesium-blood-test/
+  - 镁缺乏: https://medlineplus.gov/ency/article/000315.htm
+  - 乳碱综合征: https://medlineplus.gov/ency/article/000332.htm
+  - 美国国立卫生研究院膳食补充剂办公室: https://ods.od.nih.gov/
+  - 渗透压血液检测: https://medlineplus.gov/ency/article/003463.htm
+  - 渗透压测定: https://medlineplus.gov/lab-tests/osmolality-tests/
+  - 渗透压尿液检测: https://medlineplus.gov/ency/article/003609.htm
+  - 血磷检测: https://medlineplus.gov/ency/article/003478.htm
+  - 假性醛固酮增多症1型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pseudohypoaldosteronism-type-1
+  - 水与电解质平衡: https://pubmed.ncbi.nlm.nih.gov/?term=%22Water-Electrolyte+Balance%22%5Bmajr%3Anoexp%5D+OR+%22Water-Electrolyte+Imbalance%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 皮肤弹性: https://medlineplus.gov/ency/article/003281.htm
+  - 血钠检测: https://medlineplus.gov/lab-tests/sodium-blood-test/
+  - 尿钠检测: https://medlineplus.gov/ency/article/003599.htm
+  - 口渴缺失: https://medlineplus.gov/ency/article/003086.htm
+  - 尿浓缩试验: https://medlineplus.gov/ency/article/003608.htm
+  - 尿量减少: https://medlineplus.gov/ency/article/003147.htm
+  - 尿比重检测: https://medlineplus.gov/ency/article/003587.htm
+  - 饮食中的水: https://medlineplus.gov/ency/article/002471.htm
+  - 饮水：每天应喝多少？: https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/fluidandelectrolytebalance.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

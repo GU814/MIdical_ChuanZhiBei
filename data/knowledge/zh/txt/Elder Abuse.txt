@@ -1,0 +1,41 @@
+老年虐待
+====
+
+分类：老年人；损伤与创伤；社会与家庭问题
+概要：长者容易遭受身体或情感虐待。长者虐待可能发生在家中或在辅助生活设施或疗养院
+
+许多老年人是虐待的受害者。这指的是照护者对老年人的虐待，通常发生在家庭内部，也可能发生在辅助生活设施或养老院中。
+
+虐待可能包括：
+
+• 身体、性或情感虐待
+
+• 忽视或遗弃
+
+• 经济虐待——偷窃金钱或财物
+
+老年人虐待的可能体征包括不明原因的瘀伤、烧伤和受伤。还可能出现褥疮和卫生状况差。此人可能会变得孤僻、烦躁和抑郁。其财务状况也可能突然发生变化。
+
+老年人虐待不会自行停止。需要有人介入并提供帮助。如果你认为某位老年人处于紧急危险中，请拨打911。否则，请联系成人保护服务。
+
+NIH：美国国家老龄化研究所
+
+MeSH：老年虐待
+相关主题：
+  - 亲密伴侣暴力 (https://medlineplus.gov/intimatepartnerviolence.html)
+参见：胁迫；暴力
+
+参考文献：
+  - 老年虐待概述: https://www.justice.gov/elderjustice/about-elder-abuse
+  - ClinicalTrials.gov：老年虐待: https://clinicaltrials.gov/search?cond=%22Elder+Abuse%22&aggFilters=status:not%20rec
+  - 老年虐待: https://www.nia.nih.gov/health/elder-abuse
+  - 老年虐待：如何识别预警信号、寻求帮助和报告虐待: https://www.apa.org/topics/aging-older-adults/elder-abuse?partner=nlm
+  - 查找您所在州的长期护理权益倡导项目: https://theconsumervoice.org/get-help/
+  - 美国国家老龄化研究所: https://www.nia.nih.gov/
+  - 预防老年人的老年虐待和忽视: https://www.healthinaging.org/tools-and-tips/tip-sheet-preventing-elder-abuse-and-neglect-older-adults
+  - 老年虐待: https://pubmed.ncbi.nlm.nih.gov/?term=%22Elder+Abuse%22%5Bmajr%3Anoexp%5D+AND+aged+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/elderabuse.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,57 @@
+皮肤癣菌感染
+======
+
+又称：圆癣
+分类：感染；皮肤、毛发与指甲
+概要：1. 真菌如头癣或臀癣引起的皮肤疾病称为癣。一些癣可以通过非处方药物治疗，而另一些则需要处方药
+
+皮肤癣是由真菌引起的疾病。皮肤癣包括足癣、体癣和股癣。这些感染通常不严重，但可能会让人感到不适。你可能会通过接触感染者、从潮湿表面如淋浴间地面或甚至宠物那里获得这些感染。
+
+症状取决于受影响的身体部位：
+
+• 体癣会在正常皮肤周围形成一圈红色皮疹。并不是虫子引起的。
+
+• 头部体癣会导致头皮上出现痒且红的斑块，可能会留下秃斑。它通常影响儿童。
+
+• 足癣会引起脚趾间瘙痒、灼热和皮肤开裂。
+
+• 股癣会在臀部区域引起痒且灼热的皮疹。
+
+非处方药膏和粉末可以治疗许多皮肤癣感染，特别是足癣和股癣。其他情况则需要处方药物。
+
+MeSH：银屑病
+相关主题：
+  - 足癣 (https://medlineplus.gov/athletesfoot.html)
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+参见：睾丸瘙痒症；圆癣
+
+参考文献：
+  - 胡须癣（须癣）: https://skinsight.com/skin-conditions/tinea-barbae-ringworm-of-beard/?Imiw9cApl=1
+  - Tinea 临床试验信息: https://clinicaltrials.gov/search?cond=%22Tinea%22&aggFilters=status:not%20rec
+  - 面部癣（面癣）: https://skinsight.com/skin-conditions/tinea-faciei-ringworm-of-face/?Imiw9cApl=1
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 真菌培养试验: https://medlineplus.gov/lab-tests/fungal-culture-test/
+  - 真菌感染：防止复发的方法: https://www.aocd.org/page/FungusInfectionsP?
+  - 真菌感染：Tinea: https://www.aocd.org/page/FungusInfections
+  - 滴虫性皮炎: https://medlineplus.gov/ency/article/000876.htm
+  - 睾丸瘙痒症: https://www.mayoclinic.org/diseases-conditions/jock-itch/symptoms-causes/syc-20353807?p=1
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 皮肤癣菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tinea%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 圆癣: https://medlineplus.gov/ency/article/001439.htm
+  - 坐疮（体癣）: https://www.mayoclinic.org/diseases-conditions/ringworm-body/symptoms-causes/syc-20353780?p=1
+  - 体癣: https://skinsight.com/skin-conditions/tinea-corporis-ringworm-of-body/?Imiw9cApl=1
+  - 环形癣和真菌性甲炎基础: https://www.cdc.gov/ringworm/about/
+  - 体癣: https://medlineplus.gov/ency/article/000877.htm
+  - 头部毛囊虫病: https://medlineplus.gov/ency/article/000878.htm
+  - 头部癣（头癣）: https://skinsight.com/skin-conditions/tinea-capitis-ringworm-of-scalp/child/?Imiw9cApl=1
+  - 癣：症状、病因及治疗: https://kidshealth.org/en/teens/ringworm.html
+  - 皮肤病变KOH检查: https://medlineplus.gov/ency/article/003761.htm
+  - 腿部癣: https://skinsight.com/skin-conditions/tinea-cruris/?Imiw9cApl=1
+  - 真菌感染（体癣、足癣、股癣）: https://www.healthychildren.org/English/health-issues/conditions/skin/pages/Tinea-Infections-Ringworm-Athletes-Foot-Jock-Itch.aspx
+  - 体癣和甲癣的病因: https://www.cdc.gov/ringworm/causes/
+  - 如何应对体癣: https://kidshealth.org/en/parents/ringworm-sheet.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tineainfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

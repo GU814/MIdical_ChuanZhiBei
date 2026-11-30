@@ -1,0 +1,107 @@
+抗凝药
+===
+
+又称：抗血小板药物；抗凝血剂
+分类：血液、心脏与循环；药物治疗
+概要：抗凝血和抗血小板药物是血液稀释剂。它们可以减少心脏病发作的风险，并帮助防止血栓形成。了解更多
+
+抗凝药是什么？
+
+抗凝药是一类防止血液形成血栓的药物。它们不能溶解你已经形成的血栓，但可以阻止血栓变大。治疗血栓很重要，因为血管和心脏中的血栓可能导致心肌梗死、卒中和阻塞。
+
+谁需要抗凝药？
+
+你可能需要抗凝药的情况包括：
+
+• 某些心脏或血管疾病
+
+• 一种称为房颤的心律失常
+
+• 心脏瓣膜置换手术
+
+• 手术后血栓风险增加
+
+• 先天性心脏病
+
+抗凝药有哪些不同种类？
+
+抗凝药有不同的类型：
+
+• 抗凝剂，如肝素或华法林（也称为苄达），可以减缓你身体形成血栓的过程。
+
+• 抗血小板药物，如阿司匹林和氯吡格雷，可以防止被称为血小板的血液细胞聚集形成血栓。抗血小板药物主要由曾经发生过心肌梗死或卒中的患者服用。
+
+如何安全使用抗凝药？
+
+服用抗凝药时，请严格按照医嘱。抗凝药可能与某些食物、药物、维生素和酒精相互作用。务必告知你的医护人员你正在使用的所有药物和补充剂。
+
+你可能需要定期进行血液检查，以监测血液的凝固情况。确保你服用足够的药物来预防血栓形成，但又不能过多导致出血。
+
+抗凝药有哪些副作用？
+
+出血是最常见的抗凝药副作用。它们也可能引起胃部不适、恶心和腹泻。
+
+其他可能的副作用取决于你服用的抗凝药类型。
+
+如果你出现以下严重出血迹象，请联系你的医护人员：
+
+• 月经出血量异常增多
+
+• 红色或棕色尿液
+
+• 排便带血，呈红色或黑色
+
+• 牙龈或鼻腔出血不易止住
+
+• 呕吐物呈棕色或鲜红色
+
+• 咳出红色物质
+
+• 严重疼痛，如头痛或腹痛
+
+• 不寻常的淤青
+
+• 切口不易止血
+
+• 严重的跌倒或头部撞击
+
+• 头晕或乏力
+
+MeSH：肝素；华法林；血小板聚集抑制剂；抗凝血剂
+相关主题：
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+参见：抗血小板药物；抗凝血剂
+
+参考文献：
+  - 抗凝血剂: https://www.texasheart.org/heart-health/heart-information-center/topics/anticoagulants/
+  - 抗凝药物与药物-食物相互作用: https://www.nationaljewish.org/conditions/medications/cardiology/anticoagulants-and-drug-food-interactions?modal=1
+  - 抗凝治疗（血液稀释剂）与先天性心脏病: https://www.heart.org/en/health-topics/congenital-heart-defects/care-and-treatment-for-congenital-heart-defects/anticoagulation-and-congenital-heart-defects
+  - 抗血小板药物 - P2Y12抑制剂: https://medlineplus.gov/ency/patientinstructions/000100.htm
+  - 抗血小板疗法: https://www.texasheart.org/heart-health/heart-information-center/topics/antiplatelet-therapy/
+  - 阿司匹林与心脏病: https://medlineplus.gov/ency/patientinstructions/000092.htm
+  - 血液稀释剂：安全使用指南: https://www.ahrq.gov/patients-consumers/diagnosis-treatment/treatments/btpills/btpills.html
+  - 血液稀释剂与牙科护理: https://www.aaom.com/index.php?option=com_content&amp;view=article&amp;id=126:blood-thinners-and-dental-care&amp;catid=22:patient-condition-information&amp;Itemid=120
+  - 抗凝药物：我还能得血栓吗？: https://www.mayoclinic.org/diseases-conditions/deep-vein-thrombosis/expert-answers/blood-thinners/faq-20058261?p=1
+  - 临床试验资料库：抗凝药物: https://clinicaltrials.gov/search?intr=%22Anticoagulants%22&aggFilters=status:not%20rec
+  - 临床试验资料库：肝素: https://clinicaltrials.gov/search?intr=%22Heparin%22&aggFilters=status:not%20rec
+  - 临床试验资料库：血小板聚集抑制剂: https://clinicaltrials.gov/search?intr=%22Platelet+Aggregation+Inhibitors%22&aggFilters=status:not%20rec
+  - 临床试验资料库：华法林: https://clinicaltrials.gov/search?intr=%22Warfarin%22&aggFilters=status:not%20rec
+  - 拉普替格雷耐药性：梅林戴尔基因: https://medlineplus.gov/genetics/condition/clopidogrel-resistance
+  - 阿司匹林日常疗法：了解益处与风险: https://www.mayoclinic.org/diseases-conditions/heart-disease/in-depth/daily-aspirin-therapy/art-20046797?p=1
+  - 如何注射肝素: https://medlineplus.gov/ency/patientinstructions/000661.htm
+  - 药物相互作用：食物、补充剂和其他药物: https://www.heart.org/en/health-topics/consumer-healthcare/medication-information/medication-interactions-food-supplements-and-other-drugs
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 药物基因检测: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+  - 凝血酶原时间试验和 INR（PT/INR）: https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/
+  - 抗凝药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Anticoagulants%22%5Bmajr%3Anoexp%5D+OR+%22Platelet+Aggregation+Inhibitors%22%5Bmajr%3Anoexp%5D+OR+%22Heparin%22%5Bmajr%3Anoexp%5D+OR+%22Warfarin%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 华法林（苄达明）的服用方法: https://medlineplus.gov/ency/patientinstructions/000292.htm
+  - 华法林（苄达明、贾托芬）- 问医生的问题: https://medlineplus.gov/ency/patientinstructions/000255.htm
+  - 治疗药物监测: https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/
+  - 华法林敏感性：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/warfarin-sensitivity
+  - 华法林的副作用：警惕相互作用: https://www.mayoclinic.org/diseases-conditions/deep-vein-thrombosis/in-depth/warfarin-side-effects/art-20047592?p=1
+  - 什么是抗凝血剂和抗血小板药物？: https://www.heart.org/-/media/files/health-topics/answers-by-heart/what-are-anticoagulants-and-antiplatelet-agents.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bloodthinners.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

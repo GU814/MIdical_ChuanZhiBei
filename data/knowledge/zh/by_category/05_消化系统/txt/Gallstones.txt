@@ -1,0 +1,59 @@
+胆石症
+===
+
+又称：胆石症
+分类：消化系统
+概要：胆石症（Cholelithiasis）是指胆汁中物质结晶形成结石。胆管被结石阻塞时会导致胆囊发作。了解哪些人处于风险之中
+
+你的胆囊是一个梨形的器官，位于肝脏下方。它储存由肝脏产生的消化脂肪的液体——胆汁。当你胃和肠消化食物时，胆囊通过一条称为共同胆管的管道释放胆汁到小肠。
+
+如果你的胆汁流动被胆管阻塞，你的胆囊就可能给你带来麻烦。这种情况通常是由胆石引起的。胆石是胆汁中的物质结晶形成的。胆石发作通常发生在进食之后。胆石发作的症状可能包括恶心、呕吐或腹部、背部或右臂下方的疼痛。
+
+胆石在老年人、女性、超重的人群、原住民和墨西哥裔美国人中最为常见。
+
+胆石常常是在进行其他健康状况影像学检查时被发现的。如果你没有症状，通常不需要治疗。最常见的治疗方法是移除胆囊。幸运的是，没有胆囊你也可以正常生活。胆汁有其他途径到达小肠。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：胆石症
+相关主题：
+  - 胆囊疾病 (https://medlineplus.gov/gallbladderdiseases.html)
+参见：胆总管结石；胆石症
+
+参考文献：
+  - 腹腔探查: https://medlineplus.gov/ency/article/002928.htm
+  - 腹腔探查系列: https://medlineplus.gov/ency/presentations/100049_1.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 腹部超声: https://medlineplus.gov/ency/article/003777.htm
+  - 腹部超声: https://www.radiologyinfo.org/en/info/abdominus
+  - 胆道疾病、胆囊疾病和胆石性胰腺炎: https://gi.org/topics/biliary-tract-disorders-gallbladder-disorders-and-gallstone-pancreatitis/
+  - 胆囊切除术: https://www.facs.org/for-patients/the-day-of-your-surgery/cholecystectomy/
+  - 胆囊炎: https://www.mayoclinic.org/diseases-conditions/cholecystitis/symptoms-causes/syc-20364867?p=1
+  - 胆总管结石: https://medlineplus.gov/ency/article/000274.htm
+  - 胆囊切除术后慢性腹泻是否值得关注？: https://www.mayoclinic.org/tests-procedures/cholecystectomy/expert-answers/gallbladder-removal/faq-20058481?p=1
+  - ClinicalTrials.gov: 胆总管结石: https://clinicaltrials.gov/search?cond=%22Choledocholithiasis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 胆石症: https://clinicaltrials.gov/search?cond=%22Cholelithiasis%22&aggFilters=status:not%20rec
+  - 减肥与胆结石: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting
+  - 内镜逆行胰胆管造影（ERCP）系列: https://medlineplus.gov/ency/presentations/100180_1.htm
+  - 内镜逆行胰胆管造影（ERCP）: https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography
+  - 内镜逆行胰胆管造影（ERCP）: https://medlineplus.gov/ency/article/007479.htm
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 胆囊清洗：一种“自然”疗法去除胆结石？: https://www.mayoclinic.org/diseases-conditions/gallstones/expert-answers/gallbladder-cleanse/faq-20058134?p=1
+  - 胆囊切除术 - 腹腔镜 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000117.htm
+  - 胆囊切除术 - 开放手术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000118.htm
+  - 胆囊切除术系列: https://medlineplus.gov/ency/presentations/100021_1.htm
+  - 胆石症: https://medlineplus.gov/ency/article/000273.htm
+  - 胆石症: https://www.mayoclinic.org/diseases-conditions/gallstones/symptoms-causes/syc-20354214?p=1
+  - 胆石症: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones
+  - 胆结石 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000196.htm
+  - 女性胆结石: https://gi.org/topics/gallstones-in-women/
+  - HIDA 扫描: https://www.mayoclinic.org/tests-procedures/hida-scan/about/pac-20384701?p=1
+  - 腹腔镜胆囊切除术: https://medlineplus.gov/ency/article/007371.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 开放胆囊切除术: https://medlineplus.gov/ency/article/002930.htm
+  - 胆石症: https://pubmed.ncbi.nlm.nih.gov/?term=%22Cholelithiasis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gallstones.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

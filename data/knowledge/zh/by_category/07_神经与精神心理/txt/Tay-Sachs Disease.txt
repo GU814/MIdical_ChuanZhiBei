@@ -1,0 +1,37 @@
+Tay-Sachs 病
+===========
+
+分类：脑与神经；遗传与出生缺陷
+概要：泰-萨克斯病是一种罕见的遗传性疾病。它会导致大脑中过多脂肪物质堆积，破坏神经细胞
+
+塔西-沙克斯病是一种罕见的遗传性疾病，属于脂质代谢障碍。该病会导致大脑中积累过多脂肪物质，破坏神经细胞，引起精神和身体问题。
+
+患有塔西-沙克斯病的婴儿在生命的最初几个月内似乎发育正常。然后，他们的智力和身体能力开始下降。孩子会失明、耳聋，并且无法吞咽。肌肉开始萎缩，瘫痪随之而来。即使得到最好的护理，患有塔西-沙克斯病的儿童通常会在四岁前去世。
+
+病因是基因突变，这种突变在东欧犹太人中最为常见。要患上此病，父母双方都必须携带该基因。如果他们携带该基因，则孩子患病的概率为25%。血液检查和产前检查可以检测该基因或疾病。
+
+目前没有治愈方法。药物和良好的营养可以帮助缓解一些症状。有些儿童可能需要喂食管。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：Tay-Sachs 病
+
+参考文献：
+  - 关于塔西氏病: https://www.genome.gov/Genetic-Disorders/Tay-Sachs-Disease
+  - ClinicalTrials.gov: 塔西氏病: https://clinicaltrials.gov/search?cond=%22Tay-Sachs+Disease%22&aggFilters=status:not%20rec
+  - 遗传咨询：MedlinePlus 健康专题: https://medlineplus.gov/geneticcounseling.html
+  - 遗传检测：梅德琳普尔健康专题: https://medlineplus.gov/genetictesting.html
+  - GM2 激活剂缺乏症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/gm2-activator-deficiency/
+  - 脂质沉积病: https://www.ninds.nih.gov/health-information/disorders/lipid-storage-diseases
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - Tay-Sachs 病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Tay-Sachs+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 沙芬霍夫病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/sandhoff-disease/
+  - 塔西氏病: https://medlineplus.gov/ency/article/001417.htm
+  - Tay-Sachs 病: https://kidshealth.org/en/parents/tay-sachs.html
+  - 塔西氏病：病因、症状及进展: https://www.youtube.com/watch?v=10TltrRvin4
+  - 塔西氏病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/tay-sachs-disease/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/taysachsdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

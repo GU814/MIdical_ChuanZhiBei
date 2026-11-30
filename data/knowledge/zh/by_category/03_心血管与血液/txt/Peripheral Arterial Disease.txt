@@ -1,0 +1,89 @@
+周围动脉疾病
+======
+
+又称：PAD
+分类：血液、心脏与循环
+概要：周围动脉疾病（PAD）发生在心脏以外的血管狭窄。了解症状及治疗方法
+
+外周动脉疾病（PAD）是指心脏以外的血管狭窄。PAD 的病因是动脉粥样硬化，即动脉壁上积聚了由脂肪和胆固醇组成的斑块，导致血管变窄或堵塞，从而减少甚至阻断血液流向腿部。
+
+PAD 的主要危险因素是吸烟。其他危险因素包括年龄较大以及糖尿病、高胆固醇血症、高血压、心脏病和卒中等疾病。
+
+许多患有 PAD 的人没有症状。如果你有症状，可能包括：
+
+• 行走或爬楼梯时腿部肌肉出现疼痛、麻木、酸痛或沉重感。
+
+• 腿部或脚部脉搏减弱或消失
+
+• 脚趾、脚或腿上的溃疡或伤口愈合缓慢、不良或根本无法愈合
+
+• 皮肤呈现苍白或青紫色
+
+• 一条腿比另一条腿温度低
+
+• 脚趾指甲生长不良以及腿部毛发减少
+
+• 特别是糖尿病男性，出现勃起功能障碍
+
+PAD 可能会增加心脏病发作、卒中和短暂性脑缺血发作的风险。
+
+医生通过体格检查和心脏及影像学检查来诊断 PAD。治疗方法包括生活方式的改变、药物治疗以及有时需要手术。生活方式的改变包括饮食调整、运动以及降低高胆固醇和高血压水平的努力。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：周围动脉疾病
+相关主题：
+  - 动脉粥样硬化 (https://medlineplus.gov/atherosclerosis.html)
+  - 坏疽 (https://medlineplus.gov/gangrene.html)
+  - 血管疾病 (https://medlineplus.gov/vasculardiseases.html)
+参见：周围动脉硬化；间歇性跛行；PAD
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 周围动脉血管成形术及支架置入: https://medlineplus.gov/ency/article/007393.htm
+  - 周围动脉血管成形术及支架置入术-出院指导: https://medlineplus.gov/ency/patientinstructions/000234.htm
+  - 冠状动脉成形术和血管支架植入: https://www.radiologyinfo.org/en/info/angioplasty
+  - 血管成形术：梅林PLUS健康主题: https://medlineplus.gov/angioplasty.html
+  - 踝臂指数: https://www.mayoclinic.org/tests-procedures/ankle-brachial-index/about/pac-20392934?p=1
+  - 下肢动脉旁路术-系列--正常解剖: https://medlineplus.gov/ency/presentations/100155_1.htm
+  - 动脉造影: https://medlineplus.gov/ency/article/003327.htm
+  - 动脉栓塞性肾病: https://medlineplus.gov/ency/article/000480.htm
+  - 巴尔干病: https://www.hopkinsvasculitis.org/types-vasculitis/buergers-disease/
+  - 间歇性跛行: https://www.mayoclinic.org/diseases-conditions/claudication/symptoms-causes/syc-20370952?p=1
+  - 临床试验：间歇性跛行: https://clinicaltrials.gov/search?cond=%22Intermittent+Claudication%22&aggFilters=status:not%20rec
+  - 围动脉疾病临床试验：ClinicalTrials.gov: https://clinicaltrials.gov/search?cond=%22Peripheral+Arterial+Disease%22&aggFilters=status:not%20rec
+  - 围血管疾病临床试验：ClinicalTrials.gov: https://clinicaltrials.gov/search?cond=%22Peripheral+Vascular+Diseases%22&aggFilters=status:not%20rec
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - 多普勒超声检查: https://medlineplus.gov/lab-tests/doppler-ultrasound/
+  - 上肢或下肢多普勒超声检查: https://medlineplus.gov/ency/article/003775.htm
+  - 双频超声检查: https://medlineplus.gov/ency/article/003433.htm
+  - 周围血管造影: https://medlineplus.gov/ency/article/003772.htm
+  - 溃疡自我护理: https://medlineplus.gov/ency/patientinstructions/000742.htm
+  - 肢体周径测量: https://medlineplus.gov/ency/article/007288.htm
+  - 磁共振血管成像: https://medlineplus.gov/ency/article/007269.htm
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 周围动脉疾病概述: https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/overview-of-peripheral-artery-disorders?query=Overview%20of%20Functional%20Peripheral%20Arterial%20Disease
+  - 周围血管造影: https://www.heart.org/en/health-topics/peripheral-artery-disease/diagnosing-pad/peripheral-angiogram
+  - 下肢动脉旁路术: https://medlineplus.gov/ency/article/007394.htm
+  - 下肢动脉旁路术-出院指导: https://medlineplus.gov/ency/patientinstructions/000239.htm
+  - 围动脉疾病: https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/peripheral-artery-disease
+  - 围动脉疾病（PAD）: https://www.radiologyinfo.org/en/info/pad
+  - 围动脉疾病的诊断: https://www.nhlbi.nih.gov/health/peripheral-artery-disease/diagnosis
+  - 围动脉疾病-腿部: https://medlineplus.gov/ency/article/000170.htm
+  - 围动脉疾病与糖尿病: https://www.heart.org/en/health-topics/diabetes/diabetes-complications-and-risks/peripheral-artery-disease--diabetes
+  - 腿部围动脉疾病的自我护理: https://medlineplus.gov/ency/patientinstructions/000577.htm
+  - 周围动脉疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Peripheral+Arterial+Disease%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾血管性高血压: https://medlineplus.gov/ency/article/000204.htm
+  - 围动脉疾病的筛查: https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.111.069211
+  - 梗阻性脉管炎: https://medlineplus.gov/ency/article/000172.htm
+  - 血管超声: https://www.radiologyinfo.org/en/info/vascularus
+  - 了解围动脉疾病的风险: https://www.heart.org/en/health-topics/peripheral-artery-disease/understand-your-risk-for-pad
+  - 血管疾病: https://www.assh.org/handcare/condition/vascular-disease
+  - 围动脉疾病是什么？: https://www.nhlbi.nih.gov/health/peripheral-artery-disease
+  - 围动脉疾病是什么？: https://www.heart.org/en/health-topics/peripheral-artery-disease/about-peripheral-artery-disease-pad
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/peripheralarterialdisease.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

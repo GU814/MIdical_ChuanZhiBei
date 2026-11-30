@@ -1,0 +1,44 @@
+家庭问题
+====
+
+分类：社会与家庭问题
+概要：没有典型的家庭模式。了解家庭问题可能有助于你和家人解决冲突并更好地沟通
+
+家庭类型多种多样。有的有两个父母，有的只有一个父母。有时没有父母，祖父母会抚养孙子女。有些孩子生活在寄养家庭、收养家庭或继家庭中。
+
+家庭不仅仅是共享相同基因或相同地址的人群集合。它们应该是爱和支持的来源。这并不意味着每个人都能一直和睦相处。冲突是家庭生活的一部分。许多事情都可能导致冲突，比如疾病、残疾、成瘾、失业、学校问题和婚姻问题。倾听彼此并努力解决冲突对于增强家庭关系非常重要。
+
+MeSH：家庭；人际关系
+相关主题：
+  - 父母育儿 (https://medlineplus.gov/parenting.html)
+参见：继父家庭
+
+参考文献：
+  - 完美的父母神话: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/A-Perfect-Parent.aspx
+  - 儿童与家庭管理局: https://acf.gov/
+  - 采用与寄养: https://www.healthychildren.org/English/family-life/family-dynamics/adoption-and-foster-care/Pages/default.aspx
+  - 美国婚姻与家庭治疗协会: https://www.aamft.org/
+  - ClinicalTrials.gov：家庭: https://clinicaltrials.gov/search?cond=%22Family%22&aggFilters=status:not%20rec
+  - 应对离婚: https://kidshealth.org/en/kids/divorce-cope.html
+  - 面对离婚: https://kidshealth.org/en/teens/deal-with-divorce.html
+  - 家庭争吵: https://www.healthychildren.org/English/family-life/family-dynamics/pages/Family-Arguments.aspx
+  - 快速统计：婚姻与离婚: https://www.cdc.gov/nchs/fastats/marriage-divorce.htm
+  - 单独在家的孩子: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Home-Alone-Children-046.aspx
+  - 家庭常规的重要性: https://www.healthychildren.org/English/family-life/family-dynamics/pages/The-Importance-of-Family-Routines.aspx
+  - 提升家庭沟通: https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/pages/Improving-Family-Communications.aspx
+  - 不忠：婚外情后修补婚姻: https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/infidelity/art-20048424?p=1
+  - 国际收养: https://www.cdc.gov/yellow-book/hcp/refugees-immigrants-migrants/international-adoption.html
+  - 军人家庭: https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Families-In-The-Military-088.aspx
+  - 准备迎接新兄弟姐妹: https://kidshealth.org/en/parents/sibling-prep.html
+  - 家庭疗法: https://pubmed.ncbi.nlm.nih.gov/?term=%22Family%22%5Bmajr%3Anoexp%5D+OR+%22Interpersonal+Relations%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 离家出走: https://kidshealth.org/en/kids/running-away.html
+  - 半兄弟姐妹: https://www.healthychildren.org/English/family-life/family-dynamics/types-of-families/pages/Stepsiblings.aspx
+  - 照顾孙子女: https://kidshealth.org/en/parents/grandkids.html
+  - 考虑收养: https://www.healthychildren.org/English/family-life/family-dynamics/adoption-and-foster-care/Pages/Questions-About-Adoption.aspx
+  - 什么是离婚？: https://kidshealth.org/en/kids/divorces.html
+  - 我为什么总是和父母吵架？: https://kidshealth.org/en/teens/fight.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/familyissues.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

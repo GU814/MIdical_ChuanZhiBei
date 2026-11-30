@@ -1,0 +1,63 @@
+视神经疾病
+=====
+
+分类：眼与视觉
+概要：视神经将视觉图像从眼睛后部传递到大脑。了解视神经疾病及其对视力的影响
+
+视神经是一束超过一百万根神经纤维，负责传递视觉信息。你每只眼睛（视网膜）的后部都有一根连接到大脑的视神经。视神经受损可能导致视力丧失。视力丧失的类型和严重程度取决于损伤发生的位置。它可能影响一只或两只眼睛。
+
+视神经障碍有许多不同类型，包括：
+
+• 青光眼是一组导致美国失明的主要原因的眼部疾病。青光眼通常发生在眼球内部液体压力逐渐升高并损害视神经时。
+
+• 视神经炎是视神经的炎症。病因包括感染和多发性硬化等免疫相关疾病，有时病因不明。
+
+• 视神经萎缩是视神经受损。可能的原因包括眼部血流不足、疾病、创伤或接触有毒物质。
+
+• 视神经头囊肿是在视神经中随时间积累的蛋白质和钙盐小囊
+
+如果你有视力问题，请联系医护人员。视神经障碍的检查可能包括眼科检查、眼底镜检查（检查你眼睛后部）和影像学检查。治疗取决于你患的是哪种疾病。对于一些视神经障碍，你可能会恢复部分视力。而对于其他情况，可能没有治疗方法，或者治疗只能防止进一步的视力丧失。
+
+MeSH：视神经疾病；视神经损伤
+
+参考文献：
+  - 自主显性视神经萎缩和白内障：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-optic-atrophy-and-cataract/
+  - 临床试验资料库：视神经疾病: https://clinicaltrials.gov/search?cond=%22Optic+Nerve+Diseases%22&aggFilters=status:not%20rec
+  - 临床试验资料库：视神经损伤: https://clinicaltrials.gov/search?cond=%22Optic+Nerve+Injuries%22&aggFilters=status:not%20rec
+  - 压迫性视神经病变: https://www.merckmanuals.com/home/eye-disorders/optic-nerve-disorders/compressive-optic-neuropathy
+  - 库斯费尔德综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/costeff-syndrome/
+  - 耳聋-肌张力障碍-视神经病变综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/deafness-dystonia-optic-neuronopathy-syndrome/
+  - 儿童期青光眼：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/early-onset-glaucoma/
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 做一次扩瞳眼检: https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam
+  - 房水积聚如何损害视神经: https://www.brightfocus.org/resource/how-the-build-up-of-aqueous-humor-can-damage-the-optic-nerve/
+  - 特发性颅内高压症: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/idiopathic-intracranial-hypertension
+  - 特发性颅内高压症（假瘤）: https://www.aapos.org/glossary/idiopathic-intracranial-hypertension-pseudotumor-cerebri
+  - 婴儿神经轴突变性: https://www.ninds.nih.gov/health-information/disorders/infantile-neuroaxonal-dystrophy
+  - 黏液性视神经病变：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/leber-hereditary-optic-neuropathy/
+  - 视神经脊髓炎谱系障碍: https://www.ninds.nih.gov/health-information/disorders/neuromyelitis-optica-spectrum-disorder
+  - 视神经脊髓炎谱系障碍: https://medlineplus.gov/ency/article/007809.htm
+  - 视神经脊髓炎：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/neuromyelitis-optica/
+  - 营养性和毒性视神经病变: https://www.merckmanuals.com/home/eye-disorders/optic-nerve-disorders/nutritional-and-toxic-optic-neuropathies
+  - 视神经萎缩：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/optic-atrophy-type-1/
+  - 视神经胶质瘤: https://medlineplus.gov/ency/article/001024.htm
+  - 视神经萎缩: https://medlineplus.gov/ency/article/001622.htm
+  - 视神经萎缩: https://www.aapos.org/glossary/optic-nerve-atrophy
+  - 视神经杯状改变: https://glaucoma.org/articles/optic-nerve-cupping
+  - 视神经脂质沉积病: https://www.aapos.org/glossary/optic-nerve-drusen
+  - 视神经发育不全: https://www.aapos.org/glossary/optic-nerve-hypoplasia
+  - 视神经成像: https://glaucoma.org/articles/optic-nerve-imaging
+  - 视神经凹陷: https://www.aapos.org/glossary/optic-nerve-pit
+  - 视神经再生: https://www.brightfocus.org/resource/optic-nerve-regeneration/
+  - 视神经炎: https://www.aapos.org/glossary/optic-neuritis
+  - 视神经炎: https://medlineplus.gov/ency/article/000741.htm
+  - 视神经疾病概述: https://www.merckmanuals.com/home/eye-disorders/optic-nerve-disorders/overview-of-optic-nerve-disorders
+  - 视神经疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Optic+Nerve+Injuries%22%5Bmajr%3Anoexp%5D+OR+%22Optic+Nerve+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾盂缺损综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/renal-coloboma-syndrome/
+  - opticospinal 混合畸形：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/septo-optic-dysplasia/
+  - 视觉系统: https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/visual-system
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/opticnervedisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

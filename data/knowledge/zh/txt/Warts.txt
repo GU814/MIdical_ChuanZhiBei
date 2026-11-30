@@ -1,0 +1,47 @@
+疣
+===
+
+又称：扁平疣
+分类：感染；皮肤、毛发与指甲
+概要：尖锐湿疣或寻常疣是由人乳头瘤病毒（HPV）感染引起的皮肤生长物。尖锐湿疣的类型包括寻常疣、足底疣、生殖器疣和平滑疣
+
+疣是由人类乳头瘤病毒（HPV）感染引起的皮肤生长，种类包括：
+
+• 常见疣，常出现在手指上
+
+• 足底疣，出现在脚底
+
+• 生殖器疣，是一种性传播感染（STI）
+
+• 平滑疣，常见于经常刮胡子的部位
+
+在儿童中，疣往往可以自行消失。而成人中的疣则容易持续存在。如果疣引起疼痛或不适，或者数量增多，可以通过治疗去除。化学皮肤治疗通常有效。若无效，还可以采用冷冻、手术和激光等治疗方法去除疣。
+
+MeSH：疣
+参见：植物疣；扁平疣
+
+参考文献：
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - ClinicalTrials.gov: 人乳头瘤病毒感染: https://clinicaltrials.gov/search?cond=%22Warts%22&aggFilters=status:not%20rec
+  - 普通疣: https://skinsight.com/skin-conditions/common-wart-verruca-vulgaris/child/?Imiw9cApl=1
+  - 普通疣: https://skinsight.com/skin-conditions/common-wart-verruca-vulgaris/?Imiw9cApl=1
+  - 普通疣: https://www.mayoclinic.org/diseases-conditions/common-warts/symptoms-causes/syc-20371125?p=1
+  - 皮肤冷冻疗法: https://medlineplus.gov/ency/article/007506.htm
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 平疣: https://skinsight.com/skin-conditions/flat-wart-hpv/child/?Imiw9cApl=1
+  - 平疣: https://skinsight.com/skin-conditions/flat-wart-hpv/?Imiw9cApl=1
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 跖疣: https://skinsight.com/skin-conditions/plantar-wart-hpv/?Imiw9cApl=1
+  - 足底疣（跖疣）: https://www.foothealthfacts.org/conditions/plantar-wart-(verruca-plantaris)
+  - 植物疣: https://www.mayoclinic.org/diseases-conditions/plantar-warts/symptoms-causes/syc-20352691?p=1
+  - 疣: https://pubmed.ncbi.nlm.nih.gov/?term=%22Warts%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 疣: https://medlineplus.gov/ency/article/000885.htm
+  - 疣: https://www.aad.org/public/diseases/a-z/warts-overview?NoAds
+  - 疣（给家长的）: https://kidshealth.org/en/parents/wart.html
+  - 疣与疣的去除: https://familydoctor.org/condition/warts/
+  - 如何处理疣: https://kidshealth.org/en/parents/warts-sheet.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/warts.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

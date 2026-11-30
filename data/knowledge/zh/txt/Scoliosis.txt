@@ -1,0 +1,46 @@
+脊柱侧弯
+====
+
+分类：骨骼、关节与肌肉
+概要：侧凸是一种使脊柱产生侧向弯曲的疾病。它在儿童晚期和青少年早期最为常见。了解更多
+
+脊柱侧弯会导致你的脊柱向侧面弯曲，这些弯曲通常呈S或C形。脊柱侧弯在儿童晚期和青少年早期最为常见，这时孩子生长迅速。女孩比男孩更容易患上此病，且有家族遗传倾向。症状包括身体倾斜一侧、肩膀和臀部不平。有时容易被发现，但并非总是如此。
+
+儿童可能在学校或体检时接受脊柱侧弯的筛查。如果疑似存在问题，医生会根据你的病史和家族史、进行体格检查以及影像学检查来做出诊断。治疗方案取决于你的年龄、剩余生长空间、弯曲程度以及弯曲是否暂时或永久性。轻度脊柱侧弯的人可能只需定期复查以观察弯曲是否加重，而其他人可能需要佩戴支具或接受手术。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：脊柱侧弯
+
+参考文献：
+  - 青少年特发性脊柱侧弯：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/adolescent-idiopathic-scoliosis
+  - 颈部MRI扫描: https://medlineplus.gov/ency/article/007354.htm
+  - ClinicalTrials.gov: 脊柱侧弯: https://clinicaltrials.gov/search?cond=%22Scoliosis%22&aggFilters=status:not%20rec
+  - 先天性脊柱侧弯: https://kidshealth.org/en/parents/congenital-scoliosis.html
+  - 疾病诊断与治疗: https://www.srs.org/Patients/Diagnosis-And-Treatment
+  - 早期发病脊柱侧弯: https://www.srs.org/Patients/Conditions/Scoliosis/Early-Onset-Scoliosis
+  - 哈洛-重力牵引（给家长的解释）: https://kidshealth.org/en/parents/halo-gravity-traction.html
+  - 水平凝视麻痹伴进行性脊柱侧弯：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/horizontal-gaze-palsy-with-progressive-scoliosis
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 腰骶椎X线检查: https://medlineplus.gov/ency/article/003807.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 神经肌肉性脊柱侧弯: https://www.srs.org/Patients/Conditions/Scoliosis/Neuromuscular-Scoliosis
+  - 脊柱侧弯: https://pubmed.ncbi.nlm.nih.gov/?term=%22Scoliosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 脊柱侧弯: https://medlineplus.gov/ency/article/001241.htm
+  - 脊柱侧弯: https://kidshealth.org/en/parents/scoliosis.html
+  - 脊柱侧弯: https://www.srs.org/Patients/Conditions/Scoliosis
+  - 儿童和青少年的脊柱侧弯: https://www.niams.nih.gov/health-topics/scoliosis
+  - 儿童和青少年的脊柱侧弯：诊断、治疗及采取的步骤: https://www.niams.nih.gov/health-topics/scoliosis/diagnosis-treatment-and-steps-to-take
+  - 儿童脊柱侧弯手术: https://medlineplus.gov/ency/article/007383.htm
+  - 脊柱融合: https://medlineplus.gov/ency/article/002968.htm
+  - 脊柱融合 - 系列: https://medlineplus.gov/ency/presentations/100121_1.htm
+  - 胸椎-肋骨发育不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/spondylocostal-dysostosis
+  - 胸廓发育不良综合征: https://www.srs.org/Patients/Conditions/Scoliosis/Thoracic-Insufficiency-Syndrome-TIS
+  - 胸椎X线检查: https://medlineplus.gov/ency/article/003806.htm
+  - Scoliometer 的使用: https://www.srs.org/Patients/Resources/Video-Library/Use-of-Scoliometer
+  - X线检查：脊柱侧弯（给父母的资料）: https://kidshealth.org/en/parents/xray-scoliosis.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/scoliosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

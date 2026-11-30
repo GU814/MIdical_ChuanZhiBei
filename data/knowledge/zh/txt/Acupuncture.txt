@@ -1,0 +1,32 @@
+针灸
+===
+
+分类：补充与替代疗法
+概要：你是否考虑使用针灸治疗疼痛？了解这种传统中医方法如何帮助你
+
+针灸在中国及其他亚洲国家已有数千年的历史。针灸是通过刺激身体上的特定穴位来实现的，通常通过将细小的针插入皮肤，从而改变身体的生理功能。
+
+研究显示，针灸可以减轻手术和化疗后的恶心与呕吐，还能缓解疼痛。研究人员并不完全了解针灸是如何起作用的。它可能有助于激活体内止痛化学物质的活动。同时，也可能影响体内调节血压和血液循环的化学物质的释放。
+
+NIH：美国国家补充与整合健康中心
+
+MeSH：针灸疗法
+
+参考文献：
+  - 选择替代医学从业者需了解的6件事: https://www.nccih.nih.gov/health/tips/things-to-know-when-selecting-a-complementary-health-practitioner
+  - 针灸: https://youngwomenshealth.org/guides/acupuncture/
+  - 针灸: https://www.cancer.gov/about-cancer/treatment/cam/patient/acupuncture-pdq
+  - 针灸: https://www.mayoclinic.org/tests-procedures/acupuncture/about/pac-20392763?p=1
+  - 针灸（给家长）: https://kidshealth.org/en/parents/acupuncture.html
+  - 针灸：疗效与安全性: https://www.nccih.nih.gov/health/acupuncture-effectiveness-and-safety
+  - 慢性疼痛与替代医学方法: https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety
+  - ClinicalTrials.gov：针灸疗法: https://clinicaltrials.gov/search?intr=acupuncture&aggFilters=status:not%20rec
+  - 执业认证、许可与教育: https://www.nccih.nih.gov/health/credentialing-licensing-and-education
+  - 寻找从业者目录: https://www.nccaom.org/find-a-practitioner-directory/
+  - 美国国家补充与整合健康中心: https://www.nccih.nih.gov/
+  - 针灸: https://pubmed.ncbi.nlm.nih.gov/?term=%22Acupuncture+Therapy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/acupuncture.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,28 @@
+fastapi==0.115.0
+uvicorn==0.32.0
+openai==1.51.0
+chromadb==0.5.7
+pydantic==2.9.0
+# ====== P0: miniprogram api ======
+PyJWT==2.9.0
+cryptography==43.0.0
+httpx==0.27.0
+# ====== P1: stage-2 ======
+reportlab==4.2.0
+itsdangerous==2.2.0
+# ====== P2: stage-3 ======
+python-multipart==0.0.9
+# local qrcode fallback for miniprogram code (no WX credentials needed)
+segno==1.6.6
+# ====== ASR (ASR_BACKEND=local) ======
+# in-process offline transcription
+faster-whisper==1.2.1
+av==18.1.0
+# pinyin-equivalence correction for dialect ASR (app/services/asr_postprocess.py)
+# optional: missing pkg degrades to no-correction, main flow still works
+pypinyin==0.55.0
+# Xunfei ASR/TTS WebSocket streaming (app/services/xfyun_asr.py / xfyun_tts.py)
+# xfyun_asr.py already imported it; declared explicitly so fresh installs don't break
+websockets>=12.0,<15.0
+# .skill manifest parsing (skilltools/loader.py); JSON manifests also work without YAML
+PyYAML==6.0.3

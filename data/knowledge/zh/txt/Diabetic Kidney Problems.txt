@@ -1,0 +1,52 @@
+糖尿病肾病
+=====
+
+又称：糖尿病肾病
+分类：肾脏与泌尿系统；内分泌系统；糖尿病
+概要：糖尿病是美国最常见的肾衰竭原因。糖尿病引起的肾损伤称为糖尿病肾病
+
+如果你患有糖尿病，你的血糖水平过高。时间久了，这会损害你的肾脏。肾脏负责清洁血液。如果肾脏受损，废物和液体会在血液中积累而不是排出体外。
+
+糖尿病引起的肾脏损伤称为糖尿病肾病。它在你出现症状之前很久就开始了。糖尿病患者应该定期进行肾脏疾病的筛查。检查包括尿液检查以检测尿液中的蛋白质以及血液检查以显示肾脏功能如何。
+
+如果损伤继续，你的肾脏可能会衰竭。事实上，在美国，糖尿病是导致肾衰竭最常见的原因。肾衰竭患者需要进行透析或接受肾脏移植。
+
+你可以减缓肾脏损伤或防止其恶化。控制血糖和血压、按时服药以及不要摄入过多蛋白质可以帮助你。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：糖尿病肾病
+相关主题：
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+  - 糖尿病并发症 (https://medlineplus.gov/diabetescomplications.html)
+  - 肾衰竭 (https://medlineplus.gov/kidneyfailure.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 肾移植 (https://medlineplus.gov/kidneytransplantation.html)
+参见：糖尿病肾病
+
+参考文献：
+  - 微蛋白尿（蛋白尿）: https://www.kidney.org/kidney-topics/albuminuria-proteinuria
+  - 美国糖尿病协会: https://diabetes.org/
+  - 慢性肾病: https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-chronic-kidney-disease.html
+  - 慢性肾脏疾病（糖尿病肾病）: https://diabetes.org/about-diabetes/complications/chronic-kidney-disease
+  - ClinicalTrials.gov: 糖尿病肾病: https://clinicaltrials.gov/search?cond=%22Diabetic+Nephropathies%22&aggFilters=status:not%20rec
+  - 创伤试验: https://medlineplus.gov/lab-tests/creatinine-test/
+  - 糖尿病——肾脏疾病的重大风险因素: https://www.kidney.org/kidney-topics/diabetes-major-risk-factor-kidney-disease
+  - 糖尿病与肾脏疾病: https://medlineplus.gov/ency/article/000494.htm
+  - 糖尿病与肾脏疾病：饮食建议？: https://www.cdc.gov/diabetes/healthy-eating/diabetes-and-kidney-disease-food.html
+  - 血透患者糖尿病患者的应急膳食规划: https://www.kidney.org/kidney-topics/emergency-meal-planning-diabetic-patients-dialysis
+  - 肾小球疾病: https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease?dkrd=/health-information/kidney-disease/glomerular-diseases
+  - 肾脏检查：MedlinePlus 健康主题: https://medlineplus.gov/kidneytests.html
+  - 微白蛋白尿检测: https://medlineplus.gov/ency/article/003591.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 全国肾脏基金会: https://www.kidney.org/
+  - 成人肾病综合征: https://www.niddk.nih.gov/health-information/kidney-disease/nephrotic-syndrome-adults
+  - 糖尿病肾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diabetic+Nephropathies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 尿蛋白试纸检测: https://medlineplus.gov/ency/article/003580.htm
+  - 尿蛋白电泳检测: https://medlineplus.gov/ency/article/003589.htm
+  - 你的肾脏及其工作原理: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/diabetickidneyproblems.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

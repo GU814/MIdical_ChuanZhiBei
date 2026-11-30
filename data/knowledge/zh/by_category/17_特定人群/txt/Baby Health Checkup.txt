@@ -1,0 +1,64 @@
+婴儿健康检查
+======
+
+分类：儿童与青少年
+概要：关心宝宝的健康吗？确保定期为宝宝做检查
+
+有了宝宝后有很多新的责任。其中之一就是确保宝宝定期接受检查，这又称为健康婴儿检查。这些检查对确保宝宝健康成长非常重要。如果有任何问题，可以在早期发现并可能更容易治疗。你的医护人员会告诉你宝宝应该多久进行一次检查。
+
+在这些检查中，医护人员会对宝宝进行全面体检，包括：
+
+• 测量宝宝的身高和体重
+
+• 检查头部、耳、鼻、口
+
+• 听宝宝的心脏和肺部
+
+• 检测听力和视力（视情况而定）
+
+• 检查反射
+
+医护人员会询问你关于宝宝发展的信息。例如，他们可能会问宝宝何时开始微笑和翻身。在某些检查中，医护人员还会进行发展和行为筛查测试。
+
+医护人员会利用这次访问的所有信息来检查宝宝是否达到了重要的发展里程碑。
+
+体检时，宝宝也会接种必要的疫苗并接受筛查。你还可以向医护人员提出关于如何照顾宝宝的问题。
+
+你可以为宝宝的检查做准备，包括：
+
+• 列出你想与医护人员讨论的问题和事项
+
+• 准备回答关于宝宝行为、饮食和睡眠习惯的问题
+
+• 准备在访问时记笔记
+
+除了这些定期检查外，如果你的宝宝看起来生病了或者你担心他们的发育情况，随时可以联系医护人员。
+
+MeSH：体格检查
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 婴儿和新生儿常见问题 (https://medlineplus.gov/commoninfantandnewbornproblems.html)
+  - 婴儿和新生儿护理 (https://medlineplus.gov/infantandnewborncare.html)
+  - 新生儿筛查 (https://medlineplus.gov/newbornscreening.html)
+  - 不常见婴儿及新生儿问题 (https://medlineplus.gov/uncommoninfantandnewbornproblems.html)
+
+参考文献：
+  - AAP（美国儿科学会）儿童保健访视时间表: https://www.healthychildren.org/English/family-life/health-management/pages/Well-Child-Care-A-Check-Up-for-Success.aspx
+  - 为您的新生儿选择儿科医生: https://kidshealth.org/en/parents/find-ped.html
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 如何从医生的就诊中获益: https://kidshealth.org/en/parents/talk-doctor.html
+  - 认识您的新生儿: https://kidshealth.org/en/parents/newborn-variations.html
+  - 儿童健康: https://kidshealth.org/
+  - 新生儿筛查: MedlinePlus 健康主题: https://medlineplus.gov/newbornscreening.html
+  - 婴儿健康检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Physical+Examination%22%5Bmajr%3Anoexp%5D+AND+infant+%5Bmh%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 就诊儿科医生：第一年: https://www.healthychildren.org/english/family-life/health-management/pages/Visiting-The-Pediatrician-The-First-Year.aspx
+  - 儿童保健访视: https://medlineplus.gov/ency/article/001928.htm
+  - 婴儿保健访视期间家长可以期待什么: https://www.nichd.nih.gov/health/topics/infantcare/conditioninfo/well-child-visit
+  - 您孩子的体检: https://kidshealth.org/en/parents/checkups.html
+  - 您孩子的第一次疫苗接种：您需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/multi.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/babyhealthcheckup.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

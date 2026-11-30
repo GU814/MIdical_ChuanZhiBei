@@ -1,0 +1,74 @@
+瘫痪
+===
+
+又称：半身瘫痪；痉挛；截瘫；四肢瘫痪
+分类：脑与神经
+概要：瘫痪是指身体某部分肌肉功能丧失，当大脑与肌肉之间的信息传递中断时发生。了解其原因及应对方法
+
+瘫痪是身体某部分肌肉功能丧失的情况。这是由于大脑与肌肉之间信息传递出现问题导致的。瘫痪可以是完全性的或部分性的，可以发生在身体的一侧或两侧，也可以局限于身体的一个区域，也可能广泛分布。下半身瘫痪，包括双腿，称为下肢瘫痪。四肢瘫痪则指手臂和双腿都受影响。
+
+大多数瘫痪是由卒中或脊髓损伤、颈椎骨折等损伤引起的。其他导致瘫痪的原因还包括：
+
+• 肌肉疾病如肌萎缩侧索硬化症（ALS）
+
+• 自身免疫性疾病如吉兰-巴雷综合征
+
+• 贝尔麻痹，影响面部肌肉
+
+小儿麻痹症曾经是引起瘫痪的原因之一，但美国现在已经不再发生小儿麻痹症。
+
+MeSH：瘫痪
+相关主题：
+  - 贝尔麻痹 (https://medlineplus.gov/bellspalsy.html)
+  - 助行器具 (https://medlineplus.gov/mobilityaids.html)
+  - 脊髓灰质炎及后脊髓灰质炎综合征 (https://medlineplus.gov/polioandpostpoliosyndrome.html)
+  - 脊髓损伤 (https://medlineplus.gov/spinalcordinjuries.html)
+参见：半身瘫痪；截瘫；四肢瘫痪
+
+参考文献：
+  - 儿童交替半身瘫痪：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/alternating-hemiplegia-of-childhood/
+  - 压疮（压力性溃疡）: https://www.mayoclinic.org/diseases-conditions/bed-sores/symptoms-causes/syc-20355893?p=1
+  - 巴洛-塞奎尔综合征: https://www.ninds.nih.gov/health-information/disorders/brown-sequard-syndrome
+  - 麻痹的原因: https://www.christopherreeve.org/todays-care/living-with-paralysis/health/causes-of-paralysis/
+  - ClinicalTrials.gov: 半身瘫痪: https://clinicaltrials.gov/search?cond=%22Hemiplegia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 麻痹: https://clinicaltrials.gov/search?cond=%22Paralysis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 截瘫: https://clinicaltrials.gov/search?cond=%22Paraplegia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 四肢瘫痪: https://clinicaltrials.gov/search?cond=%22Quadriplegia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 脊髓损伤: https://clinicaltrials.gov/search?cond=%22Spinal+Cord+Injuries%22&aggFilters=status:not%20rec
+  - 麻痹患者的应急准备: https://www.christopherreeve.org/todays-care/get-support/emergencypreparedness/
+  - 面瘫: https://medlineplus.gov/ency/article/003028.htm
+  - 寻找物理医学与康复科医生: https://members.aapmr.org/AAPMR/AAPMR_FINDER.aspx
+  - 寻找康复中心: https://www.christopherreeve.org/todays-care/living-with-paralysis/rehabilitation/living-with-paralysis-rehabilitation-find-a-rehab-center/
+  - 遗传性痉挛性截瘫: https://www.ninds.nih.gov/health-information/disorders/hereditary-spastic-paraplegia
+  - 如何应对伤后抑郁: https://www.christopherreeve.org/todays-care/living-with-paralysis/newly-paralyzed/how-do-i-deal-with-depression-and-adjustment-to-my-sci/
+  - 高钾型周期性瘫痪: https://medlineplus.gov/ency/article/000316.htm
+  - 高钾型周期性瘫痪：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperkalemic-periodic-paralysis/
+  - 低钾型周期性瘫痪: https://medlineplus.gov/ency/article/000312.htm
+  - 低钾型周期性瘫痪：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hypokalemic-periodic-paralysis/
+  - 青少年主要侧索硬化：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/juvenile-primary-lateral-sclerosis/
+  - 麻痹之后的生活: https://www.christopherreeve.org/todays-care/living-with-paralysis/lifestyle/
+  - 与麻痹共处: https://www.christopherreeve.org/todays-care/living-with-paralysis/
+  - 锁定-in综合征: https://www.ninds.nih.gov/health-information/disorders/locked-syndrome
+  - 肌肉功能丧失: https://medlineplus.gov/ency/article/003190.htm
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 初诊：下一步该怎么做？（为家长）: https://chasa.org/newly-diagnosed/what-do-i-do-next/
+  - 新近瘫痪患者的护理: https://www.christopherreeve.org/todays-care/living-with-paralysis/newly-paralyzed/
+  - 父母育儿: https://www.christopherreeve.org/todays-care/living-with-paralysis/for-parents/
+  - 妊娠与瘫痪: https://www.christopherreeve.org/todays-care/living-with-paralysis/health/sexual-health/pregnancy-and-paralysis/
+  - 瘫痪: https://pubmed.ncbi.nlm.nih.gov/?term=%22Paralysis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 发出你的声音：通过自我倡导取得成功: https://www.christopherreeve.org/community/about-us/press-releases/raise-your-voice/
+  - 伴随状况: https://www.christopherreeve.org/todays-care/living-with-paralysis/health/secondary-conditions/
+  - 脊髓性共济失调2型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spastic-paraplegia-type-2/
+  - 脊髓性共济失调31型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spastic-paraplegia-type-31/
+  - 脊髓性共济失调4型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spastic-paraplegia-type-4/
+  - 脊髓性共济失调7型：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/spastic-paraplegia-type-7/
+  - 美国脊髓损伤患病率: https://www.christopherreeve.org/todays-care/paralysis-help-overview/stats-about-paralysis/
+  - 脊髓损伤康复: https://www.christopherreeve.org/todays-care/living-with-paralysis/rehabilitation/
+  - 旅途中的健康维护: https://www.christopherreeve.org/todays-care/living-with-paralysis/lifestyle/how-to-stay-healthy-on-the-road/
+  - 特罗耶综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/troyer-syndrome/
+  - 脊髓损伤用轮椅: https://www.christopherreeve.org/todays-care/living-with-paralysis/lifestyle/wheelchairs/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/paralysis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,78 @@
+宠物健康
+====
+
+分类：健康与生活方式
+概要：作为宠物主人，保持宠物健康是你的责任。了解医疗问题的迹象及需要留意的内容
+
+宠物可以为你的生活增添乐趣、陪伴和安全感。在养宠物之前，仔细考虑哪种动物最适合你的家庭。每个家庭成员都希望从宠物那里得到什么？谁会照顾它？有没有人对宠物过敏？哪种类型的动物适合你们的生活方式和预算？
+
+养了宠物之后，要保持它的健康。注意可能出现的健康问题的体征。如果你注意到以下情况，请带宠物去看兽医：
+
+• 食欲下降
+
+• 喝水增多
+
+• 体重迅速增加或减少
+
+• 行为异常
+
+• 精神萎靡、疲倦
+
+• 上下不便，行动困难
+
+• 异常肿块
+
+MeSH：家畜
+相关主题：
+  - 动物疾病与健康 (https://medlineplus.gov/animaldiseasesandyourhealth.html)
+  - 猴痘 (https://medlineplus.gov/mpox.html)
+  - 狂犬病 (https://medlineplus.gov/rabies.html)
+参见：动物健康；宠物；兽医学
+
+参考文献：
+  - 关于清洁和消毒宠物用品: https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html
+  - 关于犬流感: https://www.cdc.gov/flu-in-animals/about/canine-flu.html
+  - 关于犬或猫绦虫感染: https://www.cdc.gov/dipylidium/about/
+  - 动物产品安全信息: https://www.fda.gov/animal-veterinary/safety-health/product-safety-information
+  - 准备好：紧急情况下的宠物安全: https://www.cdc.gov/healthy-pets/emergency-preparedness/
+  - 鸟类（宠物）: https://www.cdc.gov/healthy-pets/about/birds.html
+  - 犬瘟热: https://www.avma.org/resources/pet-owners/petcare/canine-distemper
+  - 犬细小病毒病: https://www.avma.org/resources-tools/pet-owners/petcare/canine-parvovirus
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 如何寻找兽医: https://www.avma.org/resources/pet-owners/yourvet/finding-veterinarian
+  - 跳蚤: https://medlineplus.gov/ency/article/001329.htm
+  - 用于宠物的氟尿嘧啶和安全须知: https://www.fda.gov/consumers/consumer-updates/fluorouracil-and-pet-safety
+  - 关于宠物止痛药的事实: https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-about-pain-relievers-pets
+  - 健康的小型动物: https://www.cdc.gov/healthy-pets/about/small-mammals.html#cdc_generic_section_4-healthy-small-animals
+  - 马: https://www.cdc.gov/healthy-pets/about/horses.html
+  - 家庭危害（对宠物）: https://www.avma.org/resources-tools/pet-owners/petcare/household-hazards
+  - 如何保持宠物獾健康: https://www.cdc.gov/healthy-pets/about/ferrets.html#cdc_generic_section_4-how-to-keep-ferrets-healthy
+  - 如何保持鱼类健康: https://www.cdc.gov/healthy-pets/about/fish.html#cdc_generic_section_4-how-to-keep-fish-healthy
+  - 如何保持宠物两栖动物和爬行动物健康: https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html#cdc_generic_section_4-how-to-keep-pet-reptiles-and-amphibians-healthy
+  - 如何报告驱虫和防跳蚤产品的不良反应: https://www.fda.gov/consumers/consumer-updates/how-report-problems-flea-and-tick-products
+  - 让寄生虫远离你的宠物心脏！关于心丝虫病的事实: https://www.fda.gov/animal-veterinary/animal-health-literacy/keep-worms-out-your-pets-heart-facts-about-heartworm-disease
+  - 保护你的狗和猫免受节日危险: https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards
+  - 宠物用药错误也会发生在宠物身上: https://www.fda.gov/consumers/consumer-updates/medication-errors-happen-pets-too
+  - 为您的宠物准备药物：FDA 批准的药物与药房配制的药物有何不同？: https://www.fda.gov/consumers/consumer-updates/medicines-your-pet-whats-difference-between-fda-approved-pharmacy-compounded-drugs
+  - 我的狗患有癌症：我需要了解什么？: https://www.fda.gov/consumers/consumer-updates/my-dog-has-cancer-what-do-i-need-know
+  - 预防胜于治疗：全年保护宠物免受心丝虫侵害: https://www.fda.gov/consumers/consumer-updates/ounce-prevention-worth-pound-cure-protect-your-pet-heartworms-year-round
+  - 爱犬远离山梨糖醇: https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs
+  - 宠物出行安全: https://www.cdc.gov/healthy-pets/travel/index.html
+  - 免疫功能低下者与宠物: https://medlineplus.gov/ency/article/003967.htm
+  - 对宠物可能有害的物品: https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet
+  - 预防狗咬伤: https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention
+  - 防止宠物感染蜱虫: https://www.cdc.gov/ticks/prevention/preventing-ticks-on-pets.html
+  - 宠物: https://pubmed.ncbi.nlm.nih.gov/?term=%22Animals%2C+Domestic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 先看标签！保护您的宠物: https://www.epa.gov/sites/default/files/2016-02/documents/pets.pdf
+  - 宠物食品和零食的安全处理: https://www.avma.org/resources-tools/pet-owners/petcare/safe-handling-pet-food-and-pet-treats
+  - 蜱虫与梅毒：症状、治疗与预防: https://www.fda.gov/consumers/consumer-updates/ticks-and-lyme-disease-symptoms-treatment-and-prevention
+  - 治疗犬类库欣病: https://www.fda.gov/consumers/consumer-updates/treating-cushings-disease-dogs
+  - 给宠物接种疫苗: https://www.avma.org/resources-tools/pet-owners/petcare/vaccinations
+  - 与爱犬散步或跑步: https://www.avma.org/resources-tools/pet-owners/petcare/walking-your-pet
+  - 与动物接触时保持健康的方法: https://www.cdc.gov/healthy-pets/about/
+  - 您应了解的关于COVID-19和宠物的信息: https://www.cdc.gov/coronavirus/2019-ncov/animals/pets.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pethealth.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

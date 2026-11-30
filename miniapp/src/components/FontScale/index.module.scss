@@ -1,0 +1,38 @@
+@use '@/styles/variables.scss' as *;
+
+// 「Aa」字号切换按钮
+.fsBtn {
+  @include flex-center;
+  flex-direction: column;
+  width: $button-height-md; // 80rpx，与常规按钮同高，排版对齐
+  height: $button-height-md;
+  border-radius: $radius-round;
+  background: $color-bg-card;
+  border: 1rpx solid $color-border;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.fsText {
+  font-size: 24rpx;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+  line-height: 1.1;
+}
+
+.fsDots {
+  display: flex;
+  gap: 6rpx;
+  margin-top: 6rpx;
+}
+
+.dot {
+  width: 8rpx;
+  height: 8rpx;
+  border-radius: 50%;
+  background: $color-border;
+}
+
+.dotOn {
+  background: $color-primary;
+}

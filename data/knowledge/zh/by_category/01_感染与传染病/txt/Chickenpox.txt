@@ -1,0 +1,61 @@
+水痘
+===
+
+又称：水痘
+分类：儿童与青少年；感染；皮肤、毛发与指甲
+概要：风疹是由水痘-带状疱疹病毒引起的一种传染性疾病。会引起瘙痒性皮疹和水泡。了解疫苗接种和治疗
+
+水痘是由水痘-带状疱疹病毒引起的感染。大多数病例发生在15岁以下的儿童中，但年龄较大的儿童和成人也可能患病。这种疾病很容易从一个人传染给另一个人。
+
+水痘的经典症状是不舒服且发痒的皮疹。皮疹会变成充满液体的水疱，最终结痂。皮疹通常出现在面部、胸部和背部，然后蔓延到身体其他部位。其他症状包括：
+
+• 发热
+
+• 头痛
+
+• 疲劳
+
+• 食欲下降
+
+水痘通常较轻，持续5至10天。炉甘石洗剂和燕麦浴可以帮助缓解瘙痒。对乙酰氨基酚可以治疗发热。不要使用阿司匹林治疗水痘；这种组合可能导致瑞氏综合征。
+
+水痘有时会引起严重问题。成人、婴儿、青少年、孕妇以及免疫系统较弱的人更容易患病，他们可能需要服用抗病毒药物。
+
+一旦感染水痘，病毒通常会留在体内。你可能不会再患水痘，但病毒可能会在成人身上引起带状疱疹。接种水痘疫苗可以帮助预防大多数水痘病例，或者如果你确实患病，可以使其症状减轻。
+
+疾病控制与预防中心（CDC）
+
+MeSH：水痘
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 带状疱疹 (https://medlineplus.gov/shingles.html)
+参见：水痘-带状疱疹病毒
+
+参考文献：
+  - About Chickenpox: 关于水痘: https://www.cdc.gov/chickenpox/about/
+  - Antibody Serology Tests: 抗体血清学检测: https://medlineplus.gov/lab-tests/antibody-serology-tests/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 水痘: https://medlineplus.gov/ency/article/001592.htm
+  - Chickenpox (For Kids): 水痘（儿童）: https://kidshealth.org/en/kids/chicken-pox.html
+  - Chickenpox (Varicella): 水痘（带状疱疹病毒）: https://kidshealth.org/en/parents/chicken-pox.html
+  - Chickenpox (Varicella): 水痘（带状疱疹病毒）: https://skinsight.com/skin-conditions/varicella-chickenpox/?Imiw9cApl=1
+  - Chickenpox and Shingles Tests: 水痘和带状疱疹检测: https://medlineplus.gov/lab-tests/chickenpox-and-shingles-tests/
+  - Chickenpox Symptoms and Complications: 水痘症状与并发症: https://www.cdc.gov/chickenpox/signs-symptoms/
+  - Chickenpox Vaccination: 水痘疫苗接种: https://www.cdc.gov/chickenpox/vaccines/
+  - Chickenpox: Treatment and Care: 水痘治疗与护理: https://kidshealth.org/en/parents/chickenpox-sheet.html
+  - ClinicalTrials.gov: Chickenpox: ClinicalTrials.gov：水痘: https://clinicaltrials.gov/search?cond=%22Chickenpox%22&aggFilters=status:not%20rec
+  - How to Treat Chickenpox: 如何治疗水痘: https://www.cdc.gov/chickenpox/treatment/
+  - MMRV Vaccine (Measles, Mumps, Rubella, and Varicella): What You Need to Know: 关于麻疹、腮腺炎、风疹和水痘联合疫苗（MMRV）您需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/mmrv.pdf
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - Photos of Chickenpox: 水痘图片: https://www.cdc.gov/chickenpox/signs-symptoms/photos.html
+  - 水痘: https://pubmed.ncbi.nlm.nih.gov/?term=%22Chickenpox%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 瑞氏综合征: https://kidshealth.org/en/parents/reye.html
+  - Varicella (Chickenpox) Vaccine: What You Need to Know: 关于水痘（带状疱疹病毒）疫苗您需要了解什么: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/varicella.pdf
+  - What Makes Chickenpox Itch? (For Kids): 为什么水痘会痒？（儿童）: https://kidshealth.org/en/kids/chicken-pox-itch.html
+  - Why Vaccinate Teens (Adolescents) and Adults against Chickenpox?: 为何要为青少年和成人接种水痘疫苗？: https://www.nfid.org/resource/why-vaccinate-teens-adolescents-and-adults-against-chickenpox/
+  - Your Child's Vaccines: Chickenpox Vaccine: 您孩子的疫苗：水痘疫苗: https://kidshealth.org/en/parents/varicella-vaccine.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chickenpox.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

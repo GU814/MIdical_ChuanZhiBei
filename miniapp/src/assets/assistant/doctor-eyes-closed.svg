@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <g transform="translate(60 64) scale(1.12) translate(-60 -64)">
+  <!-- 闭眼:向下弯的弧,比睁眼略宽,眨下去才有"眯一下"的表情 -->
+  <path d="M 46.2 52 Q 50 55.8 53.8 52" fill="none" stroke="#39415a" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M 66.2 52 Q 70 55.8 73.8 52" fill="none" stroke="#39415a" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+</svg>

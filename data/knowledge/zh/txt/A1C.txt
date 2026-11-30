@@ -1,0 +1,38 @@
+A1C（糖化血红蛋白）
+===========
+
+又称：糖化血红蛋白；HbA1C；血红蛋白A1C检测
+分类：诊断检查；糖尿病
+概要：A1C 是一种用于诊断 2 型糖尿病和空腹血糖受损的血液检测。它测量过去三个月你平均血糖水平，或血糖水平。了解更多
+
+A1C 是用于诊断 2 型糖尿病和糖尿病前期的一种血液检查。它衡量的是过去三个月你平均的血糖水平。医生可能会单独使用 A1C 或与其他糖尿病检查结合使用来做出诊断。他们也会用 A1C 来评估你对糖尿病的管理情况。这项检查与糖尿病患者每天进行的血糖监测不同。
+
+A1C 检查结果以百分比表示。百分比越高，你的血糖水平就越高：
+
+• 正常的 A1C 水平低于 5.7%
+
+• 糖尿病前期的 A1C 在 5.7% 到 6.4% 之间。糖尿病前期是发展为 2 型糖尿病的风险因素。患有糖尿病前期的人可能需要每年重新检查。
+
+• 2 型糖尿病的 A1C 超过 6.5%
+
+• 如果你患有糖尿病，你应该至少每半年进行一次 A1C 检查。许多糖尿病患者的 A1C 目标低于 7%。这可能因人而异。询问你的目标值是多少。如果 A1C 结果过高，你可能需要调整糖尿病管理计划。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：糖化血红蛋白
+参见：HbA1c；血红蛋白 A1c
+
+参考文献：
+  - A1C 测试: https://medlineplus.gov/ency/article/003640.htm
+  - A1C 测试与糖尿病: https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test
+  - A1C 测试与种族/民族差异: https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test-race-ethnicity
+  - ClinicalTrials.gov: 血红蛋白A1C: https://clinicaltrials.gov/search?intr=%22Hemoglobin+A1C%22&aggFilters=status:not%20rec
+  - 血红蛋白A1C (HbA1c) 测试: https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/
+  - A1C（糖化血红蛋白）: https://pubmed.ncbi.nlm.nih.gov/?term=%22Glycated+Hemoglobin%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 了解A1C: https://diabetes.org/about-diabetes/a1c
+  - 了解A1C：它测量什么以及为什么重要（A1C 转换计算器）: https://diabetes.org/about-diabetes/a1c#calculator
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/a1c.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

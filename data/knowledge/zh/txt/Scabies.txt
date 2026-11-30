@@ -1,0 +1,47 @@
+疥疮
+===
+
+分类：感染；皮肤、毛发与指甲
+概要：蠕形螨病是一种引起瘙痒的皮肤病，由微小的螨虫 Sarcoptes scabei 引起。全世界普遍且可影响任何人，了解治疗方法
+
+疥疮是一种由微小螨虫——疥螨（Sarcoptes scabei）引起的瘙痒性皮肤病。全世界各地都有发生，任何人都可能受到影响。在拥挤的环境中，人们频繁皮肤接触时，疥疮会迅速传播，如医院、托儿中心和养老院等。疥疮容易感染性伴侣和其他家庭成员。共用衣物、毛巾和床单有时也会传播疥疮。当患者患有结痂型疥疮时，这种情况更容易发生。你不会从宠物身上得疥疮。宠物会患上一种名为螨虫病（mange）的其他类型皮肤感染。
+
+症状包括：
+
+• 疱疹样皮疹或皮疹
+
+• 强烈瘙痒，尤其是在夜间
+
+• 刮痕造成的伤口
+
+医护人员通过观察皮肤疹子和皮肤上的隧道来诊断疥疮。
+
+有多种药膏可用于治疗疥疮。感染者的衣物、床单和毛巾应使用热水清洗并用烘干机高温烘干。还建议家庭成员和性伴侣接受治疗。
+
+疾病控制与预防中心（CDC）
+
+MeSH：疥疮
+相关主题：
+  - 寄生虫病 (https://medlineplus.gov/parasiticdiseases.html)
+
+参考文献：
+  - 了解疥疮: https://www.cdc.gov/scabies/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 疥疮: https://clinicaltrials.gov/search?cond=%22Scabies%22&aggFilters=status:not%20rec
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防疥疮: https://www.cdc.gov/scabies/prevention/
+  - 疥疮: https://pubmed.ncbi.nlm.nih.gov/?term=%22Scabies%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 疥疮: https://medlineplus.gov/ency/article/000830.htm
+  - 疥疮: https://skinsight.com/skin-conditions/scabies/?Imiw9cApl=1
+  - 疥疮: https://www.mayoclinic.org/diseases-conditions/scabies/symptoms-causes/syc-20377378?p=1
+  - 疥疮（给父母的）: https://kidshealth.org/en/parents/scabies.html
+  - 疥疮：一种非常痒但可以治愈的皮疹: https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/Scabies.aspx
+  - 疥疮：概述: https://www.aad.org/public/diseases/a-z/scabies-overview?NoAds
+  - 疥疮的症状: https://www.cdc.gov/scabies/signs-symptoms/
+  - 疥疮的治疗: https://www.cdc.gov/scabies/treatment/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/scabies.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

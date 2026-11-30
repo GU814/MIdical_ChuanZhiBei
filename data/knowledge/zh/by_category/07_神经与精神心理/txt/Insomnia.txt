@@ -1,0 +1,111 @@
+失眠
+===
+
+分类：脑与神经
+
+什么是失眠？
+
+失眠是一种常见的睡眠障碍。如果你患有失眠，可能会出现入睡困难、睡眠中断或两者兼有。因此，你可能会睡眠不足或睡眠质量差。醒来时可能感觉没有得到充分休息。
+
+失眠有哪些类型？
+
+失眠可以是急性（短期）的或慢性（长期）的。急性失眠较为常见。常见病因包括工作压力、家庭压力或创伤性事件。通常会持续几天到几周。
+
+慢性失眠持续一个月或更长时间。大多数慢性失眠是继发性的，这意味着它们是其他问题的症状或副作用，如某些疾病、药物和其他睡眠障碍。咖啡因、烟草和酒精等物质也可能导致失眠。
+
+有时慢性失眠是主要问题。这意味着它不是由其他因素引起的。其病因尚不完全清楚，但长期压力、情绪困扰、长途旅行和轮班工作等因素可能起作用。原发性失眠通常持续超过一个月。
+
+哪些人容易患失眠？
+
+失眠很常见。女性比男性更容易患病。任何人任何时候都可能患病，但老年人更易患病。如果你有以下情况，也更容易患失眠：
+
+• 有很多压力
+
+• 抑郁或有其他情感困扰，如离婚或配偶去世
+
+• 收入较低
+
+• 夜班工作或经常轮班
+
+• 长途旅行时跨越多个时区
+
+• 生活方式不活跃
+
+• 是非裔美国人；研究表明，非裔美国人入睡时间更长、睡眠质量较差，并且睡眠相关的呼吸问题更多，比白人。
+
+失眠的症状有哪些？
+
+失眠的症状包括：
+
+• 长时间躺在床上无法入睡
+
+• 睡眠时间很短
+
+• 夜间大部分时间保持清醒
+
+• 感觉根本没有睡觉
+
+• 早醒
+
+失眠还会引起其他哪些问题？
+
+失眠会导致白天嗜睡和缺乏能量。它还会让你感到焦虑、抑郁或易怒。你可能会发现难以专注于任务、集中注意力、学习和记忆。失眠还可能导致其他严重问题，例如在驾驶时感到困倦，从而可能引发交通事故。
+
+失眠如何被诊断？
+
+为了诊断失眠，医护人员会：
+
+• 询问你的病史
+
+• 询问你的睡眠历史。医护人员会要求你提供关于你的睡眠习惯的详细信息。
+
+• 进行体格检查，以排除其他可能导致失眠的医学问题
+
+• 可能建议进行睡眠研究。睡眠研究可以测量你的睡眠质量和身体对睡眠问题的反应。
+
+失眠的治疗方法有哪些？
+
+治疗方法包括生活方式改变、咨询和药物：
+
+• 生活方式改变，包括良好的睡眠习惯，通常有助于缓解急性（短期）失眠。这些改变可能使你更容易入睡并保持睡眠。
+
+• 一种称为认知行为疗法（CBT）的咨询可以帮助缓解与慢性（持续性）失眠相关的焦虑
+
+• 还有几种药物也可以帮助缓解你的失眠，并让你重新建立正常的睡眠规律
+
+如果你的失眠是其他问题的症状或副作用，如果可能的话，治疗那个问题是很重要的。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：睡眠起始和维持障碍
+相关主题：
+  - 健康睡眠 (https://medlineplus.gov/healthysleep.html)
+  - 睡眠障碍 (https://medlineplus.gov/sleepdisorders.html)
+
+参考文献：
+  - 美国睡眠医学学会: https://aasm.org/
+  - 睡不着？试试这些方法: https://medlineplus.gov/ency/patientinstructions/000853.htm
+  - 改变你的睡眠习惯: https://medlineplus.gov/ency/patientinstructions/000757.htm
+  - ClinicalTrials.gov：睡眠启动与维持障碍: https://clinicaltrials.gov/search?cond=%22Sleep+Initiation+and+Maintenance+Disorders%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：安眠药: https://clinicaltrials.gov/search?intr=%22Sleep+Aids+Pharmaceutical%22&aggFilters=status:not%20rec
+  - 失眠: https://womenshealth.gov/a-z-topics/insomnia
+  - 失眠: https://medlineplus.gov/ency/article/000805.htm
+  - 青少年失眠：父母应了解的内容: https://kidshealth.org/en/parents/insomnia-teens.html
+  - 失眠治疗：认知行为疗法代替安眠药: https://www.mayoclinic.org/diseases-conditions/insomnia/in-depth/insomnia-treatment/art-20046677?p=1
+  - 用于睡眠的药物: https://medlineplus.gov/ency/patientinstructions/000758.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 处方安眠药：适合你的选择: https://www.mayoclinic.org/diseases-conditions/insomnia/in-depth/sleeping-pills/art-20043959?p=1
+  - 失眠: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sleep+Initiation+and+Maintenance+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 睡眠辅助剂：了解无需处方即可购买的选择: https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep-aids/art-20047860?p=1
+  - 睡眠中心目录: https://sleepeducation.org/sleep-center/
+  - 睡眠障碍与补充健康方法: https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches
+  - 睡眠误区与事实测验: https://medlineplus.gov/ency/quiz/000805_16.htm
+  - 睡眠监测: https://medlineplus.gov/lab-tests/sleep-study/
+  - 服用Z类药物治疗失眠？了解风险: https://www.fda.gov/consumers/consumer-updates/taking-z-drugs-insomnia-know-risks
+  - 什么是失眠？: https://www.nhlbi.nih.gov/health/insomnia
+  - 如果我无法入睡，应该怎么做？: https://kidshealth.org/en/teens/sleepless.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/insomnia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

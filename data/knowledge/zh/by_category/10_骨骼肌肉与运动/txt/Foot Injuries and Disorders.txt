@@ -1,0 +1,119 @@
+足部损伤和疾病
+=======
+
+分类：骨骼、关节与肌肉；损伤与创伤
+概要：长时间行走、跑步或日常活动中，你的脚会受到很大冲击。如果你感到脚痛，请了解有关足部损伤和疾病的更多信息
+
+你的每只脚有26块骨头、33个关节，还有超过100条肌腱、肌肉和韧带。难怪很多问题会发生。这里列举一些常见的问题：
+
+• 畸形足 - 大脚趾关节上的坚硬、疼痛的突起
+
+• 鸡眼与胼胝 - 由于摩擦或压力而增厚的皮肤
+
+• 足底疣 - 足底的疣
+
+• 平足 - 又称扁平足
+
+不合脚的鞋子常常会导致这些问题。年龄增长和超重也会增加你患足部问题的风险。
+
+MeSH：足部疾病；足部损伤
+相关主题：
+  - 踝部损伤和疾病 (https://medlineplus.gov/ankleinjuriesanddisorders.html)
+  - 糖尿病足 (https://medlineplus.gov/diabeticfoot.html)
+  - 足部健康 (https://medlineplus.gov/foothealth.html)
+  - 足跟损伤与疾病 (https://medlineplus.gov/heelinjuriesanddisorders.html)
+  - 下肢损伤和疾病 (https://medlineplus.gov/leginjuriesanddisorders.html)
+  - 脚趾损伤和疾病 (https://medlineplus.gov/toeinjuriesanddisorders.html)
+参见：蒙特氏神经瘤
+
+参考文献：
+  - 急性炎症: https://www.foothealthfacts.org/conditions/acute-inflammation
+  - 成人足部健康: https://www.footcaremd.org/foot-ankle-health/adult-feet
+  - 美国足踝外科医师学会: https://www.aofas.org
+  - 美国足病医学协会: https://www.apma.org/
+  - 骨折愈合: https://www.foothealthfacts.org/conditions/bone-healing
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 脚骨折手术: https://www.footcaremd.org/foot-and-ankle-treatments/midfoot/foot-fracture-surgery
+  - 烧灼感的脚: https://www.mayoclinic.org/symptoms/burning-feet/basics/definition/SYM-20050809?p=1
+  - 高弓足（ Cavus Foot）: https://www.foothealthfacts.org/conditions/cavus-foot-(high-arched-foot)
+  - 高弓足手术: https://www.footcaremd.org/foot-and-ankle-treatments/midfoot/cavus-foot-surgery
+  - 查科足: https://www.foothealthfacts.org/conditions/charcot-foot
+  - 查科足: https://medlineplus.gov/ency/article/007748.htm
+  - 跟趾畸形: https://medlineplus.gov/ency/article/003168.htm
+  - ClinicalTrials.gov：足部疾病: https://clinicaltrials.gov/search?cond=%22Foot+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：足部损伤: https://clinicaltrials.gov/search?cond=%22Foot+Injuries%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：神经瘤: https://clinicaltrials.gov/search?cond=%22Neuroma%22&aggFilters=status:not%20rec
+  - 俱乐部足: https://medlineplus.gov/ency/article/001228.htm
+  - 俱乐部足: https://www.mayoclinic.org/diseases-conditions/clubfoot/symptoms-causes/syc-20350860?p=1
+  - 俱乐部足矫正: https://medlineplus.gov/ency/article/002964.htm
+  - 俱乐部足矫正 - 系列: https://medlineplus.gov/ency/presentations/100056_1.htm
+  - 常见足部问题: https://skinsight.com/disease-groups/common-foot-problems/?Imiw9cApl
+  - 共济外周神经功能障碍: https://medlineplus.gov/ency/article/000791.htm
+  - 足下垂: https://www.foothealthfacts.org/conditions/equinus
+  - 端肢X线检查: https://medlineplus.gov/ency/article/003461.htm
+  - Feingold 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/feingold-syndrome
+  - 寻找足踝外科医生: https://www.aofas.org/find-a-foot-and-ankle-orthopaedic-surgeon/
+  - 寻找足科医生: https://members.apma.org/members/FindPodiatrist
+  - 扁平足: https://medlineplus.gov/ency/article/001262.htm
+  - 扁平足（给家长的）: https://kidshealth.org/en/parents/flat-feet.html
+  - 扁平足: https://www.mayoclinic.org/diseases-conditions/flatfeet/symptoms-causes/syc-20372604?p=1
+  - 柔软性扁平足: https://www.foothealthfacts.org/conditions/flexible-flatfoot
+  - 足、腿和踝部肿胀: https://www.orthoinfo.org/globalassets/pdfs/foot-and-ankle-conditioning-program---2025.pdf
+  - 足下垂: https://medlineplus.gov/ency/article/007761.htm
+  - 足下垂综合征: https://www.ninds.nih.gov/health-information/disorders/foot-drop-syndrome
+  - 脚痛: https://medlineplus.gov/ency/article/003183.htm
+  - 足部问题: https://www.healthinaging.org/a-z-topic/foot-problems
+  - 足部问题: https://familydoctor.org/symptom/foot-problems/
+  - 足部推举测试: https://www.foothealthfacts.org/article/foot-push-up-test
+  - 踝关节扭伤-术后护理: https://medlineplus.gov/ency/patientinstructions/000652.htm
+  - 足部手术: https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/surgery/
+  - 足踝术语 glossary: https://medlineplus.gov/ency/article/003104.htm
+  - 第五跖骨骨折: https://www.foothealthfacts.org/conditions/fractures-of-the-fifth-metatarsal
+  - 腱鞘囊肿: https://www.foothealthfacts.org/conditions/ganglion-cyst
+  - 足踝术语词汇表: https://www.footcaremd.org/resources/glossary
+  - 手或足部肌肉痉挛: https://medlineplus.gov/ency/article/003194.htm
+  - 手足生殖器综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hand-foot-genital-syndrome
+  - 高弓足: https://medlineplus.gov/ency/article/001261.htm
+  - 如何评估足部健康: https://www.footcaremd.org/foot-ankle-health/how-to-evaluate-your-feet
+  - 进步性足内翻: https://kidshealth.org/en/parents/gait.html
+  - 手或足瘙痒: https://skinsight.com/disease-groups/itchy-hands-or-feet/?Imiw9cApl
+  - 下肢MRI检查: https://medlineplus.gov/ency/article/007357.htm
+  - 腿或足部截肢: https://medlineplus.gov/ency/article/007365.htm
+  - 利斯弗兰（中足）损伤: https://www.orthoinfo.org/diseases--conditions/lisfranc-midfoot-injury/
+  - 第五跖骨骨折（急性）-术后护理: https://medlineplus.gov/ency/patientinstructions/000571.htm
+  - 第五跖骨应力性骨折-术后护理: https://medlineplus.gov/ency/patientinstructions/000553.htm
+  - 跖痛: https://www.mayoclinic.org/diseases-conditions/metatarsalgia/symptoms-causes/syc-20354790?p=1
+  - 内翻足: https://medlineplus.gov/ency/article/001601.htm
+  - 助行器具：梅林戴尔健康主题: https://medlineplus.gov/mobilityaids.html
+  - 毛囊神经瘤: https://medlineplus.gov/ency/article/007286.htm
+  - 摩顿神经瘤（跖间神经瘤）: https://www.foothealthfacts.org/conditions/morton-s-neuroma-(intermetatarsal-neuroma)
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 神经瘤: https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/neuromas/
+  - 足踝部骨关节炎: https://www.foothealthfacts.org/conditions/osteoarthritis-of-the-foot-and-ankle
+  - 足外翻: https://kidshealth.org/en/parents/out-toeing.html
+  - 腓侧副韧带损伤: https://www.foothealthfacts.org/conditions/peroneal-tendon-injuries
+  - 点状角化病: https://skinsight.com/skin-conditions/pitted-keratolysis/?Imiw9cApl=1
+  - 跟腱炎: https://kidshealth.org/en/parents/plantar-fasciitis.html
+  - 跖纤维瘤和跖纤维瘤病: https://www.footcaremd.org/foot-and-ankle-conditions/heel/plantar-fibroma-and-plantar-fibromatosis
+  - 跖疣: https://skinsight.com/skin-conditions/plantar-wart-hpv/?Imiw9cApl=1
+  - 植物疣: https://www.mayoclinic.org/diseases-conditions/plantar-warts/symptoms-causes/syc-20352691?p=1
+  - 处方定制矫形器和鞋垫: https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/prescription-custom-orthotics-and-shoe-inserts/
+  - 预防足踝跑步损伤: https://www.foothealthfacts.org/getattachment/Article/Foot-Health-Facts-for-Athletes/Running-Injuries-Infographic.pdf
+  - 预防战壕足或浸渍足: https://www.cdc.gov/natural-disasters/psa-toolkit/preventing-trench-foot-or-immersion-foot.html
+  - 进行性塌陷足畸形（平足）: https://www.orthoinfo.org/diseases--conditions/posterior-tibial-tendon-dysfunction/
+  - 足部损伤和疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Foot+Diseases%22%5Bmajr%3Anoexp%5D+OR+%22Foot+Injuries%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 穿刺伤: https://www.foothealthfacts.org/conditions/puncture-wounds
+  - 足踝部类风湿性关节炎: https://www.orthoinfo.org/diseases--conditions/rheumatoid-arthritis-of-the-foot-and-ankle/
+  - 搜索足踝疾病（互动足部图解）: https://www.foothealthfacts.org/foot-ankle-conditions/search-the-foot-ankle
+  - 吸烟与骨愈合：危险的手术组合: https://www.foothealthfacts.org/article/smoking-and-bone-healing-%E2%80%93-a-risky-surgical-combin
+  - 扭伤、拉伤和骨折: https://www.apma.org/patients-and-the-public/conditions-affecting-the-foot-and-ankle/sprains-strains-and-fractures/
+  - 跟骰关节镜检查: https://www.footcaremd.org/foot-and-ankle-treatments/ankle/subtalar-arthroscopy
+  - 跟骨融合症: https://www.foothealthfacts.org/conditions/tarsal-coalition
+  - 跟管综合征: https://www.foothealthfacts.org/conditions/tarsal-tunnel-syndrome
+  - 趾行步态: https://kidshealth.org/en/parents/toe-walking.html
+  - 足部X线检查: https://kidshealth.org/en/parents/xray-foot.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/footinjuriesanddisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

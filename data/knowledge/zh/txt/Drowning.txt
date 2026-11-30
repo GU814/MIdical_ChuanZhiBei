@@ -1,0 +1,38 @@
+溺水
+===
+
+分类：损伤与创伤
+概要：你知道一个人可以在水洼中溺水吗？了解更多关于溺水的知识及如何在水中保持安全
+
+当肺部吸入过多水分时，人可能会溺水。即使只有几英寸深的水也可能导致溺水。婴儿可能在水槽或浴缸中溺水。学龄前儿童最有可能在游泳池中溺水。患有癫痫障碍的人在水中也存在风险。溺水可能发生得很快且无声无息。
+
+预防溺水的措施包括：
+
+• 围栏环绕泳池
+
+• 监督儿童靠近任何水域，包括浴缸
+
+• 避免在饮酒或服用镇静剂时游泳或划船
+
+• 划船时穿戴救生衣
+
+• 学习心肺复苏术（CPR）
+
+MeSH：溺水
+
+参考文献：
+  - AAP和AHA更新溺水后复苏指南: https://publications.aap.org/aapnews/news/30726/AAP-AHA-update-guidelines-on-resuscitation-after
+  - 心肺复苏术（CPR）：急救: https://www.mayoclinic.org/first-aid/first-aid-cpr/basics/art-20056600?p=1
+  - 溺水事实: https://www.cdc.gov/drowning/data-research/facts/
+  - 好奇的幼儿溺水预防：家长需要了解的内容: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+  - 溺水预防资源: https://www.cdc.gov/drowning/about/
+  - 新生儿水上安全：保护您的婴儿免遭溺水: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Infant-Water-Safety.aspx?_gl=1*197g1cz*_ga*MTY0MDIwNzg1OS4xNzY4MzE5ODE1*_ga_FD9D3XZVQQ*czE3NjgzMTk4MTQkbzEkZzEkdDE3NjgzMTk4NTMkajIxJGwwJGgw
+  - 非致命性溺水: https://medlineplus.gov/ency/article/000046.htm
+  - 游泳池危险与溺水预防——非游泳时间也要注意: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Pool-Dangers-Drowning-Prevention-When-Not-Swimming-Time.aspx
+  - 溺水: https://pubmed.ncbi.nlm.nih.gov/?term=%22Drowning%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 水上安全: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/drowning.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,70 @@
+淋巴系统疾病
+======
+
+分类：免疫系统
+概要：淋巴疾病会影响淋巴、淋巴管或淋巴结。淋巴系统问题包括淋巴水肿和肿大的淋巴结。了解更多相关信息
+
+淋巴系统是由组织和器官构成的网络。
+
+• 淋巴 - 一种含有白细胞的液体，能够抵御病原体
+
+• 淋巴管 - 运输淋巴液遍布全身的管道。它们不同于血管。
+
+• 淋巴结 - 分布在淋巴管中的腺体。与脾脏一起，这些腺体是白细胞对抗感染的地方。
+
+骨髓和胸腺产生淋巴中的细胞。它们也是系统的一部分。
+
+淋巴系统清除感染并保持体内液体平衡。如果它不能正常工作，体液会在组织中积聚并引起肿胀，称为淋巴水肿。其他淋巴系统问题可能包括感染、阻塞和癌症。
+
+MeSH：淋巴系统疾病
+相关主题：
+  - 淋巴水肿 (https://medlineplus.gov/lymphedema.html)
+  - 淋巴瘤 (https://medlineplus.gov/lymphoma.html)
+  - 脾脏疾病 (https://medlineplus.gov/spleendiseases.html)
+参见：淋巴结；肿大腺体
+
+参考文献：
+  - 淋巴丝虫病简介: https://www.cdc.gov/filarial-worms/about/lymphatic-filariasis.html?
+  - 腋窝肿块: https://medlineplus.gov/ency/article/003099.htm
+  - 自身免疫淋巴增生综合征（ALPS）: https://www.niaid.nih.gov/diseases-conditions/autoimmune-lymphoproliferative-syndrome-alps
+  - 自身免疫性淋巴增生综合征：梅林普尔基因组学: https://medlineplus.gov/genetics/condition/autoimmune-lymphoproliferative-syndrome
+  - 癌症与淋巴结: https://medlineplus.gov/ency/patientinstructions/000824.htm
+  - 卡斯特曼病: https://www.mayoclinic.org/diseases-conditions/castleman-disease/symptoms-causes/syc-20543017?p=1
+  - 淋巴性腹水（给家长）: https://kidshealth.org/en/parents/chylous-ascites.html
+  - ClinicalTrials.gov：淋巴结: https://clinicaltrials.gov/search?cond=%22Lymph+Nodes%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：淋巴系统疾病: https://clinicaltrials.gov/search?cond=%22Lymphatic+Diseases%22&aggFilters=status:not%20rec
+  - 囊性水瘤: https://medlineplus.gov/ency/article/000148.htm
+  - 批准用于多中心卡斯特曼病的药物: https://www.cancer.gov/about-cancer/treatment/drugs/multicentric-castleman-disease
+  - 阴囊肿块: https://medlineplus.gov/ency/article/003100.htm
+  - 组织细胞增生-淋巴结病综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/histiocytosis-lymphadenopathy-plus-syndrome/
+  - 淋巴系统简介: https://training.seer.cancer.gov/anatomy/lymphatic/
+  - 淋巴结活检: https://medlineplus.gov/ency/article/003933.htm
+  - 淋巴结: https://medlineplus.gov/ency/anatomyvideos/000083.htm
+  - 淋巴结: https://training.seer.cancer.gov/anatomy/lymphatic/components/nodes.html
+  - 淋巴系统: https://medlineplus.gov/ency/article/002247.htm
+  - 淋巴结炎: https://medlineplus.gov/ency/article/001301.htm
+  - 淋巴造影: https://medlineplus.gov/ency/article/003798.htm
+  - 淋巴管炎: https://medlineplus.gov/ency/article/007296.htm
+  - 淋巴管畸形（给家长）: https://kidshealth.org/en/parents/lymphatic-malformations.html
+  - 淋巴系统（给家长）: https://kidshealth.org/en/parents/spleen-lymphatic.html
+  - 淋巴滤泡增生: https://medlineplus.gov/ency/article/001377.htm
+  - 淋巴显像: https://www.radiologyinfo.org/en/info/lympho
+  - 肠系膜淋巴结炎: https://www.mayoclinic.org/diseases-conditions/mesenteric-lymphadenitis/symptoms-causes/syc-20353799?p=1
+  - 米尔罗伊病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/milroy-disease
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 颈部清扫术: https://medlineplus.gov/ency/article/007573.htm
+  - 颈部肿块: https://medlineplus.gov/ency/article/003098.htm
+  - 淋巴系统概述: https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/lymphatic-disorders/overview-of-the-lymphatic-system
+  - 淋巴系统疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lymphatic+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - sentinel 淋巴结活检: https://www.cancer.gov/about-cancer/diagnosis-staging/staging/sentinel-node-biopsy-fact-sheet
+  - 脾脏和淋巴系统: https://kidshealth.org/en/teens/spleen.html
+  - 肿大淋巴结: https://www.mayoclinic.org/diseases-conditions/swollen-lymph-nodes/symptoms-causes/syc-20353902?p=1
+  - 肿大淋巴结: https://medlineplus.gov/ency/article/003097.htm
+  - T细胞计数: https://medlineplus.gov/ency/article/003516.htm
+  - LAM（淋巴管肌瘤病）是什么？: https://www.nhlbi.nih.gov/health/lam
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lymphaticdiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

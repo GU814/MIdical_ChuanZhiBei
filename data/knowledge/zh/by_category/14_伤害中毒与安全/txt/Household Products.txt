@@ -1,0 +1,82 @@
+家庭用品
+====
+
+分类：中毒、毒理与环境健康；安全问题
+概要：家庭清洁和其他用途的产品可能含有有害你家人和环境的成分。了解更多
+
+你用于清洁、木工、汽车修理、园艺以及其他许多家庭用途的产品可能含有有害成分，这些成分可能会危害你、你的家人以及环境。它们包括：
+
+• 洗炉剂和下水道清洁剂
+
+• 清洁和消毒产品，包括漂白剂和抗菌清洁剂
+
+• 洗衣粉
+
+• 地板抛光剂
+
+• 除漆剂、剥离剂和移除剂
+
+• 杀虫剂
+
+• 除油剂和除锈剂
+
+• 汽油和燃料添加剂
+
+• 艺术和手工艺用品
+
+这些产品中的有毒物质如果吸入、吞咽或通过皮肤吸收，可能会造成危害。人们对有毒物质的反应各不相同。在高剂量下，有毒物质可能会导致出生缺陷或其他严重问题，包括脑损伤或死亡。
+
+为了避免出现问题，请将产品存放在原包装中，并严格按照标签说明使用。如果你吞咽、吸入或皮肤接触到这些产品，请按照标签说明操作或寻求医疗帮助。
+
+环境保护署
+
+MeSH：家庭用品
+相关主题：
+  - 儿童安全 (https://medlineplus.gov/childsafety.html)
+  - 清洁、消毒与杀菌 (https://medlineplus.gov/cleaningdisinfectingandsanitizing.html)
+  - 化妆品 (https://medlineplus.gov/cosmetics.html)
+  - 室内空气污染 (https://medlineplus.gov/indoorairpollution.html)
+  - 农药 (https://medlineplus.gov/pesticides.html)
+  - 中毒 (https://medlineplus.gov/poisoning.html)
+参见：清洁产品；家中毒素
+
+参考文献：
+  - 丙酮中毒: https://medlineplus.gov/ency/article/002480.htm
+  - 氨: https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/ammonia.html
+  - 氨中毒: https://medlineplus.gov/ency/article/002759.htm
+  - 防冻剂中毒: https://www.medlineplus.gov/ency/article/002751.htm
+  - 化学品紧急情况准备: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/chemical-emergency.html
+  - 氯: https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html
+  - 清洁用品和家用化学品: https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants/cleaning-supplies-household-chem
+  - 铜中毒: https://medlineplus.gov/ency/article/002496.htm
+  - 洗衣粉中毒: https://medlineplus.gov/ency/article/002777.htm
+  - 家用清洁剂DIY基础配方: https://www.turi.org/household-solutions/
+  - 下水道清洁剂中毒: https://medlineplus.gov/ency/article/002779.htm
+  - 下水道开启剂中毒: https://medlineplus.gov/ency/article/002780.htm
+  - 环境保护署: https://www.epa.gov/
+  - 寻找毒物控制中心: https://poisonhelp.hrsa.gov/poison-centers/find-poison-center
+  - 汽油中毒: https://medlineplus.gov/ency/article/002806.htm
+  - 家庭化学品紧急情况: https://www.ready.gov/household-chemical-emergencies
+  - 家庭有害废弃物（HHW）: https://www.epa.gov/hw/household-hazardous-waste-hhw
+  - 家庭危害（对宠物）: https://www.avma.org/resources-tools/pet-owners/petcare/household-hazards
+  - 煤油中毒: https://medlineplus.gov/ency/article/002807.htm
+  - 洗衣液包装物: https://www.safekids.org/safetytips/field_risks/laundry-packets
+  - 打火机燃料中毒: https://medlineplus.gov/ency/article/002833.htm
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 烤箱清洁剂中毒: https://medlineplus.gov/ency/article/002800.htm
+  - 逐间房防中毒：杀虫剂中毒预防检查清单: https://www.epa.gov/sites/default/files/2015-10/documents/roombyroom-checklist.pdf
+  - 中毒急救: https://www.mayoclinic.org/first-aid/first-aid-poisoning/basics/art-20056657?p=1
+  - 家庭用品: https://pubmed.ncbi.nlm.nih.gov/?term=%22Household+Products%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 先看标签！保护家庭安全: https://www.epa.gov/sites/default/files/2016-02/documents/household.pdf
+  - 召回与产品安全警告: https://www.cpsc.gov/Recalls
+  - SaferProducts.gov: https://www.saferproducts.gov/
+  - 搜索符合Safer Choice标准的产品: https://www.epa.gov/saferchoice/products
+  - 马桶清洁剂和除臭剂中毒: https://medlineplus.gov/ency/article/002743.htm
+  - 安全使用艺术和工艺材料: https://www.canada.ca/en/health-canada/services/home-garden-safety/use-arts-crafts-materials-safely.html
+  - 孕期安全使用家用化学品: https://kidshealth.org/en/parents/chemicals-pregnancy.html
+  - 挥发性有机化合物对室内空气质量的影响: https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/householdproducts.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

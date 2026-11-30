@@ -1,0 +1,69 @@
+念珠菌感染
+=====
+
+又称：念珠菌病
+分类：感染；口腔与牙齿；女性生殖系统
+概要：霉菌感染（也称为念珠菌病）是影响不同部位的真菌感染。了解有关其及相关问题的事实
+
+念珠菌是酵母的科学名称，是一种几乎无处不在的真菌，包括生活在人体内。通常情况下，你的免疫系统会控制酵母的数量。如果你生病了或者正在服用抗生素，酵母可能会过度繁殖并引发感染。
+
+念珠菌感染会以不同的方式影响身体的不同部位：
+
+• 盛状念珠菌病会导致口腔内出现白色斑块
+
+• 食道念珠菌炎是盛状念珠菌病从口腔蔓延至食道（连接口腔与胃的管道），可能会导致吞咽困难或疼痛。
+
+• 女性可能会患上阴道念珠菌感染，引发阴道炎
+
+• 皮肤念珠菌感染会引起瘙痒和皮疹
+
+• 血液中的念珠菌感染可能危及生命
+
+抗真菌药物可以治愈大多数人的念珠菌感染。如果你的免疫系统较弱，治疗可能会更加困难。
+
+MeSH：念珠菌病
+相关主题：
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 阴道炎 (https://medlineplus.gov/vaginitis.html)
+参见：念珠菌病；白假丝酵母菌病；阴道念珠菌感染
+
+参考文献：
+  - 关于 C. auris: https://www.cdc.gov/candida-auris/about/index.html
+  - 口腔灼烧感综合征: https://www.nidcr.nih.gov/health-info/burning-mouth
+  - 性行为后是否可能再次发生酵母菌感染？: https://kidshealth.org/en/teens/y-infection.html
+  - C. auris 感染: https://medlineplus.gov/ency/article/007758.htm
+  - 皮肤念珠菌感染: https://medlineplus.gov/ency/article/000880.htm
+  - 白假丝酵母菌血症及其他白假丝酵母菌感染: https://www.thoracic.org/patients/patient-resources/resources/candidemia.pdf
+  - 念珠菌病基本知识: https://www.cdc.gov/candidiasis/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - ClinicalTrials.gov: 酵母菌感染: https://clinicaltrials.gov/search?cond=%22Candidiasis%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 口腔酵母菌感染: https://clinicaltrials.gov/search?cond=%22Candidiasis,+Oral%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：念珠菌性外阴阴道炎: https://clinicaltrials.gov/search?cond=%22Candidiasis,+Vulvovaginal%22&aggFilters=status:not%20rec
+  - 内宫颈革兰氏染色: https://medlineplus.gov/ency/article/003753.htm
+  - 家族性念珠菌病：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/familial-candidiasis
+  - 真菌培养试验: https://medlineplus.gov/lab-tests/fungal-culture-test/
+  - 如何使用阴道片剂、栓剂和乳膏: https://www.safemedication.com/how-to-use-medication/vaginal-tablets-suppositories-and-creams
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 口腔鹅口疮: https://kidshealth.org/en/parents/thrush.html
+  - 口腔鹅口疮: https://www.mayoclinic.org/diseases-conditions/oral-thrush/symptoms-causes/syc-20353533?p=1
+  - 防止 C. auris 的传播: https://www.cdc.gov/candida-auris/prevention/
+  - 念珠菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Candidiasis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 念珠菌病（口腔念珠菌感染）: https://skinsight.com/skin-conditions/oral-candidiasis-thrush/child/?Imiw9cApl=1
+  - 成人念珠菌病（口腔念珠菌感染）: https://skinsight.com/skin-conditions/oral-candidiasis-thrush/?Imiw9cApl=1
+  - 念珠菌病（口腔念珠菌感染）- 儿童和成人: https://medlineplus.gov/ency/article/000626.htm
+  - 酵母菌感染（包括鹅口疮）: https://www.healthychildren.org/English/health-issues/conditions/infections/pages/Thrush-and-Other-Candida-Infections.aspx
+  - 白色糠疹：概览: https://www.aad.org/public/diseases/a-z/tinea-versicolor-overview?NoAds
+  - 酵母菌感染的治疗: https://www.cdc.gov/candidiasis/treatment/index.html
+  - 阴道酵母菌感染: https://medlineplus.gov/ency/article/001511.htm
+  - 阴道酵母菌感染: https://kidshealth.org/en/teens/yeast-infections.html
+  - 阴道酵母菌感染: https://womenshealth.gov/a-z-topics/vaginal-yeast-infections
+  - 酵母菌感染: https://skinsight.com/skin-conditions/candidiasis/?Imiw9cApl=1
+  - 念珠菌感染（阴道）: https://www.mayoclinic.org/diseases-conditions/yeast-infection/symptoms-causes/syc-20378999?p=1
+  - 妊娠期间的酵母菌感染：非处方药物治疗是否安全？: https://www.mayoclinic.org/diseases-conditions/vaginitis/expert-answers/yeast-infection-during-pregnancy/faq-20058355?p=1
+  - 男性念珠菌感染：我如何知道自己是否患有此病？: https://www.mayoclinic.org/healthy-lifestyle/mens-health/expert-answers/male-yeast-infection/faq-20058464?p=1
+  - 酵母菌感染检查: https://medlineplus.gov/lab-tests/yeast-infection-tests/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/yeastinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

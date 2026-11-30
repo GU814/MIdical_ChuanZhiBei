@@ -1,0 +1,56 @@
+造口术
+===
+
+分类：消化系统；肾脏与泌尿系统；外科与康复
+概要：肠造口术用于治疗消化或泌尿系统某些疾病。了解不同类型的肠造口术，包括结肠造口和回肠造口
+
+造口术是将身体内部某部位与体外连接的一种手术，用于治疗消化系统或泌尿系统的某些疾病。它可以是永久性的，当某个器官必须被移除时；也可以是暂时性的，当该器官需要时间恢复时。受影响的器官可能是小肠、结肠、直肠或膀胱。进行造口术后，身体需要一种新的方式来排出废物。
+
+造口术有许多不同的类型。例如：
+
+• 肠造口术（回肠造口术）——小肠的末端（回肠）连接到造口上，绕过了结肠、直肠和肛门。
+
+• 结肠造口术——结肠连接到造口上，绕过了直肠和肛门。
+
+• 膀胱造口术（尿流改道术）——输送尿液至膀胱的管道连接到造口上，绕过了膀胱。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：造口术
+参见：结肠造口术；回肠造口术；造口；尿流改道术
+
+参考文献：
+  - 关于造口术的简介: https://www.cancer.org/cancer/supportive-care/ostomies/colostomy.html
+  - 关于回肠造口术的简介: https://www.cancer.org/cancer/supportive-care/ostomies/ileostomy.html
+  - 尿路造口简介: https://www.cancer.org/cancer/supportive-care/ostomies/urostomy.html
+  - 全美结肠直肠外科医师学会: https://fascrs.org/
+  - 更换造口袋: https://medlineplus.gov/ency/patientinstructions/000204.htm
+  - ClinicalTrials.gov：结肠造口: https://clinicaltrials.gov/search?intr=colostomy&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：尿路改道: https://clinicaltrials.gov/search?cond=%22Urinary+Diversion%22&aggFilters=status:not%20rec
+  - 结肠造口术: https://medlineplus.gov/ency/article/002942.htm
+  - 结肠造口术 - 系列: https://medlineplus.gov/ency/presentations/100011_1.htm
+  - 为患有造口术儿童的家长: https://www.cancer.org/cancer/supportive-care/ostomies/for-parents.html
+  - 回肠造口术: https://medlineplus.gov/ency/article/007378.htm
+  - 肠造口术 - 照顾您的造口: https://medlineplus.gov/ency/patientinstructions/000071.htm
+  - 肠造口术 - 更换造口袋: https://medlineplus.gov/ency/patientinstructions/000072.htm
+  - 肠造口术 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000074.htm
+  - 肠造口术 - 向医生提问: https://medlineplus.gov/ency/patientinstructions/000227.htm
+  - 肠造口术与您的孩子: https://medlineplus.gov/ency/patientinstructions/000069.htm
+  - 肠造口术与您的饮食: https://medlineplus.gov/ency/patientinstructions/000070.htm
+  - 拥有造口术后的生活: https://www.cancer.org/cancer/supportive-care/ostomies.html
+  - 拥有肠造口术后的生活: https://medlineplus.gov/ency/patientinstructions/000075.htm
+  - 低纤维饮食: https://medlineplus.gov/ency/patientinstructions/000200.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 造口术扩展信息: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Ostomy-Expanded-Information.aspx
+  - 肠道造口术手术: https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel
+  - 造口术：结肠造口、肠造口或尿路造口术后适应生活: https://www.mayoclinic.org/diseases-conditions/colon-cancer/in-depth/ostomy/art-20045825?p=1
+  - 造口术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Ostomy%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 全结直肠切除合并回肠造口术: https://medlineplus.gov/ency/article/007381.htm
+  - 肠造口术类型: https://medlineplus.gov/ency/patientinstructions/000073.htm
+  - 尿流改道术: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-diversion
+  - 肾盂造口术 - 瘘管和皮肤护理: https://medlineplus.gov/ency/patientinstructions/000477.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/ostomy.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,136 @@
+X线检查
+====
+
+又称：放射摄影
+分类：诊断检查
+概要：X射线是一种称为电磁波的辐射。X射线成像可以生成体内结构的图像
+
+X 线检查是什么？
+
+X 线检查是一种无痛的医学影像测试。它通过向你的身体发送少量辐射来生成骨骼和器官的图像。
+
+X 线是一种电磁辐射。由于不同组织对辐射的吸收程度不同，它们在图像上表现为不同程度的黑色、白色和灰色。骨头吸收的辐射最多，显示为白色。脂肪和其他软组织吸收较少，显示为灰色。空气几乎不吸收辐射，因此肺部等区域显示为黑色。
+
+影像会被记录在胶片上或发送到计算机中。医护人员利用 X 线检查寻找健康问题，并检查某些治疗的效果。
+
+谁需要做 X 线检查？
+
+X 线常用于检查骨折（骨头断裂）。它们还用于其他目的。例如，胸部 X 线可以检测肺炎。乳腺 X 线摄影使用 X 线来寻找乳腺癌。X 线也用于其他影像学检查的一部分，如 CT 扫描。
+
+如何准备做 X 线检查？
+
+大多数情况下，不需要特别的准备。你可能会被要求穿上铅围裙以保护身体的某些部位。你可能还需要脱下首饰或其他可能影响图像的物品。
+
+X 线中的辐射量很小。例如，胸部 X 线的辐射量大约相当于你在环境中暴露于自然辐射约 10 天的辐射量。
+
+如果你怀孕或可能怀孕，请务必告知医护人员。
+
+如何进行 X 线检查？
+
+根据要检查的身体部位，你可能会被要求站立、坐下或躺下。在拍摄图像时，你需要保持静止一段时间。
+
+X 线检查之后你应该期待什么？
+
+做完 X 线检查后，你可以立即恢复正常活动。专门的放射科医生会审查影像并把结果告知你的医护人员。
+
+MeSH：X线检查
+相关主题：
+  - CT 扫描 (https://medlineplus.gov/ctscans.html)
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+参见：放射摄影；钴射线
+
+参考文献：
+  - 腹部X线: https://medlineplus.gov/ency/article/003815.htm
+  - 腹部X线: https://www.radiologyinfo.org/en/info/abdominrad
+  - 腹部X线检查（给家长）: https://kidshealth.org/en/parents/xray-abdomen.html
+  - 了解您的放射学报告：要知道什么: https://www.radiologyinfo.org/en/info/all-about-your-radiology-report
+  - 主动脉血管造影: https://medlineplus.gov/ency/article/003814.htm
+  - 核磁共振成像安全吗？: https://aaoinfo.org/whats-trending/is-radiation-from-dental-x-rays-harmful/
+  - 钡灌肠检查: https://medlineplus.gov/ency/article/003817.htm
+  - 骨密度扫描: https://medlineplus.gov/lab-tests/bone-density-scan/
+  - 骨骼X线检查: https://www.radiologyinfo.org/en/info/bonerad
+  - 骨X线摄影: https://medlineplus.gov/ency/article/003808.htm
+  - 导管血管造影: https://www.radiologyinfo.org/en/info/angiocath
+  - 脑血管造影: https://medlineplus.gov/ency/article/003799.htm
+  - 胸部X线摄影: https://www.radiologyinfo.org/en/gallery/video/962
+  - 胸部X线检查: https://medlineplus.gov/ency/article/003804.htm
+  - 胸部 X 光片（摄影）: https://www.radiologyinfo.org/en/info/chestrad
+  - ClinicalTrials.gov: X线: https://clinicaltrials.gov/search?intr=%22X-Ray+Imaging%22&aggFilters=status:not%20rec
+  - 牙科X光检查: https://medlineplus.gov/ency/article/003801.htm
+  - 直接关节造影: https://www.radiologyinfo.org/en/info/arthrog
+  - 硬膜造影（discogram）: https://www.radiologyinfo.org/en/info/discography
+  - X线和伽马射线会致癌吗？: https://www.cancer.org/cancer/risk-prevention/radiation-exposure/x-rays-gamma-rays.html
+  - 肘部X线检查（给父母的）: https://kidshealth.org/en/parents/xray-exam-elbow.html
+  - 电子医疗设备、X 线成像和放射治疗：了解和预防损伤: https://www.fda.gov/radiation-emitting-products/radiation-safety/electronic-medical-devices-x-ray-imaging-and-radiation-therapy-what-know-and-how-prevent-damage
+  - 逆行性肠造影: https://medlineplus.gov/ency/article/003818.htm
+  - 端肢X线检查: https://medlineplus.gov/ency/article/003461.htm
+  - 股骨X线检查（给父母）: https://kidshealth.org/en/parents/xray-femur.html
+  - 放射透视: https://medlineplus.gov/lab-tests/fluoroscopy/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 前臂X线检查（给父母的）: https://kidshealth.org/en/parents/xray-forearm.html
+  - 乳管造影（导管造影）: https://www.radiologyinfo.org/en/info/galactogram
+  - 做X线检查（给家长）: https://kidshealth.org/en/parents/get-xray.html
+  - 手部X光检查: https://medlineplus.gov/ency/article/003811.htm
+  - 腿部长度X线检查是如何工作的？（给父母）: https://kidshealth.org/en/parents/xray-leg-length.html
+  - 子宫输卵管造影（子宫输卵管碘油造影）: https://www.radiologyinfo.org/en/info/hysterosalp
+  - 静脉肾盂造影: https://medlineplus.gov/ency/article/003782.htm
+  - 静脉肾盂造影（IVP）: https://medlineplus.gov/lab-tests/intravenous-pyelogram-ivp/
+  - 关节X线摄影: https://medlineplus.gov/ency/article/003810.htm
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 腰骶椎X线检查: https://medlineplus.gov/ency/article/003807.htm
+  - 淋巴造影: https://medlineplus.gov/ency/article/003798.htm
+  - 乳腺X线摄影：梅林PLUS健康主题: https://medlineplus.gov/mammography.html
+  - 医学X线成像: https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging
+  - 门静脉肠系膜血管造影: https://medlineplus.gov/ency/article/003819.htm
+  - 我孩子的医疗影像记录: https://www.imagegently.org/Portals/6/Parents/Dose_Record_8.5x11_fold.pdf
+  - 神经造影术: https://medlineplus.gov/lab-tests/myelography/
+  - 颈部X线检查: https://medlineplus.gov/ency/article/003805.htm
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 诊疗安全 -- 对比剂: https://www.radiologyinfo.org/en/info/safety-contrast
+  - 儿童排尿性膀胱尿道造影 (VCUG): https://www.radiologyinfo.org/en/info/voidcysto
+  - 骨盆X线检查（给家长）: https://kidshealth.org/en/parents/xray-pelvis.html
+  - 骨盆 X 线检查: https://medlineplus.gov/ency/article/003809.htm
+  - 经皮肝穿胆道造影: https://medlineplus.gov/ency/article/003820.htm
+  - X线检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22X-Rays%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 肺血管造影: https://medlineplus.gov/ency/article/003813.htm
+  - 放射与医学X线: https://www.epa.gov/radtown/radiation-and-medical-x-rays
+  - X线和CT检查的辐射剂量: https://www.radiologyinfo.org/en/info/safety-xray
+  - 儿童放射安全: https://www.radiologyinfo.org/en/info/safety-rad-children
+  - RadiologyInfo: https://www.radiologyinfo.org/
+  - RadiologyInfo: 术语表: https://www.radiologyinfo.org/en/glossary-index
+  - 肾动脉造影: https://medlineplus.gov/ency/article/003781.htm
+  - 肾静脉造影: https://medlineplus.gov/ency/article/003770.htm
+  - 逆行膀胱造影: https://medlineplus.gov/ency/article/003783.htm
+  - 唾液造影: https://medlineplus.gov/ency/article/003812.htm
+  - 鼻窦X线检查: https://medlineplus.gov/ency/article/003803.htm
+  - 颅骨X线检查: https://medlineplus.gov/ency/article/003802.htm
+  - 胸椎X线检查: https://medlineplus.gov/ency/article/003806.htm
+  - 上消化道和小肠系列影像学检查: https://medlineplus.gov/ency/article/003816.htm
+  - 上消化道系列造影: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series
+  - 静脉造影: https://medlineplus.gov/ency/article/007283.htm
+  - 静脉造影 -- 静脉血流检查: https://www.radiologyinfo.org/en/info/venography
+  - 虚拟结肠镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/virtual-colonoscopy
+  - 排尿性膀胱尿道造影: https://medlineplus.gov/ency/article/003784.htm
+  - X线: https://medlineplus.gov/ency/article/003337.htm
+  - X 线检查: https://www.mayoclinic.org/tests-procedures/x-ray/about/pac-20395303?p=1
+  - 骨骼X线检查: https://medlineplus.gov/ency/article/003381.htm
+  - 踝关节X线检查（给父母）: https://kidshealth.org/en/parents/xray-ankle.html
+  - 骨骼年龄X线检查（给父母的）: https://kidshealth.org/en/parents/xray-bone-age.html
+  - X-Ray Exam: 颈椎 (For Parents): https://kidshealth.org/en/parents/xray-c-spine.html
+  - X-Ray Exam: 胸部 (For Parents): https://kidshealth.org/en/parents/xray-exam-chest.html
+  - X线检查：手指（给父母的）: https://kidshealth.org/en/parents/xray-finger.html
+  - 足部X线检查: https://kidshealth.org/en/parents/xray-foot.html
+  - 为父母提供的手部X光检查（For Parents）: https://kidshealth.org/en/parents/xray-hand.html
+  - X线检查：髋关节（给家长）: https://kidshealth.org/en/parents/xray-hip.html
+  - X线检查：膝关节（给父母）: https://kidshealth.org/en/parents/xray-knee.html
+  - X线检查：小腿（胫骨和腓骨）（给父母的）: https://kidshealth.org/en/parents/xray-lower-leg.html
+  - 颈部X线检查（供家长参考）: https://kidshealth.org/en/parents/xray-neck.html
+  - X线检查：脊柱侧弯（给父母的资料）: https://kidshealth.org/en/parents/xray-scoliosis.html
+  - 上臂X线检查（肱骨）（给父母的）: https://kidshealth.org/en/parents/xray-humerus.html
+  - X-Ray Exam: 上消化道 (Upper GI) (For Parents): https://kidshealth.org/en/parents/xray-upper-gi.html
+  - X线检查: https://mothertobaby.org/fact-sheets/x-rays/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/xrays.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

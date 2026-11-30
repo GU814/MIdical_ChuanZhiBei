@@ -1,0 +1,58 @@
+临床试验
+====
+
+分类：个人健康问题
+概要：你是否曾好奇医生是如何确定治疗方法是否有效的？临床试验测试新的医疗方法在人体中的效果。了解更多
+
+临床试验是研究新医疗方法在人体中效果的研究。每项研究都会回答科学问题，并尝试找到预防、筛查、诊断或治疗疾病的新方法。临床试验也可能将新疗法与已有的疗法进行比较。
+
+每个临床试验都有一个方案，即行动计划，用于指导试验的实施。该计划描述了研究中将要进行的内容、实施方式以及为何需要研究中的每一部分。每项研究都有自己的规则来确定谁可以参与。有些研究需要患有特定疾病的志愿者。有些研究需要健康人。还有一些研究只招募男性或女性。
+
+机构审查委员会（IRB）会审查、监督并批准许多临床试验。它是由医生、统计学家和社区成员组成的独立委员会。其职责包括：
+
+• 确保研究符合伦理标准
+
+• 保护参与者的权益和福利
+
+• 确保风险与潜在益处相比是合理的
+
+在美国，如果临床试验研究的是食品药品监督管理局（FDA）监管的药物、生物制品或医疗器械，或者由联邦政府资助或实施，则必须有IRB。
+
+NIH：美国国立卫生研究院（NIH）
+
+MeSH：专题临床试验
+相关主题：
+  - 医学研究的理解 (https://medlineplus.gov/understandingmedicalresearch.html)
+
+参考文献：
+  - 癌症临床试验指南: https://medlineplus.gov/ency/patientinstructions/000823.htm
+  - 关于癌症临床研究: https://www.cancer.gov/research/participate/about-cancer-clinical-research
+  - 你适合参与临床研究吗？: https://www.cc.nih.gov/participate/studies
+  - 临床试验安全吗？: https://www.cancer.gov/research/participate/clinical-trials/safety#informed-consent
+  - 国家卫生研究院临床中心的癌症临床试验: https://www.cancer.gov/about-cancer/treatment/clinical-center
+  - 儿童临床试验参与知情同意: https://www.cancer.gov/research/participate/clinical-trials/safety#childrens-assent
+  - 临床研究常见问题解答: https://www.genome.gov/FAQ/Clinical-Research
+  - 临床试验基础知识: https://www.nih.gov/health-information/nih-clinical-research-trials-you/basics
+  - 临床试验——参与者信息: https://www.nimh.nih.gov/health/trials
+  - 临床试验：益处、风险与安全性: https://www.nia.nih.gov/health/clinical-trials-and-studies/clinical-research-benefits-risks-and-safety
+  - ClinicalTrials.gov 背景信息: https://clinicaltrials.gov/ct2/about-site/background
+  - ClinicalTrials.gov 术语表: https://clinicaltrials.gov/ct2/about-studies/glossary
+  - ClinicalTrials.gov：搜索临床试验: https://clinicaltrials.gov/ct/screen/SimpleSearch
+  - 临床试验如何运作: https://www.nhlbi.nih.gov/research/clinical-trials/how-studies-work
+  - 临床试验适合你吗？: https://magazine.medlineplus.gov/article/is-a-clinical-trial-right-for-you
+  - 美国国立卫生研究院（NIH）: https://www.nih.gov/
+  - NCI的临床试验项目与倡议: https://www.cancer.gov/research/infrastructure/clinical-trials
+  - 参与阿尔茨海默病及相关痴呆症研究: https://www.nia.nih.gov/health/clinical-trials-and-studies/participating-alzheimers-disease-and-related-dementias-research
+  - 临床试验: https://pubmed.ncbi.nlm.nih.gov/?term=%22Clinical+Trials+as+Topic%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 我应该参与临床试验吗？我从中能得到什么？: https://www.nlm.nih.gov/oet/ed/ceal/should-i-participate-in-a-clinical-trial.html
+  - 你的孩子应该参与临床试验吗？: https://www.fda.gov/consumers/consumer-updates/should-your-child-participate-clinical-trial
+  - 志愿者故事: https://www.nih.gov/health-information/nih-clinical-research-trials-you/personal-stories
+  - 什么是临床试验？: https://www.nlm.nih.gov/oet/ed/ceal/what-is-a-clinical-trial.html
+  - 谁为临床试验付费？: https://www.cancer.gov/research/participate/clinical-trials/paying
+  - 我在临床试验中是否总是能获得实验性治疗？: https://www.nia.nih.gov/health/clinical-trials-and-studies/clinical-research-benefits-risks-and-safety#treatment
+  - 女性参与临床试验: https://www.fda.gov/consumers/womens-health-research/women-clinical-trials
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/clinicaltrials.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

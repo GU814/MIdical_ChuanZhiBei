@@ -1,0 +1,156 @@
+慢性淋巴细胞性白血病
+==========
+
+又称：CLL
+分类：癌症；血液、心脏与循环；免疫系统
+概要：慢性淋巴细胞性白血病（CLL）是一种白血病，异常细胞的产生使得血液难以正常工作
+
+白血病是什么？
+
+白血病是指血液细胞的癌症。白血病起源于骨髓等造血组织，你的骨髓会生成发展成白血球、红血球和血小板的细胞。每种细胞有不同的功能：
+
+• 白血球帮助身体对抗感染
+
+• 红血球将肺部的氧气输送到组织和器官
+
+• 血小板帮助形成止血的凝块
+
+当你患有白血病时，骨髓会产生大量异常细胞。这个问题通常发生在白血球上。这些异常细胞会在骨髓和血液中积累，挤占健康的血细胞的空间，使得细胞和血液难以正常工作。
+
+慢性淋巴细胞性白血病（CLL）是什么？
+
+慢性淋巴细胞性白血病（CLL）是一种慢性白血病。“慢性”意味着这种白血病通常会缓慢恶化。在CLL中，骨髓会产生异常的淋巴细胞（一种白血球）。当异常细胞挤占健康细胞时，可能会导致感染、贫血和容易出血。异常细胞也可能扩散到血液以外的身体其他部位。
+CLL是成人中最常见的白血病类型之一。它通常发生在中老年时期。在儿童中较为罕见。
+
+慢性淋巴细胞性白血病（CLL）的病因是什么？
+
+CLL是由于骨髓细胞中的遗传物质（DNA）发生变化导致的。这些遗传变化的原因尚不清楚，因此很难预测谁会患上CLL。有几个因素可能会增加患病风险。
+
+哪些人容易患慢性淋巴细胞性白血病（CLL）？
+
+很难预测谁会患上CLL。有几个因素可能会增加患病风险：
+
+• 年龄 - 随着年龄增长，患病风险上升。大多数被诊断为CLL的患者超过50岁。
+
+• 家族史 - CLL和其他血液和骨髓疾病家族史
+
+• 种族/民族群体 - CLL在白人中比其他种族或民族群体更常见
+
+• 暴露于某些化学物质，包括越南战争期间使用的橙剂（Agent Orange）
+
+慢性淋巴细胞性白血病（CLL）的症状有哪些？
+
+在最初，慢性淋巴细胞性白血病（CLL）不会引起任何症状。后来，你可能会出现以下症状：
+
+• 淋巴结肿大——你可能会在颈部、腋窝、腹部或腹股沟摸到无痛的肿块
+
+• 疲劳或感觉疲倦
+
+肋骨下方疼痛或饱胀感
+
+发热和感染
+
+• 容易淤青或出血
+
+• 皮肤下的小红点，称为瘀点。它们是由出血引起的。
+
+不明原因的体重减轻
+
+夜间盗汗
+
+慢性淋巴细胞性白血病（CLL）是如何诊断的？
+
+医护人员可能会使用多种工具来诊断 CLL：
+
+• 体格检查
+
+• 病史采集
+
+• 血液检查，如全血细胞计数（CBC）和分类、血液生化检查。血液生化检查测量血液中的不同物质，包括电解质、脂肪、蛋白质、葡萄糖（糖）和酶。特定的血液生化检查包括基本代谢面板（BMP）、全面代谢面板（CMP）、肾功能测试、肝功能测试和电解质面板。
+
+• 流式细胞术检查，用于检测白血病细胞并确定是哪种类型的白血病。这些测试可以在血液、骨髓或其他组织中进行。
+
+• 基因检测以寻找基因和染色体变化
+
+如果你被诊断为 CLL，可能还需要进一步的检查来确定癌症是否扩散。这些检查包括影像学检查和骨髓检查。
+
+慢性淋巴细胞性白血病（CLL）的治疗方法有哪些？
+
+CLL 的治疗方法包括：
+
+• 监测等待，意味着暂时不进行治疗。医护人员会定期检查你的体征或症状是否出现或变化。
+
+• 靶向疗法，使用药物或其他物质攻击特定的癌细胞，同时较少伤害正常细胞。
+
+• 化疗
+
+• 放射治疗
+
+• 免疫疗法
+
+• 化疗结合骨髓或干细胞移植
+
+治疗的目标是减缓白血病细胞的生长，并为你提供长时间的缓解期。缓解期意味着癌症的症状减轻或消失。CLL 可能在缓解期后复发，你可能需要进一步治疗。
+
+NIH：美国国家癌症研究所
+
+MeSH：淋巴性白血病
+相关主题：
+  - 急性淋巴细胞白血病 (https://medlineplus.gov/acutelymphocyticleukemia.html)
+  - 急性髓系白血病 (https://medlineplus.gov/acutemyeloidleukemia.html)
+  - 儿童白血病 (https://medlineplus.gov/childhoodleukemia.html)
+  - 慢性髓性白血病 (https://medlineplus.gov/chronicmyeloidleukemia.html)
+  - 白血病 (https://medlineplus.gov/leukemia.html)
+参见：CLL；慢性淋巴细胞性白血病
+
+参考文献：
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - B和T细胞筛查: https://medlineplus.gov/ency/article/003329.htm
+  - B细胞白血病/淋巴瘤检测项目: https://medlineplus.gov/ency/article/003518.htm
+  - 血液癌症联合组织: https://bloodcancerunited.org/es
+  - 血液癌症联合组织: https://bloodcancerunited.org/
+  - 血液计数检测：MedlinePlus 健康主题: https://medlineplus.gov/bloodcounttests.html
+  - 血液检查: https://www.nhlbi.nih.gov/health/blood-tests
+  - 输血: https://bloodcancerunited.org/blood-cancer-care/adults/types-blood-cancer-treatment/blood-transfusion
+  - 骨髓活检: https://medlineplus.gov/ency/article/003934.htm
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 骨髓移植: https://medlineplus.gov/ency/article/003009.htm
+  - 骨髓移植 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000010.htm
+  - 骨髓移植：梅林达lus 健康主题: https://medlineplus.gov/bonemarrowtransplantation.html
+  - 骨髓移植系列: https://medlineplus.gov/ency/presentations/100112_1.htm
+  - 癌症统计数据：慢性淋巴细胞白血病: https://seer.cancer.gov/statfacts/html/clyl.html
+  - 儿童白血病：梅林达lus 健康主题: https://medlineplus.gov/childhoodleukemia.html
+  - 选择血液癌症专科医生或治疗中心: https://bloodcancerunited.org/choosing-blood-cancer-specialist-or-treatment-center
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 慢性B细胞白血病与越战毒剂橙: https://www.publichealth.va.gov/exposures/agentorange/conditions/bcell-leukemia.asp
+  - 慢性淋巴细胞白血病（CLL）: https://medlineplus.gov/ency/article/000532.htm
+  - 慢性淋巴细胞白血病/小淋巴细胞性淋巴瘤（CLL/SLL）: https://lymphoma.org/understanding-lymphoma/aboutlymphoma/cll/
+  - 联邦临床试验.gov：白血病，淋巴样: https://clinicaltrials.gov/search?cond=%22Leukemia,+Lymphoid%22&aggFilters=status:not%20rec
+  - 溶液球蛋白: https://medlineplus.gov/ency/article/003555.htm
+  - 我们是否知道慢性淋巴细胞白血病的病因？: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/causes-risks-prevention/what-causes.html
+  - 纤维肽A血液检测: https://medlineplus.gov/ency/article/003373.htm
+  - 慢性淋巴细胞白血病的一般信息: https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq
+  - 如何诊断慢性淋巴细胞白血病: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/detection-diagnosis-staging/how-diagnosed.html
+  - 血液免疫电泳: https://medlineplus.gov/ency/article/003541.htm
+  - 免疫治疗: https://bloodcancerunited.org/types-treatment/immunotherapy
+  - 整合医学和补充疗法: https://bloodcancerunited.org/blood-cancer-care/adults/integrative-medicine-complementary-therapies
+  - 慢性淋巴细胞白血病的关键统计数据: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/about/key-statistics.html
+  - 实验室及影像学检查: https://bloodcancerunited.org/blood-cancer-care/adults/lab-imaging-tests
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - NCI认证癌症中心: https://www.cancer.gov/research/infrastructure/cancer-centers
+  - 慢性淋巴细胞性白血病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Leukemia%2C+Lymphoid%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29
+  - 关于慢性淋巴细胞白血病的提问: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/detection-diagnosis-staging/talking-with-doctor.html
+  - 慢性淋巴细胞白血病的分期信息: https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq#_24
+  - 慢性淋巴细胞白血病的支持或姑息性护理: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/treating/supportive-care.html
+  - 慢性淋巴细胞白血病的治疗概览: https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq#_48
+  - 慢性淋巴细胞白血病的典型治疗: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/treating/treatment-by-risk-group.html
+  - 了解淋巴瘤与慢性淋巴细胞白血病（CLL）：癌症相关疲劳: https://lymphoma.org/wp-content/uploads/2025/08/Cancer-Related-Fatigue-copy.pdf
+  - 慢性淋巴细胞白血病的风险因素是什么？: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/causes-risks-prevention/risk-factors.html
+  - 什么是慢性淋巴细胞白血病？: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/about/what-is-cll.html
+  - 慢性淋巴细胞白血病的研究和治疗新进展: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/about/new-research.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/chroniclymphocyticleukemia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

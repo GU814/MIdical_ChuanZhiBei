@@ -1,0 +1,42 @@
+滑囊炎
+===
+
+分类：骨骼、关节与肌肉
+概要：腕管炎是关节间液体囊肿炎症。腕管炎症状包括疼痛和肿胀。了解如何缓解腕管炎症状
+
+滑囊是一个小的充满液体的囊，起到缓冲作用，位于骨头与其他活动部位如肌肉、肌腱或皮肤之间。当滑囊发炎时，就会发生滑囊炎。人们因过度使用关节而患上滑囊炎，也可能是因为受伤。它通常发生在膝盖或肘部。长时间跪坐或将肘部放在硬表面上也会引发滑囊炎。每天重复相同动作或对关节施加压力会增加患病风险。
+
+滑囊炎的症状包括疼痛和肿胀。医生会通过体格检查和X线检查、MRI等检查来诊断滑囊炎。医生还可能会从肿胀区域抽取液体以确保问题不是由感染引起的。
+
+治疗滑囊炎的方法包括休息、服用止痛药或使用冰敷。如果没有改善，医生可能会向滑囊周围的区域注射药物。如果关节在6到12个月后仍未见好转，可能需要手术来修复损伤并减轻对滑囊的压力。
+
+NIH：美国国家关节炎、肌肉骨骼与皮肤病研究所
+
+MeSH：滑囊炎
+相关主题：
+  - 肘部损伤与疾病 (https://medlineplus.gov/elbowinjuriesanddisorders.html)
+  - 髋部损伤和疾病 (https://medlineplus.gov/hipinjuriesanddisorders.html)
+  - 膝关节损伤和疾病 (https://medlineplus.gov/kneeinjuriesanddisorders.html)
+  - 肌腱炎 (https://medlineplus.gov/tendinitis.html)
+
+参考文献：
+  - 美国风湿病学院: https://rheumatology.org/
+  - 治愈滑囊炎：保护您的关节垫: https://newsinhealth.nih.gov/2019/06/beating-bursitis
+  - 滑囊炎: https://kidshealth.org/en/teens/bursitis.html
+  - 滑囊炎: https://medlineplus.gov/ency/article/000419.htm
+  - 跟腱滑囊炎: https://medlineplus.gov/ency/article/001073.htm
+  - 髋关节滑膜炎: https://familydoctor.org/condition/bursitis-of-the-hip/
+  - 肘部（ olecranon）滑膜炎: https://www.orthoinfo.org/diseases--conditions/elbow-olecranon-bursitis/
+  - 大转子疼痛综合征: https://medlineplus.gov/ency/patientinstructions/000777.htm
+  - 关节注射（关节穿刺）: https://rheumatology.org/patients/joint-injections-joint-aspirations
+  - 膝关节滑膜炎: https://www.mayoclinic.org/diseases-conditions/knee-bursitis/symptoms-causes/syc-20355501?p=1
+  - 肌肉骨骼超声检查: https://www.radiologyinfo.org/en/info/musculous
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 滑囊炎: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bursitis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 运动损伤: https://www.niams.nih.gov/health-topics/sports-injuries
+  - 腱鞘炎（滑膜炎）: https://rheumatology.org/patients/tendinitis-bursitis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bursitis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

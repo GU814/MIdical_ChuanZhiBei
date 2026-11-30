@@ -1,0 +1,40 @@
+坏疽
+===
+
+分类：血液、心脏与循环
+概要：坏疽是由于血液循环不良导致身体组织死亡的严重状况。了解其症状、原因及治疗方法
+
+坏死是身体组织的死亡。当身体某部分失去血液供应时就会发生坏死。坏死可以发生在体表，如皮肤上，也可以发生在体内，如肌肉或器官中。病因包括：
+
+• 严重伤害
+
+• 血液循环问题，如动脉粥样硬化和周围动脉疾病
+
+• 糖尿病
+
+皮肤症状可能包括发青或发黑、疼痛、麻木以及产生恶臭的分泌物。如果坏死发生在体内，你可能会发热、感觉不适，并且受影响区域可能会肿胀和疼痛。
+
+坏死是一种严重的状况。需要立即治疗。治疗方法包括手术、抗生素和氧气疗法。在严重情况下可能需要截肢。
+
+MeSH：坏疽
+参见：气性坏疽
+
+参考文献：
+  - 抗生素：梅林达普斯健康专题: https://medlineplus.gov/antibiotics.html
+  - ClinicalTrials.gov: 坏疽: https://clinicaltrials.gov/search?cond=%22Gangrene%22&aggFilters=status:not%20rec
+  - 糖尿病与足部问题: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
+  - 坏疽: https://medlineplus.gov/ency/article/007218.htm
+  - 坏疽: https://www.mayoclinic.org/diseases-conditions/gangrene/symptoms-causes/syc-20352567?p=1
+  - 气性坏疽: https://medlineplus.gov/ency/article/000620.htm
+  - 气性坏疽: https://www.healthychildren.org/English/health-issues/conditions/skin/pages/Gas-Gangrene.aspx
+  - 高压氧治疗: https://www.mayoclinic.org/tests-procedures/hyperbaric-oxygen-therapy/about/pac-20394380?p=1
+  - 坏死: https://medlineplus.gov/ency/article/002266.htm
+  - 坏死性皮肤感染: https://www.merckmanuals.com/home/infections/bacterial-skin-infections/necrotizing-skin-infections
+  - 坏死性软组织感染: https://medlineplus.gov/ency/article/001443.htm
+  - 坏疽: https://pubmed.ncbi.nlm.nih.gov/?term=%22Gangrene%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 感染性休克: https://medlineplus.gov/ency/article/000668.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/gangrene.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

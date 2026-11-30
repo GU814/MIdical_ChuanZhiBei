@@ -1,0 +1,98 @@
+肾癌
+===
+
+又称：髓肾癌；肾癌
+分类：癌症；肾脏与泌尿系统
+概要：肾癌早期难以察觉，但确实存在症状。了解更多关于前五种症状及可用治疗方法的信息
+
+你有两个肾脏。它们是位于腰部以上脊柱两侧的拳头大小的器官。肾脏内部有管道，可以过滤和清洁血液，移除废物并产生尿液。肾癌发生在肾脏内细小管道的衬里上。
+
+随着年龄增长，患肾癌的风险增加。危险因素包括吸烟、患有某些遗传性疾病以及长期滥用止痛药。
+
+你可能一开始没有任何症状。当癌症增大时，可能会出现一些症状。如果你注意到以下情况，请去看医护人员：
+
+• 尿液中带血
+
+• 腹部肿块
+
+• 无缘无故的体重下降
+
+• 一侧持续不消退的疼痛
+
+• 食欲下降
+
+诊断肾癌的检查包括血液、尿液和影像学检查。你可能还需要做活检。
+
+治疗取决于你的年龄、整体健康状况以及癌症的发展阶段。治疗方法可能包括手术、化疗或放疗、生物疗法或靶向疗法。生物疗法可以增强身体自身对抗癌症的能力。靶向疗法使用药物或其他物质攻击特定的癌细胞，同时较少伤害正常细胞。
+
+NIH：美国国家癌症研究所
+
+MeSH：肾肿瘤
+相关主题：
+  - 肾脏疾病 (https://medlineplus.gov/kidneydiseases.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 肾母细胞瘤 (https://medlineplus.gov/wilmstumor.html)
+参见：髓肾癌；肾癌
+
+参考文献：
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 肾癌的消融及其他局部治疗: https://www.cancer.org/cancer/types/kidney-cancer/treating/ablation.html
+  - 肾癌研究进展: https://www.cancer.gov/types/kidney/research
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - Birt-Hogg-Dubé 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/birt-hogg-dube-syndrome
+  - 能否早期发现肾癌？: https://www.cancer.org/cancer/types/kidney-cancer/detection-diagnosis-staging/detection.html
+  - 肾脏和肾盂癌: https://seer.cancer.gov/statfacts/html/kidrp.html
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 临床试验资料库：肾细胞癌: https://clinicaltrials.gov/search?cond=%22Carcinoma,+Renal+Cell%22&aggFilters=status:not%20rec
+  - 临床试验资料库：肾肿瘤: https://clinicaltrials.gov/search?cond=%22Kidney+Neoplasms%22&aggFilters=status:not%20rec
+  - 尿液细胞学检查: https://medlineplus.gov/ency/article/003905.htm
+  - 肾细胞癌的批准药物: https://www.cancer.gov/about-cancer/treatment/drugs/kidney
+  - 肾细胞癌概要: https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq#_1
+  - 血红蛋白尿检测: https://medlineplus.gov/ency/article/003363.htm
+  - 遗传性肾癌综合征: https://www.cancer.gov/types/kidney/patient/kidney-genetics-pdq
+  - 遗传性平滑肌瘤病和肾细胞癌：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-leiomyomatosis-and-renal-cell-cancer
+  - 肾癌免疫治疗: https://www.cancer.org/cancer/types/kidney-cancer/treating/immunotherapy.html
+  - 静脉肾盂造影: https://medlineplus.gov/ency/article/003782.htm
+  - 肾癌关键统计数据: https://www.cancer.org/cancer/types/kidney-cancer/about/key-statistics.html
+  - 肾癌: https://www.mayoclinic.org/diseases-conditions/kidney-cancer/symptoms-causes/syc-20352664?p=1
+  - 肾癌基础知识: https://www.cdc.gov/kidney-cancer/about/
+  - 肾切除术: https://medlineplus.gov/ency/article/003001.htm
+  - 肾切除术（系列）: https://medlineplus.gov/ency/presentations/100069_1.htm
+  - 肾切除术后出院指导: https://medlineplus.gov/ency/patientinstructions/000295.htm
+  - 肾脏检查：MedlinePlus 健康主题: https://medlineplus.gov/kidneytests.html
+  - 液体活检检测脑癌和早期肾癌: https://www.cancer.gov/news-events/cancer-currents-blog/2020/liquid-biopsy-kidney-brain-cancer
+  - 作为肾癌幸存者的生活: https://www.cancer.org/cancer/types/kidney-cancer/after-treatment/follow-up.html
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 肾切除术（肾切除）: https://www.mayoclinic.org/tests-procedures/nephrectomy/about/pac-20385165?p=1
+  - PDL1（免疫治疗）检测: https://medlineplus.gov/lab-tests/pdl1-immunotherapy-tests/
+  - 肾盂 MRI 检查: https://medlineplus.gov/ency/article/007355.htm
+  - 肾癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Kidney+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 关于肾癌的提问: https://www.cancer.org/cancer/types/kidney-cancer/detection-diagnosis-staging/talking-with-doctor.html
+  - 红细胞尿液检查: https://medlineplus.gov/ency/article/003582.htm
+  - 肾动脉造影: https://medlineplus.gov/ency/article/003781.htm
+  - 肾细胞癌: https://medlineplus.gov/ency/article/000516.htm
+  - 肾盂或输尿管癌: https://medlineplus.gov/ency/article/000525.htm
+  - 肾脏扫描: https://medlineplus.gov/ency/article/003790.htm
+  - 肾静脉造影: https://medlineplus.gov/ency/article/003770.htm
+  - 肾癌的风险因素: https://www.cancer.org/cancer/types/kidney-cancer/causes-risks-prevention/risk-factors.html
+  - 肾细胞癌分期: https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq#_26
+  - 靶向治疗 - 免疫治疗联合疗法对晚期肾癌有效: https://www.cancer.gov/news-events/cancer-currents-blog/2019/kidney-cancer-immunotherapy-targeted-therapy-combination
+  - 靶向治疗在肾癌中的应用: https://www.cancer.org/cancer/types/kidney-cancer/treating/targeted-therapy.html
+  - 肾癌检测方法: https://www.cancer.org/cancer/types/kidney-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 肾细胞癌治疗概览: https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq#_50
+  - 肾脏超声检查（包括肾、输尿管、膀胱）（给家长）: https://kidshealth.org/en/parents/renal-ultrasound.html
+  - 逆行尿道刷取活检: https://medlineplus.gov/ency/article/003906.htm
+  - 血尿: https://medlineplus.gov/ency/article/003138.htm
+  - 肾癌的病因: https://www.cancer.org/cancer/types/kidney-cancer/causes-risks-prevention/what-causes.html
+  - 什么是肾癌？: https://www.cancer.org/cancer/types/kidney-cancer/about/what-is-kidney-cancer.html
+  - 肾癌研究与治疗的新进展: https://www.cancer.org/cancer/types/kidney-cancer/about/new-research.html
+  - 威尔姆斯瘤：梅林普lus健康主题: https://medlineplus.gov/wilmstumor.html
+  - 你的肾脏及其工作原理: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kidneycancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

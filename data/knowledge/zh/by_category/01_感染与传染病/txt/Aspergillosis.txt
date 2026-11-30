@@ -1,0 +1,44 @@
+曲霉病
+===
+
+分类：感染
+概要：了解由真菌引起的侵袭性曲霉病的症状、检查和治疗方法
+
+曲霉病是由一种名为曲霉的真菌（或霉菌）引起的疾病。这种真菌在室内和室外都非常常见。大多数人每天都会吸入这种真菌的孢子，但不会受到影响。不过，有些人会患上这种疾病，通常发生在患有肺部疾病或免疫系统较弱的人身上。
+
+曲霉病有不同的类型。其中一种是过敏性支气管肺曲霉病（也称为 ABPA）。ABPA 的症状包括喘息和咳嗽。虽然 ABPA 可能会影响健康人，但它在哮喘患者或囊性纤维化患者中更为常见。
+
+另一种是侵袭性曲霉病，这种类型会损害体内的组织，通常影响肺部。有时也会导致其他器官的感染，并在整个身体内扩散。它主要影响免疫系统有问题的人，比如接受过移植手术、服用高剂量类固醇或正在接受某些癌症化疗的人。
+
+医生可能会进行多种检查来做出诊断，包括胸部 X 线检查、肺部 CT 扫描以及检查组织是否有真菌的体征。治疗通常使用抗真菌药物。如果你患有 ABPA，你可能还需要服用类固醇。
+
+疾病控制与预防中心（CDC）
+
+MeSH：曲霉病
+相关主题：
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 霉菌 (https://medlineplus.gov/molds.html)
+参见：ABPA；过敏性支气管肺曲霉菌病
+
+参考文献：
+  - 过敏性支气管肺部曲霉病（ABPA）: https://www.aaaai.org/conditions-treatments/related-conditions/allergic-bronchopulmonary-aspergillosis
+  - 曲霉病: https://www.thoracic.org/patients/patient-resources/resources/aspergillosis.pdf
+  - 曲霉病: https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Aspergillosis.aspx
+  - 曲霉病: https://medlineplus.gov/ency/article/001326.htm
+  - 隐球菌病基础知识: https://www.cdc.gov/aspergillosis/about/
+  - 隐球菌试验: https://medlineplus.gov/ency/article/003532.htm
+  - 隐球菌与过敏性支气管肺隐球菌病: https://www.cff.org/managing-cf/aspergillus-and-allergic-bronchopulmonary-aspergillosis
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料库：隐球菌病: https://clinicaltrials.gov/search?cond=%22Aspergillosis%22&aggFilters=status:not%20rec
+  - 临床试验资料库：隐球菌病，过敏性支气管肺隐球菌病: https://clinicaltrials.gov/search?cond=%22Aspergillosis,+Allergic+Bronchopulmonary%22&aggFilters=status:not%20rec
+  - 真菌培养试验: https://medlineplus.gov/lab-tests/fungal-culture-test/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 曲霉病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Aspergillosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肺部曲霉瘤: https://medlineplus.gov/ency/article/000127.htm
+  - 防止发生霉菌病: https://www.cdc.gov/aspergillosis/prevention/
+  - 霉菌病的症状: https://www.cdc.gov/aspergillosis/signs-symptoms/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/aspergillosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

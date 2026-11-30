@@ -1,0 +1,48 @@
+李斯特菌感染
+======
+
+又称：列斯利菌感染
+分类：感染
+概要：列斯利菌感染是由存在于生食和加工食品中的细菌引起。了解症状列表及可帮助降低风险的治疗方法
+
+李斯特菌病是由李斯特菌单核细胞增多症（Listeria monocytogenes）引起的食源性疾病，这种细菌存在于土壤和水中。它可以在多种生食中找到，也可以在加工食品以及未经巴氏杀菌的乳制品中发现。与许多其他微生物不同，李斯特菌即使在冰箱这样的低温环境中也能生长。
+
+症状包括发热和寒战、头痛、胃部不适和呕吐。治疗使用抗生素。
+
+任何人都可能患上这种疾病，但最有可能影响的是怀孕的女性和未出生的婴儿、老年人以及免疫系统较弱的人。为了降低患病风险：
+
+• 尽快食用即食和即食食品
+
+• 避免生牛奶和生牛奶制品
+
+• 加热即食食品和剩菜直到热透
+
+• 洗净新鲜的水果和蔬菜
+
+• 避免食用生肉和冷藏烟熏水产品
+
+疾病控制与预防中心（CDC）
+
+MeSH：列斯利菌感染
+相关主题：
+  - 食源性疾病 (https://medlineplus.gov/foodborneillness.html)
+
+参考文献：
+  - 关于李斯特菌感染: https://www.cdc.gov/listeria/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料库：李斯特菌感染: https://clinicaltrials.gov/search?cond=%22Listeria+Infections%22&aggFilters=status:not%20rec
+  - 食品和药物管理局: https://www.fda.gov/
+  - 李斯特菌（孕妇食品安全）: https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be
+  - 列斯利菌感染（列斯利菌病）: https://mothertobaby.org/fact-sheets/listeriosis-pregnancy/
+  - 李斯特菌感染（给父母的）: https://kidshealth.org/en/parents/listeria.html
+  - 列斯利菌感染: https://medlineplus.gov/ency/article/001380.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 预防李斯特菌感染: https://www.cdc.gov/listeria/prevention/
+  - 李斯特菌感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22Listeriosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 李斯特菌感染的症状: https://www.cdc.gov/listeria/signs-symptoms/
+  - 关于预防李斯特菌感染你需要知道的信息: https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-preventing-listeria-infections
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/listeriainfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

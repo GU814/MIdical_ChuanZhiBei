@@ -1,0 +1,82 @@
+肠梗阻
+===
+
+又称：肠梗阻；肠扭转；痉挛性肠梗阻
+分类：消化系统
+概要：肠道或肠梗阻可能由多种原因引起。了解症状、诊断及检查方法
+
+肠道阻塞是指食物或粪便无法通过肠管。阻塞可以是完全的也可以是部分的。其病因很多，最常见的包括粘连、疝、癌症以及某些药物。
+
+症状包括：
+
+• 严重的腹痛或痉挛
+
+• 呕吐
+
+• 胀气
+
+• 大肠鸣音明显
+
+• 腹部肿胀
+
+• 排气困难
+
+• 便秘
+
+完全的肠道阻塞是一种需要立即处理的医疗紧急情况，通常需要手术治疗。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肠梗阻
+相关主题：
+  - 粘连 (https://medlineplus.gov/adhesions.html)
+  - 结肠疾病 (https://medlineplus.gov/colonicdiseases.html)
+  - 小肠疾病 (https://medlineplus.gov/smallintestinedisorders.html)
+参见：肠梗阻；粪便嵌塞；肠扭转；肠套叠；痉挛性肠梗阻
+
+参考文献：
+  - 腹部CT扫描: https://medlineplus.gov/ency/article/003789.htm
+  - 急性肠系膜缺血: https://www.merckmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/acute-mesenteric-ischemia
+  - 尿淀粉酶: https://medlineplus.gov/ency/article/003607.htm
+  - 下消化道解剖问题: https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract
+  - 治疗相关的小肠梗阻与癌症: https://www.cancer.gov/about-cancer/treatment/side-effects/bowel-obstruction
+  - ClinicalTrials.gov: 肠梗阻: https://clinicaltrials.gov/search?cond=%22Intestinal+Obstruction%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肠扭转: https://clinicaltrials.gov/search?cond=%22Intestinal+Volvulus%22&aggFilters=status:not%20rec
+  - 临床试验数据库：肠套叠: https://clinicaltrials.gov/search?cond=%22Intussusception%22&aggFilters=status:not%20rec
+  - 乙状结肠切除术: https://www.mayoclinic.org/tests-procedures/colectomy/about/pac-20384631?p=1
+  - 结肠造口术 - 系列: https://medlineplus.gov/ency/presentations/100011_1.htm
+  - 计算机断层扫描（CT）小肠成像: https://www.radiologyinfo.org/en/info/CTenterography
+  - 大肠疾病: https://aboutgimotility.org/learn-about-gi-motility/disorders-of-the-large-intestine/
+  - 小肠疾病: https://aboutgimotility.org/learn-about-gi-motility/disorders-of-the-small-intestine/
+  - 肝水疱症合并幽门闭锁：梅林达lus遗传学: https://medlineplus.gov/genetics/condition/epidermolysis-bullosa-with-pyloric-atresia
+  - Feingold 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/feingold-syndrome
+  - 赫什普龙病: https://medlineplus.gov/ency/article/001140.htm
+  - 赫什普龙病: https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease
+  - 赫什普龙病: https://kidshealth.org/en/parents/hirschsprung.html
+  - 腹胀: https://www.merckmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/ileus
+  - 肠系膜缺血: https://www.mayoclinic.org/diseases-conditions/intestinal-ischemia/symptoms-causes/syc-20373946?p=1
+  - 小肠旋转不良: https://kidshealth.org/en/parents/malrotation.html
+  - 肠梗阻: https://www.merckmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction
+  - 儿科肠梗阻系列: https://medlineplus.gov/ency/presentations/100165_1.htm
+  - 肠梗阻和肠麻痹: https://medlineplus.gov/ency/article/000260.htm
+  - 肠梗阻修复: https://medlineplus.gov/ency/article/002927.htm
+  - 肠梗阻修复系列: https://medlineplus.gov/ency/presentations/100116_1.htm
+  - 肠或肠道梗阻出院须知: https://medlineplus.gov/ency/patientinstructions/000150.htm
+  - 肠道假性梗阻: https://medlineplus.gov/ency/article/000253.htm
+  - 肠道假性梗阻: https://www.niddk.nih.gov/health-information/digestive-diseases/intestinal-pseudo-obstruction
+  - 肠套叠: https://kidshealth.org/en/parents/intussusception.html
+  - 嵌套症（儿童）: https://medlineplus.gov/ency/article/000958.htm
+  - 大肠切除术后出院指导: https://medlineplus.gov/ency/patientinstructions/000151.htm
+  - 肠道造口术手术: https://www.niddk.nih.gov/health-information/digestive-diseases/ostomy-surgery-bowel
+  - 肠梗阻: https://pubmed.ncbi.nlm.nih.gov/?term=%22Intestinal+Obstruction%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 消化道放射性检查: https://gi.org/topics/gi-radiographic-tests/
+  - 小肠切除术: https://medlineplus.gov/ency/article/002943.htm
+  - 小肠切除术后出院须知: https://medlineplus.gov/ency/patientinstructions/000152.htm
+  - 小肠切除术系列: https://medlineplus.gov/ency/presentations/100039_1.htm
+  - 全结肠切除或全结直肠切除 - 出院指导: https://medlineplus.gov/ency/patientinstructions/000153.htm
+  - 儿童肠扭转: https://medlineplus.gov/ency/article/000985.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/intestinalobstruction.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

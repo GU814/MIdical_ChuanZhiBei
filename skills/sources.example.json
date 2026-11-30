@@ -1,0 +1,22 @@
+{
+  "comment": "复制为 sources.json 后按需修改；默认设计不读取本文件，需配置 SKILL_SOURCES_JSON 或由 CLI 显式指定。",
+  "sources": [
+    {
+      "kind": "local",
+      "name": "manual-drop",
+      "path": "skills/incoming"
+    },
+    {
+      "kind": "http",
+      "name": "partner-skills",
+      "url": "https://example.com/skills/index.json",
+      "index_format": "[{\"id\":\"weather.partner\",\"version\":\"1.0.0\",\"url\":\"https://example.com/skills/weather.partner.skill\",\"sha256\":\"...\"}]"
+    },
+    {
+      "kind": "git",
+      "name": "community",
+      "repo": "https://example.com/skill-library.git",
+      "path": "manifests"
+    }
+  ]
+}

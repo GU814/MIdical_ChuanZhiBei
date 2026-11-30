@@ -1,0 +1,116 @@
+抗生素
+===
+
+分类：感染；药物治疗
+概要：正确使用抗生素可以挽救生命，对抗细菌感染。了解如何使用抗生素以及何时不应使用抗生素
+
+抗生素是什么？
+
+抗生素是用于治疗人和动物细菌感染的药物。它们通过杀死细菌或阻止细菌生长和繁殖来发挥作用。
+
+抗生素可以通过不同的方式服用：
+
+• 口服（经口）。这可能是药片、胶囊或液体。
+
+• 局部使用。这可能是一种您涂抹在皮肤上的乳膏、喷雾或软膏，也可能是一种眼膏、眼药水或耳药水。
+
+• 通过注射或静脉滴注（IV）。这通常用于更严重的感染。
+
+抗生素能治疗什么？
+
+抗生素只能治疗某些细菌感染，例如链球菌咽喉炎、泌尿道感染和大肠杆菌感染。
+
+并非所有细菌感染都需要使用抗生素。例如，许多鼻窦炎或某些耳部感染可能不需要抗生素。不必要地服用抗生素对您没有帮助，还可能产生副作用。当您生病时，医护人员会决定最适合您的治疗方法。不要要求医护人员给您开抗生素。
+
+抗生素能治疗病毒性感染吗？
+
+抗生素对病毒性感染无效。例如，您不应因以下情况服用抗生素：
+
+• 普通感冒和流鼻涕，即使鼻涕浓稠、黄色或绿色
+
+• 大多数咽喉痛（除了链球菌咽喉炎）
+
+• 流感
+
+• 大多数支气管炎病例
+
+抗生素的副作用有哪些？
+
+抗生素的副作用范围从轻微到非常严重。常见的副作用包括：
+
+• 皮疹
+
+• 恶心
+
+• 腹泻
+
+• 念珠菌感染
+
+更严重的副作用可能包括：
+
+• 艰难梭菌感染，会导致腹泻，严重时可导致结肠损伤甚至死亡
+
+• 严重的、危及生命的过敏反应
+• 抗生素耐药性感染
+
+如果您在服用抗生素期间出现任何副作用，请联系您的医护人员。
+
+为什么只有在需要时才使用抗生素很重要？
+
+您只应在需要时服用抗生素，因为这可以减少副作用，并有助于防止抗生素耐药性感染。抗生素耐药性是指细菌发生变化并能够抵抗抗生素的作用。这意味着细菌继续生长。
+
+我该如何正确使用抗生素？
+
+当你服用抗生素时，重要的是要负责任地使用：
+
+• 一定要仔细遵循医嘱。即使感觉好转也要完成全部药物。如果过早停药，一些细菌可能会存活并再次感染你。
+
+• 不要留着抗生素以后再用。
+
+• 不要与他人分享你的抗生素。
+
+• 不要服用别人开的抗生素处方。这可能会延误你最佳的治疗时机，使你病情加重，或者引起副作用。
+
+疾病控制与预防中心（CDC）
+
+MeSH：抗生素
+相关主题：
+  - 抗生素耐药性 (https://medlineplus.gov/antibioticresistance.html)
+  - 细菌感染 (https://medlineplus.gov/bacterialinfections.html)
+  - 药物 (https://medlineplus.gov/medicines.html)
+
+参考文献：
+  - 抗生素耐药性 - MedlinePlus 健康主题: https://medlineplus.gov/antibioticresistance.html
+  - 抗生素使用与抗菌素耐药性事实: https://www.cdc.gov/antibiotic-use/data-research/facts-stats/
+  - 抗生素相关性腹泻: https://www.mayoclinic.org/diseases-conditions/antibiotic-associated-diarrhea/symptoms-causes/syc-20352231?p=1
+  - 抗生素（给家长）: https://kidshealth.org/en/parents/antibiotics.html
+  - 抗生素不总是答案: https://www.cdc.gov/antibiotic-use/media/pdfs/Arent-Always-The-Answer-FS-508.pdf
+  - 抗生素 vs. 细菌：对抗耐药性: https://medlineplus.gov/medlineplus-videos/antibiotics-vs-bacteria-fighting-the-resistance/
+  - 巴基特拉因过量: https://medlineplus.gov/ency/article/002563.htm
+  - 巴基特拉因锌过量: https://medlineplus.gov/ency/article/002569.htm
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 胸部感冒（急性支气管炎）基础知识: https://www.cdc.gov/acute-bronchitis/about/
+  - 临床试验.gov：抗菌剂: https://clinicaltrials.gov/search?intr=%22Anti-Bacterial+Agents%22&aggFilters=status:not%20rec
+  - 抗生素滥用的危险（给家长）: https://kidshealth.org/en/parents/antibiotic-overuse.html
+  - 中耳炎基础知识: https://www.cdc.gov/ear-infection/about/
+  - 食品和药物管理局: https://www.fda.gov/
+  - 抗生素术语表: https://apua.org/glossary
+  - 健康习惯：抗生素的使用与不使用: https://www.cdc.gov/antibiotic-use/about/index.html
+  - 知道何时以及如何使用抗生素，何时可以不使用: https://www.fda.gov/consumers/consumer-updates/know-when-and-how-use-antibiotics-and-when-skip-them
+  - 普通感冒的管理: https://www.cdc.gov/common-cold/treatment/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 青霉素过敏: https://www.mayoclinic.org/diseases-conditions/penicillin-allergy/symptoms-causes/syc-20376222?p=1
+  - 青霉素过敏（供家长阅读）: https://kidshealth.org/en/parents/penicillin-allergy.html
+  - 预防和治疗皮肤感染: https://www.cdc.gov/antibiotic-use/media/pdfs/Skin-Infection-FS-508.pdf
+  - 腺癌: https://medlineplus.gov/ency/article/000259.htm
+  - 抗生素: https://pubmed.ncbi.nlm.nih.gov/?term=%22Anti-Bacterial+Agents%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 敏感性分析: https://medlineplus.gov/ency/article/003741.htm
+  - 鼻窦炎基础知识: https://www.cdc.gov/sinus-infection/about/
+  - 治疗药物监测: https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/
+  - 尿路感染基础知识: https://www.cdc.gov/uti/about/
+  - 疫苗与抗生素：安全组合吗？: https://kidshealth.org/en/parents/vaccines-and-antibiotics.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/antibiotics.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,54 @@
+盆腔疼痛
+====
+
+分类：女性；症状；性健康问题；女性生殖系统
+概要：盆腔疼痛是指肚脐以下区域的疼痛。它可能影响男女，并且可能是急性或慢性。了解其原因和治疗方法
+
+盆腔疼痛主要发生在下腹部。疼痛可能是持续性的，也可能会间歇出现。它可能表现为特定部位的锐痛或刺痛，也可能表现为扩散的钝痛。如果疼痛严重，可能会干扰你的日常活动。
+
+如果是女性，你可能会在月经期间感到疼痛，性生活时也可能感到疼痛。盆腔疼痛可能是子宫、卵巢、输卵管、宫颈或阴道等盆腔器官出现问题的体征。如果是男性，可能的原因是前列腺问题。无论是男性还是女性，盆腔疼痛也可能是感染、泌尿系统、下消化道、直肠、肌肉或骨骼问题的症状。有些女性可能会同时存在多种导致盆腔疼痛的原因。
+
+你可能需要进行实验室检查、影像学检查或其他医学检查以找出疼痛的原因。治疗方案将取决于疼痛的原因、疼痛的程度以及发作的频率。
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：盆腔疼痛
+相关主题：
+  - 腹痛 (https://medlineplus.gov/abdominalpain.html)
+  - 痛经 (https://medlineplus.gov/periodpain.html)
+  - 女性性功能问题 (https://medlineplus.gov/sexualproblemsinwomen.html)
+参见：阴部神经痛
+
+参考文献：
+  - 慢性盆腔疼痛: https://www.acog.org/womens-health/faqs/chronic-pelvic-pain
+  - ClinicalTrials.gov：盆腔痛: https://clinicaltrials.gov/search?cond=%22Pelvic+Pain%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：会阴神经痛: https://clinicaltrials.gov/search?cond=%22Pudendal+Neuralgia%22&aggFilters=status:not%20rec
+  - 诊断性腹腔镜检查: https://medlineplus.gov/ency/article/003918.htm
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 如何诊断盆腔疼痛？: https://www.nichd.nih.gov/health/topics/pelvicpain/conditioninfo/diagnosed
+  - 如何治疗盆腔疼痛？: https://www.nichd.nih.gov/health/topics/pelvicpain/conditioninfo/treatments
+  - 腹腔镜手术: https://medlineplus.gov/lab-tests/laparoscopy/
+  - 排卵痛: https://medlineplus.gov/ency/article/001503.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 其他关于盆腔疼痛的常见问题: https://www.nichd.nih.gov/health/topics/pelvicpain/more_information/other-faqs
+  - 盆腔CT扫描: https://medlineplus.gov/ency/article/007362.htm
+  - 妇科检查: https://www.mayoclinic.org/tests-procedures/pelvic-exam/about/pac-20385135?p=1
+  - 髂骨骨折: https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/pelvic-fractures
+  - 盆腔腹腔镜检查: https://medlineplus.gov/ency/article/002916.htm
+  - 盆腔腹腔镜检查系列: https://medlineplus.gov/ency/presentations/100131_1.htm
+  - 盆腔疼痛: https://www.nichd.nih.gov/health/topics/pelvicpain
+  - 女性盆腔疼痛: https://www.merckmanuals.com/home/women-s-health-issues/symptoms-of-gynecologic-disorders/pelvic-pain-in-women
+  - 腹部超声检查 - 盆腔: https://medlineplus.gov/ency/article/007667.htm
+  - 盆腔静脉疾病: https://www.sirweb.org/for-patients/conditions-and-treatments/pelvic-venous-disorders/
+  - 盆腔超声检查: https://www.radiologyinfo.org/en/info/pelvus
+  - 前列腺炎: https://www.mayoclinic.org/diseases-conditions/prostatitis/symptoms-causes/syc-20355766?p=1
+  - 盆腔疼痛: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pelvic+Pain%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 阴部神经痛: https://rarediseases.info.nih.gov/diseases/10713/pudendal-neuralgia/
+  - 阴道超声检查: https://medlineplus.gov/ency/article/003779.htm
+  - 盆腔超声检查: https://kidshealth.org/en/parents/ultrasound-pelvis.html
+  - 盆腔疼痛的症状是什么？: https://www.nichd.nih.gov/health/topics/pelvicpain/conditioninfo/symptoms
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pelvicpain.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

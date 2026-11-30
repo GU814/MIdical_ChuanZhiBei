@@ -1,0 +1,64 @@
+烧伤
+===
+
+分类：皮肤、毛发与指甲；损伤与创伤
+概要：烧伤是由热、化学物质、电、阳光或辐射造成的身体组织损伤。了解不同类型的烧伤及治疗方法
+
+烧伤是由热力、化学物质、电流、阳光或辐射引起的皮肤组织损伤。从热水和蒸汽烫伤、建筑物火灾以及易燃液体和气体造成的烧伤是最常见的烧伤原因。另一种是吸入性损伤，由吸入烟雾引起。
+
+烧伤有三种类型：
+
+• 一度烧伤仅损伤皮肤的最外层
+
+• 二度烧伤损伤皮肤的最外层及其下方的层
+
+• 三度烧伤损伤或破坏皮肤的最深层及其下方的组织
+
+烧伤可能导致肿胀、水泡、疤痕，严重情况下还会导致休克甚至死亡。烧伤还可能引发感染，因为它们会损害皮肤的保护屏障。烧伤的治疗取决于烧伤的原因、深度以及烧伤覆盖的身体面积。抗生素软膏可以预防或治疗感染。对于更严重的烧伤，可能需要清洁伤口、更换皮肤，并确保患者有足够的液体和营养。
+
+NIH：美国国家综合医学科学研究所
+
+MeSH：烧伤
+相关主题：
+  - 电击伤 (https://medlineplus.gov/electricalinjuries.html)
+  - 防火安全 (https://medlineplus.gov/firesafety.html)
+  - 吸入性损伤 (https://medlineplus.gov/inhalationinjuries.html)
+  - 山火 (https://medlineplus.gov/wildfires.html)
+
+参考文献：
+  - 仙人掌科植物芦荟: https://www.nccih.nih.gov/health/aloe-vera
+  - 美国急诊医师学院: https://www.acep.org/
+  - 避免微波炉过热水造成的伤害: https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens#Avoiding_Injuries
+  - 水泡：急救处理: https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691?p=1
+  - 烧伤和烫伤预防: https://www.usfa.fema.gov/downloads/pdf/publications/burn_and_scald_prevention_flyer.pdf
+  - 烧伤评估: https://medlineplus.gov/lab-tests/burn-evaluation/
+  - 美国烧伤发生率及治疗: https://www.ameriburn.org/prevention/burn-incidence-and-treatment-in-the-united-states
+  - 特殊需要儿童家庭的烧伤预防: https://www.safekids.org/video/burn-prevention-families-children-special-needs
+  - 游乐场烧伤安全意识：游乐设施引起的热烧伤: https://www.cpsc.gov/s3fs-public/3200.pdf
+  - 家庭烧伤治疗与预防提示: https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Treating-and-Preventing-Burns.aspx
+  - 烧伤: https://medlineplus.gov/ency/article/000030.htm
+  - 烧伤: https://www.emergencyphysicians.org/article/know-when-to-go/burns
+  - 烧伤（给父母）: https://kidshealth.org/en/parents/burns.html
+  - 化学烧伤或反应: https://medlineplus.gov/ency/article/000059.htm
+  - 化学烧伤：急救: https://www.mayoclinic.org/first-aid/first-aid-chemical-burns/basics/art-20056667?p=1
+  - ClinicalTrials.gov: 烧伤: https://clinicaltrials.gov/search?cond=%22Burns%22&aggFilters=status:not%20rec
+  - 2023年儿童火灾和烧伤伤害: https://www.mayoclinic.org/first-aid/first-aid-electrical-burns/basics/art-20056687?p=1
+  - 烟花安全: https://www.safekids.org/sites/default/files/documents/fast_facts_-_2025-_fire_and_burn_final_update.pdf
+  - 烧伤急救: https://www.nfpa.org/-/media/project/storefront/catalog/files/safety-tip-sheets/fireworkssafetytips.pdf
+  - 如何帮助严重烧伤患者: https://kidshealth.org/en/parents/burns-sheet.html
+  - 一氧化碳中毒 - 系列第一部分: https://www.phoenix-society.org/resources/how-to-help-a-person-with-a-serious-burn-injury
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 高压氧治疗: https://www.mayoclinic.org/tests-procedures/hyperbaric-oxygen-therapy/about/pac-20394380?p=1
+  - 轻度烧伤 - 急救 - 系列: https://medlineplus.gov/ency/presentations/100213_1.htm
+  - 轻度烧伤 - 术后护理: https://medlineplus.gov/ency/patientinstructions/000662.htm
+  - 烧伤: https://pubmed.ncbi.nlm.nih.gov/?term=%22Burns%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 烫伤: https://burninstitute.org/wp-content/uploads/2013/03/ScaldBurns-factsheet.pdf
+  - 皮肤移植: https://medlineplus.gov/ency/article/002982.htm
+  - 皮肤移植 - 系列: https://medlineplus.gov/ency/presentations/100100_1.htm
+  - 我的急救包里需要什么？: https://familydoctor.org/what-do-i-need-in-my-first-aid-kit/
+  - 温暖出错时如何预防和治疗烧伤: https://magazine.medlineplus.gov/article/burns-how-to-treat-and-prevent
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/burns.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

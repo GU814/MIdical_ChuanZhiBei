@@ -1,0 +1,54 @@
+淀粉样变
+====
+
+分类：代谢问题
+概要：艾滋样变是一种罕见的疾病，可以影响身体的不同器官。了解艾滋样变的治疗方法和症状
+
+淀粉样变性是指异常蛋白质称为淀粉样蛋白在体内积累并形成沉积物。这些沉积物可能在肾脏和心脏等器官中积聚，导致器官变得僵硬且无法正常工作。
+
+淀粉样变性主要有三种类型：
+
+• 原发性 - 无明确病因
+
+• 继发性 - 由其他疾病引起，包括某些类型的癌症
+
+• 家族性 - 通过基因遗传
+
+症状因受累器官不同而异。治疗取决于你所患的淀粉样变性类型。目标是缓解症状并限制蛋白质的产生。如果是由其他疾病引起的，则需要治疗该基础疾病。
+
+MeSH：淀粉样变
+相关主题：
+  - 代谢障碍 (https://medlineplus.gov/metabolicdisorders.html)
+
+参考文献：
+  - 腹壁脂肪垫活检: https://medlineplus.gov/ency/article/003841.htm
+  - AL淀粉样变与越江烟雾弹: https://www.publichealth.va.gov/exposures/agentorange/conditions/al_amyloidosis.asp
+  - 淀粉样变: https://www.mayoclinic.org/diseases-conditions/amyloidosis/symptoms-causes/syc-20353178?p=1
+  - 淀粉样变: https://www.merckmanuals.com/home/blood-disorders/amyloidosis/amyloidosis
+  - 淀粉样变与肾病: https://www.niddk.nih.gov/health-information/kidney-disease/amyloidosis
+  - 淀粉样变基金会: https://www.amyloidosis.org
+  - 淀粉样变的诊断与治疗: https://www.mayoclinic.org/diseases-conditions/amyloidosis/diagnosis-treatment/drc-20353183?p=1
+  - 骨髓检查: https://medlineplus.gov/lab-tests/bone-marrow-tests/
+  - 心脏淀粉样变: https://medlineplus.gov/ency/article/000193.htm
+  - 心脏淀粉样变：更好的检测和新疗法: https://www.health.harvard.edu/heart-health/cardiac-amyloidosis-better-detection-and-new-treatments
+  - 腕管活检: https://medlineplus.gov/ency/article/003925.htm
+  - 脑血管淀粉样变: https://medlineplus.gov/ency/article/000719.htm
+  - 临床试验网：淀粉样变: https://clinicaltrials.gov/search?cond=%22Amyloidosis%22&aggFilters=status:not%20rec
+  - 淀粉样变的诊断: https://www.merckmanuals.com/home/blood-disorders/amyloidosis/amyloidosis#Diagnosis_v28335685
+  - 游离轻链: https://medlineplus.gov/lab-tests/free-light-chains/
+  - 多发性骨髓瘤及其他浆细胞肿瘤的一般信息: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq#_3
+  - 遗传性淀粉样变: https://medlineplus.gov/ency/article/000368.htm
+  - 遗传性脑血管淀粉样变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/hereditary-cerebral-amyloid-angiopathy
+  - Ⅱ型网状角膜营养不良：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/lattice-corneal-dystrophy-type-ii
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 原发性淀粉样变: https://medlineplus.gov/ency/article/000533.htm
+  - 局限性皮肤原发性淀粉样变：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/primary-localized-cutaneous-amyloidosis
+  - 淀粉样变: https://pubmed.ncbi.nlm.nih.gov/?term=%22Amyloidosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 次发系统淀粉样变: https://medlineplus.gov/ency/article/000585.htm
+  - 淀粉样变：理解淀粉样变的指南: https://www.asnc.org/wp-content/uploads/2024/07/Think-Amyloid-Patient-Pocket-Guide.pdf
+  - 前列环素淀粉样变性：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/transthyretin-amyloidosis
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/amyloidosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

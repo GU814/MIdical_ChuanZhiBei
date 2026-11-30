@@ -1,0 +1,134 @@
+评估健康信息
+======
+
+分类：健康与生活方式；个人健康问题
+概要：如何知道你读到的健康信息是否可信？评估健康信息可以帮助你知道信息来源是否可靠。了解更多
+
+为什么我需要评估健康信息？
+
+健康信息很容易找到。但要找到可靠的信息则需要一些努力。你从报纸、杂志、书籍、电视、互联网和社交媒体获取的一些健康信息是最新且可信的，但也有些不是。因此，自己评估健康信息是很重要的。
+
+但如何区分好坏呢？有两个关键步骤：
+
+• 在相信你读到或听到的内容之前提出问题。
+
+• 在依赖这些信息之前与医护人员讨论。你可能找到了好的信息，但你的医护人员能告诉你这是否适合你。
+
+我如何评估互联网上的健康信息？
+
+问几个问题可以帮助你判断网站是否可靠。通常，你可以在“关于我们”页面找到大部分答案。如果找不到关于谁在运营该网站的信息，那么这个网站可能不可信，其健康信息也可能不可靠。你可以问以下几个问题：
+
+• 谁在运营这个网站？你能相信他们提供的是平衡且准确的信息吗？可靠的网站提供了与所有者联系的方式，以便提出问题或反馈。
+
+一般来说，你会在以下网站上找到好的健康信息：
+
+• 国家政府部门。
+
+• 医学院校。
+
+• 大型专业或非营利组织。例如，美国心脏病学院（一个专业组织）和美国心脏协会（一个非营利组织）都是心脑血管健康信息的可靠来源。
+
+这个网站的目的是什么？它是为了：
+
+• 向公众提供信息？
+
+• 销售产品或服务？
+
+• 传播个人或团体的观点？
+
+可靠的网站只有一个目标：为你提供好的信息。
+
+• 谁为这个网站付费？
+
+• 如果网站是由广告资助的，这些广告应该明确标注为广告。要警惕那些设计得看起来像是中立健康信息的广告。
+
+• 如果企业为网站付费，那么提供的健康信息可能会偏向该企业和其产品。
+
+• 这些健康信息的质量高吗？好的健康信息不会推崇一种治疗方法而贬低另一种。它会基于研究给你提供平衡的事实。因此，要警惕戏剧性的文字、治愈的承诺以及听起来过于美好的说法，这些可能是医疗欺诈的迹象。要评估网站信息质量，可以问：
+
+• 信息是如何被选择和审核以确保其准确性的？
+
+查看“关于我们”页面，看看该网站是否有：
+
+• 医学专家组成的编辑委员会
+
+• 内容审核流程
+
+• 内容选择政策
+
+• 作者资质信息，这些信息可能列在文章底部
+
+• 信息来自哪里？内容页面应包含链接或参考文献以指向信息来源。
+
+• 信息是否及时更新？内容页面应包括信息撰写、审核或更新的时间日期。
+
+• 网站如何使用你的个人信息？查找隐私政策部分，了解你的个人信息将如何被使用。除非你愿意承担任何风险，否则不要分享个人信息。
+
+当你发现一个看似值得信赖的网站时，不要就此止步。看看其他可靠网站是否有类似健康信息。
+
+我在社交媒体上如何评估健康信息？
+
+一条社交媒体帖子可能来自你认识的人，但这并不保证信息质量高。你可以用评估网站的方法来评估社交媒体上的信息，问信息来源、存在目的以及是否有资金支持。
+
+如果你不确定自己在社交媒体上看到的信息是否可靠，不要与他人分享。
+
+我在新闻中如何评估健康故事？
+
+一些关于医学研究的新闻报道可能没有提供你需要的所有事实。可以问：
+
+• 这个故事说明研究涉及人还是动物了吗？
+
+• 如果是人，研究中有多少人参与？他们是谁？
+
+• 研究持续了多久？
+
+• 这是什么类型的研究所？
+
+• 谁资助了这项研究？
+
+如果你了解一些理解医学研究的小技巧，就能判断一则新闻故事是否适用于你的健康。然后你可以与医护人员讨论这些信息。
+
+我如何评估书籍中的健康信息？
+
+要评估书籍中的健康信息，可以问：
+
+• 这本书有多旧？
+
+• 作者是否是该领域的专家？
+
+• 这本书提供了不同的观点还是仅仅作者的观点？
+
+• 这本书是否经过其他专家的审阅？
+
+• 这本书列出了内容的来源吗？
+
+评估完健康信息后，在使用这些信息做可能影响你健康的决定之前，与医护人员讨论。
+
+NIH：美国国家医学图书馆
+
+MeSH：互联网/标准
+相关主题：
+  - 医学研究的理解 (https://medlineplus.gov/understandingmedicalresearch.html)
+参见：寻找可信赖的健康信息 I；寻找可信赖的信息；识别健康 misinformation
+
+参考文献：
+  - 社区工具包：应对健康 misinformation: https://www.hhs.gov/sites/default/files/health-misinformation-toolkit-english.pdf
+  - 新闻中的饮食信息 —— 你该相信谁？: https://www.hsph.harvard.edu/nutritionsource/media/
+  - 从国家医学图书馆获取可靠网络医疗信息教程: https://medlineplus.gov/webeval/webeval.html
+  - 在互联网上寻找癌症信息: https://www.cancer.org/cancer/understanding-cancer/cancer-information-on-the-internet.html
+  - 健康素养：MedlinePlus 健康主题: https://medlineplus.gov/healthliteracy.html
+  - 健康 misinformation 检查清单: https://www.hhs.gov/sites/default/files/health-misinformation-checklist-english.pdf
+  - 如何找到值得信赖的癌症资源: https://www.cancer.gov/about-cancer/managing-care/using-trusted-resources
+  - 如何在网上找到可靠的健康信息: https://www.nia.nih.gov/health/healthy-aging/how-find-reliable-health-information-online
+  - 如何识别健康欺诈: https://www.fda.gov/drugs/emergency-preparedness-drugs/how-spot-health-fraud
+  - 了解科学：寻找和评估在线资源: https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources
+  - 了解科学：健康新闻报道的事实: https://www.nccih.nih.gov/health/know-science/facts-health-news-stories/complementary-health-approaches-in-the-news
+  - 美国国家医学图书馆: https://www.nlm.nih.gov/
+  - 网络健康信息 —— 你能相信什么？: https://medlineplus.gov/ency/patientinstructions/000869.htm
+  - 评估健康信息: https://pubmed.ncbi.nlm.nih.gov/?term=%22Internet%2Fstandards%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 和社区谈谈健康 misinformation: https://www.hhs.gov/sites/default/files/talk-to-your-community-about-health-misinformation-english.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/evaluatinghealthinformation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

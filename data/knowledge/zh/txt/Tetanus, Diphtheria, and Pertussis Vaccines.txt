@@ -1,0 +1,56 @@
+破伤风、白喉和百日咳疫苗
+============
+
+又称：DTaP；DTaP/Tdap/Td；Td；Td加强免疫；Tdap；破伤风加强免疫
+分类：免疫系统
+概要：破伤风、白喉和百日咳疫苗有助于预防三种严重的细菌感染。了解不同类型的疫苗及何时需要接种
+
+破伤风、白喉和百日咳（百日咳）是严重的细菌性感染：
+
+• 破伤风是一种不常见的疾病，需要立即在医院接受治疗。它会导致肌肉疼痛性紧缩，通常全身都会受到影响。它可能导致“锁颌”。
+
+• 白喉通常影响鼻腔和咽喉。但它也可能影响皮肤和其他身体部位。
+
+• 百日咳会引起无法控制的咳嗽发作。它可能开始像感冒一样，但与感冒不同，咳嗽可能会持续数周或数月。
+
+疫苗可以保护你免受这些疾病的侵害。在美国，有三种联合疫苗：
+
+• 白喉、破伤风和百日咳（DTaP）疫苗预防这三种疾病。它适用于7岁以下的婴儿和儿童。有几种不同的DTaP疫苗。其中一些还能够预防其他疾病。
+
+• 白喉、破伤风和百日咳（Tdap）疫苗也预防这三种疾病。它适用于青少年和成人。
+
+• 破伤风和白喉（Td）疫苗预防这两种疾病。它适用于青少年和成人。通常每10年接种一次作为加强剂。如果你有严重的或肮脏的伤口或烧伤，你可能在5年后也需要接种。
+
+有些人不应该接种这些疫苗，包括之前对注射有过严重反应的人。如果你有癫痫发作、神经系统问题或吉兰-巴雷综合征，请先咨询你的医护人员。
+
+患有轻微疾病如感冒的人可以接种疫苗。但病情较重的人可能需要等到感觉好转后再接种某些疫苗。
+
+疾病控制与预防中心（CDC）
+
+MeSH：白喉-破伤风-无细胞百日咳疫苗；白喉-破伤风疫苗；白喉-破伤风-百日咳疫苗
+相关主题：
+  - 儿童疫苗 (https://medlineplus.gov/childhoodvaccines.html)
+  - 白喉 (https://medlineplus.gov/diphtheria.html)
+  - 破伤风 (https://medlineplus.gov/tetanus.html)
+  - 疫苗 (https://medlineplus.gov/vaccines.html)
+  - 百日咳 (https://medlineplus.gov/whoopingcough.html)
+
+参考文献：
+  - 专家答疑：百日咳: https://www.immunize.org/ask-experts/topic/pertussis/
+  - ClinicalTrials.gov：白喉-破伤风-无细胞百日咳疫苗: https://clinicaltrials.gov/search?cond=%22Diphtheria-Tetanus-acellular+Pertussis+Vaccines%22&aggFilters=status:not%20rec
+  - 疫苗短缺和延迟现状: https://www.cdc.gov/vaccines/hcp/vaccines-us/shortages-delays.html
+  - 白喉疫苗接种: https://www.cdc.gov/diphtheria/vaccines/
+  - 百日咳-破伤风-白喉疫苗：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/dtap.pdf
+  - 破伤风、白喉和百日咳疫苗: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diphtheria-Tetanus+Vaccine%22%5Bmajr%3Anoexp%5D+OR+%22Diphtheria-Tetanus-Pertussis+Vaccine%22%5Bmajr%3Anoexp%5D+OR+%22Diphtheria-Tetanus-acellular+Pertussis+Vaccines%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 破伤风-白喉疫苗：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/td.pdf
+  - 百日咳-破伤风-白喉疫苗：你需要了解的事项: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/tdap.pdf
+  - 适用于中学生的百日咳-破伤风-白喉疫苗要求: https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/tdap-school-2024/
+  - 破伤风疫苗接种: https://www.cdc.gov/tetanus/vaccines/
+  - 白喉、破伤风和百日咳（Tdap）疫苗与妊娠: https://mothertobaby.org/fact-sheets/tetanus-diphtheria-pertussis-tdap-vaccine-pregnancy/
+  - 疫苗不良事件报告系统（VAERS）: https://vaers.hhs.gov/
+  - 喘息咳嗽疫苗接种: https://www.cdc.gov/pertussis/vaccines/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,74 @@
+骨癌
+===
+
+分类：癌症；骨骼、关节与肌肉
+概要：骨癌有三种类型：骨肉瘤、软骨肉瘤和尤因肉瘤。了解骨癌的诊断和治疗方法
+
+骨中的癌症较为罕见，而从身体其他部位转移到骨的癌症则更为常见。
+
+骨癌主要有三种类型：
+
+• 骨肉瘤 - 最常发生在10至19岁之间。它多发于膝关节和上臂。
+
+• 软骨肉瘤 - 发生于软骨，通常在40岁以上的人群中出现。
+
+• 伊文森肉瘤 - 最常发生在19岁以下的儿童和青少年中。男孩比女孩更常见。
+
+骨癌最常见的症状是疼痛。其他症状则因癌症的位置和大小而异。手术通常是骨癌的主要治疗方法。其他治疗可能包括截肢、化疗和放射治疗。由于骨癌在治疗后有可能复发，定期复查非常重要。
+
+NIH：美国国家癌症研究所
+
+MeSH：骨肿瘤
+相关主题：
+  - 骨疾病 (https://medlineplus.gov/bonediseases.html)
+参见：埃文氏肉瘤；骨肉瘤；艾文氏肉瘤
+
+参考文献：
+  - 骨癌治疗后: https://www.cancer.org/cancer/types/bone-cancer/after-treatment.html
+  - 化疗后的出院指导: https://medlineplus.gov/ency/patientinstructions/000012.htm
+  - 美国癌症协会: https://www.cancer.org/
+  - 骨与关节癌: https://seer.cancer.gov/statfacts/html/bones.html
+  - 骨活检: https://www.radiologyinfo.org/en/info/bonebiopsy
+  - 骨癌: https://www.cancer.org/cancer/types/bone-cancer.html
+  - 骨癌病因、风险因素及预防: https://www.cancer.org/cancer/types/bone-cancer/causes-risks-prevention.html
+  - 骨癌分期: https://www.cancer.org/cancer/types/bone-cancer/detection-diagnosis-staging/staging.html
+  - 骨病变活检: https://medlineplus.gov/ency/article/003923.htm
+  - 骨转移: https://www.mayoclinic.org/diseases-conditions/bone-metastasis/symptoms-causes/syc-20370191?p=1
+  - 骨扫描: https://www.mayoclinic.org/tests-procedures/bone-scan/about/pac-20393136?p=1
+  - 骨扫描: https://medlineplus.gov/ency/article/003833.htm
+  - 骨肿瘤: https://medlineplus.gov/ency/article/001230.htm
+  - 骨肿瘤: https://www.orthoinfo.org/diseases--conditions/bone-tumor/
+  - 骨X线摄影: https://medlineplus.gov/ency/article/003808.htm
+  - 儿童骨瘤: https://www.cancer.gov/types/bone/patient/child-chordoma-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - 骨瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/chordoma/
+  - 临床试验.gov：骨恶性肿瘤: https://clinicaltrials.gov/search?cond=%22Bone+Neoplasms%22&aggFilters=status:not%20rec
+  - 临床试验.gov：骨肉瘤: https://clinicaltrials.gov/search?cond=%22Osteosarcoma%22&aggFilters=status:not%20rec
+  - 临床试验.gov：尤因肉瘤肉瘤: https://clinicaltrials.gov/search?cond=%22Sarcoma,+Ewing's%22&aggFilters=status:not%20rec
+  - 获得批准用于治疗骨癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/bone
+  - 尤因肉瘤: https://medlineplus.gov/ency/article/001302.htm
+  - 尤因肉瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/ewing-sarcoma/
+  - 尤因肉瘤一般信息: https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq#_1
+  - 骨肉瘤和未分化多形性骨肉瘤（UPS）的一般信息: https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq#_1
+  - 关节X线摄影: https://medlineplus.gov/ency/article/003810.htm
+  - 骨癌统计数据: https://www.cancer.org/cancer/types/bone-cancer/key-statistics.html
+  - 李-弗拉门尼综合征：梅林Plus遗传学: https://medlineplus.gov/genetics/condition/li-fraumeni-syndrome/
+  - 骨转移性疾病: https://www.orthoinfo.org/diseases--conditions/metastatic-bone-disease/
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 骨肉瘤: https://kidshealth.org/en/parents/cancer-osteosarcoma.html
+  - 骨肉瘤: https://medlineplus.gov/ency/article/001650.htm
+  - 原发性骨癌: https://www.cancer.gov/types/bone/bone-fact-sheet
+  - 骨癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Bone+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 骨癌的症状和体征: https://www.cancer.org/cancer/types/bone-cancer/detection-diagnosis-staging/signs-symptoms.html
+  - 艾文氏肉瘤的分期: https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq#_28
+  - 骨癌手术: https://www.cancer.org/cancer/types/bone-cancer/treating/surgery.html
+  - 骨癌检查: https://www.cancer.org/cancer/types/bone-cancer/detection-diagnosis-staging/how-diagnosed.html
+  - 胸椎X线检查: https://medlineplus.gov/ency/article/003806.htm
+  - TP53基因检测: https://medlineplus.gov/lab-tests/tp53-genetic-test/
+  - 艾文氏肉瘤治疗概览: https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq#_47
+  - 骨肉瘤或未分化多形性肉瘤治疗概览: https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq#_50
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/bonecancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

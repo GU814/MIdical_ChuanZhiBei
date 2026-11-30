@@ -1,0 +1,50 @@
+农药
+===
+
+又称：杀真菌剂；杀草剂；杀鼠剂
+分类：中毒、毒理与环境健康
+概要：杀虫剂可以帮助消灭害虫。杀虫剂可以通过杀死可能危害健康的细菌、动物或植物来保护你的健康
+
+害虫生活在不希望它们出现的地方，或者对庄稼、人或动物造成危害。杀虫剂可以帮助消除这些害虫。杀虫剂不仅包括杀虫剂，还包含用于控制杂草、鼠类、霉菌、病原体等的化学物质。许多家用产品都含有杀虫剂。
+
+杀虫剂可以通过杀死可能伤害你的动物、植物或病原体来保护你的健康。然而，它们也可能对人体或宠物造成危害。你或许可以先尝试非化学方法。如果你确实需要使用杀虫剂，请正确使用，并特别小心不要让儿童和宠物接触。妥善处理杀虫剂也很重要——这有助于保护环境。
+
+基于生物的杀虫剂越来越受欢迎，通常比传统杀虫剂更安全。
+
+环境保护署
+
+MeSH：农药
+相关主题：
+  - 食品安全 (https://medlineplus.gov/foodsafety.html)
+  - 家庭用品 (https://medlineplus.gov/householdproducts.html)
+参见：杀真菌剂；杀草剂；杀虫剂；杀鼠剂
+
+参考文献：
+  - 抗微生物农药: https://www.epa.gov/pesticides/antimicrobial-pesticides
+  - 农药成分基本知识: https://www.epa.gov/ingredients-used-pesticide-products/basic-information-about-pesticide-ingredients
+  - 生物农药: https://www.epa.gov/pesticides/biopesticides
+  - 杀虫剂中毒: https://medlineplus.gov/ency/article/002763.htm
+  - 血液胆碱酯酶测定: https://medlineplus.gov/ency/article/003358.htm
+  - 肇事者农药控制与安全指南: https://www.epa.gov/sites/default/files/2017-08/documents/citizens_guide_to_pest_control_and_pesticide_safety.pdf
+  - 临床试验数据库：杀虫剂: https://clinicaltrials.gov/search?term=%22Insecticides%22&aggFilters=status:not%20rec
+  - 临床试验数据库：农药: https://clinicaltrials.gov/search?term=%22Pesticides%22&aggFilters=status:not%20rec
+  - 达硫磷中毒: https://medlineplus.gov/ency/article/002837.htm
+  - Find the Repellent that is Right for You: 选择适合您的驱蚊剂: https://www.epa.gov/insect-repellents/find-repellent-right-you
+  - 杀草剂和除草剂中毒: https://medlineplus.gov/ency/article/002838.htm
+  - 农药紧急情况处理: https://www.epa.gov/rodenticides/case-pesticide-emergency
+  - 昆虫杀虫剂中毒: https://medlineplus.gov/ency/article/002832.htm
+  - 马拉硫磷中毒: https://medlineplus.gov/ency/article/002834.htm
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 对二氯苯中毒: https://medlineplus.gov/ency/article/002902.htm
+  - 帕拉奎特中毒: https://medlineplus.gov/ency/article/007834.htm
+  - 农药: https://medlineplus.gov/ency/article/002430.htm
+  - 农药: https://www.niehs.nih.gov/health/topics/agents/pesticides
+  - 农药: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pesticides%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 先看标签！保护家庭安全: https://www.epa.gov/sites/default/files/2016-02/documents/household.pdf
+  - 农药安全处置: https://www.epa.gov/safepestcontrol/safe-disposal-pesticides
+  - 孕期使用杀虫剂和驱避剂: https://kidshealth.org/en/parents/repellants.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pesticides.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

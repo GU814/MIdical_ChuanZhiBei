@@ -1,0 +1,40 @@
+瑞氏综合征
+=====
+
+分类：脑与神经
+概要：了解Reye综合征，它会影响肝脏、大脑和其他器官。这是一种罕见疾病，通常发生在刚刚患过病毒性感染的孩子身上
+
+瑞氏综合征是一种罕见的疾病，可能会影响近期有过病毒感染的人的血液、肝脏和脑部。它总是紧随其他疾病之后出现。虽然它主要影响儿童和青少年，但任何人也有可能患病。它可以迅速且毫无预警地发展。在流感季节最为常见。症状包括：
+
+• 恶心和呕吐
+
+• 精神不振
+
+• 性格改变——如易怒、好斗或困惑
+
+• 谵妄
+
+• 抽搐
+
+• 意识丧失
+
+如果这些症状在病毒感染后不久出现，请立即寻求医疗帮助。瑞氏综合征可能导致昏迷和脑死亡，因此快速诊断和治疗至关重要。治疗的重点是防止脑部损伤。目前尚无治愈方法。
+
+瑞氏综合征的具体病因尚不清楚。研究显示，服用阿司匹林会增加患病风险。因此，医疗专业人员现在建议为年轻患者使用其他止痛药。
+
+NIH：美国国家神经疾病与卒中研究所
+
+MeSH：瑞氏综合征
+
+参考文献：
+  - 血氨水平: https://medlineplus.gov/lab-tests/ammonia-levels/
+  - 脑脊液分析: https://medlineplus.gov/ency/article/003369.htm
+  - 瑞氏综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Reye+Syndrome%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 瑞氏综合征: https://kidshealth.org/en/parents/reye.html
+  - 雷伊综合征: https://medlineplus.gov/ency/article/001565.htm
+  - 雷伊氏综合征: https://www.ninds.nih.gov/health-information/disorders/reyes-syndrome
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/reyesyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

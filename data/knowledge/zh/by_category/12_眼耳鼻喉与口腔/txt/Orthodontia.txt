@@ -1,0 +1,40 @@
+正畸学
+===
+
+又称：钢板
+分类：口腔与牙齿
+概要：正畸学是通过使用牙套、矫正器和保持器等治疗方法来矫正牙齿排列和咬合问题的牙科分支。了解更多
+
+有些人天生牙齿排列整齐，咬合正常。但如果你有咬合问题或牙齿间隙不齐，可能需要正畸治疗。正畸学是牙科的一个分支，专门处理牙齿和颌骨的异常。
+
+正畸治疗涉及使用各种装置，如牙套，来：
+
+• 矫正牙齿
+
+• 修正咬合问题
+
+• 关闭牙齿间隙
+
+• 正确排列嘴唇和牙齿
+
+大多数接受正畸治疗的人是儿童，但成人也可以戴牙套。在幼儿中，正畸治疗可以引导颌骨的正常生长，有助于恒牙正常萌出。整齐的恒牙可以预防日后出现牙齿问题。
+
+MeSH：正畸学
+参见：口腔矫治器
+
+参考文献：
+  - 正畸概览: https://kidshealth.org/en/teens/braces.html
+  - 牙套（针对孩子）: https://kidshealth.org/en/kids/braces.html
+  - 牙套（针对家长）: https://kidshealth.org/en/parents/braces.html
+  - 牙套：传统牙套与透明矫正器选项的了解: https://www.fda.gov/consumers/consumer-updates/braces-have-changed-what-know-about-traditional-braces-and-clear-aligner-options
+  - ClinicalTrials.gov：正畸学: https://clinicaltrials.gov/search?term=orthodontic&aggFilters=status:not%20rec
+  - 牙齿错位（牙齿排列不齐）: https://www.merckmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/malocclusion
+  - 牙齿错位: https://medlineplus.gov/ency/article/001058.htm
+  - 全口牙科X光片: https://www.radiologyinfo.org/en/info/panoramic-xray
+  - 正畸学: https://pubmed.ncbi.nlm.nih.gov/?term=%22Orthodontics%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 牙齿间距过大: https://medlineplus.gov/ency/article/003063.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/orthodontia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

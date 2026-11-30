@@ -1,0 +1,50 @@
+肺移植
+===
+
+分类：肺与呼吸；移植与捐献
+概要：肺移植是移除患病肺部并用健康肺部替换的过程。了解肺移植前、后及期间可以预期的情况
+
+肺移植会移除患者的病变肺，并用一个健康的肺替换。健康的肺来自已故的捐赠者。有些人在移植时只获得一个肺，而有些人则获得两个。
+
+肺移植用于可能在1至2年内因肺疾病死亡的人。他们的病情非常严重，其他治疗方法，如药物或呼吸装置，已经不起作用。肺移植最常用于治疗以下严重情况：
+
+• 慢性阻塞性肺疾病（COPD）
+
+• 囊性纤维化
+
+• 特发性肺纤维化
+
+• α1-抗胰蛋白酶缺乏症
+
+• 肺动脉高压
+
+肺移植的并发症包括移植肺的排斥反应和感染。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：肺移植
+相关主题：
+  - 器官移植 (https://medlineplus.gov/organtransplantation.html)
+
+参考文献：
+  - ClinicalTrials.gov：肺移植: https://clinicaltrials.gov/search?intr=%22lung+transplantation%22&aggFilters=status:not%20rec
+  - 心肺移植 - 系列: https://medlineplus.gov/ency/presentations/100147_1.htm
+  - 肺如何工作: https://www.nhlbi.nih.gov/health/lungs
+  - 长期并发症: https://www.hopkinsmedicine.org/-/media/transplant/4_lung_guide_longterm_complications.pdf
+  - 肺移植: https://medlineplus.gov/ency/article/003010.htm
+  - 肺移植: https://www.mayoclinic.org/tests-procedures/lung-transplant/about/pac-20384754?p=1
+  - 肺移植: https://www.lung.org/lung-health-diseases/lung-procedures-and-tests/lung-transplant
+  - 肺移植系列: https://medlineplus.gov/ency/presentations/100120_1.htm
+  - 肺移植感染预防快速事实: https://www.hopkinsmedicine.org/-/media/transplant/7_lung_guide_infection_prevention_fast_facts.pdf
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 饮食与食品安全: https://www.hopkinsmedicine.org/-/media/transplant/3_lung_guide_nutrition_and_preventing_infection.pdf
+  - OPTN/SRTR年度数据报告: https://srtr.hrsa.gov/transplant-professionals/optnsrtr-annual-data-report/
+  - 器官获取与移植网络: https://www.hrsa.gov/optn
+  - 器官获取与移植网络：会员数据库: https://www.hrsa.gov/optn/about/membership/optn-membership-database
+  - 肺移植: https://pubmed.ncbi.nlm.nih.gov/?term=%22Lung+Transplantation%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 一般日常安排: https://www.hopkinsmedicine.org/-/media/transplant/6_lung_guide_typical_daily_schedule.pdf
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lungtransplantation.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

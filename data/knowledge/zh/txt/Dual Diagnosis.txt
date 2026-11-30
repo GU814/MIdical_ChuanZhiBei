@@ -1,0 +1,57 @@
+双重诊断
+====
+
+分类：心理健康与行为；物质使用与相关障碍
+概要：许多精神疾病患者还存在物质滥用问题。这被称为共病或并发障碍。了解更多
+
+什么是共病？
+
+如果你有共病，那就意味着你同时患有精神障碍和物质使用障碍（SUD），可能是酒精或药物。共病是一种共存情况，即一个人在同一时间患有两种疾病。另一种说法是共发性障碍。
+
+精神障碍和物质使用障碍常常会一起出现。许多发展成SUDs的人也会被诊断出精神障碍。反过来也一样；许多患有精神障碍的人也会发展成SUDs。同时患有这两种障碍的情况在青少年、严重精神疾病患者以及某些精神障碍患者中更为常见。
+
+为什么精神障碍和物质使用障碍会一起出现？
+
+虽然这些问题经常一起出现，但这并不意味着一个导致了另一个，即使一个先出现也是如此。事实上，弄清楚哪个先出现可能很难。研究人员认为，有三种可能的原因会导致它们经常一起出现：
+
+• 共同的危险因素可以同时影响精神障碍和SUDs。这些因素包括：
+
+• 遗传学。
+
+• 压力。
+
+• 创伤，尤其是童年时期的创伤。患有创伤后应激障碍（PTSD）的退伍军人也更容易出现SUDs。
+
+• 精神障碍可以导致药物使用和SUDs。例如，有精神障碍的人可能会用药物或酒精来暂时感觉好一些。这被称为自我治疗。此外，精神障碍可能会改变大脑，使其更容易成瘾。
+
+• 物质使用和成瘾可以促进精神障碍的发展。物质使用可能以某种方式改变大脑，使你更有可能发展出精神障碍。
+
+共病的治疗方法有哪些？
+
+如果你有共病，通常最好同时治疗这两种情况，而不是分开来治疗。你可以和医护人员一起制定一个适合你的治疗计划。该计划应考虑你的年龄、你滥用的是哪种物质以及你具体患有哪种精神障碍。该计划可能包括：
+
+• 行为疗法，如谈话疗法（心理治疗）、长期住宅治疗（结合了住宿和治疗服务）以及帮助你保持治疗计划动力的疗法。
+
+• 药物。有有效的药物可以治疗阿片类药物、酒精和尼古丁成瘾。还有一些药物可以减轻许多精神障碍的症状。某些药物可能同时治疗多种疾病。
+
+• 推荐参加支持小组。支持小组可以为你提供情感和社会支持，也是人们分享应对日常挑战技巧的地方。
+
+NIH：美国国家药物滥用研究所
+
+MeSH：心理双诊断的诊断
+
+参考文献：
+  - 双相障碍与酒精依赖：有联系吗？: https://www.mayoclinic.org/diseases-conditions/bipolar-disorder/expert-answers/bipolar-disorder/faq-20057890?p=1
+  - ClinicalTrials.gov：共病: https://clinicaltrials.gov/search?cond=%22dual+diagnosis%22&term=mental+disorders&aggFilters=status:not%20rec
+  - 共病与健康状况: https://nida.nih.gov/research-topics/co-occurring-disorders-health-conditions
+  - 共病：心理健康与物质使用障碍: https://mhanational.org/conditions/co-occurring-mental-health-and-substance-use-disorders/
+  - FindTreatment.gov: https://findtreatment.gov/
+  - 双重诊断: https://pubmed.ncbi.nlm.nih.gov/?term=%22Diagnosis%2C+Dual+%28Psychiatry%29%22%5Bmajr%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+
+  - 物质滥用和心理健康服务管理局: https://www.samhsa.gov/
+  - 物质使用障碍与共病: https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health
+  - 物质使用障碍: https://www.nami.org/co-occurring-conditions/substance-use-disorders/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/dualdiagnosis.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

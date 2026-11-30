@@ -1,0 +1,72 @@
+吸收不良综合征
+=======
+
+分类：消化系统；食品与营养
+概要：如果患有吸收不良综合症，你的小肠无法从食物中吸收营养。了解更多不同综合症及其症状
+
+你的小肠主要负责消化所吃的食物。如果你患有吸收不良综合征，小肠就无法从食物中吸收营养物质。
+
+吸收不良综合征的病因包括：
+
+• 乳糜泻
+
+• 乳糖不耐受
+
+• 短肠综合征。这发生在切除一半或以上小肠后的手术后。你可能需要手术是因为小肠因疾病、损伤或出生缺陷而出现问题。
+
+• 莱利病，一种罕见的细菌性感染
+
+• 遗传性疾病
+
+• 某些药物
+
+不同吸收不良综合征的症状可能会有所不同。它们通常包括慢性腹泻、异常粪便、体重减轻和胀气。医生可能会通过实验室检查、影像学检查或其他检查来做出诊断。
+
+吸收不良综合征的治疗取决于病因。
+
+MeSH：吸收不良综合征
+相关主题：
+  - 乳糜泻 (https://medlineplus.gov/celiacdisease.html)
+  - 乳糖不耐受 (https://medlineplus.gov/lactoseintolerance.html)
+  - 小肠疾病 (https://medlineplus.gov/smallintestinedisorders.html)
+
+参考文献：
+  - 无β脂蛋白血症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/abetalipoproteinemia/
+  - 阿尔吉莱综合征: https://www.niddk.nih.gov/health-information/liver-disease/alagille-syndrome
+  - 美国胃肠病学院: https://gi.org
+  - 巴森-库尔兹威格综合征: https://medlineplus.gov/ency/article/001666.htm
+  - 临床试验资料库：吸收不良综合征: https://clinicaltrials.gov/search?cond=%22Malabsorption+Syndromes%22&aggFilters=status:not%20rec
+  - 为检测收集粪便样本（给家长的）: https://kidshealth.org/en/parents/stool-tests-done.html
+  - 先天性蔗糖-异麦芽糖酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-sucrase-isomaltase-deficiency/
+  - D-木糖吸收试验: https://medlineplus.gov/ency/article/003606.htm
+  - 生长迟缓: https://kidshealth.org/en/parents/failure-thrive.html
+  - 体重下降: https://medlineplus.gov/ency/article/000991.htm
+  - 粪便脂肪: https://medlineplus.gov/ency/article/003588.htm
+  - 葡萄糖-半乳糖吸收不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/glucose-galactose-malabsorption/
+  - 遗传性叶酸吸收不良: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-folate-malabsorption/
+  - 小肠淋巴管扩张症: https://www.merckmanuals.com/home/digestive-disorders/malabsorption/intestinal-lymphangiectasia
+  - 乳糖不耐症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lactose-intolerance/
+  - 低位肠系膜造影（钡灌肠）: https://www.niddk.nih.gov/health-information/diagnostic-tests/lower-gi-series
+  - 吸收不良: https://medlineplus.gov/ency/article/000299.htm
+  - 吸收不良: https://www.healthychildren.org/english/health-issues/conditions/abdominal/pages/malabsorption.aspx
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 吸收不良概述: https://www.merckmanuals.com/home/digestive-disorders/malabsorption/overview-of-malabsorption
+  - 吸收不良综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Malabsorption+Syndromes%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 短肠综合征: https://medlineplus.gov/ency/article/000237.htm
+  - 短肠综合征: https://www.niddk.nih.gov/health-information/digestive-diseases/short-bowel-syndrome
+  - 短肠综合征（给家长）: https://kidshealth.org/en/parents/short-bowel-syndrome.html
+  - 短肠综合征和肠源性衰竭: https://gikids.org/digestive-topics/short-bowel-syndrome/
+  - 小肠细菌过度生长: https://medlineplus.gov/ency/article/000222.htm
+  - 小肠细菌过度生长（SIBO）: https://www.mayoclinic.org/diseases-conditions/small-intestinal-bacterial-overgrowth/symptoms-causes/syc-20370168?p=1
+  - 粪便弹性蛋白酶: https://medlineplus.gov/lab-tests/stool-elastase/
+  - 粪便检测（给家长的）: https://kidshealth.org/en/parents/labtest8.html
+  - 肠鸣音 - 浮音: https://medlineplus.gov/ency/article/003128.htm
+  - 热带小肠病: https://medlineplus.gov/ency/article/000275.htm
+  - 萨比尔病: https://medlineplus.gov/ency/article/000209.htm
+  - 萨比尔病: https://rarediseases.info.nih.gov/diseases/7889/whipple-disease
+  - 肌醇测试: https://medlineplus.gov/lab-tests/xylose-testing/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/malabsorptionsyndromes.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

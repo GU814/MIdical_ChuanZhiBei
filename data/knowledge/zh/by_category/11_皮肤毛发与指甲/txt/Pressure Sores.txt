@@ -1,0 +1,41 @@
+压疮
+===
+
+又称：压疮；克立普斯溃疡；压力性溃疡
+分类：皮肤、毛发与指甲
+概要：压疮（褥疮）是由于长时间保持一个姿势导致皮肤受压而引起的。并发症可能很严重。了解其原因
+
+压疮是由于长时间保持一个姿势而导致皮肤受损形成的区域。它们通常会在骨骼靠近皮肤的地方形成，如踝部、背部、肘部、脚跟和臀部。如果你长期卧床不起、使用轮椅或无法改变体位，就容易出现压疮。压疮可能导致严重的感染，有些甚至危及生命。压疮在养老院中是一个常见问题。
+
+你可以通过以下方式预防压疮：
+
+• 保持皮肤清洁干燥
+
+• 每两小时变换一次体位
+
+• 使用减压垫和其他产品
+
+压疮有多种治疗方法。严重的压疮愈合速度较慢，因此早期治疗最为理想。
+
+MeSH：压疮
+参见：压疮
+
+参考文献：
+  - 压疮（压力性溃疡）: https://www.mayoclinic.org/diseases-conditions/bed-sores/symptoms-causes/syc-20355893?p=1
+  - 压疮（压力性溃疡）: https://skinsight.com/skin-conditions/pressure-ulcer-decubitus-ulcer/?Imiw9cApl=1
+  - 临床试验资料库：压疮: https://clinicaltrials.gov/search?cond=%22Pressure+Ulcer%22&aggFilters=status:not%20rec
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 如何护理压疮: https://medlineplus.gov/ency/patientinstructions/000740.htm
+  - 美国国家关节炎、肌肉骨骼与皮肤病研究所: https://www.niams.nih.gov/
+  - 压疮: https://familydoctor.org/condition/pressure-sores/
+  - 压疮: https://www.cancer.org/cancer/side-effects/hair-skin-nails/pressure-sores.html
+  - 压疮 - 问医生什么问题: https://medlineplus.gov/ency/patientinstructions/000228.htm
+  - 预防褥疮（压疮）: https://facingdisability.com/expert-topics/preventing-pressure-sores
+  - 预防压力损伤: https://medlineplus.gov/ency/patientinstructions/000147.htm
+  - 压疮: https://pubmed.ncbi.nlm.nih.gov/?term=%22Pressure+Ulcer%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 压力性溃疡的护理: https://sci.washington.edu/info/pamphlets/pressure_sores.asp
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/pressuresores.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

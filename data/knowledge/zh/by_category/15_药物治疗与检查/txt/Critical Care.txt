@@ -1,0 +1,104 @@
+重症监护
+====
+
+又称：ICU 重症监护室；Intensive care 重症监护
+分类：外科与康复
+概要：重症监护（也称为加强护理）帮助生命垂危的伤者和病人。了解预期情况及如何准备
+
+什么是重症监护？
+
+重症监护是对生命体征危急的损伤和疾病的患者进行的医疗护理。通常在重症监护室（ICU）进行。一支由专门训练的医护人员组成的团队会为你提供24小时的监护。这包括使用机器持续监测你的生命体征，通常还会提供专业的治疗方法。
+
+谁需要重症监护？
+
+如果你患有危及生命的疾病或损伤，如：
+
+• 严重烧伤
+
+• 新型冠状病毒感染（COVID-19）
+
+• 心肌梗死
+
+• 心力衰竭
+
+• 肾脏衰竭
+
+• 手术后恢复期的人们
+
+• 呼吸衰竭
+
+• 脓毒症
+
+• 严重出血
+
+• 严重感染
+
+• 严重的损伤，如车祸、跌倒和枪伤
+
+• 休克
+
+• 卒中
+
+在重症监护病房里会发生什么？
+
+在重症监护病房，医护人员会使用各种不同的设备，包括：
+
+• 导管，用于将液体输入体内或从体内引流的柔性管道
+
+• 透析机（人工肾脏）用于肾功能衰竭的患者
+
+• 鼻饲管，可以为你提供营养支持
+
+• 静脉导管（IV）用于给你输液和用药
+
+• 监测你生命体征的机器并在显示器上显示结果
+
+• 给你额外的氧气吸入以帮助呼吸
+
+• 喉管，即呼吸管。喉管通过颈部前方的一个外科手术切口插入到气管中。
+
+• 人工呼吸机（ventilators），用于帮助肺部功能衰竭的患者进行呼吸。这些设备可以将空气吸入和排出你的肺部。
+
+这些机器可以帮助你维持生命，但其中许多也会增加你感染的风险。
+
+有时重症监护病房的患者无法沟通。重要的是你应有预先指示文件。这可以帮助你的医护人员和家人在你无法做决定时作出重要的决策，包括临终决策。
+
+MeSH：重症监护
+参见：辅助通气；ICU 重症监护室；生命支持；气管切开术；人工呼吸机
+
+参考文献：
+  - 动脉穿刺: https://www.thoracic.org/patients/patient-resources/resources/arterial-catheterization.pdf
+  - 中心静脉导管: https://www.thoracic.org/patients/patient-resources/resources/central-venous-catheter.pdf
+  - 中心静脉导管敷料更换: https://medlineplus.gov/ency/patientinstructions/000156.htm
+  - 中心静脉导管冲洗: https://medlineplus.gov/ency/patientinstructions/000157.htm
+  - 胸腔引流管置入: https://medlineplus.gov/ency/article/002947.htm
+  - 胸腔引流管置入 - 系列: https://medlineplus.gov/ency/presentations/100008_1.htm
+  - 胸腔引流术: https://www.thoracic.org/patients/patient-resources/resources/chest-tube-thoracostomy.pdf
+  - ClinicalTrials.gov: 重症监护: https://clinicaltrials.gov/search?intr=%22Intensive+Care%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 生命支持护理: https://clinicaltrials.gov/search?cond=%22Life+Support+Care%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 喉罩术: https://clinicaltrials.gov/search?intr=tracheostomy&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 机械通气: https://clinicaltrials.gov/search?term=mechanical+ventilators&aggFilters=status:not%20rec
+  - 体外膜氧合: https://medlineplus.gov/ency/article/007234.htm
+  - 植入式鞘: https://kidshealth.org/en/parents/implanted-ports.html
+  - 婴儿机械通气: https://medlineplus.gov/ency/article/007240.htm
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 新生儿重症监护咨询人员和支持人员: https://medlineplus.gov/ency/article/007249.htm
+  - 周围插入中心静脉导管（PICC线）: https://kidshealth.org/en/parents/picc-lines.html
+  - 中心静脉导管 - 更换敷料: https://medlineplus.gov/ency/patientinstructions/000462.htm
+  - 周围插入中心静脉导管 - 冲管: https://medlineplus.gov/ency/patientinstructions/000159.htm
+  - 中心静脉导管 - 插入: https://medlineplus.gov/ency/patientinstructions/000461.htm
+  - 成人危重症监护: https://pubmed.ncbi.nlm.nih.gov/?term=%22Critical+Care%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - Swan-Ganz 右心导管检查: https://medlineplus.gov/ency/article/003870.htm
+  - 气管切开术: https://medlineplus.gov/ency/article/002955.htm
+  - 喉罩术（给家长）: https://kidshealth.org/en/parents/tracheostomy.html
+  - 喉罩术系列 — 正常解剖: https://medlineplus.gov/ency/presentations/100043_1.htm
+  - 喉罩术护理: https://medlineplus.gov/ency/patientinstructions/000076.htm
+  - 隧道式中心静脉导管: https://kidshealth.org/en/parents/cv-catheters.html
+  - 什么是呼吸机？: https://www.nhlbi.nih.gov/health/ventilator
+  - 当你的宝宝在新生儿重症监护病房时: https://kidshealth.org/en/parents/nicu-caring.html
+  - 当您的孩子在儿科重症监护病房时: https://kidshealth.org/en/parents/picu.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/criticalcare.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

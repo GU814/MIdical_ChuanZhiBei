@@ -1,0 +1,114 @@
+低血糖
+===
+
+又称：低血糖
+分类：代谢问题
+概要：了解与低血糖相关的病因和症状，这是一种通常影响血糖水平较低的人群的状况
+
+血糖是什么？
+
+血糖，又称血液葡萄糖，是你血液中主要的糖分。它是你身体的主要能量来源。它来自你吃的食物。你的身体会将大部分食物分解成葡萄糖并释放到血液中。当你的血糖升高时，会刺激胰腺释放胰岛素。胰岛素是一种激素，帮助葡萄糖进入细胞供能。
+
+对于糖尿病患者来说，你的身体不能产生足够的胰岛素，或者不能很好地利用它，或者两者兼有。过多的葡萄糖留在血液中，无法到达细胞。
+
+什么是低血糖？
+
+低血糖是指血糖水平低于正常范围。当你的血液中的糖分降到健康水平以下时，就会发生低血糖。
+
+• 对于许多糖尿病患者来说，这意味血糖水平低于70 mg/dL。你的数值可能不同，所以请咨询医护人员以确定对你而言过低的血糖水平。
+
+• 对于没有糖尿病的人，低血糖通常是指血糖水平低于55 mg/dL。
+
+低血糖的原因是什么？
+
+低血糖在患有1型糖尿病或2型糖尿病并使用胰岛素或其他降糖药的人中较为常见。它可能会发生：
+
+• 作为胰岛素或某些帮助胰腺释放胰岛素到血液中的其他药物的副作用，这些药物可以降低你的血糖水平。
+
+• 如果你摄入的碳水化合物（carbs）不够。碳水化合物是你身体主要的血糖来源。
+
+• 如果你比平时进行了更多的身体活动。
+
+• 如果你空腹喝太多酒。
+
+• 当你生病时，吃不下足够的食物或食物无法下咽。
+
+虽然很少见，但你仍然可能在没有糖尿病的情况下出现低血糖。病因可能包括肝脏疾病、肾脏疾病和激素缺乏（缺乏某些激素）。某些类型的减重手术也可能导致这种情况。一些药物，如某些心脏药物和抗生素，也可能引起低血糖。请去看医护人员以查明你低血糖的原因及如何治疗。
+
+低血糖的症状有哪些？
+
+低血糖的症状通常会迅速出现。症状因人而异，可能包括：
+
+• 颤抖
+
+• 出汗
+
+• 紧张或焦虑
+
+• 情绪易怒或困惑
+
+• 头晕
+
+• 饥饿
+
+低血糖如何被诊断？
+
+如果你患有糖尿病，你可能需要每天检测血糖水平，并确保其不会过低。你可以使用血糖仪或持续葡萄糖监测（CGM）系统来完成。
+
+医护人员也可以通过血液检查来检查你的血糖是否过低。
+
+如果你没有糖尿病但出现了低血糖症状，医护人员可能会进行其他检查以找出原因。
+
+低血糖的治疗方法有哪些？
+
+如果你有轻度或中度低血糖，吃含碳水化合物的食物或饮料可以帮助。但严重低血糖可能导致严重并发症，包括昏厥、昏迷甚至死亡。严重低血糖可以通过胰高血糖素治疗，这是一种能提高血糖水平的激素，可以喷鼻或注射给药。如果你患有糖尿病，医护人员可能会为你开具胰高血糖素急救包。
+
+如果你患有糖尿病且经常出现轻度或中度低血糖，你的医疗团队可能会调整你的糖尿病饮食计划、身体活动计划和/或糖尿病药物。
+
+如果你没有糖尿病但持续出现低血糖，治疗方法将取决于导致低血糖的原因。
+
+低血糖可以预防吗？
+
+如果你患有糖尿病并使用胰岛素或其他降低血糖的药物，你可以通过以下方式帮助预防低血糖：
+
+• 遵循糖尿病饮食计划。摄入足够的碳水化合物以保持血糖在目标范围内。同时随身携带快速作用的碳水化合物来源，如葡萄糖片或果汁盒，以防血糖过低。
+
+• 在身体活动期间注意安全。在活动前后检测血糖水平。你可能需要在活动前吃点零食。
+
+• 确保正确使用糖尿病药物。
+
+MeSH：低血糖
+相关主题：
+  - 血糖 (https://medlineplus.gov/bloodglucose.html)
+  - 糖尿病 (https://medlineplus.gov/diabetes.html)
+参见：低血糖
+
+参考文献：
+  - 美国糖尿病协会: https://diabetes.org/
+  - 血糖测试: https://medlineplus.gov/lab-tests/blood-glucose-test/
+  - C-肽检测: https://medlineplus.gov/lab-tests/c-peptide-test/
+  - 临床试验资料库：低血糖: https://clinicaltrials.gov/search?cond=%22Hypoglycemia%22&aggFilters=status:not%20rec
+  - 先天性高胰岛素血症：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/congenital-hyperinsulinism
+  - 糖尿病与低血糖: https://kidshealth.org/en/kids/low-blood-sugar.html
+  - 糖尿病低血糖: https://www.mayoclinic.org/diseases-conditions/diabetic-hypoglycemia/symptoms-causes/syc-20371525?p=1
+  - 药物引起的低血糖: https://medlineplus.gov/ency/article/000310.htm
+  - 家族性肾上腺皮质功能不全：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/familial-glucocorticoid-deficiency
+  - 血糖水平测试: https://medlineplus.gov/lab-tests/glucagon-blood-test/
+  - 高胰岛素血症：是糖尿病吗？: https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/expert-answers/hyperinsulinemia/faq-20058488?p=1
+  - 低血糖: https://www.mayoclinic.org/diseases-conditions/hypoglycemia/symptoms-causes/syc-20373685?p=1
+  - 低血糖与糖尿病: https://kidshealth.org/en/parents/hypoglycemia.html
+  - 胰岛素C-肽测试: https://medlineplus.gov/ency/article/003701.htm
+  - 血液中的胰岛素: https://medlineplus.gov/lab-tests/insulin-in-blood/
+  - 低血糖（低血糖症）: https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia
+  - 低血糖: https://medlineplus.gov/ency/article/000386.htm
+  - 新生儿低血糖: https://medlineplus.gov/ency/article/007306.htm
+  - 低血糖的自我护理: https://medlineplus.gov/ency/patientinstructions/000085.htm
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 低血糖: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hypoglycemia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 反应性低血糖：我能做些什么？: https://www.mayoclinic.org/diseases-conditions/diabetes/expert-answers/reactive-hypoglycemia/faq-20057778?p=1
+  - 什么是低血糖？: https://kidshealth.org/en/teens/hypoglycemia.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hypoglycemia.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

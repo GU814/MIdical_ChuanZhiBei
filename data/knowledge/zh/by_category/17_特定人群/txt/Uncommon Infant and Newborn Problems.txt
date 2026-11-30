@@ -1,0 +1,85 @@
+不常见婴儿及新生儿问题
+===========
+
+分类：儿童与青少年
+概要：当宝宝生病时可能会很可怕，你可能不知道问题是否严重或如何治疗。了解应该怎么做
+
+宝宝生病时会让人很担心，尤其是遇到像感冒或发热这样的常见问题以外的情况。你可能不知道问题是否严重，也不知道该如何处理。如果你对宝宝的健康有担忧，应立即联系医护人员。
+
+了解宝宝病情的相关信息可以帮助减轻你的担忧。不要害怕向医护人员询问关于宝宝护理的问题。通过与医护人员的合作，可以确保宝宝得到最好的照顾。
+
+MeSH：新生儿疾病
+相关主题：
+  - 婴儿健康检查 (https://medlineplus.gov/babyhealthcheckup.html)
+  - 出生缺陷 (https://medlineplus.gov/birthdefects.html)
+  - 出生体重 (https://medlineplus.gov/birthweight.html)
+  - 婴儿和新生儿常见问题 (https://medlineplus.gov/commoninfantandnewbornproblems.html)
+  - 婴儿和新生儿护理 (https://medlineplus.gov/infantandnewborncare.html)
+  - 婴儿和新生儿发育 (https://medlineplus.gov/infantandnewborndevelopment.html)
+  - 婴儿和新生儿营养 (https://medlineplus.gov/infantandnewbornnutrition.html)
+  - 药物与儿童 (https://medlineplus.gov/medicinesandchildren.html)
+  - 早产儿 (https://medlineplus.gov/prematurebabies.html)
+  - Rh 血型不合 (https://medlineplus.gov/rhincompatibility.html)
+  - 婴儿猝死综合征 (https://medlineplus.gov/suddeninfantdeathsyndrome.html)
+
+参考文献：
+  - 低铁引起的贫血 - 婴儿和幼儿: https://medlineplus.gov/ency/article/007618.htm
+  - 新生儿贫血: https://www.merckmanuals.com/home/children-s-health-issues/blood-problems-in-newborns/anemia-in-the-newborn
+  - 胆管闭锁: https://kidshealth.org/en/parents/biliary-atresia.html
+  - 突发不明短暂缓解事件 -- BRUE: https://medlineplus.gov/ency/article/007683.htm
+  - 支气管肺发育不良（BPD）: https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia
+  - 产瘤: https://medlineplus.gov/ency/article/001587.htm
+  - 婴幼儿胸痛: https://familydoctor.org/symptom/chest-pain-in-infants-and-children/
+  - 临床试验信息：婴儿、新生儿疾病: https://clinicaltrials.gov/search?cond=%22Infant,+Newborn,+Diseases%22&aggFilters=status:not%20rec
+  - 常见儿童骨骼系统问题: https://kidshealth.org/en/parents/common-ortho.html
+  - 颅骨软化: https://medlineplus.gov/ency/article/001591.htm
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 婴儿过度哭闹: https://medlineplus.gov/ency/article/003023.htm
+  - 交换输血: https://medlineplus.gov/ency/article/002923.htm
+  - 交换输血 - 系列: https://medlineplus.gov/ency/presentations/100018_1.htm
+  - 生长迟缓: https://kidshealth.org/en/parents/failure-thrive.html
+  - 体重下降: https://medlineplus.gov/ency/article/000991.htm
+  - 婴幼儿喂养问题: https://familydoctor.org/symptom/feeding-problems-in-infants-and-children/
+  - 胎儿巨大儿: https://www.mayoclinic.org/diseases-conditions/fetal-macrosomia/symptoms-causes/syc-20372579?p=1
+  - 寻找儿科医生或儿科专科医生: https://www.healthychildren.org/english/tips-tools/find-pediatrician/pages/pediatrician-referral-service.aspx
+  - 前囟膨隆: https://medlineplus.gov/ency/article/003310.htm
+  - 前囟膨隆: https://medlineplus.gov/ency/article/003311.htm
+  - 前囟凹陷: https://medlineplus.gov/ency/article/003309.htm
+  - 前额隆起: https://medlineplus.gov/ency/article/003301.htm
+  - 烦躁或易怒的儿童: https://medlineplus.gov/ency/article/003214.htm
+  - 婴儿生殖器问题（女性）: https://familydoctor.org/symptom/genital-problems-in-infants-female/
+  - 家用呼吸暂停监测仪使用 - 婴儿: https://medlineplus.gov/ency/patientinstructions/000755.htm
+  - 婴儿高血糖: https://medlineplus.gov/ency/article/007228.htm
+  - 婴儿幽门狭窄 - 系列: https://medlineplus.gov/ency/presentations/100095_1.htm
+  - 肠套叠: https://kidshealth.org/en/parents/intussusception.html
+  - 嵌套症（儿童）: https://medlineplus.gov/ency/article/000958.htm
+  - 儿童健康: https://kidshealth.org/
+  - 喉软化症: https://kidshealth.org/en/parents/laryngomalacia.html
+  - 婴儿低钙血症（低钙）: https://kidshealth.org/en/parents/hypocalcemia.html
+  - 婴儿低钙水平: https://medlineplus.gov/ency/article/007229.htm
+  - 新生儿甲状腺功能减退: https://medlineplus.gov/ency/article/001193.htm
+  - 新生儿呼吸窘迫综合征: https://medlineplus.gov/ency/article/001563.htm
+  - 新生儿败血症: https://medlineplus.gov/ency/article/007303.htm
+  - 中性粒细胞减少症: https://kidshealth.org/en/parents/neutropenia.html
+  - 婴儿中性粒细胞减少: https://medlineplus.gov/ency/article/007230.htm
+  - 新生儿多血症: https://medlineplus.gov/ency/article/000536.htm
+  - 不常见婴儿及新生儿问题: https://pubmed.ncbi.nlm.nih.gov/?term=%22Infant%2C+Newborn%2C+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D++
+  - 幽门狭窄: https://kidshealth.org/en/parents/pyloric-stenosis.html
+  - 婴儿幽门狭窄: https://medlineplus.gov/ency/article/000970.htm
+  - 婴儿反流: MedlinePlus 健康主题: https://medlineplus.gov/refluxininfants.html
+  - 儿童反复感染: https://familydoctor.org/condition/repeated-infections-in-children/
+  - 婴儿生病？何时寻求医疗帮助: https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/healthy-baby/art-20047793?p=1
+  - 摇摆婴儿综合征: https://medlineplus.gov/ency/article/001409.htm
+  - 舌系带过短: https://medlineplus.gov/ency/article/001640.htm
+  - 气管食管瘘和食管闭锁修复: https://medlineplus.gov/ency/article/002934.htm
+  - 后天性气管软化: https://medlineplus.gov/ency/article/007310.htm
+  - 新生儿暂时性呼吸困难: https://medlineplus.gov/ency/article/007233.htm
+  - 新生儿暂时性呼吸急促 (TTN): https://kidshealth.org/en/parents/ttn.html
+  - 新生儿维生素 K 缺乏出血: https://medlineplus.gov/ency/article/007320.htm
+  - 当你的宝宝在新生儿重症监护病房时: https://kidshealth.org/en/parents/nicu-caring.html
+  - 当您的孩子在儿科重症监护病房时: https://kidshealth.org/en/parents/picu.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/uncommoninfantandnewbornproblems.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

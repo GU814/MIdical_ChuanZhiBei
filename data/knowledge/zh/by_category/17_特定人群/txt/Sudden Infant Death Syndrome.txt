@@ -1,0 +1,61 @@
+婴儿猝死综合征
+=======
+
+又称：婴儿猝死综合症；婴儿猝死综合征
+分类：儿童与青少年
+概要：了解如何降低婴儿猝死综合症（SIDS）的风险，这是一个月至一岁儿童死亡的主要原因
+
+婴儿猝死综合征（SIDS）是指一岁以下婴儿突然且无法解释的死亡。有些人称SIDS为“ crib death”，因为许多因SIDS去世的婴儿都是在 crib 中被发现的。
+
+SIDS 是一个月至一岁儿童死亡的主要原因。大多数 SIDS 死亡发生在婴儿一月至四月之间。早产儿、男孩、非裔美国人以及美洲原住民/阿拉斯加土著婴儿患 SIDS 的风险较高。
+
+虽然 SIDS 的确切原因尚不清楚，但你可以采取一些措施来降低风险。这些措施包括：
+
+• 让你的宝宝仰卧睡觉，即使是小睡也应如此。“俯卧时间”是指宝宝清醒且有人看护时的活动时间
+
+• 让你的宝宝在你房间内至少睡眠六个月。你的宝宝应紧挨着你但要单独睡在一个为婴儿设计的表面上，如婴儿床或摇篮。
+
+• 使用硬质睡眠表面，例如带有紧固床单的婴儿床床垫
+
+• 将柔软物品和松散寝具远离宝宝的睡眠区域
+
+• 母乳喂养你的宝宝
+
+• 确保你的宝宝不要过热。保持房间温度适宜，以成人感觉舒适为准。
+
+• 妊娠期间不吸烟，并确保周围没有人吸烟
+
+NIH：美国国家儿童健康与人类发育研究所
+
+MeSH：婴儿猝死综合征
+相关主题：
+  - 丧亲 (https://medlineplus.gov/bereavement.html)
+参见：婴儿猝死综合征
+
+参考文献：
+  - 宝宝安全睡眠：定义与术语: https://safetosleep.nichd.nih.gov/about/terms
+  - 仰卧睡觉，俯卧玩耍: https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Back-to-Sleep-Tummy-to-Play.aspx
+  - ClinicalTrials.gov: 婴儿猝死: https://clinicaltrials.gov/search?term=%22sudden+infant+death%22&aggFilters=status:not%20rec
+  - 伊丽莎白·肯尼迪国家儿童健康与人类发展研究所: https://www.nichd.nih.gov/
+  - 关于 SIDS 和婴儿安全睡眠的常见问题: https://safetosleep.nichd.nih.gov/reduce-risk/FAQ
+  - 帮助宝宝安全睡眠: https://www.cdc.gov/reproductive-health/features/babies-sleep.html
+  - 如何确保您的睡眠婴儿安全: https://www.healthychildren.org/english/ages-stages/baby/sleep/pages/a-parents-guide-to-safe-sleep.aspx
+  - 婴儿死亡: https://www.cdc.gov/maternal-infant-health/infant-mortality/
+  - 为宝宝提供安全睡眠护理: https://www.cdc.gov/sudden-infant-death/sleep-safely/
+  - 婴儿猝死综合征: https://pubmed.ncbi.nlm.nih.gov/?term=%22Sudden+Infant+Death%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 宝宝的安全睡眠环境: https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment
+  - 减少婴儿猝死风险的睡眠安全: https://newsinhealth.nih.gov/2018/12/safe-sleep-baby
+  - 婴儿猝死综合症：安全睡眠降低其他婴儿死亡原因的风险: https://www.nichd.nih.gov/sites/default/files/publications/pubs/Documents/NICHD_Safe_to_Sleep_brochure.pdf
+  - 婴儿猝死综合症: https://medlineplus.gov/ency/article/001566.htm
+  - 婴儿猝死综合症 (SIDS): https://www.mayoclinic.org/diseases-conditions/sudden-infant-death-syndrome/symptoms-causes/syc-20352800?p=1
+  - 婴儿猝死综合症 (SIDS) 与疫苗无关: https://www.cdc.gov/vaccine-safety/about/sids.html
+  - 隐睾症伴随婴儿猝死综合症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/sudden-infant-death-with-dysgenesis-of-the-testes-syndrome
+  - 胸腹时间：对健康婴儿的好处: https://safetosleep.nichd.nih.gov/reduce-risk/tummy-time
+  - 如何降低宝宝的风险: https://safetosleep.nichd.nih.gov/reduce-risk/reduce
+  - SIDS 的原因: https://safetosleep.nichd.nih.gov/about/causes
+  - 什么是 SIDS？: https://safetosleep.nichd.nih.gov/about/sids-definition
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/suddeninfantdeathsyndrome.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,51 @@
+叶酸
+===
+
+又称：叶酸；四氢叶酸；维生素B9
+分类：食品与营养
+概要：如果你怀孕了，医生可能已经和你讨论过叶酸。这种重要的B族维生素对每个人都很重要。了解更多
+
+叶酸是一种B族维生素。它有助于身体生成健康的细胞。每个人都需要叶酸。对于可能怀孕的女性来说，它非常重要。在怀孕前后摄取足够的叶酸可以预防宝宝脑部或脊柱的重大出生缺陷。
+
+富含叶酸的食物包括：
+
+• 绿叶蔬菜
+
+• 水果
+
+• 干豆、豌豆和坚果
+
+• 加工过的面包、谷物制品及其他谷物产品
+
+如果你从食物中摄取的叶酸不足，也可以通过膳食补充剂来补充。
+
+NIH：美国国立卫生研究院膳食补充剂办公室
+
+MeSH：叶酸缺乏；叶酸
+相关主题：
+  - 维生素 (https://medlineplus.gov/vitamins.html)
+参见：叶酸
+
+参考文献：
+  - 叶酸简介: https://www.cdc.gov/folic-acid/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 中枢叶酸转运缺陷：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cerebral-folate-transport-deficiency
+  - 临床试验网：叶酸: https://clinicaltrials.gov/search?cond=%22Folic+Acid%22&aggFilters=status:not%20rec
+  - 临床试验网：叶酸缺乏: https://clinicaltrials.gov/search?cond=%22Folic+Acid+Deficiency%22&aggFilters=status:not%20rec
+  - 叶酸: https://ods.od.nih.gov/factsheets/Folate-Consumer/
+  - 叶酸（叶酸）: https://www.mayoclinic.org/drugs-supplements-folate/art-20364625?p=1
+  - 叶酸缺乏: https://medlineplus.gov/ency/article/000354.htm
+  - 维生素叶酸缺乏性贫血: https://medlineplus.gov/ency/article/000551.htm
+  - 叶酸: https://womenshealth.gov/a-z-topics/folic-acid
+  - 叶酸检测: https://medlineplus.gov/ency/article/003686.htm
+  - 饮食中的叶酸: https://medlineplus.gov/ency/article/002408.htm
+  - 遗传性叶酸吸收不良: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hereditary-folate-malabsorption/
+  - 同型半胱氨酸检测: https://medlineplus.gov/lab-tests/homocysteine-test/
+  - 米尔斯基金会: https://www.marchofdimes.org/
+  - 叶酸: https://pubmed.ncbi.nlm.nih.gov/?term=%22Folic+Acid+Deficiency%22%5Bmajr%3Anoexp%5D+OR+%22Folic+Acid%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 维生素 B 检测: https://medlineplus.gov/lab-tests/vitamin-b-test/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/folicacid.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

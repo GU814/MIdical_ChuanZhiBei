@@ -1,0 +1,59 @@
+嗜酸粒细胞增多性疾病
+==========
+
+又称：嗜酸粒细胞增多症
+分类：消化系统；血液、心脏与循环；肺与呼吸；免疫系统
+概要：嗜酸性粒细胞是一种白细胞，能对抗感染并参与过敏反应。嗜酸性粒细胞增多症时，嗜酸性粒细胞数量过多
+
+嗜酸性粒细胞是一种白血球。它们有助于抵抗感染并在身体的免疫反应中发挥作用。它们也可能增多并引起炎症。
+
+通常情况下，你的血液中不会有大量嗜酸性粒细胞。当身体对以下情况作出反应时可能会产生更多：
+
+• 过敏障碍
+
+• 皮肤状况
+
+• 寄生虫和真菌感染
+
+• 自身免疫性疾病
+
+• 某些癌症
+
+• 骨髓障碍
+
+在某些情况下，嗜酸性粒细胞可以离开血液循环并积聚在器官和组织中。这种情况可能发生在身体的许多不同部位，包括食道、心脏、肺、血液和肠。嗜酸性粒细胞障碍的治疗因病因和受影响的身体部位而异，类固醇通常是治疗的一部分。
+
+MeSH：嗜酸粒细胞增多症
+相关主题：
+  - 嗜酸粒细胞性食管炎 (https://medlineplus.gov/eosinophilicesophagitis.html)
+参见：Churg-Strauss 综合征；嗜酸粒细胞增多症；过度嗜酸粒细胞综合征
+
+参考文献：
+  - ClinicalTrials.gov：川崎-斯特劳斯综合征: https://apfed.org/
+  - Churg-Strauss 综合征: https://www.mayoclinic.org/diseases-conditions/churg-strauss-syndrome/symptoms-causes/syc-20353760?p=1
+  - ClinicalTrials.gov：嗜酸粒细胞增多症: https://clinicaltrials.gov/search?cond=%22Churg-Strauss+Syndrome%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：嗜酸粒细胞增多症: https://clinicaltrials.gov/search?cond=%22Eosinophilia%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：嗜酸粒细胞增多性综合征: https://clinicaltrials.gov/search?cond=%22Hypereosinophilic+Syndrome%22&aggFilters=status:not%20rec
+  - 药物诱发嗜酸性粒细胞增多和系统症状皮疹: https://rarediseases.info.nih.gov/diseases/13629/drug-rash-with-eosinophilia-and-systemic-symptoms
+  - 绝对嗜酸粒细胞计数: https://medlineplus.gov/ency/article/003649.htm
+  - 嗜酸粒细胞过氧化酶缺乏症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/eosinophil-peroxidase-deficiency
+  - 嗜酸粒细胞增多症: https://www.mayoclinic.org/symptoms/eosinophilia/basics/definition/SYM-20050752?p=1
+  - 嗜酸粒细胞增多性疾病: https://www.merckmanuals.com/home/blood-disorders/white-blood-cell-disorders/eosinophilic-disorders
+  - 嗜酸粒细胞性疾病的词汇表: https://apfed.org/about-ead/glossary/?q=Glossary
+  - 嗜酸粒细胞纤维化: https://www.merckmanuals.com/home/bone-joint-and-muscle-disorders/systemic-rheumatic-diseases/eosinophilic-fasciitis
+  - 嗜酸粒细胞纤维化: https://medlineplus.gov/ency/article/000447.htm
+  - 嗜酸粒细胞肉芽肿性多血管炎，曾称川崎-斯特劳斯综合征（EGPA）: https://www.hopkinsvasculitis.org/types-vasculitis/churgstrauss-syndrome-css/
+  - 鼻饲管: https://apfed.org/resources/for-patients/for-adults/feeding-tubes/?q=adults_living_with_EGIDs
+  - 嗜酸粒细胞增多性综合征（HES）: https://apfed.org/about-ead/hypereosinophilic-syndrome/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - PDGFRA相关的慢性嗜酸粒细胞增多性白血病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pdgfra-associated-chronic-eosinophilic-leukemia
+  - PDGFRB相关的慢性嗜酸粒细胞增多性白血病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/pdgfrb-associated-chronic-eosinophilic-leukemia
+  - 嗜酸粒细胞增多性疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Eosinophilia%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 单纯性肺嗜酸粒细胞增多症: https://medlineplus.gov/ency/article/000105.htm
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 什么是嗜酸粒细胞性肺炎？: https://www.nationaljewish.org/conditions/eosinophilic-lung-diseases?modal=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/eosinophilicdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

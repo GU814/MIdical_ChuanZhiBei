@@ -1,0 +1,69 @@
+花粉过敏
+====
+
+又称：花粉过敏
+分类：耳鼻喉；免疫系统
+概要：花粉过敏（花粉症）是一种由树木、杂草和草地的花粉引起的过敏反应。了解症状
+
+每年春夏秋三季，树木、杂草和青草会释放出微小的花粉颗粒到空气中。这些花粉可能会进入你的鼻腔和咽喉，从而引发一种称为花粉症的过敏反应。
+
+症状可能包括：
+
+• 打喷嚏，常伴有流鼻涕或鼻塞
+
+• 咳嗽和鼻后滴漏
+
+• 眼睛、鼻子和咽喉瘙痒
+
+• 红色且水样的眼睛
+
+• 眼下出现黑圈
+
+医护人员可能会根据体格检查和你的症状来诊断花粉症。有时还会使用皮肤或血液检查。服用药物和使用鼻喷剂可以缓解症状。你也可以冲洗鼻腔，但一定要用蒸馏水或经过消毒的生理盐水。过敏免疫疗法可以帮助减少对花粉的敏感性，并提供长期的缓解。
+
+MeSH：季节性过敏性鼻炎
+相关主题：
+  - 过敏 (https://medlineplus.gov/allergy.html)
+参见：过敏性鼻炎；花粉过敏；季节性过敏
+
+参考文献：
+  - 关于季节性过敏缓解的补充健康方法需知6点: https://www.nccih.nih.gov/health/tips/things-to-know-about-complementary-health-approaches-for-seasonal-allergy-relief
+  - 过敏性鼻炎: https://medlineplus.gov/ency/article/000813.htm
+  - 过敏性鼻炎（过敏）: https://familydoctor.org/condition/allergic-rhinitis-allergies/
+  - 过敏性鼻炎-自我护理: https://medlineplus.gov/ency/patientinstructions/000547.htm
+  - 成人过敏性鼻炎-问医生: https://medlineplus.gov/ency/patientinstructions/000247.htm
+  - 儿童过敏性鼻炎-问医生: https://medlineplus.gov/ency/patientinstructions/000248.htm
+  - 过敏症、哮喘与花粉: https://medlineplus.gov/ency/patientinstructions/000489.htm
+  - 过敏性血清学检测: https://medlineplus.gov/lab-tests/allergy-blood-test/
+  - 过敏皮肤测试: https://medlineplus.gov/lab-tests/allergy-skin-test/
+  - 皮肤过敏测试: https://medlineplus.gov/ency/article/003519.htm
+  - 美国变态反应、哮喘和免疫学会: https://www.aaaai.org/
+  - 临床试验资料库：常年过敏性鼻炎: https://clinicaltrials.gov/search?cond=%22Rhinitis,+Allergic,+Perennial%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 过敏性鼻炎，季节性: https://clinicaltrials.gov/search?cond=%22Rhinitis,+Allergic,+Seasonal%22&aggFilters=status:not%20rec
+  - 普通感冒、过敏与鼻窦炎如何区分: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/colds-allergies-sinusitis
+  - 准确的花粉计数控制花粉热症状: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/hay-fever-and-pollen-counts
+  - 过敏是否引起哮喘？: https://kidshealth.org/en/kids/allergies-asthma.html
+  - 快速统计：过敏与花粉症: https://www.cdc.gov/nchs/fastats/allergies.htm
+  - 寻找过敏科/免疫科医生: https://allergist.aaaai.org/find/
+  - 花粉热（过敏性鼻炎）小测验: https://www.aaaai.org/conditions-treatments/allergies/hay-fever-rhinitis/hay-fever-allergic-rhinitis-quiz
+  - 花粉热 / 鼻炎: https://www.aaaai.org/conditions-treatments/allergies/hay-fever-rhinitis
+  - 花粉热药物: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/hay-fever-medications
+  - 组胺：过敏的成分: https://medlineplus.gov/medlineplus-videos/histamine-the-stuff-allergies-are-made-of/
+  - 使用净鼻壶冲洗鼻腔安全吗？: https://www.fda.gov/consumers/consumer-updates/rinsing-your-sinuses-neti-pots-safe
+  - 了解适合您季节性过敏的药物: https://www.fda.gov/consumers/consumer-updates/know-which-medication-right-your-seasonal-allergies
+  - 鼻用皮质类固醇喷雾剂: https://medlineplus.gov/ency/patientinstructions/000404.htm
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 美国国家环境健康科学研究所: https://www.niehs.nih.gov/
+  - 花粉: https://www.niehs.nih.gov/health/topics/agents/allergens/pollen
+  - 花粉过敏: https://pubmed.ncbi.nlm.nih.gov/?term=%22Rhinitis%2C+Allergic%2C+Seasonal%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 生理盐水鼻腔冲洗配方: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/saline-sinus-rinse-recipe
+  - 季节性过敏（花粉热）（给父母）: https://kidshealth.org/en/parents/seasonal-allergies.html
+  - 儿童季节性过敏: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/pages/Seasonal-Allergies-in-Children.aspx
+  - 寻求过敏缓解：当呼吸变得令人烦恼时: https://newsinhealth.nih.gov/2016/06/seeking-allergy-relief
+  - 虚拟过敏专家: https://allergist.aaaai.org/virtual-allergist/
+  - 什么触发季节性过敏？: https://magazine.medlineplus.gov/article/what-triggers-seasonal-allergies
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hayfever.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

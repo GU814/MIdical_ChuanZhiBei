@@ -1,0 +1,95 @@
+皮肤癌
+===
+
+分类：癌症；皮肤、毛发与指甲
+概要：使用ABCDE法则检查痣是否有皮肤癌迹象：不对称性、边界、颜色、直径、隆起。了解更多关于高级检测和治疗方法
+
+皮肤癌是美国最常见的癌症类型。最常见的两种类型是基底细胞癌和鳞状细胞癌，通常出现在头部、脸部、颈部、手部和手臂。另一种皮肤癌类型为黑色素瘤，虽然危险性较高但较为罕见。
+
+任何人可能都会得皮肤癌，但以下人群更为常见：
+
+• 经常在阳光下暴晒或曾被晒伤
+
+• 皮肤、头发和眼睛颜色较浅
+
+• 家族中有皮肤癌病史
+
+• 年龄超过50岁
+
+你应该让医生检查任何可疑的皮肤标记以及皮肤外观的变化。早期发现癌症时，治疗效果更佳。如果不治疗，某些类型的皮肤癌细胞可能会扩散到其他组织和器官。治疗方法包括手术、放射治疗、化疗、光动力疗法（PDT）和生物治疗。PDT 使用一种药物和激光光来杀死癌细胞。生物治疗则是增强身体自身对抗癌症的能力。
+
+NIH：美国国家癌症研究所
+
+MeSH：皮肤肿瘤
+相关主题：
+  - 黑色素瘤 (https://medlineplus.gov/melanoma.html)
+  - 皮肤状况 (https://medlineplus.gov/skinconditions.html)
+  - 日光暴露 (https://medlineplus.gov/sunexposure.html)
+  - 晒黑 (https://medlineplus.gov/tanning.html)
+参见：日光性角化病；基底细胞癌；梅克尔细胞癌
+
+参考文献：
+  - 9q22.3 微缺失：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/9q223-microdeletion/
+  - 皮肤癌概述: https://www.genome.gov/Genetic-Disorders/Skin-Cancer
+  - 日晒唇炎: https://skinsight.com/skin-conditions/actinic-cheilitis/?Imiw9cApl=1
+  - 日光性角化病: https://medlineplus.gov/ency/article/000827.htm
+  - 日光性角化病（Solar Keratosis）: https://skinsight.com/skin-conditions/actinic-keratosis-solar-keratosis/?Imiw9cApl=1
+  - 黑色素瘤及其他皮肤癌研究进展: https://www.cancer.gov/types/skin/research
+  - 基底细胞癌治疗后: https://www.cancer.org/cancer/types/basal-cell-carcinoma/after-treatment.html
+  - 美国皮肤科医师学会: https://www.aad.org/?NoAds
+  - 美国癌症协会: https://www.cancer.org/
+  - 基底细胞皮肤癌: https://medlineplus.gov/ency/article/000824.htm
+  - 癌症支持团体: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups
+  - 儿童基底细胞癌和皮肤鳞状细胞癌治疗: https://www.cancer.gov/types/skin/patient/child-skin-treatment-pdq
+  - 儿童黑色素瘤治疗: https://www.cancer.gov/types/skin/patient/child-melanoma-treatment-pdq
+  - 选择癌症医生: https://www.cancer.org/cancer/preparing-for-treatment/choosing-a-cancer-doctor.html
+  - ClinicalTrials.gov: 基底细胞癌: https://clinicaltrials.gov/search?cond=%22Basal+Cell+Carcinoma%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 梅克尔细胞癌: https://clinicaltrials.gov/search?cond=%22Carcinoma,+Merkel+Cell%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 日光性角化病: https://clinicaltrials.gov/search?cond=%22Keratosis,+Actinic%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 皮肤肿瘤: https://clinicaltrials.gov/search?cond=%22Skin+Neoplasms%22&aggFilters=status:not%20rec
+  - 治疗癌症的冷冻手术: https://www.cancer.gov/about-cancer/treatment/types/surgery/cryosurgery
+  - 批准用于治疗皮肤癌的药物: https://www.cancer.gov/about-cancer/treatment/drugs/skin
+  - 电干燥术: https://skinsight.com/skin-conditions/electrodesiccation/?Imiw9cApl=1
+  - 基底细胞癌检查和测试: https://www.cancer.org/cancer/types/basal-cell-carcinoma/detection-diagnosis-staging.html#exams-and-tests-for-basal-cell-carcinoma
+  - 寻找皮肤外科医生: https://www.asds.net/find-a-dermatologic-surgeon/advanced/true
+  - 寻找皮肤科医生: https://find-a-derm.aad.org/
+  - 梅克尔细胞癌概要: https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq
+  - 皮肤癌概要: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq#_1
+  - Gorlin 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/gorlin-syndrome/
+  - 黑色素瘤皮肤癌统计数据: https://www.cdc.gov/skin-cancer/statistics/
+  - 摩尔斯显微手术: https://skinsight.com/skin-conditions/mohs-micrographic-surgery/?Imiw9cApl=1
+  - 摩尔斯显微手术: https://medlineplus.gov/ency/article/007634.htm
+  - 美国国家癌症研究所: https://www.cancer.gov/
+  - 美国国家癌症研究所癌症术语词典: https://www.cancer.gov/publications/dictionaries/cancer-terms
+  - 毛母质细胞痣综合征: https://medlineplus.gov/ency/article/001452.htm
+  - 皮肤癌: https://pubmed.ncbi.nlm.nih.gov/?term=%22Skin+Neoplasms%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 降低皮肤癌风险: https://www.cdc.gov/skin-cancer/prevention/
+  - 皮肤癌筛查的风险: https://www.cancer.gov/types/skin/patient/skin-screening-pdq#_32
+  - 汗管瘤：概览: https://www.aad.org/public/diseases/skin-cancer/types/common/sebaceous?NoAds
+  - 皮肤活检: https://skinsight.com/skin-conditions/skin-biopsy/?Imiw9cApl=1
+  - 皮肤癌: https://www.aad.org/media/stats-skin-cancer?NoAds
+  - 皮肤癌: https://www.mayoclinic.org/diseases-conditions/skin-cancer/symptoms-causes/syc-20377605?p=1
+  - 皮肤癌诊断强调年度检查的重要性: https://magazine.medlineplus.gov/article/skin-cancer-diagnosis-highlights-importance-of-annual-checks
+  - 深色皮肤人群的皮肤癌: https://www.cancer.gov/types/skin/skin-cancer-in-black-or-brown-skin
+  - 皮肤癌预防: https://www.cancer.gov/types/skin/patient/skin-prevention-pdq
+  - 皮肤癌筛查: https://medlineplus.gov/lab-tests/skin-cancer-screening/
+  - 皮肤癌筛查: https://www.cancer.gov/types/skin/patient/skin-screening-pdq
+  - 皮肤癌：治疗方法: https://www.rtanswers.org/cancer-types/skin-cancer/treatment-types
+  - 皮肤病变活检: https://medlineplus.gov/ency/article/003840.htm
+  - 皮肤自我检查: https://medlineplus.gov/ency/patientinstructions/000711.htm
+  - 鳞状细胞癌 (SCC): https://skinsight.com/skin-conditions/squamous-cell-carcinoma-scc/?Imiw9cApl=1
+  - 鳞状细胞皮肤癌: https://medlineplus.gov/ency/article/000829.htm
+  - 梅克尔细胞癌分期: https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq#_26
+  - 皮肤癌分期: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq#_29
+  - 冬季防晒？: https://magazine.medlineplus.gov/article/sunscreen-in-the-winter
+  - 防晒：如何帮助保护皮肤免受阳光伤害: https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun
+  - 采取措施预防皮肤癌: https://odphp.health.gov/myhealthfinder/health-conditions/cancer/take-steps-prevent-skin-cancer
+  - 鳞状细胞癌样丘疹的治疗: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq#_100
+  - 梅克尔细胞癌治疗概览: https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq#_50
+  - 皮肤癌治疗概览: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq#_59
+  - 色素性干皮病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/skincancer.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

@@ -1,0 +1,75 @@
+HIV 与合并感染
+=========
+
+又称：获得性免疫缺陷综合征相关的机会性感染；OIs
+分类：感染；免疫系统
+概要：感染HIV会削弱身体的免疫系统。这可能导致称为机会性感染（OIs）的严重感染。了解更多
+
+患有艾滋病会削弱你的免疫系统。它会破坏对抗感染的白细胞，使你面临机会性感染（OIs）的风险。OIs 是利用你虚弱免疫系统的严重感染。在健康人中，这类感染较为少见且较不严重。
+
+机会性感染有许多类型：
+
+• 细菌性感染，包括结核病和一种相关疾病，即鸟分枝杆菌复合体（MAC）
+
+• 病毒性感染，如巨细胞病毒（CMV）和丙型肝炎
+
+• 真菌性感染，如念珠菌感染、隐球菌脑膜炎、肺孢子虫肺炎（PCP）和组织胞浆菌病
+
+• 原生动物感染，如隐孢子虫病（crypto）和弓形虫病（toxo）
+
+患有艾滋病会使得感染更难治疗。艾滋病患者更容易因流感等常见疾病引发并发症。
+
+你可以通过服用艾滋病药物来预防感染。其他有助于预防感染的方法包括进行安全性行为、经常且彻底地洗手以及充分烹饪食物。
+
+MeSH：AIDS 相关机会性感染
+相关主题：
+  - 隐孢子虫病 (https://medlineplus.gov/cryptosporidiosis.html)
+  - 真菌感染 (https://medlineplus.gov/fungalinfections.html)
+  - 生殖器疱疹 (https://medlineplus.gov/genitalherpes.html)
+  - 丙型肝炎 (https://medlineplus.gov/hepatitisc.html)
+  - 单纯疱疹 (https://medlineplus.gov/herpessimplex.html)
+  - 组织胞浆菌病 (https://medlineplus.gov/histoplasmosis.html)
+  - HIV (https://medlineplus.gov/hiv.html)
+  - HIV 药物 (https://medlineplus.gov/hivmedicines.html)
+  - HIV：暴露前预防和暴露后治疗 (https://medlineplus.gov/hivprepandpep.html)
+  - 携带HIV的生活 (https://medlineplus.gov/livingwithhiv.html)
+  - 肺孢子菌感染 (https://medlineplus.gov/pneumocystisinfections.html)
+  - 弓形虫病 (https://medlineplus.gov/toxoplasmosis.html)
+  - 肺结核 (https://medlineplus.gov/tuberculosis.html)
+参见：艾滋病和感染；艾滋病机会性感染
+
+参考文献：
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床信息：HIV/AIDS治疗、预防与研究信息: https://clinicalinfo.hiv.gov/en
+  - ClinicalTrials.gov：艾滋病相关的机会性感染: https://clinicaltrials.gov/search?cond=opportunistic+infections+AIDS&aggFilters=status:not%20rec
+  - 隐球菌病: https://medlineplus.gov/ency/article/001328.htm
+  - 流感与HIV感染者: https://www.cdc.gov/flu/highrisk/hiv.html
+  - 老年人和癌症、糖尿病、艾滋病/AIDS、器官移植及自身免疫性疾病患者的食品安全: https://www.fda.gov/food/people-risk-foodborne-illness/food-safety-older-adults-and-people-cancer-diabetes-hivaids-organ-transplants-and-autoimmune
+  - 艾滋病/AIDS相关的真菌疾病: https://www.cdc.gov/fungal/risk-factors/hiv-aids.html
+  - HIV与新冠肺炎: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-covid-19
+  - HIV 与风湿性疾病: https://rheumatology.org/patients/hiv-and-rheumatic-disease
+  - HIV与疫苗接种: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-vaccination
+  - HIV药物：梅德琳普勒健康主题: https://medlineplus.gov/hivmedicines.html
+  - HIV.gov: https://www.hiv.gov/
+  - 艾滋病/AIDS与口腔健康: https://www.nidcr.nih.gov/health-info/hiv-aids
+  - HIV/AIDS术语表: https://clinicalinfo.hiv.gov/en/glossary
+  - 艾滋病/AIDS治疗指南: https://clinicalinfo.hiv.gov/en/guidelines
+  - HIVinfo: https://hivinfo.nih.gov/
+  - 携带HIV如何保持健康: https://www.nnlm.gov/sites/default/files/2021-10/NLM_HIV_StayHealthy_508c.pdf
+  - 传染性软疣: https://medlineplus.gov/ency/article/000826.htm
+  - 猴痘与艾滋病/AIDS: https://www.cdc.gov/monkeypox/about/mpox-and-hiv.html
+  - 艾滋病的神经系统并发症: https://www.ninds.nih.gov/health-information/disorders/neurological-complications-hiv
+  - 肺炎链球菌感染：MedlinePlus 健康主题: https://medlineplus.gov/pneumocystisinfections.html
+  - 肺孢子菌肺炎: https://medlineplus.gov/ency/article/000671.htm
+  - 渐进性多灶性白质脑病: https://medlineplus.gov/ency/article/000674.htm
+  - 渐进性多灶性白质脑病: https://www.ninds.nih.gov/health-information/disorders/progressive-multifocal-leukoencephalopathy
+  - HIV 与合并感染: https://pubmed.ncbi.nlm.nih.gov/?term=%22AIDS-Related+Opportunistic+Infections%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 艾滋病毒感染的分期: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/stages-hiv-infection
+  - 艾滋病毒携带者患结核病的风险: https://www.cdc.gov/tb/risk-factors/hiv.html
+  - 弓形虫病: https://medlineplus.gov/ency/article/000637.htm
+  - 谷热病（球孢子菌病）: https://www.mayoclinic.org/diseases-conditions/valley-fever/symptoms-causes/syc-20378761?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hivandinfections.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

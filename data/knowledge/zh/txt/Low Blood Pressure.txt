@@ -1,0 +1,48 @@
+低血压
+===
+
+又称：低血压；LBP 腰背痛
+分类：血液、心脏与循环
+概要：有些人有低血压（低血压）。只有当它导致头晕、昏厥或休克时才算是问题。了解可能导致低血压的原因
+
+你可能听说过高血压是个问题。有时候，血压过低也会引起问题。
+
+血压是指血液对动脉血管壁的压力。每次你的心脏跳动时，都会将血液泵入动脉。当心脏收缩泵血时，血压最高，这称为收缩压。当心脏在休息、两次跳动之间时，血压下降，这称为舒张压。你的血压读数会用这两个数字表示。通常它们会写成一个在另一个上面或前面，例如120/80。如果你的血压读数为90/60或更低，你就有低血压。
+
+有些人一直有低血压。他们没有症状，他们的低血压读数对他们来说是正常的。而在其他人身上，血压因某种疾病或某些药物而低于正常水平。有些人可能会因为站立过快而出现低血压的症状。只有当低血压引起头晕、昏厥或极端情况下导致休克时，它才成为一个问题。
+
+NIH：美国国家心肺血液研究所
+
+MeSH：低血压
+相关主题：
+  - 自主神经系统疾病 (https://medlineplus.gov/autonomicnervoussystemdisorders.html)
+  - 高血压 (https://medlineplus.gov/highbloodpressure.html)
+参见：血压；低血压；立位低血压；萨黑-德格雷综合征
+
+参考文献：
+  - 美国心脏协会: https://www.heart.org/en/
+  - 动脉穿刺: https://www.thoracic.org/patients/patient-resources/resources/arterial-catheterization.pdf
+  - 血压: https://medlineplus.gov/ency/anatomyvideos/000013.htm
+  - ClinicalTrials.gov: 低血压: https://clinicaltrials.gov/search?cond=%22Hypotension%22&aggFilters=status:not%20rec
+  - 临床试验网：直立性低血压: https://clinicaltrials.gov/search?cond=%22Hypotension,+Orthostatic%22&aggFilters=status:not%20rec
+  - 晕厥: https://www.healthinaging.org/a-z-topic/fainting-syncope
+  - 肝脏缺血: https://medlineplus.gov/ency/article/000214.htm
+  - 低血压: https://medlineplus.gov/ency/article/007278.htm
+  - 低血压（Hypotension）: https://www.mayoclinic.org/diseases-conditions/low-blood-pressure/symptoms-causes/syc-20355465?p=1
+  - 低血压（Hypotension）: https://www.nhlbi.nih.gov/health/low-blood-pressure
+  - 测量血压: https://medlineplus.gov/lab-tests/measuring-blood-pressure/
+  - 多系统萎缩症（MSA）: https://www.mayoclinic.org/diseases-conditions/multiple-system-atrophy/symptoms-causes/syc-20356153?p=1
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 美国国家神经疾病与卒中研究所: https://www.ninds.nih.gov/
+  - 立位低血压 (姿势性低血压): https://www.mayoclinic.org/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548?p=1
+  - 立位低血压: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/orthostatic-hypotension
+  - 餐后低血压: https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/postprandial-hypotension
+  - 低血压: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hypotension%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 相关疾病（帕金森病）: https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/related-conditions
+  - 体位性昏厥 (晕厥): https://www.heart.org/en/health-topics/arrhythmia/symptoms-diagnosis--monitoring-of-arrhythmia/syncope-fainting
+  - 倾斜试验: https://www.mayoclinic.org/tests-procedures/tilt-table-test/about/pac-20395124?p=1
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/lowbloodpressure.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

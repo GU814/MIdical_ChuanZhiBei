@@ -1,0 +1,74 @@
+健康检查
+====
+
+又称：年度检查；年度体格检查；常规体格检查
+分类：健康与生活方式
+概要：定期进行健康检查和检测可以帮助在问题出现之前发现潜在的问题。了解如何充分利用下次体检
+
+定期与医护人员进行健康检查不同于因病就诊。这些检查包括身体检查以及预防性护理。预防性护理可能包括：
+
+• 筛查检查，这是一种用于早期检测疾病、以便更容易治疗的医学检查。你需要哪些筛查检查将取决于你的：
+
+• 年龄
+
+• 性别
+
+• 一般健康状况
+
+• 家族病史
+
+• 某些疾病的患病风险
+
+• 疫苗，它们可以通过预防疾病和其他健康问题来改善你的健康。
+
+• 教育和咨询，帮助你做出知情的健康决策。这可能包括关于生活方式的建议，包括饮食、运动量以及你是否使用了任何酒精、烟草或其他物质。
+
+为了让你下次检查更有成效，你可以做以下几件事：
+
+• 回顾一下你的家族病史
+
+• 确认是否需要进行任何常规筛查或接种疫苗
+
+• 列出你想与医护人员讨论的问题和事项清单
+
+• 列出你服用的所有药物、维生素和补充剂的清单
+
+疾病控制与预防中心（CDC）
+
+MeSH：体格检查
+相关主题：
+  - 婴儿健康检查 (https://medlineplus.gov/babyhealthcheckup.html)
+  - 健康筛查 (https://medlineplus.gov/healthscreening.html)
+  - 健康生活 (https://medlineplus.gov/healthyliving.html)
+  - 生命体征 (https://medlineplus.gov/vitalsigns.html)
+  - 女性健康检查 (https://medlineplus.gov/womenshealthcheckup.html)
+参见：年度体检
+
+参考文献：
+  - 不同年龄段成人的免疫接种时间表（补充更新于2024年6月27日）: https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html
+  - 健康研究与质量署: https://www.ahrq.gov/
+  - 你的预防保健是否到位？: https://www.cdc.gov/chronic-disease/prevention/preventive-care.html
+  - 宝宝健康检查：梅德林普斯健康主题: https://medlineplus.gov/babyhealthcheckup.html
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 寻找健康中心: https://findahealthcenter.hrsa.gov/
+  - 65岁及以上男性应进行的健康筛查: https://medlineplus.gov/ency/article/007466.htm
+  - 18至39岁男性应进行的健康筛查: https://medlineplus.gov/ency/article/007464.htm
+  - 40至64岁男性应进行的健康筛查: https://medlineplus.gov/ency/article/007465.htm
+  - 如何理解你的化验结果: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/
+  - 儿童健康: https://kidshealth.org/
+  - 医疗护理与你13至18岁的孩子: https://kidshealth.org/en/parents/medical-care-13-18.html
+  - 体检频率: https://medlineplus.gov/ency/article/002125.htm
+  - 预防性就诊和年度健康检查: https://www.medicare.gov/coverage/welcome-to-medicare-preventive-visit
+  - 健康检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Physical+Examination%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血氧饱和度监测: https://medlineplus.gov/lab-tests/pulse-oximetry/
+  - 问题构建器应用程序: https://www.ahrq.gov/questions/question-builder/index.html
+  - 男性健康筛查测验: https://medlineplus.gov/ency/quiz/007465_19.htm
+  - 与医生交谈：梅德林普斯健康主题: https://medlineplus.gov/talkingwithyourdoctor.html
+  - 儿童保健访视: https://medlineplus.gov/ency/article/001928.htm
+  - 女性健康检查：梅德林普斯健康主题: https://medlineplus.gov/womenshealthcheckup.html
+  - 您孩子的体检: https://kidshealth.org/en/parents/checkups.html
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/healthcheckup.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

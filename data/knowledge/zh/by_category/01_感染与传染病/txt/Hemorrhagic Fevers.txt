@@ -1,0 +1,51 @@
+出血热
+===
+
+又称：VHFs. 汉坦病毒病
+分类：感染
+概要：病毒性出血热是一组由四种病毒家族引起的疾病，包括埃博拉和马尔堡、拉沙热及黄热病
+
+病毒性出血热（VHFs）是一组由四种病毒家族引起的疾病。这些病毒包括埃博拉和马尔堡病毒、拉沙热病毒以及黄热病毒。VHFs具有共同特征：它们影响多个器官，损害血管，并影响身体的自我调节能力。一些VHFs引起轻微疾病，但像埃博拉或马尔堡这样的病毒则可能导致严重疾病甚至死亡。
+
+病毒性出血热遍布全球。特定疾病通常局限于携带这些病毒的动物生活的地方。例如，拉沙热仅限于西非农村地区，那里有老鼠和鼠类携带病毒。
+
+旅行者的风险较低，但应避免访问有疾病爆发的区域。由于对某些病毒感染目前尚无有效治疗方法，人们担心它们可能被用于生物恐怖活动。
+
+疾病控制与预防中心（CDC）
+
+MeSH：出血热
+相关主题：
+  - 生物防御与生物恐怖主义 (https://medlineplus.gov/biodefenseandbioterrorism.html)
+  - 登革热 (https://medlineplus.gov/dengue.html)
+  - 埃博拉 (https://medlineplus.gov/ebola.html)
+  - 病毒性感染 (https://medlineplus.gov/viralinfections.html)
+参见：拉沙热；黄热病
+
+参考文献：
+  - 关于克里米亚-刚果出血热: https://www.cdc.gov/crimean-congo-hemorrhagic/about/
+  - 关于拉沙热: https://www.cdc.gov/lassa-fever/about/
+  - 关于马尔堡病: https://www.cdc.gov/marburg/about/
+  - 关于尼帕病毒: https://www.cdc.gov/nipah-virus/about/
+  - 关于裂谷热（RVF）: https://www.cdc.gov/rift-valley-fever/about/
+  - 关于病毒性出血热: https://www.cdc.gov/viral-hemorrhagic-fevers/about/
+  - 疾病控制与预防中心（CDC）: https://www.cdc.gov/
+  - 临床试验资料库：病毒性出血热: https://clinicaltrials.gov/search?cond=%22Hemorrhagic+Fevers,+Viral%22&aggFilters=status:not%20rec
+  - 临床试验资料库：拉沙热: https://clinicaltrials.gov/search?cond=%22Lassa+Fever%22&aggFilters=status:not%20rec
+  - 临床试验资料库：黄热病: https://clinicaltrials.gov/search?cond=%22Yellow+Fever%22&aggFilters=status:not%20rec
+  - 临床简讯：肾综合征出血热: https://www.cdc.gov/hantavirus/hcp/clinical-overview/hfrs.html
+  - 克里米亚-刚果出血热: https://www.who.int/en/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever
+  - 马尔堡病毒病: https://www.who.int/health-topics/marburg-virus-disease/
+  - 美国国家过敏与传染病研究所: https://www.niaid.nih.gov/
+  - 出血热: https://pubmed.ncbi.nlm.nih.gov/?term=%22Hemorrhagic+Fevers%2C+Viral%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 旅行健康：黄热病: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html
+  - 病毒性出血热: https://www.mayoclinic.org/diseases-conditions/viral-hemorrhagic-fevers/symptoms-causes/syc-20351260?p=1
+  - 世界卫生组织: https://www.who.int/en/
+  - 黄热病: https://medlineplus.gov/ency/article/001365.htm
+  - 黄热病疫苗: https://www.cdc.gov/yellow-fever/vaccine/
+  - 黄热病疫苗：你需要了解的信息: https://www.cdc.gov/vaccines/hcp/current-vis/downloads/yf.pdf
+  - 黄热病病毒: https://www.cdc.gov/yellow-fever/
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/hemorrhagicfevers.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

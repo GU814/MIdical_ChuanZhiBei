@@ -1,0 +1,46 @@
+患者安全
+====
+
+分类：卫生体系；个人健康问题
+概要：患者安全是减少医疗错误的每个人都应关注的问题。了解作为患者你可以采取的措施
+
+你可以通过积极参与自己的医疗团队来帮助预防医疗错误。研究表明，参与度更高的患者往往能获得更好的结果。为了降低医疗错误的风险，你可以：
+
+• 如果有疑问或担忧，请提问。带一位亲戚或朋友一同去看医生，帮助你提问并理解答案。
+
+• 确保了解如果需要手术会发生什么
+
+• 告诉医护人员你服用的所有药物，包括非处方药和膳食补充剂。告知他们你对麻醉有任何过敏或不良反应。确保你知道如何正确服药。
+
+• 关于治疗方案获取第二个意见
+
+• 保留自己医疗历史的副本
+
+健康研究与质量署
+
+MeSH：患者安全；患者伤害
+相关主题：
+  - 用药差错 (https://medlineplus.gov/medicationerrors.html)
+  - 患者权利 (https://medlineplus.gov/patientrights.html)
+
+参考文献：
+  - 医院相关感染简介（HAIs）: https://www.cdc.gov/healthcare-associated-infections/about/
+  - 健康研究与质量署: https://www.ahrq.gov/
+  - 医疗质量与差异报告：患者安全图表集: https://www.ahrq.gov/research/findings/nhqrdr/chartbooks/patientsafety/index.html
+  - ClinicalTrials.gov：患者倡导: https://clinicaltrials.gov/search?cond=%22Patient+Advocacy%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov：患者安全: https://clinicaltrials.gov/search?intr=%22Patient+Safety%22&aggFilters=status:not%20rec
+  - 防止医院错误的方法: https://medlineplus.gov/ency/patientinstructions/000618.htm
+  - 全国医疗质量和健康差异报告: https://www.ahrq.gov/research/findings/nhqrdr/index.html
+  - 患者安全: https://www.who.int/news-room/facts-in-pictures/detail/patient-safety
+  - 患者安全: https://pubmed.ncbi.nlm.nih.gov/?term=%22Patient+Harm%22%5Bmajr%3Anoexp%5D+OR+%22Patient+Safety%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 问题就是答案: https://www.ahrq.gov/questions/index.html
+  - 报告患者安全问题或提出投诉: https://www.jointcommission.org/en-us/contact-us/report-a-patient-safety-event
+  - 为安全手术发声: https://digitalassets.jointcommission.org/api/public/content/b21146e40a8a4328a5d1cff64d8c62cd?v=3b057418
+  - 住院期间？就诊安全提示: https://newsinhealth.nih.gov/2019/12/staying-hospital
+  - 成为安全患者的提示: https://www.cdc.gov/patient-safety/about/
+  - 使用约束: https://medlineplus.gov/ency/patientinstructions/000450.htm
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/patientsafety.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

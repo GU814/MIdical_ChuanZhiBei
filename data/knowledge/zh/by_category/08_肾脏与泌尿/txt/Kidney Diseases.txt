@@ -1,0 +1,163 @@
+肾脏疾病
+====
+
+又称：肾脏疾病
+分类：肾脏与泌尿系统
+概要：正常运作的肾脏对于维持良好健康至关重要。糖尿病、高血压或家族史会增加患肾病的风险
+
+你有两个肾脏，每个大约和拳头一样大。它们位于背部中部，肋骨下方。每个肾脏内部约有100万个称为肾单位的小结构。它们过滤血液，去除废物和多余的水分，形成尿液。尿液通过称为输尿管的管道流动，进入膀胱储存，直到你去厕所。
+
+大多数肾脏疾病会攻击肾单位。这种损伤可能导致肾脏无法有效排除废物。病因可能包括遗传问题、受伤或药物。如果你有糖尿病、高血压或者家族中有肾脏疾病史，患肾脏疾病的风险较高。慢性肾脏疾病会缓慢损害肾单位数年。其他肾脏问题还包括：
+
+• 癌症
+
+• 囊肿
+
+• 结石
+
+• 感染
+
+医生可以通过血液和尿液检查来判断你是否患有肾脏疾病。如果肾脏衰竭，你需要进行透析或肾脏移植。
+
+NIH：美国国家糖尿病、消化系统与肾脏疾病研究所
+
+MeSH：肾脏疾病
+相关主题：
+  - 慢性肾病 (https://medlineplus.gov/chronickidneydisease.html)
+  - 糖尿病肾病 (https://medlineplus.gov/diabetickidneyproblems.html)
+  - 肾癌 (https://medlineplus.gov/kidneycancer.html)
+  - 肾囊肿 (https://medlineplus.gov/kidneycysts.html)
+  - 肾衰竭 (https://medlineplus.gov/kidneyfailure.html)
+  - 肾结石 (https://medlineplus.gov/kidneystones.html)
+  - 肾脏检查 (https://medlineplus.gov/kidneytests.html)
+  - 肾移植 (https://medlineplus.gov/kidneytransplantation.html)
+  - 尿液与排尿 (https://medlineplus.gov/urineandurination.html)
+参见：肾炎；肾脏疾病
+
+参考文献：
+  - 17q12 微缺失综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/17q12-deletion-syndrome/
+  - 一种更好的肾病检测方法: https://newsinhealth.nih.gov/2021/12/better-test-kidney-disease
+  - 血管紧张素转换酶抑制剂（ACE抑制剂）: https://medlineplus.gov/ency/patientinstructions/000087.htm
+  - 动作肌阵挛-肾功能衰竭综合征：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/action-myoclonus-renal-failure-syndrome/
+  - 急性肾动脉闭塞: https://medlineplus.gov/ency/article/001272.htm
+  - 急性肾炎综合征: https://medlineplus.gov/ency/article/000495.htm
+  - 肾脏的衰老变化: https://medlineplus.gov/ency/article/004010.htm
+  - 阿尔波特综合征: https://www.kidney.org/kidney-topics/alport-syndrome
+  - 阿尔波特综合征: https://medlineplus.gov/ency/article/000504.htm
+  - 阿尔波特综合症诊断: https://www.alportsyndrome.org/about-alport-syndrome/diagnosis/
+  - 阿尔波特综合症：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/alport-syndrome/
+  - 淀粉样变与肾病: https://www.niddk.nih.gov/health-information/kidney-disease/amyloidosis
+  - 镇痛药肾病: https://medlineplus.gov/ency/article/000482.htm
+  - 抗GBM（Goodpasture's）病: https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease/anti-gbm-goodpastures-disease
+  - 抗基底膜glomerular疾病: https://medlineplus.gov/ency/article/000142.htm
+  - 你是否处于发展肾病的风险中？：一分钟测验: https://www.kidney.org/kidney-quiz/
+  - 动脉栓塞性肾病: https://medlineplus.gov/ency/article/000480.htm
+  - 不典型溶血-尿毒综合征：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/atypical-hemolytic-uremic-syndrome/
+  - 自主显性肾小管间质性疾病--UMOD：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/autosomal-dominant-tubulointerstitial-kidney-disease-umod/
+  - Bardet-Biedl 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bardet-biedl-syndrome/
+  - Bartter 综合征: https://medlineplus.gov/ency/article/000308.htm
+  - Bartter 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/bartter-syndrome/
+  - 双侧肾积水: https://medlineplus.gov/ency/article/000474.htm
+  - 尿液带血（血尿）（给家长的）: https://kidshealth.org/en/parents/hematuria.html
+  - 支气管耳肾/支气管耳综合征：梅林PLUS基因: https://medlineplus.gov/genetics/condition/branchiootorenal-branchiootic-syndrome/
+  - C3 肾小球病变: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/c3-glomerulopathy/
+  - ClinicalTrials.gov: 肾脏疾病: https://clinicaltrials.gov/search?cond=%22Kidney+Diseases%22&aggFilters=status:not%20rec
+  - ClinicalTrials.gov: 肾炎: https://clinicaltrials.gov/search?cond=%22Nephritis%22&aggFilters=status:not%20rec
+  - 临床试验库：多囊肾病: https://clinicaltrials.gov/search?cond=%22Polycystic+Kidney+Diseases%22&aggFilters=status:not%20rec
+  - 完全缺乏LCAT：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/complete-lcat-deficiency/
+  - 肾和尿路先天异常: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-anomalies-of-kidney-and-urinary-tract/
+  - 先天性肾病综合征: https://medlineplus.gov/ency/article/001576.htm
+  - 先天性肾病综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/congenital-nephrotic-syndrome/
+  - 创伤试验: https://medlineplus.gov/lab-tests/creatinine-test/
+  - 氨基酸贮积病: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/cystinosis/
+  - Dent 病: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/dent-disease/
+  - Denys-Drash 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/denys-drash-syndrome/
+  - 远端肾小管酸中毒: https://medlineplus.gov/ency/article/000493.htm
+  - 异位肾: https://www.niddk.nih.gov/health-information/kidney-disease/children/ectopic-kidney
+  - Fanconi 综合征: https://medlineplus.gov/ency/article/000333.htm
+  - 快速统计：肾脏疾病: https://www.cdc.gov/nchs/fastats/kidney-disease.htm
+  - 局灶节段性肾小球硬化: https://medlineplus.gov/ency/article/000478.htm
+  - 氯化钠排泄分数: https://medlineplus.gov/ency/article/003602.htm
+  - Fraiser 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/frasier-syndrome/
+  - 肾脏疾病基因检测与咨询: https://www.kidneyfund.org/all-about-kidneys/tests/genetic-testing-and-counseling
+  - Gitelman 综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/gitelman-syndrome/
+  - 肾小球疾病: https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease?dkrd=/health-information/kidney-disease/glomerular-diseases
+  - 肾小球肾炎: https://medlineplus.gov/ency/article/000484.htm
+  - 肾小球肾炎（给父母的）: https://kidshealth.org/en/parents/glomerulonephritis.html
+  - 儿童溶血性尿毒综合征: https://www.niddk.nih.gov/health-information/kidney-disease/children/hemolytic-uremic-syndrome
+  - 高血钾: https://medlineplus.gov/ency/article/001179.htm
+  - 肾积水: https://www.kidney.org/kidney-topics/hydronephrosis
+  - 新生儿肾盂积水: https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns
+  - 一侧肾脏积水: https://medlineplus.gov/ency/article/000506.htm
+  - 高钾血症指南: https://www.kidneyfund.org/hyperkalemia-guidelines
+  - 高磷酸盐家族性肿瘤性钙化：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/hyperphosphatemic-familial-tumoral-calcinosis/
+  - IgA 肾病: https://medlineplus.gov/ency/article/000466.htm
+  - IgA 肾病: https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy
+  - 肾和输尿管损伤: https://medlineplus.gov/ency/article/001065.htm
+  - 间质性肾炎: https://familydoctor.org/condition/interstitial-nephritis/
+  - 间质性肾炎: https://medlineplus.gov/ency/article/000464.htm
+  - 保护肾脏：明智选择药物: https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe
+  - 儿童肾脏疾病: https://www.niddk.nih.gov/health-information/kidney-disease/children
+  - 肾脏疾病阶段、风险及真实生活体验: https://www.kidney.org/news-stories/kidney-disease-stages-risks-and-real-life-experiences
+  - 美国肾脏疾病统计数据: https://www.niddk.nih.gov/health-information/health-statistics/kidney-disease
+  - 肾脏疾病事实单: https://www.kidney.org/about/kidney-disease-fact-sheet
+  - 肾脏问题: https://www.healthinaging.org/a-z-topic/kidney-problems
+  - 肾切除术: https://medlineplus.gov/ency/article/003001.htm
+  - 肾切除术（系列）: https://medlineplus.gov/ency/presentations/100069_1.htm
+  - 肾切除术后出院指导: https://medlineplus.gov/ency/patientinstructions/000295.htm
+  - 肾脏检查：MedlinePlus 健康主题: https://medlineplus.gov/kidneytests.html
+  - 血钾低: https://medlineplus.gov/ency/article/000479.htm
+  - 低磷饮食对肾脏疾病有帮助吗？: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/expert-answers/food-and-nutrition/faq-20058408?p=1
+  - 洛韦综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/lowe-syndrome/
+  - 系统性红斑狼疮和肾脏疾病（狼疮性肾炎）: https://www.niddk.nih.gov/health-information/kidney-disease/lupus-nephritis
+  - Mainzer-Saldino 综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/mainzer-saldino-syndrome/
+  - 肾髓质囊性病1型：梅林普lus基因组学: https://medlineplus.gov/genetics/condition/medullary-cystic-kidney-disease-type-1/
+  - 膜增生性肾小球肾炎: https://medlineplus.gov/ency/article/000475.htm
+  - 膜性肾病: https://medlineplus.gov/ency/article/000472.htm
+  - 微小病变病: https://medlineplus.gov/ency/article/000496.htm
+  - 甲状骨-髌骨综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/nail-patella-syndrome/
+  - 美国国家糖尿病、消化系统与肾脏疾病研究所: https://www.niddk.nih.gov
+  - 全国肾脏疾病教育计划: https://www.niddk.nih.gov/health-information/community-health-outreach/information-clearinghouses/nkdep
+  - 全国肾脏基金会: https://www.kidney.org/
+  - 肾切除术（肾切除）: https://www.mayoclinic.org/tests-procedures/nephrectomy/about/pac-20385165?p=1
+  - 肾钙化: https://medlineplus.gov/ency/article/000492.htm
+  - 肾病综合征: https://www.mayoclinic.org/diseases-conditions/nephrotic-syndrome/symptoms-causes/syc-20375608?p=1
+  - 肾病综合征: https://medlineplus.gov/ency/article/000490.htm
+  - 成人肾病综合征: https://www.niddk.nih.gov/health-information/kidney-disease/nephrotic-syndrome-adults
+  - 儿童肾病综合征: https://www.niddk.nih.gov/health-information/kidney-disease/children/nephrotic-syndrome-children
+  - NKF患者旅程：慢性肾脏疾病: https://kidney.instilled.com/player/medium/2801865450776958574?embed=true&layout=fullscreen&overlay=false&version=health
+  - 尿路梗阻: https://medlineplus.gov/ency/article/000507.htm
+  - 镇痛药与肾病: https://www.kidney.org/kidney-topics/pain-medicines-and-kidney-disease
+  - 肾周脓肿: https://medlineplus.gov/ency/article/001274.htm
+  - 肺炎的涟漪效应：急性肾损伤的意外联系: https://www.kidneyfund.org/article/pneumonias-ripple-effect-surprising-ties-acute-kidney-injury
+  - 咽峡炎后肾小球肾炎（GN）: https://medlineplus.gov/ency/article/000503.htm
+  - 孕期与肾病: https://www.kidney.org/kidney-topics/pregnancy-and-kidney-disease
+  - 预防慢性肾脏疾病: https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/prevention
+  - 近端肾小管酸中毒: https://medlineplus.gov/ency/article/000497.htm
+  - 肾脏疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Kidney+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 反流性肾病: https://medlineplus.gov/ency/article/000459.htm
+  - REN 相关肾病：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/ren-related-kidney-disease/
+  - 肾盂缺损综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/renal-coloboma-syndrome/
+  - 肾低尿酸血症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/renal-hypouricemia/
+  - 肾乳头坏死: https://medlineplus.gov/ency/article/000488.htm
+  - 肾脏灌注显像扫描: https://medlineplus.gov/ency/article/003831.htm
+  - 肾小管酸中毒: https://kidshealth.org/en/parents/renal-tubular-acidosis.html
+  - 肾小管酸中毒: https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis
+  - 肾小管酸中毒伴耳聋：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/renal-tubular-acidosis-with-deafness/
+  - 肾小管发育不良：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/renal-tubular-dysgenesis/
+  - 肾静脉血栓形成: https://medlineplus.gov/ency/article/000513.htm
+  - 老年-洛肯综合征：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/senior-loken-syndrome/
+  - 单肾或单功能肾: https://www.niddk.nih.gov/health-information/kidney-disease/solitary-kidney
+  - 泌尿系统与肾脏: https://kidshealth.org/en/teens/kidneys.html
+  - 城镇-布罗克斯综合征：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/townes-brocks-syndrome/
+  - 肾脏疾病的类型: https://www.kidneyfund.org/all-about-kidneys/types-kidney-diseases
+  - 肾脏超声检查（包括肾、输尿管、膀胱）（给家长）: https://kidshealth.org/en/parents/renal-ultrasound.html
+  - UPJ梗阻: https://medlineplus.gov/ency/article/001267.htm
+  - 尿液分析：MedlinePlus 健康主题: https://medlineplus.gov/urinalysis.html
+  - 肾脏疾病与疫苗接种: https://www.kidneyfund.org/resource/vaccines-and-kidney-disease
+  - 你的肾脏及其工作原理: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/kidneydiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

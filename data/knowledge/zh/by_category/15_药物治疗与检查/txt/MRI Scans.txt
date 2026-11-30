@@ -1,0 +1,127 @@
+MRI 检查
+======
+
+又称：磁共振成像；NMR；磁共振
+分类：诊断检查
+概要：磁共振成像（MRI）利用强磁场和射频波来观察体内器官和结构。阅读关于MRI检查的使用
+
+什么是磁共振成像（MRI）扫描？
+
+磁共振成像（MRI）是一种通常无痛的影像学检查，利用强磁场、射频和计算机生成身体内部的详细图像。MRI扫描能够清晰地显示器官和软组织，并且在许多情况下可以帮助区分健康和不健康组织。
+
+谁需要进行MRI扫描？
+
+MRI扫描常用于诊断影响软组织的状况以及监测治疗效果。
+
+MRI可能用于检查：
+
+• 脑、脊髓和神经
+
+• 肌肉、韧带和肌腱
+
+• 关节，如膝关节或肩关节
+
+MRI不使用X射线或其他辐射。因此，在需要重复成像时，它可能是一个安全的选择。
+
+如何准备进行MRI扫描？
+
+MRI机器使用强大的磁场。金属物品或植入物可能会干扰扫描并可能不安全。
+
+在您的MRI检查前，您需要移除以下物品：
+
+• 项链、手镯和手表
+
+• 发夹
+
+• 助听器
+
+在您的MRI检查前，请告知医护人员：
+
+• 怀孕
+
+• 是否正在母乳喂养，特别是如果您可能需要接受对比剂（一种帮助某些身体部位在图像上更清晰显示的物质）
+
+• 是否对封闭空间感到焦虑（幽闭恐惧症）
+
+• 是否有肾脏问题
+
+• 是否体内含有金属，如子弹、弹片或其他金属碎片
+
+• 是否体内植入了金属或电子装置，如起搏器、人工关节或其他植入物
+
+• 是否有纹身或永久性化妆，因为某些较深的墨水可能含有金属
+
+MRI扫描是如何进行的？
+
+您通常会被要求换上医院的病号服。有时在检查前，您可能会接受对比剂，这通常是通过静脉（IV）给予。
+
+在扫描过程中，您将躺在可以滑入大型隧道状机器中的检查台上。一些设施使用开放式MRI机器，这种机器更不封闭。机器在拍摄图像时会发出很大的噪音。您可能会被提供耳塞或耳机。
+
+扫描时间取决于要检查的身体部位。在扫描期间，您需要保持非常静止。
+
+MRI扫描后我应该期待什么？
+
+大多数磁共振成像（MRI）检查后，你可以立即恢复正常活动。如果你服用了帮助你放松的药物，需要有人送你回家。
+
+一名称为放射科医生的专业人士会审核影像，并将其与你的医护人员分享。
+
+MeSH：磁共振成像
+相关主题：
+  - 诊断影像学 (https://medlineplus.gov/diagnosticimaging.html)
+参见：磁共振成像
+
+参考文献：
+  - 腹部MRI扫描: https://medlineplus.gov/ency/article/003796.htm
+  - 了解您的放射学报告：要知道什么: https://www.radiologyinfo.org/en/info/all-about-your-radiology-report
+  - 上臂MRI扫描: https://medlineplus.gov/ency/article/007358.htm
+  - 身体MRI: https://www.radiologyinfo.org/en/info/bodymr
+  - 头部MRI（脑部MRI）: https://www.radiologyinfo.org/en/info/mri-brain
+  - 乳腺MRI: https://www.radiologyinfo.org/en/info/breastmr
+  - 乳腺MRI扫描: https://medlineplus.gov/ency/article/007360.htm
+  - 心脏MRI: https://www.radiologyinfo.org/en/info/cardiacmr
+  - 颈部MRI扫描: https://medlineplus.gov/ency/article/007354.htm
+  - 胸部MRI: https://www.radiologyinfo.org/en/info/chestmr
+  - 胸部MRI: https://medlineplus.gov/ency/article/003794.htm
+  - ClinicalTrials.gov：磁共振成像: https://clinicaltrials.gov/search?intr=mri&aggFilters=status:not%20rec
+  - 排粪造影 MRI: https://www.radiologyinfo.org/en/info/defecography-mri
+  - 食品和药物管理局: https://www.fda.gov/
+  - 功能性磁共振成像（fMRI）: https://www.radiologyinfo.org/en/info/fmribrain
+  - MRI检查（儿童版）: https://kidshealth.org/en/kids/video-mri.html
+  - 头部MRI: https://medlineplus.gov/ency/article/003791.htm
+  - 心脏MRI: https://medlineplus.gov/ency/article/003795.htm
+  - 膝关节MRI: https://www.radiologyinfo.org/en/info/kneemr
+  - 膝关节MRI检查: https://medlineplus.gov/ency/article/007361.htm
+  - 下肢MRI检查: https://medlineplus.gov/ency/article/007357.htm
+  - 腰椎 MRI 检查: https://medlineplus.gov/ency/article/007352.htm
+  - 磁共振血管成像: https://medlineplus.gov/ency/article/007269.htm
+  - 磁共振成像: https://www.ismrm.org/resources/information-for-patients/
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 磁共振小肠成像: https://www.radiologyinfo.org/en/info/MRenterography
+  - 磁共振引导乳腺活检: https://www.radiologyinfo.org/en/info/breastbimr
+  - MRCP（磁共振胰胆管成像）: https://www.radiologyinfo.org/en/info/mrcp
+  - 磁共振成像（MRI）: https://medlineplus.gov/ency/article/003335.htm
+  - MRI（磁共振成像）: https://www.fda.gov/radiation-emitting-products/medical-imaging/mri-magnetic-resonance-imaging
+  - MRI与腰痛: https://medlineplus.gov/ency/article/007493.htm
+  - MRI在癌症中的应用: https://www.cancer.org/cancer/diagnosis-staging/tests/imaging-tests/mri-for-cancer.html
+  - MRI的安全性: https://www.radiologyinfo.org/en/info/safety-mr
+  - 妊娠期间的MRI安全性: https://www.radiologyinfo.org/en/info/safety-mri-pregnancy
+  - MRI：肾功能不全患者使用钆的安全性: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/expert-answers/gadolinium/faq-20057772?p=1
+  - 肌肉骨骼MRI: https://www.radiologyinfo.org/en/info/muscmr
+  - 诊疗安全 -- 对比剂: https://www.radiologyinfo.org/en/info/safety-contrast
+  - 儿童MRI: https://www.radiologyinfo.org/en/info/pediatric-mri
+  - 盆底MRI: https://www.radiologyinfo.org/en/info/dynamic-pelvic-floor-mri
+  - 肾盂 MRI 检查: https://medlineplus.gov/ency/article/007355.htm
+  - 前列腺 MRI: https://www.radiologyinfo.org/en/info/mr_prostate
+  - MRI 检查: https://pubmed.ncbi.nlm.nih.gov/?term=%22Magnetic+Resonance+Imaging%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - RadiologyInfo: https://www.radiologyinfo.org/
+  - RadiologyInfo: 术语表: https://www.radiologyinfo.org/en/glossary-index
+  - 肩关节MRI: https://www.radiologyinfo.org/en/info/shouldermr
+  - 肩关节MRI扫描: https://medlineplus.gov/ency/article/007359.htm
+  - 脊柱 MRI: https://www.radiologyinfo.org/en/info/spinemr
+  - 肺部疾病检查: https://www.nhlbi.nih.gov/health/lung-tests
+  - 肾盂造影: https://www.radiologyinfo.org/en/info/urography
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/mriscans.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

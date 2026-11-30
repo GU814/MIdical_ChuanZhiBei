@@ -1,0 +1,208 @@
+血管疾病
+====
+
+分类：血液、心脏与循环
+概要：你的血管系统由将血液输送到心脏和从心脏运输出来的血管组成。了解血管疾病及其治疗方法
+
+什么是血管疾病？
+
+你的血管系统是体内血液流动的网络，包括：
+
+• 动脉，将富含氧气的血液从心脏输送到组织和器官
+
+• 静脉，将血液和代谢废物输送回心脏
+
+• 毛细血管，是连接小动脉和小静脉的小血管。毛细血管的壁很薄且有通透性，允许组织与血液之间的物质交换。
+
+血管疾病是一类影响血管系统的状况。它们很常见且可能很严重。一些类型包括：
+
+• 动脉瘤 - 动脉壁上的膨出或“气球状”扩张
+
+• 动脉粥样硬化 - 一种动脉内斑块堆积的疾病。斑块由脂肪、胆固醇、钙和其他血液中的物质组成。
+
+• 血栓，包括深静脉血栓和肺栓塞
+
+• 冠状动脉疾病和颈动脉疾病，涉及动脉狭窄或阻塞的疾病。通常原因是斑块堆积。
+
+• 瑞亚氏现象 - 一种在寒冷或压力下使血管收缩的疾病
+
+• 脑卒中 - 一种严重的状况，当大脑血液供应停止时发生。
+
+• 静脉曲张 - 可见于皮肤下的膨胀、扭曲的静脉
+
+• 血管炎 - 血管炎症
+
+血管疾病的原因是什么？
+
+血管疾病的病因取决于具体的疾病。这些原因包括：
+
+• 遗传学
+
+• 心脏病，如高胆固醇和高血压
+
+• 感染
+
+• 损伤
+
+• 药物，包括激素
+
+有时原因不明。
+
+哪些人容易患血管疾病？
+
+血管疾病的危险因素因具体疾病而异。但一些常见的危险因素包括：
+
+• 年龄 - 某些疾病的患病风险会随着年龄增长而增加
+
+• 影响心脏和血管的状况，如糖尿病或高胆固醇
+
+• 家族中存在血管或心脏病史
+
+• 导致静脉受损的感染或损伤
+
+• 缺乏运动
+
+• 肥胖
+
+• 妊娠
+
+• 长时间保持坐姿或站立不动
+
+• 吸烟
+
+血管疾病的症状有哪些？
+
+每种疾病的症状都不同。
+
+血管疾病是如何诊断的？
+
+要做出诊断，医护人员会进行体格检查，并询问你的症状和病史。你可能需要做影像学检查和/或血液检查。
+
+血管疾病如何治疗？
+
+你接受哪种治疗取决于你患的是哪种血管疾病以及病情的严重程度。血管疾病的治疗方法包括：
+
+• 生活方式改变，如采用心脏健康饮食和增加运动
+
+• 药物治疗，如降压药、抗凝药、降胆固醇药物和溶栓药物。在某些情况下，医护人员会使用导管将药物直接送入血管。
+
+• 非手术程序，如血管成形术、支架植入和静脉消融
+
+• 手术
+
+血管疾病可以预防吗？
+
+你可以采取一些步骤来帮助预防血管疾病：
+
+• 作出健康的生活方式改变，如采用心脏健康饮食和增加运动
+
+• 不要吸烟。如果你已经是吸烟者，请与医护人员讨论找到最适合你的戒烟方法。
+
+• 控制血压和胆固醇水平
+
+• 如果你患有糖尿病，请控制血糖水平
+
+• 尽量不要长时间坐着或站立。如果需要整天坐着，请每小时起身活动一下。如果你正在长途旅行，也可以穿弹力袜并定期伸展腿部。
+
+MeSH：血管疾病
+相关主题：
+  - 动脉瘤 (https://medlineplus.gov/aneurysms.html)
+  - 动静脉畸形 (https://medlineplus.gov/arteriovenousmalformations.html)
+  - 动脉粥样硬化 (https://medlineplus.gov/atherosclerosis.html)
+  - 血栓 (https://medlineplus.gov/bloodclots.html)
+  - 颈动脉疾病 (https://medlineplus.gov/carotidarterydisease.html)
+  - 冠状动脉疾病 (https://medlineplus.gov/coronaryarterydisease.html)
+  - 深静脉血栓形成 (https://medlineplus.gov/deepveinthrombosis.html)
+  - 心肌梗死 (https://medlineplus.gov/heartattack.html)
+  - 心脏健康检查 (https://medlineplus.gov/hearthealthtests.html)
+  - 周围动脉疾病 (https://medlineplus.gov/peripheralarterialdisease.html)
+  - 肺栓塞 (https://medlineplus.gov/pulmonaryembolism.html)
+  - 雷诺现象 (https://medlineplus.gov/raynaudphenomenon.html)
+  - 脑卒中 (https://medlineplus.gov/stroke.html)
+  - 静脉曲张 (https://medlineplus.gov/varicoseveins.html)
+  - 血管炎 (https://medlineplus.gov/vasculitis.html)
+参见：心血管疾病；循环系统疾病；血管瘤；静脉
+
+参考文献：
+  - 心脏和血管的衰老变化: https://medlineplus.gov/ency/article/004006.htm
+  - 美国心脏协会: https://www.heart.org/en/
+  - 冠状动脉成形术和血管支架植入: https://www.radiologyinfo.org/en/info/angioplasty
+  - 主动脉弓综合征: https://medlineplus.gov/ency/article/001123.htm
+  - 动脉栓塞: https://medlineplus.gov/ency/article/001102.htm
+  - 动脉供血不足: https://medlineplus.gov/ency/article/000725.htm
+  - 动脉造影: https://medlineplus.gov/ency/article/003327.htm
+  - 血流: https://medlineplus.gov/ency/anatomyvideos/000012.htm
+  - C1酯酶抑制物: https://medlineplus.gov/ency/article/003353.htm
+  - 血管畸形-动静脉畸形综合征:梅林普莱斯基因组学: https://medlineplus.gov/genetics/condition/capillary-malformation-arteriovenous-malformation-syndrome
+  - 心血管系统: https://medlineplus.gov/ency/anatomyvideos/000023.htm
+  - 导管血管造影: https://www.radiologyinfo.org/en/info/angiocath
+  - 导管栓塞术: https://www.radiologyinfo.org/en/info/cathembol
+  - 导管导向溶栓治疗: https://www.radiologyinfo.org/en/info/thrombo
+  - 脑血管造影: https://medlineplus.gov/ency/article/003799.htm
+  - 脑海绵状血管瘤: https://www.ninds.nih.gov/health-information/disorders/cerebral-cavernous-malformations
+  - 慢性静脉功能不全: https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-venous-insufficiency
+  - ClinicalTrials.gov：血管瘤: https://clinicaltrials.gov/search?cond=%22Hemangioma%22&aggFilters=status:not%20rec
+  - 脉管疾病临床试验：MedlinePlus Genetics: https://clinicaltrials.gov/search?cond=%22Vascular+Diseases%22&aggFilters=status:not%20rec
+  - CT 血管成像 (CTA): https://www.radiologyinfo.org/en/info/angioct
+  - 远端脾肾分流术: https://medlineplus.gov/ency/article/007647.htm
+  - 双频超声检查: https://medlineplus.gov/ency/article/003433.htm
+  - 血栓栓塞（家长版）: https://kidshealth.org/en/parents/embolization.html
+  - 纤维肌肉发育不良（FMD）: https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#fibromuscular-dysplasia
+  - 婴儿期一般动脉钙化：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/generalized-arterial-calcification-of-infancy
+  - 格朗综合征：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/grange-syndrome
+  - 心脏和血管服务: https://medlineplus.gov/ency/article/007459.htm
+  - 心脏健康检查：梅德林普斯健康主题: https://medlineplus.gov/hearthealthtests.html
+  - 血管瘤: https://medlineplus.gov/ency/article/001459.htm
+  - 血管瘤切除术系列: https://medlineplus.gov/ency/presentations/100114_1.htm
+  - 血管瘤和血管畸形: https://www.orthoinfo.org/diseases--conditions/hemangioma
+  - 肝血管瘤: https://medlineplus.gov/ency/article/000243.htm
+  - 遗传性血管性水肿: https://medlineplus.gov/ency/article/001456.htm
+  - 遗传性血管性水肿：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/hereditary-angioedema
+  - 遗传性血管性水肿伴肾病、动脉瘤和肌肉痉挛综合征：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/hereditary-angiopathy-with-nephropathy-aneurysms-and-muscle-cramps-syndrome
+  - 高压氧治疗: https://medlineplus.gov/ency/article/002375.htm
+  - 肠系膜缺血: https://www.mayoclinic.org/diseases-conditions/intestinal-ischemia/symptoms-causes/syc-20373946?p=1
+  - 脑内动脉硬化症（ICAD）: https://www.ninds.nih.gov/health-information/disorders/intracranial-atherosclerotic-disease-icad
+  - 缺血性结肠炎: https://www.mayoclinic.org/diseases-conditions/ischemic-colitis/symptoms-causes/syc-20374001?p=1
+  - 克利夫兰-特鲁阿努伊综合征：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/klippel-trenaunay-syndrome
+  - 网状紫癜: https://medlineplus.gov/ency/article/001478.htm
+  - 活血病: https://rarediseases.info.nih.gov/diseases/12784/livedoid-vasculopathy/
+  - 肝血管瘤: https://www.mayoclinic.org/diseases-conditions/liver-hemangioma/symptoms-causes/syc-20354234?p=1
+  - 磁共振血管成像: https://medlineplus.gov/ency/article/007269.htm
+  - 门静脉肠系膜血管造影: https://medlineplus.gov/ency/article/003819.htm
+  - 肠系膜动脉缺血: https://medlineplus.gov/ency/article/001156.htm
+  - 摇摇病: https://www.ninds.nih.gov/health-information/disorders/moyamoya-disease
+  - MRI 血管成像 (MRA): https://www.radiologyinfo.org/en/info/angiomr
+  - 多发性皮肤和黏膜静脉畸形：MedlinePlus Genetics: https://medlineplus.gov/genetics/condition/multiple-cutaneous-and-mucosal-venous-malformations
+  - 美国国家心肺血液研究所: https://www.nhlbi.nih.gov/
+  - 帕克-韦伯综合征: MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/parkes-weber-syndrome
+  - 周围血管疾病: https://www.texasheart.org/heart-health/heart-information-center/topics/peripheral-vascular-disease/
+  - 弹性假黄瘤：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/pseudoxanthoma-elasticum
+  - 血管疾病: https://pubmed.ncbi.nlm.nih.gov/?term=%22Vascular+Diseases%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 肾静脉造影: https://medlineplus.gov/ency/article/003770.htm
+  - 肾血管性高血压: https://medlineplus.gov/ency/article/000204.htm
+  - 治疗性硬化疗法（给父母的）: https://kidshealth.org/en/parents/sclerotherapy.html
+  - 蜘蛛痣: https://skinsight.com/skin-conditions/spider-angioma/?Imiw9cApl=1
+  - 蜘蛛痣: https://medlineplus.gov/ency/article/001095.htm
+  - 静脉溃疡（瘀滞性溃疡）: https://skinsight.com/skin-conditions/stasis-ulcer-venous-ulcer/?Imiw9cApl=1
+  - 血管瘤（婴儿血管瘤）: https://skinsight.com/skin-conditions/infantile-hemangioma/?Imiw9cApl=1
+  - 斯图尔-韦伯综合征: https://medlineplus.gov/ency/article/001426.htm
+  - 斯图尔-韦伯综合征: https://kidshealth.org/en/parents/sturge-weber-syndrome.html
+  - 斯图尔-韦伯综合征: https://www.ninds.nih.gov/health-information/disorders/sturge-weber-syndrome
+  - 上肠系膜动脉综合征: https://rarediseases.info.nih.gov/diseases/7712/superior-mesenteric-artery-syndrome/
+  - 上腔静脉阻塞: https://medlineplus.gov/ency/article/001097.htm
+  - 塔尼格尔病：梅林PLUS基因组学: https://medlineplus.gov/genetics/condition/tangier-disease
+  - 血管超声: https://www.radiologyinfo.org/en/info/vascularus
+  - 血管疾病：常见疾病: https://vascular.org/your-vascular-health/vascular-conditions/common-conditions
+  - 静脉造影: https://medlineplus.gov/ency/article/007283.htm
+  - 静脉造影 -- 静脉血流检查: https://www.radiologyinfo.org/en/info/venography
+  - 静脉功能不全: https://medlineplus.gov/ency/article/000203.htm
+  - 静脉畸形（给父母的）: https://kidshealth.org/en/parents/venous-malformations.html
+  - 静脉溃疡自我护理: https://medlineplus.gov/ency/patientinstructions/000744.htm
+  - 沃尔夫-帕金森-怀特综合征: https://medlineplus.gov/ency/article/001221.htm
+  - 什么是血管瘤？: https://www.aao.org/eye-health/diseases/hemangioma
+  - 血管畸形：了解血管异常生长: https://newsinhealth.nih.gov/2024/07/when-blood-vessels-grow-awry
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/vasculardiseases.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

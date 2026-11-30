@@ -1,0 +1,59 @@
+吞咽障碍
+====
+
+又称：吞咽困难
+分类：消化系统
+概要：吞咽困难（吞咽障碍）可由多种神经系统疾病引起。老年人风险较高。了解其原因及治疗方法
+
+如果你有吞咽障碍，你可能会在吞咽时感到困难或疼痛。有些人完全无法吞咽。其他人可能吞咽液体、食物或唾液有困难。这使得进食变得困难。通常，这会让人难以摄取足够的热量和液体来滋养身体。
+
+任何人可能都会出现吞咽障碍，但在老年人中更为常见。它通常是因为其他状况引起的，包括：
+
+• 神经系统障碍，如帕金森病和脑性瘫痪
+
+• 食道问题，包括GERD（胃食管反流病）
+
+• 卒中
+
+• 头部或脊髓损伤
+
+• 头颈部或食道癌症
+
+药物可以帮助一些人，而另一些人可能需要手术。言语治疗师进行的吞咽治疗可能会有所帮助。在进食时改变饮食或头部、颈部姿势可能会对你有帮助。在非常严重的情况下，人们可能需要鼻饲管。
+
+NIH：美国国家聋病及其他交流障碍研究所
+
+MeSH：吞咽障碍
+相关主题：
+  - 食管疾病 (https://medlineplus.gov/esophagusdisorders.html)
+  - 胃食管反流病（GERD） (https://medlineplus.gov/gerd.html)
+参见：吞咽困难
+
+参考文献：
+  - 硫酸钡吞咽检查: https://medlineplus.gov/lab-tests/barium-swallow/
+  - ClinicalTrials.gov：吞咽障碍: https://clinicaltrials.gov/search?cond=%22Deglutition+Disorders%22&aggFilters=status:not%20rec
+  - 吞咽困难: https://www.enthealth.org/conditions/dysphagia/
+  - 吞咽困难（吞咽困难）: https://www.mayoclinic.org/diseases-conditions/dysphagia/symptoms-causes/syc-20372028?p=1
+  - 吞咽困难检查: https://medlineplus.gov/lab-tests/dysphagia-tests/
+  - 咽下困难：床边吞咽检查过程中会发生什么: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/dysphagia-what-happens-during-a-bedside-swallow-exam
+  - 食管测压: https://medlineplus.gov/ency/article/003884.htm
+  - 寻找耳鼻喉科专科医生: https://www.enthealth.org/find-ent/
+  - 荧光透视/改良钡餐吞咽研究: https://www.nationaljewish.org/conditions/tests-procedures/imaging/fluoroscopy-modified-barium-swallow-study?modal=1
+  - 咽下困难：MedlinePlus 遗传学: https://iffgd.org/gi-disorders/upper-gi-disorders/globus/
+  - 美国国家聋病及其他交流障碍研究所: https://www.nidcd.nih.gov
+  - 眼咽型肌营养不良症：MedlinePlus 遗传学: https://medlineplus.gov/genetics/condition/oculopharyngeal-muscular-dystrophy
+  - 口下颌肌张力障碍（口咽肌和面部肌肉的肌张力障碍）: https://dystonia-foundation.org/types-of-dystonia/oromandibular-dystonia/
+  - 吞咽疼痛: https://medlineplus.gov/ency/article/003116.htm
+  - 吞咽障碍: https://pubmed.ncbi.nlm.nih.gov/?term=%22Deglutition+Disorders%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 吞咽: https://medlineplus.gov/ency/anatomyvideos/000126.htm
+  - 吞咽困难: https://medlineplus.gov/ency/article/007543.htm
+  - 吞咽困难: https://medlineplus.gov/ency/patientinstructions/000065.htm
+  - 吞咽问题: https://www.cancer.org/cancer/side-effects/eating-problems/swallowing-problems.html
+  - 中风后吞咽困难（吞咽障碍）: https://www.stroke.org/en/about-stroke/effects-of-stroke/physical-effects/dysphagia
+  - 上消化道内镜检查: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+  - 你的消化系统及其工作原理: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/swallowingdisorders.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

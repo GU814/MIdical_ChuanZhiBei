@@ -1,0 +1,60 @@
+手术
+===
+
+又称：手术
+分类：外科与康复
+概要：手术的原因多种多样，从疼痛预防到身体调整。然而，手术存在风险。了解这些风险
+
+进行手术的原因有很多。有些手术可以缓解或预防疼痛。另一些手术则可以减轻某个问题的症状，或者改善某些身体功能。有些手术是为了发现潜在的问题，例如外科医生可能会做活检，即通过取出一小块组织在显微镜下检查。像心脏手术这样的手术可以挽救生命。
+
+过去需要大切口的手术现在可以通过较小的切口完成，这被称为腹腔镜手术。外科医生会插入一根带有摄像头的细长管子来观察，并使用小型工具进行手术。
+
+手术后可能会出现并发症，包括感染、出血过多、麻醉反应或意外损伤。手术后几乎总是会有疼痛。
+
+健康研究与质量署
+
+MeSH：手术操作
+相关主题：
+  - 术后 (https://medlineplus.gov/aftersurgery.html)
+  - 麻醉 (https://medlineplus.gov/anesthesia.html)
+  - 心脏手术 (https://medlineplus.gov/heartsurgery.html)
+  - 器官移植 (https://medlineplus.gov/organtransplantation.html)
+  - 整形与美容手术 (https://medlineplus.gov/plasticandcosmeticsurgery.html)
+参见：手术；第二意见
+
+参考文献：
+  - 术前献血: https://medlineplus.gov/ency/patientinstructions/000367.htm
+  - ClinicalTrials.gov：普通外科: https://clinicaltrials.gov/search?cond=%22General+Surgery%22&aggFilters=status:not%20rec
+  - 计算机辅助手术系统: https://www.fda.gov/medical-devices/surgery-devices/computer-assisted-surgical-systems
+  - 医生查找器（介入放射科医师数据库）: https://www.sirweb.org/doctor-finder/
+  - 寻找外科医生: https://www.facs.org/find-a-surgeon/?page=1
+  - 如何准确解读脉搏血氧仪读数: https://magazine.medlineplus.gov/article/getting-an-accurate-read-on-pulse-oximeters
+  - 手术前让自己保持健康: https://medlineplus.gov/ency/patientinstructions/000433.htm
+  - 帮助孩子准备手术: https://kidshealth.org/en/parents/anesthesia-prepare.html
+  - 如何选择最适合手术的医院: https://medlineplus.gov/ency/article/007497.htm
+  - 腹腔镜手术系列: https://medlineplus.gov/ency/presentations/100166_1.htm
+  - 腹腔镜手术——是什么？: https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Laparoscopic-Surgery---What-is-it-.aspx
+  - 皮肤激光手术: https://medlineplus.gov/ency/article/002958.htm
+  - 手术前准备: https://www.acog.org/womens-health/faqs/preparing-for-surgery
+  - 糖尿病患者手术前的准备: https://medlineplus.gov/ency/patientinstructions/000702.htm
+  - 手术前准备：检查清单: https://madeforthismoment.asahq.org/preparing-for-surgery/prep/preparing-for-surgery-checklist/
+  - 手术前准备：儿童清单: https://madeforthismoment.asahq.org/preparing-for-surgery/prep/preparing-for-surgery-kids-checklist/
+  - 孩子手术时预防感染: https://kidshealth.org/en/parents/preventing-infections-surgery.html
+  - 手术: https://pubmed.ncbi.nlm.nih.gov/?term=%22Surgical+Procedures%2C+Operative%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Years%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 血氧饱和度监测: https://medlineplus.gov/lab-tests/pulse-oximetry/
+  - 问题构建器应用程序: https://www.ahrq.gov/questions/question-builder/index.html
+  - 机器人手术: https://medlineplus.gov/ency/article/007339.htm
+  - 科学教育: https://www.nibib.nih.gov/science-education
+  - 吸烟与手术: https://medlineplus.gov/ency/patientinstructions/000437.htm
+  - 为安全手术发声: https://digitalassets.jointcommission.org/api/public/content/b21146e40a8a4328a5d1cff64d8c62cd?v=3b057418
+  - 手术: https://www.merckmanuals.com/home/special-subjects/surgery/surgery
+  - 手术程序: https://madeforthismoment.asahq.org/preparing-for-surgery/procedures/
+  - 手术前的检查与访问: https://medlineplus.gov/ency/patientinstructions/000479.htm
+  - 您孩子的手术日: https://medlineplus.gov/ency/patientinstructions/000579.htm
+  - 您的手术日 - 成人: https://medlineplus.gov/ency/patientinstructions/000578.htm
+  - 什么是呼吸机？: https://www.nhlbi.nih.gov/health/ventilator
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/surgery.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。

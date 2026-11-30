@@ -1,0 +1,38 @@
+色盲
+===
+
+分类：眼与视觉；遗传与出生缺陷
+概要：如果有色盲，你无法区分某些颜色。这种情况在男性中更为常见。了解其遗传原因及如何调整
+
+我们大多数人看到的世界是彩色的。我们喜欢欣赏一片浓绿的草坪或一朵盛开的红玫瑰。如果你有色觉缺陷，你可能会看到这些颜色与大多数人不同。
+
+色觉缺陷主要有三种类型。红绿色盲是最常见的类型，这种类型在男性中比女性更常见。其他主要类型是蓝黄色盲以及完全的全色盲。
+
+大多数情况下，色盲是遗传的。目前没有治疗方法，但大多数人能够适应，并且这种状况不会限制他们的活动。
+
+MeSH：色觉缺陷
+相关主题：
+  - 眼部疾病 (https://medlineplus.gov/eyediseases.html)
+  - 视力损害和盲症 (https://medlineplus.gov/visionimpairmentandblindness.html)
+
+参考文献：
+  - 色盲: https://www.aapos.org/glossary/achromatopsia
+  - 色盲：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/achromatopsia/
+  - 咨询科学家：什么是色盲？: https://www.youtube.com/watch?v=4nuvM6QSKbQ
+  - ClinicalTrials.gov：色觉缺陷: https://clinicaltrials.gov/search?cond=%22Color+Vision+Defects%22&aggFilters=status:not%20rec
+  - 色盲: https://aapos.org/glossary/color-blindness
+  - 色盲: https://medlineplus.gov/ency/article/001002.htm
+  - 色盲: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness
+  - 色觉缺陷：梅林PLUS遗传学: https://medlineplus.gov/genetics/condition/color-vision-deficiency/
+  - 色觉测试: https://medlineplus.gov/ency/article/003387.htm
+  - 眼部健康数据与统计: https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics
+  - 寻找眼科医生: https://secure.aao.org/aao/find-ophthalmologist
+  - 美国国家眼科研究所: https://www.nei.nih.gov/
+  - 色盲: https://pubmed.ncbi.nlm.nih.gov/?term=%22Color+Vision+Defects%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+
+  - 什么是色盲？: https://www.aao.org/eye-health/diseases/what-is-color-blindness
+  - 为什么色盲在男性中更常见？: https://www.aao.org/eye-health/ask-ophthalmologist-q/why-is-colorblindness-more-common-in-men
+
+------------------------------------------------------------
+来源：MedlinePlus.gov，美国国家医学图书馆（NLM）
+来源链接：https://medlineplus.gov/colorblindness.html
+本内容来自 MedlinePlus（美国国家医学图书馆），仅用于健康教育目的，不构成医疗建议。
