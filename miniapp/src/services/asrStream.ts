@@ -52,7 +52,7 @@ const MIN_WINDOW_SEC = 0.35;
 export const MAX_RECORD_MS = 60000;
 // 静音断句的阈值与判据集中在 asrSilence.ts:
 // 这段逻辑曾在真机上制造过"点开麦克风就自动停止"的静默故障,必须能被脚本直接回归。
-import { applyFrame, newSilenceState, rmsOf, shouldAutoStop } from './asrSilence';
+import { applyFrame, newSilenceState, rmsOf, shouldAutoStop, SILENCE_RMS } from './asrSilence';
 
 /**
  * 结算保护窗口:stop() 8s 超时放弃的录音,其 onStop 可能迟到。
@@ -68,6 +68,37 @@ const CHUNK_FAIL_LIMIT = 3;
  * 3.5s 既能容住真机首帧,又不会让"真不支持 PCM"的场景等太久。
  */
 const FIRST_FRAME_TIMEOUT_MS = 3500;
+
+/**
+ * 识别文本「静音/噪声重复幻觉」判定 —— 与后端
+ * app/services/asr_postprocess.py 的 hallucination_reason() 是同一套判据。
+ *
+ * 真机实测形态:「体肤肤肤肤…」「肩膀肩膀肩膀…」「3,2,1,2,1,2,1…」。
+ * 命中时**整段丢弃**,不做局部删改:口述里偶尔的重复(「我我我想问」)
+ * 是真实语言现象,局部改写反而会篡改用户原话。
+ *
+ * 被两处共用:本文件 tick() 拦截增量结果、voiceConsult 页拦截 onInterim/onFinal。
+ * 前后端规则必须同时改,否则会出现「一端放过、另一端拦下」的不一致。
+ */
+export function isGarbageAsrText(text: string): boolean {
+  const s = (text || '').trim();
+  if (!s) return true;
+  // 与后端 asr_postprocess / ChatRequest.max_length 对齐,避免误拦长文本
+  if (s.length > 2000) return true;
+  // ① 连续/交替重复单元(1~3 字重复 >= 4 次)。先去标点空白覆盖「3,2,1,2,1…」
+  //    设 6 字下限:「好好好好」「哈哈哈哈」是真实口语,不该被当成幻觉。
+  const compact = s.replace(/[\s,，、。.！!？?;；:：\-—…]+/g, '');
+  if (compact.length >= 6 && /(.{1,3}?)\1{3,}/.test(compact)) return true;
+  // ② 无任何实义字符
+  const meaningful = s.match(/[\u4e00-\u9fff0-9a-zA-Z]/g) || [];
+  if (meaningful.length === 0) return true;
+  // ③ 纯数字/标点长串
+  if (compact.length >= 6 && !/[\u4e00-\u9fff A-Za-z]/.test(s)) return true;
+  // ④ 字符种类极少(整屏同一个字)。只判 6~200 字的短分片:
+  //    中文常用字有限,更长的正常文本种类占比天然偏低,会被误杀。
+  if (meaningful.length >= 6 && meaningful.length <= 200 && new Set(meaningful).size / meaningful.length < 0.18) return true;
+  return false;
+}
 
 // ---------------------------------------------------------------------------
 // 诊断日志:确认「音频到底有没有送达识别服务」
@@ -249,6 +280,25 @@ export class LiveAsr {
   /** 延迟打点:录音开始时间 / 首个中间结果时间 */
   private startedAt = 0;
   private firstInterimAt = 0;
+  /**
+   * 录音会话代次。每轮 start / cancel / finish 都会自增。
+   * 增量请求是异步的:若用户已点「说完」或会话已被取消,上一轮迟到的
+   * /api/asr/chunk 响应仍会到达,旧逻辑无条件写 interim,造成
+   * 「定稿之后文字又冒出来」。回调前比对代次即可彻底丢弃跨轮结果。
+   */
+  private generation = 0;
+  /**
+   * 最近一次主动停止(stop()/cancel())锁定的会话代次,onStop 到达时消费一次。
+   *
+   * ⚠️ 刻意**不在 start() 里清除**:上一轮 rm.stop() 的 onStop 可能在新一轮
+   * start() 之后才回调(RecorderManager 是全局单例,onStop 异步且会迟到)。
+   * 留着这个旧代次,finish() 才能把它识别为「已被取代的孤儿」并直接丢弃;
+   * 否则它会读到被新一轮清空的 chunks,拿上一轮的 tempFilePath 发一次定稿,
+   * 造成跨会话串台(真机日志实锤:frame{bytes:331520} → start →
+   * finish{branch:temp-file,frames:0} → upload /api/asr size 331520)。
+   * onStop 每次消费后置 null,不会污染下一轮的停止判定。
+   */
+  private pendingStopGen: number | null = null;
 
   private bindHandlers() {
     if (this.handlersBound) return;
@@ -281,6 +331,10 @@ export class LiveAsr {
       }
     });
     this.safeBind('onStop', (res: { tempFilePath?: string }) => {
+      // 消费本次停止锁定的代次:它标识"这个 onStop 属于哪一轮录音"。
+      // 必须在任何分支之前读取并清空,避免残留值污染下一次停止判定。
+      const stopGen = this.pendingStopGen;
+      this.pendingStopGen = null;
       // ⚠️ 回调覆盖保护:只响应当前活跃会话的停止
       if (!this.finishing && !this.recording) {
         dbg('stop:ignore-inactive', { owner: this.hooksOwner });
@@ -292,7 +346,7 @@ export class LiveAsr {
         dbg('stop:suppressed-orphan');
         return;
       }
-      void this.finish(res?.tempFilePath);
+      void this.finish(res?.tempFilePath, stopGen);
     });
     this.safeBind('onError', (err: { errMsg?: string; errno?: number }) => {
       // ⚠️ 回调覆盖保护:只响应当前活跃会话的错误
@@ -416,6 +470,8 @@ export class LiveAsr {
     // 就自动停止、识别结果永远为空 —— 即"语音无法转出文字"的直接原因。
     this.silence = newSilenceState();
     this.orphanStopUntil = 0;
+    // 新一轮录音:让上一轮所有在途增量请求的响应全部作废
+    this.generation += 1;
 
     // 直接尝试启动录音,不在这里 await getSetting:
     // 任何 await 都会脱离"用户点击"的同步上下文,反而会让录音权限/隐私弹窗无法弹出。
@@ -592,6 +648,8 @@ export class LiveAsr {
   async stop(): Promise<string> {
     if (!this.recording || !this.rm) return this.interim;
     this.finishing = true;
+    // 锁定本轮代次,供随后的 onStop 判断"是否已被新一轮取代"(P1 串台防护)
+    this.pendingStopGen = this.generation;
     this.stopTicker();
     return new Promise<string>((resolve) => {
       // 3s 超时兜底:降低用户等待时间,同时给正常识别留够余量。
@@ -669,11 +727,12 @@ export class LiveAsr {
   private async tick() {
     // 降级模式(整段录音)拿不到帧,没有可增量识别的音频
     if (this.mode !== 'live') return;
-    if (this.inFlight || this.finishing) return;
-    if (this.durationSec < MIN_WINDOW_SEC || this.chunks.length === 0) return;
+    if (this.finishing) return;
 
     // 静音自动断句:说完停顿约 1.2s 就自动收尾,用户不必再点一次按钮。
     //
+    // ⚠️ 必须放在 inFlight 判断**之前**:旧顺序里一次 12s 的慢请求会让所有 700ms
+    // tick 全部早退,静音断句被活活饿死,用户只能手动点「说完」。
     // ⚠️ 判据在 asrSilence.shouldAutoStop 里:必须以**有声帧计数**为准,绝不能用帧总数。
     // RecorderManager 在纯静音时照样持续吐帧(frames 恒 > 0),旧代码据此判定的结果是
     // 刚点下麦克风就被认为"沉默了 1.2s" -> 自动停止 -> 空文本 -> 前端报"没有听清",
@@ -690,15 +749,51 @@ export class LiveAsr {
       return;
     }
 
+    if (this.inFlight) return;
+    if (this.durationSec < MIN_WINDOW_SEC || this.chunks.length === 0) return;
+
+    // ---------------- VAD 门控:静音窗口绝不送进识别器 ----------------
+    // 旧逻辑只要「攒够音频」就上传,voicedFrames===0 的纯静音窗口照样送给
+    // faster-whisper,于是 Whisper 在没有声学约束时自回归循环,吐出
+    // 「肩膀肩膀…」「体肤肤肤…」这类重复串,再被 mergeInterim 逐片累积成整屏垃圾字。
+    // 两道判据:
+    //   ① 本轮从未出过声 -> 直接跳过(连请求都不发);
+    //   ② 最近 1s 窗口能量低于 SILENCE_RMS -> 跳过(说话中的停顿片)。
+    //     ⚠️ 不能用整段 win 的 RMS:win 是 8s 回看窗口,里面含更早的人声,
+    //     用整窗会把纯静音片误判为有声。识别仍送完整 win 保留上下文。
+    // 跳过只是不发这一片,录音与静音计时照常,不影响用户继续说话。
+    if (this.silence.voicedFrames === 0) return;
+    const full = concatBuffers(this.chunks);
+    const win = tailBuffer(full, MAX_WINDOW_SEC * BYTES_PER_SEC);
+    if (rmsOf(tailBuffer(win, BYTES_PER_SEC)) < SILENCE_RMS) {
+      dbg('chunk:skip-silence', { frames: this.frames, voicedFrames: this.silence.voicedFrames });
+      return;
+    }
+
     this.inFlight = true;
     const bytes = this.bytes;
     const frames = this.frames;
+    const generation = this.generation;
     try {
-      const full = concatBuffers(this.chunks);
-      const win = tailBuffer(full, MAX_WINDOW_SEC * BYTES_PER_SEC);
       await this.writePcm(this.interimPath, win);
       const started = Date.now();
       const { text } = await recognizeSpeechChunk(this.interimPath, PCM_SAMPLE_RATE);
+
+      // 跨轮(已换代)的迟到响应一律丢弃 —— 新一轮录音 / 取消之后的旧分片
+      // 不能写回气泡。
+      // ⚠️ 刻意**不再用 this.finishing 判迟到**(P3):静音断句后 finish() 会
+      // 先等本轮最后一个 inFlight 分片返回,它代次相同、属于本轮,理应正常
+      // 刷新 interim 把整句补齐,否则用户会看到「出字到一半卡住等定稿」。
+      if (generation !== this.generation) {
+        dbg('chunk:drop-late', { generation, current: this.generation });
+        return;
+      }
+      // 垃圾文本不参与 LCP 计算,否则会被钉成 stableText 永久残留
+      if (isGarbageAsrText(text)) {
+        dbg('chunk:drop-garbage', { len: (text || '').length });
+        return;
+      }
+
       const merged = this.mergeInterim(text);
       this.interim = merged.display;
       if (!this.firstInterimAt && merged.display) {
@@ -738,7 +833,9 @@ export class LiveAsr {
    * 避免出现"半个词被固定住"的怪异效果。
    */
   private mergeInterim(text: string): { stable: string; display: string } {
-    if (!text) return { stable: this.stableText, display: this.stableText };
+    // 双保险:tick() 已过滤,但垃圾文本绝不能进入 LCP 计算 —— 一旦被钉成
+    // stableText,后续正确结果会被强行拼成「垃圾前缀 + 新文本」永久残留。
+    if (!text || isGarbageAsrText(text)) return { stable: this.stableText, display: this.stableText };
     const prev = this.prevInterim;
     if (prev) {
       const lcp = commonPrefix(prev, text);
@@ -759,6 +856,11 @@ export class LiveAsr {
   async cancel(): Promise<void> {
     if (!this.recording || !this.rm) return;
     this.canceled = true;
+    // 作废本轮所有在途增量请求,防止 cancel 后迟到的响应再写 interim
+    this.generation += 1;
+    // cancel 的 onStop 同样要锁定代次:切页取消后若紧接着开新一轮,
+    // 迟到的 onStop 不能被当成新一轮的定稿(P1)
+    this.pendingStopGen = this.generation;
     this.stopTicker();
     this.chunks = [];
     this.bytes = 0;
@@ -783,9 +885,51 @@ export class LiveAsr {
     });
   }
 
-  /** onStop 回调:停止定时器 -> 定稿识别 -> 交给页面 */
-  private async finish(tempFilePath?: string) {
+  /** onStop 回调:停止定时器 -> 定稿识别 -> 交给页面
+   *
+   * @param stopGen 触发这次 onStop 的停止所属代次(由 stop()/cancel() 锁定);
+   *                为 null 表示系统自动停止(录满 60s),没有主动停止动作。
+   */
+  private async finish(tempFilePath?: string, stopGen: number | null = null) {
+    // ---------------- P1:跨会话串台防护(必须放在任何状态改动之前) ----------------
+    // 场景:上一轮 rm.stop() 的 onStop 在新一轮 start() 之后才到达。此刻
+    //   · this.chunks / bytes 已被新一轮清空(frames=0);
+    //   · this.generation 已被新一轮 start() 推高;
+    //   · 但 tempFilePath 仍指向**上一轮**的完整音频。
+    // 旧逻辑的 branch 判定因此落到 'temp-file',把上一轮音频当新一轮定稿上传,
+    // 于是同一段话被识别两次,或冒出不属于本轮的文本(真机日志实锤:
+    // frame{bytes:331520} → start → finish{temp-file,frames:0} → upload size 331520)。
+    //
+    // 判据(全部成立才丢弃,尽量不误伤正常回调):
+    //   ① 有主动停止记录且代次已变 —— 明确属于被取代的旧会话;
+    //   ② 非 cancel / 非孤儿保护窗口 —— 这两类由下面各自的分支处理;
+    //   ③ live 模式且 chunks 为空 —— live 的音频本该在内存里;
+    //   ④ onStop 带着 tempFilePath —— 即旧逻辑会走 temp-file 分支的风险点。
+    // 直接 return:不发定稿、不回调、**不修改任何属于新一轮的状态**
+    // (recording / chunks / finalResolve / generation 全部保持不动)。
+    if (
+      stopGen !== null &&
+      stopGen !== this.generation &&
+      !this.canceled &&
+      Date.now() >= this.orphanStopUntil &&
+      this.mode === 'live' &&
+      this.chunks.length === 0 &&
+      !!tempFilePath
+    ) {
+      dbg('finish:stale-stop', {
+        stopped: stopGen,
+        current: this.generation,
+        frames: this.frames,
+        bytes: this.bytes,
+      });
+      return;
+    }
+
     const wasFinishing = this.finishing;
+    // ⚠️ 换代**推迟**到「等完本轮最后一次增量」之后(P3),不在入口做。
+    // 旧顺序入口就 generation += 1,而静音断句触发的最后一个 inFlight 分片
+    // (往往含用户刚说完的完整句)回来时必然被 tick() 判为 drop-late 丢掉,
+    // 日志里 8+ 次丢的都是有字结果,用户看到「出字到一半卡住等定稿」。
     this.recording = false;
     this.stopTicker();
     if (this.frameTimer) {
@@ -800,6 +944,9 @@ export class LiveAsr {
     // 叠加下面的 hooks.onFinal,页面会出重复气泡 / 重复 toast。
     if (Date.now() < this.orphanStopUntil) {
       dbg('finish:orphan-stop', { remainMs: this.orphanStopUntil - Date.now() });
+      // 入口已不自动换代,这里补一次(等价旧行为):本轮作废,挡住 stop()
+      // 超时前发出的在途增量响应,避免它们把旧文本写回聆听气泡。
+      this.generation += 1;
       this.orphanStopUntil = 0;
       this.finishing = false;
       this.chunks = [];
@@ -810,6 +957,8 @@ export class LiveAsr {
 
     // 用户中途取消:直接丢弃音频,不识别也不回传文本
     if (this.canceled) {
+      // 同样补一次换代:作废 cancel 前所有在途分片
+      this.generation += 1;
       this.canceled = false;
       this.finishing = false;
       this.chunks = [];
@@ -823,16 +972,27 @@ export class LiveAsr {
     // 到时长上限被系统自动停止时,给用户一个明确提示,而不是"说着说着就断了"
     if (!wasFinishing) this.hooks.onAutoStop?.();
 
-    // 等最后一次增量请求结束,避免它和定稿请求抢 CPU
-    for (let i = 0; i < 20 && this.inFlight; i += 1) {
+    // ---- P3:先让本轮最后一次增量落地,再换代 ----
+    // 静音断句 → stop() 时,最后一次 tick() 发出的请求常还在 inFlight
+    // (实测单次往返 1.5~1.9s > 静音 hold 1.2s)。它属于本轮、代次未变,
+    // tick() 因此会正常刷新 interim 把整句补齐,用户不会看到文字卡半截。
+    // 等完再换代:此后到达的任何增量响应才算「迟到」,一律丢弃。
+    // 上限 3s(与 stop() 超时 guard 对齐);正常路径 inFlight=false 时零等待。
+    for (let i = 0; i < 30 && this.inFlight; i += 1) {
       await new Promise((r) => setTimeout(r, 100));
     }
+    this.generation += 1;
 
     const full = this.chunks.length ? concatBuffers(this.chunks) : null;
     // 打点:定稿走哪条分支 —— 这是区分"没采集到"与"识别为空"的关键
+    // ⚠️ P1 硬底线:temp-file 只属于 mp3 降级模式(mode='file'),因为只有它
+    // 没有 onFrameRecorded、音频全在 tempFilePath 里。live 模式的音频在内存
+    // chunks 中;即使 chunks 为空也**绝不**使用 tempFilePath —— 那个文件可能
+    // 属于上一轮录音,拿它定稿就是跨会话串台。这样即使上面的 stale 判定漏网,
+    // 也只会得到 no-data 提示,绝不会把旧音频上传成新一轮文本。
     const branch = full && full.byteLength >= BYTES_PER_SEC * 0.5
       ? 'pcm-final'
-      : tempFilePath
+      : this.mode === 'file' && tempFilePath
         ? 'temp-file'
         : 'no-data';
     dbg('finish:begin', {
@@ -880,6 +1040,10 @@ export class LiveAsr {
       this.chunks = [];
       this.bytes = 0;
       this.interim = '';
+      // 稳定前缀必须随一轮录音结束清零:旧逻辑只在 start()/cancel() 重置,
+      // 定稿后残留的 stableText 会被带进下一次「边说边出字」的拼接。
+      this.stableText = '';
+      this.prevInterim = '';
       this.finishing = false;
     }
   }

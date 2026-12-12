@@ -15,11 +15,19 @@
     .venv\\Scripts\\python.exe -m app.services.drug_kb
     # 指定目录重建
     .venv\\Scripts\\python.exe -m app.services.drug_kb --dir data/knowledge_drugs
+
+    # 问答链路（react/tools.py 调用）：先识别整句里点名的药，再只在该药章节内检索
+    match_drugs_in_text(text) -> [(通用名, 命中词), ...]
+    search_for_query(短查询, [通用名], top_k) -> 带 id/route/section 的同构结果
+
+两条入口互不影响：vision 用 resolve_drug / get_sections（输入是纯药名、判断是哪味药）；
+问答用 match_drugs_in_text / search_for_query（输入是整句口语、判断提到了哪味药）。
 """
 
 import argparse
 import logging
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -147,6 +155,7 @@ def rebuild(directory: str) -> dict:
         total += len(chunks)
 
     logger.info("药品库重建完成：%d 个文件，%d 个章节块", files, total)
+    invalidate_cache()
     return {"files": files, "chunks": total, "skipped": skipped, "count": col.count()}
 
 
@@ -274,6 +283,156 @@ def resolve_drug(name: str, min_score: float = 0.45) -> tuple:
     if best_score < min_score:
         return "", best_score
     return best, best_score
+
+
+# ==================== 问答链路：药名词面识别 + 定向检索 ====================
+# 起因：drug_labels 原先只被拍照识别(vision_service)调用，问答的 kb_search 完全不查它。
+# 电话咨询里「吃了那个布洛芬以后胃不舒服，还能不能吃」是高频问法，双路召回只去
+# medical_knowledge / medline 两个集合找，零命中即拒答「知识库未覆盖」——
+# 数据在，只是没接进检索链路。
+# 与 resolve_drug 的分工：那边输入是 OCR 出的纯药名、要判断「是不是这味药」；
+# 这里输入是整句口语、要判断「句子里提到了哪味药」，故**不做向量兜底**，只用词面匹配，
+# 避免把一个用户根本没提到的药拉进引用池。
+_DRUG_NAME_CACHE = None
+_ALIAS_MAP_CACHE = None
+_ALIAS_SPLIT_RE = re.compile(r"[、，,；;。\s等]+")
+_ALIAS_STOPWORDS = {"通用名", "常见商品名", "常见剂型与规格", "常见剂型", "规格",
+                    "缓释胶囊", "片剂", "胶囊", "颗粒", "口服", "注射", "其它", "其他"}
+# 不是用药依据的章节：免责声明与药名索引会在语义上"擦边命中"(实测 0.542),
+# 放进引用池会让终答去念免责声明。定向检索时直接排除。
+_NON_EVIDENCE_SECTIONS = {"资料来源与免责声明", "通用名与常见商品名"}
+
+
+def invalidate_cache() -> None:
+    """索引重建后清空问答侧缓存（rebuild 会自动调用）。"""
+    global _DRUG_NAME_CACHE, _ALIAS_MAP_CACHE, _ALIAS_CACHE
+    _DRUG_NAME_CACHE = None
+    _ALIAS_MAP_CACHE = None
+    _ALIAS_CACHE = None
+
+
+def _all_drugs_cached() -> list:
+    """药名清单缓存：match_drugs_in_text 每轮都要用，不重复全量拉元数据。"""
+    global _DRUG_NAME_CACHE
+    if _DRUG_NAME_CACHE is None:
+        _DRUG_NAME_CACHE = all_drugs()
+    return _DRUG_NAME_CACHE
+
+
+def _alias_map() -> dict:
+    """{商品名/别名: 通用名}，从「通用名与常见商品名」章节抽取，进程内缓存。"""
+    global _ALIAS_MAP_CACHE
+    if _ALIAS_MAP_CACHE is not None:
+        return _ALIAS_MAP_CACHE
+    out = {}
+    for drug, head in _alias_texts().items():
+        for line in (head or "").splitlines():
+            # 只认「常见商品名：xxx」这类带冒号的数据行；章节标题行
+            # (「## 通用名与常见商品名」) 也含"商品名"，会被切成噪声词。
+            if "商品名" not in line or ("：" not in line and ":" not in line):
+                continue
+            tail = re.split(r"[：:]", line, maxsplit=1)[-1]
+            for tok in _ALIAS_SPLIT_RE.split(tail):
+                tok = tok.strip("·-—（）() ")
+                if not re.search(r"[\u4e00-\u9fffA-Za-z]", tok):
+                    continue
+                if 2 <= len(tok) <= 12 and tok != drug and tok not in _ALIAS_STOPWORDS:
+                    out.setdefault(tok, drug)
+    _ALIAS_MAP_CACHE = out
+    return out
+
+
+def match_drugs_in_text(text: str, limit: int = 3) -> list:
+    """
+    词面识别整句口语里点名的药品，返回 [(通用名, 命中的词)]，按确定性优先去重。
+
+    先匹配通用名（长名优先，避免「头孢」抢了「头孢克肟」），再匹配说明书登记的商品名。
+    """
+    q = (text or "").strip()
+    if not q:
+        return []
+    hits, seen = [], set()
+
+    def _add(drug: str, word: str):
+        if drug and drug not in seen:
+            seen.add(drug)
+            hits.append((drug, word))
+
+    for drug in sorted(_all_drugs_cached(), key=len, reverse=True):
+        if drug and drug in q:
+            _add(drug, drug)
+    for word, drug in _alias_map().items():
+        if word and word in q:
+            _add(drug, word)
+    return hits[:max(1, int(limit))]
+
+
+def search_for_query(query: str, drugs: list, top_k: int = 3,
+                     distance_threshold: float = None) -> list:
+    """
+    在**指定药品**的章节范围内做语义检索，供问答链路引用。
+
+    与 search() 的三点差别：
+    1. 用 where 限定 drug，杜绝「问布洛芬却引用了阿司匹林·贮藏」这类串药；
+    2. 返回项补 id / route / section，问答侧要靠 doc_id 去重与溯源（search() 缺 id，
+       直接接进 kb_search 会让所有药品片段的 doc_id 都变成空串、被去重成一条）；
+    3. 片段正文前置「【药名·章节】」，让终答模型知道这段讲的是哪个药、哪一节。
+    分数仍是真实余弦相似度，不虚构；门槛交给调用方的 DRUG_RECALL_MIN_SCORE。
+    """
+    drugs = [d for d in (drugs or []) if d]
+    if not drugs:
+        return []
+    threshold = DEFAULT_DISTANCE if distance_threshold is None else distance_threshold
+    col = get_collection()
+    out = []
+    try:
+        total = col.count()
+        if not total:
+            return []
+        for drug in drugs:
+            # 逐味药查而不用 $in：兼容不同 Chroma 版本的 where 语法，且每味药只有
+            # 9 个章节，多一次查询的成本可忽略。
+            res = col.query(
+                query_texts=[query],
+                n_results=min(max(int(top_k) * 4, 8), total),
+                where={"drug": drug},
+                include=["documents", "metadatas", "distances"],
+            )
+            docs = (res or {}).get("documents") or [[]]
+            if not docs or not docs[0]:
+                continue
+            metas = (res or {}).get("metadatas") or [[]]
+            dists = (res or {}).get("distances") or [[]]
+            for doc, meta, dist in zip(docs[0], metas[0], dists[0]):
+                meta = meta or {}
+                if dist is not None and float(dist) > threshold:
+                    continue
+                section = meta.get("section", "") or ""
+                if section in _NON_EVIDENCE_SECTIONS:
+                    continue
+                name = meta.get("drug", "") or drug
+                raw = doc or ""
+                prefix = f"【{name}】"
+                if raw.startswith(prefix):
+                    raw = raw.split("\n", 1)[-1] if "\n" in raw else ""
+                # chunk 正文自带「## 章节名」标题行，与下面统一加的前缀重复
+                raw = re.sub(r"^##[^\n]*\n", "", raw).strip()
+                out.append({
+                    "id": f"drug:{knowledge_base._derive_doc_id(meta) or meta.get('doc_id', '')}",
+                    "text": f"【{name}·{section}】\n{raw}",
+                    "source": meta.get("source", "unknown"),
+                    "drug": name,
+                    "section": section,
+                    "chunk_index": meta.get("chunk_index"),
+                    "distance": dist,
+                    "relevance_score": round(1 - float(dist), 4) if dist is not None else 0.0,
+                    "metadata": meta,
+                    "route": "drug",
+                })
+    except Exception as e:  # noqa: BLE001
+        logger.error("药品库定向检索失败: %s", e)
+    out.sort(key=lambda x: x["relevance_score"], reverse=True)
+    return out[:max(1, int(top_k))]
 
 
 def get_sections(drug: str) -> list:

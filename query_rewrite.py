@@ -49,6 +49,7 @@ VIA_SYMPTOM_ALIAS = "symptom"    # 人工症状词典
 VIA_ABBREV = "abbrev"            # 人工缩写词典
 VIA_TYPO = "typo"                # 拼音容错(错别字/同音字)
 VIA_HINT = "hint"                # 症状组合推断的病名
+VIA_FILLER = "filler"            # 去口语填充字后的隔字命中(「头很痛」-> 头痛)
 
 _CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 _ASCII_TOKEN_RE = re.compile(r"[A-Za-z0-9\-]+")
@@ -229,11 +230,15 @@ def _fuzzy_lookup(window: str) -> Optional[tuple]:
     return None
 
 
-def _scan(text: str, lex: _Lexicon) -> List[dict]:
-    """最长匹配扫描 + 拼音容错。返回命中列表(按出现顺序)。"""
-    matches: List[dict] = []
+def _scan_window(text: str, lex: _Lexicon, allow_typo: bool = True) -> List[tuple]:
+    """
+    在给定串上做「最长匹配 + 拼音容错」扫描，返回 [(start, length, match_dict), ...]。
+
+    带位置是为了让压缩副本的命中能映射回用户原话（见 _scan）。
+    """
+    hits: List[tuple] = []
     i, n = 0, len(text)
-    typo_budget = 3  # 容错命中最多 3 个,防止把整句"纠"成噪声
+    typo_budget = 3 if allow_typo else 0  # 容错命中最多 3 个,防止把整句"纠"成噪声
 
     while i < n:
         hit = None
@@ -262,16 +267,73 @@ def _scan(text: str, lex: _Lexicon) -> List[dict]:
         if hit:
             raw, length, ent, via = hit
             canonical, kind, _origin = ent
-            matches.append({
+            hits.append((i, length, {
                 "raw": raw,
                 "standard": lex.fix(canonical),
                 "kind": kind,
                 "via": via,
-            })
+            }))
             i += length
         else:
             i += 1
-    return matches
+    return hits
+
+
+# 口语里最常见的程度/语气插入字。只删这些**单字**,且累计删除数受
+# QUERY_REWRITE_MAX_FILLER_GAP 约束,避免把相隔很远的字拼成假词。
+# 刻意不含「不」(删掉会把「不舒服」反转成「舒服」)与「好」(可能是症状描述)。
+_FILLER_CHARS = set("很挺太特总老就还又再才都也有点些地了着过更最蛮")
+
+
+def _compact_filler(text: str) -> tuple:
+    """去掉填充字,返回 (压缩串, 压缩下标 -> 原下标 映射)。"""
+    chars, pos = [], []
+    for i, ch in enumerate(text):
+        if ch in _FILLER_CHARS:
+            continue
+        chars.append(ch)
+        pos.append(i)
+    return "".join(chars), pos
+
+
+def _scan(text: str, lex: _Lexicon) -> List[dict]:
+    """
+    两遍扫描,返回命中列表(按出现顺序)。
+
+    ① 原串:连续最长匹配 + 拼音容错(原有行为,完全保留);
+    ② 压缩串:去掉口语填充字后再扫一遍,专治电话/语音里被修饰词打断的词典匹配。
+       实测「头很痛,有什么办法缓解一下」在第①遍术语为空,连 term_hit 豁免的
+       入场券都拿不到,直吐"知识库未覆盖";而打字的「头痛怎么缓解」能命中 3 条。
+       这不是库里缺词(11-29 补别名的老办法无效),是匹配机制只认连续子串。
+
+    第②遍的命中按位置映射回原句:raw 保留用户原话(含插入字)、via 标 filler 便于排查;
+    跨度差(插入的填充字数)超过上限即丢弃;已在第①遍命中的标准术语不重复追加。
+    """
+    out = [m for _, _, m in _scan_window(text, lex)]
+    if not getattr(config, "QUERY_REWRITE_FILLER_TOLERANCE", True):
+        return out
+
+    compact, pos_map = _compact_filler(text)
+    if not compact or compact == text or len(pos_map) != len(compact):
+        return out
+    gap = max(0, int(getattr(config, "QUERY_REWRITE_MAX_FILLER_GAP", 2)))
+    seen = {m["standard"] for m in out}
+
+    # 压缩串上只做精确词典匹配,不再开拼音容错:叠加两种容错会显著放大误纠风险。
+    for start, length, m in _scan_window(compact, lex, allow_typo=False):
+        if m["standard"] in seen or start + length > len(pos_map):
+            continue
+        o_start = pos_map[start]
+        o_end = pos_map[start + length - 1] + 1
+        # 跨度差 = 被删掉的填充字数;过大说明是把相距很远的字硬拼成词,丢弃
+        if (o_end - o_start) - length > gap:
+            continue
+        m = dict(m)
+        m["raw"] = text[o_start:o_end]
+        m["via"] = VIA_FILLER
+        seen.add(m["standard"])
+        out.append(m)
+    return out
 
 
 def _apply_hints(terms: set, lex: _Lexicon) -> List[dict]:

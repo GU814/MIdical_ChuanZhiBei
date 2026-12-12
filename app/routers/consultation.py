@@ -13,7 +13,7 @@ from fastapi.responses import StreamingResponse
 import config
 from app.core.deps import get_current_user
 from app.models.schemas import ChatRequest
-from app.services import session_service
+from app.services import asr_postprocess, session_service
 from consultation import ConsultationSession
 
 router = APIRouter(prefix="/api", tags=["问诊"])
@@ -204,6 +204,35 @@ async def chat(
         session = session_service.get_latest_unfinished(user_id, ConsultationSession)
         if not session:
             session = session_service.create_session(user_id, ConsultationSession)
+
+    # ------------------------------------------------------------------
+    # 输入合法性闸门(2026-11-30):拦住 ASR 静音幻觉文本。
+    #
+    # 真机截图里「体肤肤肤…」这类重复串此前会被当成真实主诉写进
+    # conversation_history 并推进阶段,后果有三:
+    #   ① 前端「已问诊 N 轮」虚涨;
+    #   ② LLM 从垃圾文本提取不到任何槽位 -> _guard_repeat / 兜底模板
+    #      补出「您这次主要是哪里不舒服？」(答过又从头问);
+    #   ③ 超长文本挤占历史窗口,加速「早期问答滑出、被再次询问」。
+    # 这里给确定性语音提示:**不落库、不推进阶段、不计轮次**。
+    # 前端 voiceConsult.onFinal 已有同规则闸门,此处是旧包/其它入口的兜底。
+    # ------------------------------------------------------------------
+    if not asr_postprocess.is_valid_user_input(req.message):
+        logger.info("问诊输入被判为无效/ASR 幻觉,已拦截 len=%d", len(req.message or ""))
+        hint = "刚才没听清,能靠近麦克风再说一遍吗?"
+
+        def rejected_stream():
+            yield _sse("reply", hint)
+            yield _sse("end", json.dumps({
+                "session_id": session.session_id,
+                "stage": session.stage,
+                "is_complete": getattr(session, "is_complete", False),
+                "reply_clean": hint,
+            }, ensure_ascii=False))
+
+        return StreamingResponse(
+            rejected_stream(), media_type="text/event-stream; charset=utf-8"
+        )
 
     async def event_stream():
         try:

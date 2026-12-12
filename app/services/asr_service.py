@@ -33,14 +33,23 @@ _fw_model = None
 # ---------------------------------------------------------------------------
 # 方言适配:把热词拼进 initial_prompt 做解码偏置(L1 级优化)
 # ---------------------------------------------------------------------------
-def _effective_initial_prompt() -> str | None:
+def _effective_initial_prompt(*, for_chunk: bool = False) -> str | None:
     """
     组装解码提示词。
 
     方言档位 off 时保持原有行为;light/strong 时在提示词里追加**医疗热词表**,
     让解码器在"音近字"上倾向输出领域词汇(血压/血糖/头疼...),
     这是对带口音语音最廉价且有效的纠偏手段(无需重训模型)。
+
+    ⚠️ for_chunk=True(增量分片)时返回 None,**不注入任何提示词**:
+      真机实测静音分片会吐出「肩膀肩膀…」「体肤肤肤…」,根源在于纯静音窗口
+      没有声学约束时,解码器会把 initial_prompt 里的医疗词念出来并循环。
+      增量只是"边说边出字"的临时预览,术语准确率由定稿链路保障;
+      去掉 prompt 同时减少每片的 prompt 编码开销,对延迟只会有正面影响。
+      定稿(/api/asr)保留完整提示词,术语纠偏能力不受影响。
     """
+    if for_chunk:
+        return None
     base = (getattr(config, "ASR_INITIAL_PROMPT", "") or "").strip()
     mode = (getattr(config, "ASR_DIALECT_MODE", "light") or "light").lower()
     if mode == "off":
@@ -72,7 +81,15 @@ def _decode_kwargs(lightweight: bool = False) -> dict:
     而增量链路带一长串医疗热词 initial_prompt,每轮重解码都要重新编码这段 prompt,
     于是短分片被放大成十几秒,前端 15s 上传超时、迟到失败回调报红都源于此。
     增量只是"边说边出字"的临时预览,定稿(/api/asr)另走高质量后端,这里牺牲一点
-    难解码片段的兜底能力换取数量级提速是划算的;beam/热词/VAD 全部保留,质量不塌陷。
+    难解码片段的兜底能力换取数量级提速是划算的。
+
+    ⚠️ 2026-11-30 修订:早期诊断把「关闭 fallback」当成重复幻觉的诱因。
+    但直接恢复会把增量链路拖回 15s 超时,属于用一个故障换另一个故障。
+    抑制重复幻觉改由三处承担,**均不增加解码耗时**:
+      ① condition_on_previous_text=False(已有);
+      ② 增量不注入热词 initial_prompt(见 _effective_initial_prompt);
+      ③ 解码后按 segment 指标 + 文本重复串确定性过滤(见 _filter_segments)。
+    确需开启时设 ASR_CHUNK_TEMPERATURE_FALLBACK=true(会牺牲实时性)。
     """
     mode = (getattr(config, "ASR_DIALECT_MODE", "light") or "light").lower()
     beam = int(getattr(config, "ASR_BEAM_SIZE", 5) or 5)
@@ -80,7 +97,7 @@ def _decode_kwargs(lightweight: bool = False) -> dict:
         beam = max(beam, 8)
     temp_fallback = bool(getattr(config, "ASR_TEMPERATURE_FALLBACK", True)) or mode == "strong"
     if lightweight:
-        temp_fallback = False
+        temp_fallback = bool(getattr(config, "ASR_CHUNK_TEMPERATURE_FALLBACK", False))
     return {
         "beam_size": beam,
         "vad_filter": bool(getattr(config, "ASR_VAD_FILTER", True)),
@@ -199,10 +216,13 @@ def transcribe(audio_bytes: bytes, filename: str | None = None, *, postprocess: 
 
 def transcribe_chunk(pcm_bytes: bytes, sample_rate: int | None = None) -> str:
     """
-    增量(准实时)识别专用:裸 PCM -> 文本,**只做解码不做后处理**。
+    增量(准实时)识别专用:裸 PCM -> 文本,**只做解码 + 确定性幻觉清洗,不做纠错**。
 
-    为什么不做后处理:边说边出字要求单次响应尽可能快;纠错放在最终定稿那一次做一次即可,
-    否则每 1.5s 一次的中间解码会白白叠加 LLM/拼音开销。
+    为什么不做纠错:边说边出字要求单次响应尽可能快;拼音/LLM 纠错放在最终定稿
+    那一次做一次即可,否则每 700ms 一次的中间解码会白白叠加开销。
+    但「静音重复幻觉」过滤是纯正则、亚毫秒级,且必须在增量阶段就做:
+    否则「体肤肤肤…」会被前端 interim 气泡逐片累积成一整屏垃圾字。
+    (2026-11-30:由 _filter_segments 在解码后统一执行,无需在此额外调用。)
 
     ⚠️ 为什么**不跟随 ASR_BACKEND**:
     .env 里 ASR_BACKEND=xfyun 是为"整段定稿"选的高质量后端——若增量也走它,
@@ -248,6 +268,58 @@ def _transcribe_xfyun(audio_bytes: bytes, filename: str | None) -> str:
             raise
         logger.warning("讯飞转写失败(%s),回退本地 faster-whisper", e)
         return _transcribe_local(audio_bytes, filename)
+
+
+def _segment_noise_reason(seg) -> str:
+    """
+    单个解码分段是否是「静音/低置信度/重复」垃圾。返回丢弃原因,空串表示保留。
+
+    faster-whisper 的 Segment 带 no_speech_prob / compression_ratio / avg_logprob
+    三个置信度指标。默认阈值本就是 0.6 / 2.4 / -1.0,但单 temperature 解码时
+    faster-whisper 只把这些值用作"是否重解码"的判据,**不会丢弃文本**——
+    所以循环幻觉仍会原样返回。这里在 Python 侧补上真正的丢弃动作。
+    属性缺失(旧版本)时 getattr 返回 0.0,不会误杀正常分段。
+    """
+    no_speech = float(getattr(seg, "no_speech_prob", 0.0) or 0.0)
+    compression = float(getattr(seg, "compression_ratio", 0.0) or 0.0)
+    avg_logprob = float(getattr(seg, "avg_logprob", 0.0) or 0.0)
+    if no_speech > float(getattr(config, "ASR_NO_SPEECH_MAX", 0.6)):
+        return f"no_speech_prob={no_speech:.2f}"
+    if compression > float(getattr(config, "ASR_COMPRESSION_RATIO_MAX", 2.4)):
+        return f"compression_ratio={compression:.2f}"
+    if avg_logprob < float(getattr(config, "ASR_AVG_LOGPROB_MIN", -1.0)):
+        return f"avg_logprob={avg_logprob:.2f}"
+    return ""
+
+
+def _filter_segments(segments) -> tuple[str, int]:
+    """
+    分段级 + 文本级双重过滤,返回 (清洗后的文本, 丢弃的分段数)。
+
+    ⚠️ 文本级过滤**逐分段**执行,不是拼完整段再判:否则一个「体肤肤肤…」
+    垃圾分段会把同一轮里的正常分段一起拖累成整段丢弃。
+    判据复用 asr_postprocess.clean_hallucination(),与定稿链路、/api/chat
+    闸门共用同一套规则,避免「后端放过了、前端又拦下」的规则漂移。
+    """
+    from app.services.asr_postprocess import clean_hallucination
+
+    enabled = bool(getattr(config, "ASR_HALLUCINATION_FILTER", True))
+    kept: list[str] = []
+    dropped = 0
+    for seg in segments:
+        reason = _segment_noise_reason(seg)
+        if reason:
+            dropped += 1
+            logger.info("ASR 丢弃疑似静音/重复分段: %s preview=%r", reason, (seg.text or "")[:24])
+            continue
+        piece = seg.text or ""
+        if enabled and piece:
+            piece = clean_hallucination(piece)
+        if not piece.strip():
+            dropped += 1
+            continue
+        kept.append(piece)
+    return "".join(kept).strip(), dropped
 
 
 def _transcribe_local(audio_bytes: bytes, filename: str | None, *, lightweight: bool = False) -> str:
@@ -304,10 +376,14 @@ def _transcribe_local(audio_bytes: bytes, filename: str | None, *, lightweight: 
         segments, info = _fw_model.transcribe(
             tmp_path,
             language=language,
-            initial_prompt=_effective_initial_prompt(),
+            initial_prompt=_effective_initial_prompt(for_chunk=lightweight),
             **kwargs,
         )
-        text = "".join(seg.text for seg in segments).strip()
+        # 单 temperature 解码时 faster-whisper 只用置信度指标决定是否重解码,
+        # 不会丢弃低质量文本 —— 这里补上真正的分段级 + 文本级过滤。
+        text, dropped = _filter_segments(segments)
+        if dropped:
+            logger.info("ASR 分段过滤: dropped=%d text_len=%d", dropped, len(text))
 
         # 打点:区分「音频是静音/被 VAD 过滤」与「识别器异常」。
         # · 识别非空        -> 正常

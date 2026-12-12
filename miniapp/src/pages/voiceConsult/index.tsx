@@ -6,6 +6,7 @@ import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { streamChat } from '@/services/sse';
 import { createSession } from '@/services/medical';
 import { createRealtimeAsr, type RealtimeAsrLike } from '@/services/asrRealtime';
+import { isGarbageAsrText } from '@/services/asrStream';
 import { speechPlayer } from '@/services/tts';
 import { audioArbiter } from '@/services/assistant/audioArbiter';
 import { stopWakeListener } from '@/services/assistant/wakeListener';
@@ -189,12 +190,25 @@ function VoiceConsultPage() {
             setErrorText('');
             changeListening(true);
           },
-          onInterim: (text) => setInterim(text),
+          onInterim: (text) => {
+            // 增量文本只用于展示,但静音幻觉(整屏同一个字)必须先挡在 setState 之前。
+            // 超长文本截断展示,避免一个气泡把整屏撑满。
+            if (isGarbageAsrText(text)) return;
+            setInterim(text.length > 200 ? text.slice(0, 200) : text);
+          },
           onFinal: (text) => {
             changeListening(false);
             setInterim('');
-            if (text && text.trim()) void handleUserText(text.trim());
-            else Taro.showToast({ title: '没有听清,请再说一次', icon: 'none' });
+            const clean = (text || '').trim();
+            // ⚠️ 提交闸门:ASR 幻觉文本若被当成主诉发给 /api/chat,会污染
+            // conversation_history、虚增轮次,并让后端因采不到槽位触发
+            // 「您这次主要是哪里不舒服？」兜底模板(表现为答过又从头问)。
+            // 非法输入一律不提交、不落气泡、不计 turns。
+            if (!clean || isGarbageAsrText(clean)) {
+              Taro.showToast({ title: '没有听清,请再说一次', icon: 'none' });
+              return;
+            }
+            void handleUserText(clean);
           },
           onError: (message: string, issue?: PrivacyIssue) => {
             changeListening(false);

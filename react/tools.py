@@ -7,6 +7,10 @@
 - finish           : 信息足够,进入终答
 - ask_user         : 信息不足,需要向用户追问(终止动作)
 
+kb_search 的引用池 = 双路召回(精编 + 科普) + 药品说明书定向补召回。
+后者仅在用户词面点名药品时启用(ENABLE_DRUG_RECALL),结果置顶且数量封顶,
+关掉即完整回退到原有两路;详见 _drug_recall_items / _attach_drug_refs。
+
 上下文记忆范围:严格限定在当前会话内(由 session_messages + history_window 提供),
 不提供任何跨会话/跨对话的记忆检索工具。
 
@@ -16,7 +20,7 @@
 import json
 import logging
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import List, Optional
 
 import config
@@ -279,6 +283,156 @@ def _filter_by_score(results: list, exact: set = None) -> tuple:
     return kept, len(results) - len(kept)
 
 
+def _render_refs(refs: List[Ref], weak: int = 0) -> str:
+    """统一的 Observation 文本渲染：编号、来源、相关度、摘录，附低相关过滤提示。"""
+    lines = []
+    for r in refs:
+        loc = f"#{r.chunk_index}" if r.chunk_index is not None else ""
+        lines.append(
+            f"[{r.n}] (来源: {r.source}{loc}, 相关度: {r.score})\n{r.quote}"
+        )
+    if weak:
+        lines.append(f"（另有 {weak} 条低相关片段已按证据门槛过滤，未纳入依据。）")
+    return "\n\n".join(lines)
+
+
+# 药品问题的「焦点章节词」。整句口语与说明书文体差异太大，直接拿整句做向量查询
+# 实测只有 0.10~0.38(「芬必得吃多了头晕」仅 0.103)，全部卡在证据门槛之下；
+# 而 where 已限定药物身份，剩下的问题只是「该看哪一节」，用问题意图映射章节名
+# 构造短查询，实测 0.47~0.70，且能把「资料来源」这类擦边块压在下面。
+# 这是改查询构造，不是降阈值 —— 11-29 已证明继续降门槛只会放进沾边片段。
+_DRUG_INTENT_RULES = (
+    (("一起吃", "同时吃", "合用", "能不能和", "相互作用", "同服"),
+     ("药物相互作用", "注意事项", "禁忌")),
+    (("怎么吃", "一天几次", "吃几次", "剂量", "用量", "饭前", "饭后", "漏服", "忘吃", "多久吃一次"),
+     ("用法用量", "注意事项")),
+    (("治什么", "管用", "适应症", "有什么用", "能治"),
+     ("适应症", "用法用量")),
+    (("怎么保存", "存放", "保存"),
+     ("贮藏",)),
+    (("副作用", "不良反应", "不舒服", "难受", "还能吃", "能不能吃", "要不要紧",
+      "吃多了", "过敏", "头晕", "恶心", "胃", "皮疹", "水肿", "出血"),
+     ("常见不良反应", "禁忌", "注意事项")),
+)
+_DRUG_DEFAULT_FOCUS = ("适应症", "用法用量", "常见不良反应", "禁忌")
+
+
+def _drug_focus_query(q: str, drugs: list, terms: list = None) -> str:
+    """把「药名 + 问题意图对应的章节词」拼成短查询，供药品路定向检索。
+
+    多条规则同时命中时合并去重再截断，避免「过期了还能吃吗」只被判成贮藏问题。
+    """
+    focus, seen = [], set()
+    for kws, sections in _DRUG_INTENT_RULES:
+        if any(k in q for k in kws):
+            for s in sections:
+                if s not in seen:
+                    seen.add(s)
+                    focus.append(s)
+    if not focus:
+        focus = list(_DRUG_DEFAULT_FOCUS)
+    parts = list(drugs) + focus[:4]
+    # 改写出的标准术语补进去帮助聚焦具体症状，最多 2 个，避免稀释短查询
+    for t in (terms or [])[:2]:
+        if t and t not in parts:
+            parts.append(t)
+    return " ".join(parts)
+
+
+def _drug_recall_items(q: str) -> list:
+    """
+    电话咨询 P0-1：用户点名药品时，从 drug_labels 定向补召回说明书章节。
+
+    为什么单独一路而不是塞进 dual_recall：主路两集合(精编/科普)是按病种组织的，
+    药品说明书是按单品章节组织的，混进同一 RRF 会让「贮藏」「资料来源」这类
+    通用短块占名次位。这里只在**词面确有点名药品**时启用，且用 where 限定该药，
+    结果置顶、数量封顶，既补上零命中又不污染正常问答。
+    """
+    if not getattr(config, "ENABLE_DRUG_RECALL", True):
+        return []
+    try:
+        from app.services import drug_kb
+    except Exception as e:  # noqa: BLE001
+        logger.warning(f"[react] 药品库模块不可用,跳过药品路: {e}")
+        return []
+
+    try:
+        max_drugs = int(getattr(config, "DRUG_RECALL_MAX_DRUGS", 2))
+        hits = drug_kb.match_drugs_in_text(q, limit=max_drugs)
+        if not hits:
+            return []
+        drugs = [d for d, _ in hits]
+        max_refs = int(getattr(config, "DRUG_RECALL_TOP_K", 2))
+        # 不用整句口语查说明书：文体差异会把分数压到门槛以下(实测 0.10~0.38)。
+        # where 已锁定药物身份，这里只需按问题意图构造「药名 + 焦点章节」短查询。
+        try:
+            _rw = query_rewrite.rewrite(q)
+            terms = (_rw.symptoms + _rw.diseases)[:2]
+        except Exception:  # noqa: BLE001
+            terms = []
+        drug_query = _drug_focus_query(q, drugs, terms)
+        items = drug_kb.search_for_query(
+            drug_query, drugs,
+            top_k=max(max_refs * 2, 4),
+            distance_threshold=float(getattr(config, "DRUG_RECALL_MAX_DISTANCE", 0.65)),
+        )
+    except Exception as e:  # noqa: BLE001 —— 药品路是补充,任何失败都不该拖垮主问答
+        logger.warning(f"[react] 药品定向召回失败,跳过: {e}")
+        return []
+
+    floor = float(getattr(config, "DRUG_RECALL_MIN_SCORE", 0.40))
+    kept, seen = [], set()
+    for it in items:
+        if float(it.get("relevance_score") or 0.0) < floor:
+            continue
+        key = (it.get("drug"), it.get("chunk_index"))
+        if key in seen:
+            continue
+        seen.add(key)
+        kept.append(it)
+    max_refs = int(getattr(config, "DRUG_RECALL_TOP_K", 2))
+    if kept:
+        logger.info(
+            f"[react] 药品路命中 {','.join(drugs)} -> {len(kept[:max_refs])} 条说明书章节"
+        )
+    return kept[:max_refs]
+
+
+def _attach_drug_refs(q: str, main: ToolResult, top_k: int) -> ToolResult:
+    """
+    把药品路结果并进 kb_search 的引用池。
+
+    - 药品片段置顶：词面点名 + where 限定该药 = 确定性精确命中，与既有
+      strong_hit 语义一致（片段正文里真的写着用户点名的实体），因此豁免证据门槛，
+      loop._strong_kb_refs 也能认同同一把尺子，不会二次砍掉刚救回的引用。
+    - 主路引用顺延、总数封顶 top_k：说明书只补位，不霸屏。
+    - 重新编号并重建 Observation 文本，保证 [n] 与 refs 严格一一对应
+      （终答的句子级溯源按编号绑定，编号错位会造成错误归因）。
+    """
+    items = _drug_recall_items(q)
+    if not items:
+        return main
+
+    drug_refs = []
+    for it in items:
+        r = _ref_from_kb(it, 0)
+        r.strong_hit = True
+        r.term_hit = False
+        drug_refs.append(r)
+
+    merged = drug_refs + [replace(r) for r in (main.refs or [])]
+    merged = merged[:max(int(top_k), len(drug_refs))]
+    for i, r in enumerate(merged, 1):
+        r.n = i
+
+    text = _render_refs(merged)
+    tail = re.search(
+        r"（另有 \d+ 条低相关片段已按证据门槛过滤，未纳入依据。）", main.text or "")
+    if tail:
+        text += "\n\n" + tail.group(0)
+    return ToolResult(ok=True, text=text, refs=merged)
+
+
 def _kb_search(query: str, top_k: int, ctx: ToolContext) -> ToolResult:
     """
     知识库检索入口。
@@ -304,13 +458,16 @@ def _kb_search(query: str, top_k: int, ctx: ToolContext) -> ToolResult:
     probe_n = max(top_k * 6, 100)
 
     if getattr(config, "ENABLE_DUAL_RECALL", False):
-        return _kb_search_dual(core_q, top_k, ctx, pid4, pid5, probe_n,
+        main = _kb_search_dual(core_q, top_k, ctx, pid4, pid5, probe_n,
                                medline_query=medline_q, rewrite=rw,
                                term_phrases=term_phrases)
-    if rw.has_terms:
-        logger.info(f"[react] 查询改写 '{q[:16]}' -> '{core_q[:40]}'")
-    return _kb_search_single(core_q, top_k, ctx, pid4, pid5, probe_n,
-                             term_phrases=term_phrases)
+    else:
+        if rw.has_terms:
+            logger.info(f"[react] 查询改写 '{q[:16]}' -> '{core_q[:40]}'")
+        main = _kb_search_single(core_q, top_k, ctx, pid4, pid5, probe_n,
+                                 term_phrases=term_phrases)
+    # 药品说明书补召回用**用户原话**判断药名（改写串会追加术语，可能引入原句没有的词）
+    return _attach_drug_refs(q, main, top_k)
 
 
 def _kb_search_dual(q: str, top_k: int, ctx: ToolContext,
@@ -368,15 +525,7 @@ def _kb_search_dual(q: str, top_k: int, ctx: ToolContext,
         )
 
     refs = [_ref_from_kb(r, i) for i, r in enumerate(kept, 1)]
-    lines = []
-    for r in refs:
-        loc = f"#{r.chunk_index}" if r.chunk_index is not None else ""
-        lines.append(
-            f"[{r.n}] (来源: {r.source}{loc}, 相关度: {r.score})\n{r.quote}"
-        )
-    if weak:
-        lines.append(f"（另有 {weak} 条低相关片段已按证据门槛过滤，未纳入依据。）")
-    return ToolResult(ok=True, text="\n\n".join(lines), refs=refs)
+    return ToolResult(ok=True, text=_render_refs(refs, weak), refs=refs)
 
 
 def _filter_by_route(results: list, exact: set = None) -> tuple:
@@ -454,15 +603,7 @@ def _kb_search_single(q: str, top_k: int, ctx: ToolContext,
         )
 
     refs = [_ref_from_kb(r, i) for i, r in enumerate(kept, 1)]
-    lines = []
-    for r in refs:
-        loc = f"#{r.chunk_index}" if r.chunk_index is not None else ""
-        lines.append(
-            f"[{r.n}] (来源: {r.source}{loc}, 相关度: {r.score})\n{r.quote}"
-        )
-    if weak:
-        lines.append(f"（另有 {weak} 条低相关片段已按证据门槛过滤，未纳入依据。）")
-    return ToolResult(ok=True, text="\n\n".join(lines), refs=refs)
+    return ToolResult(ok=True, text=_render_refs(refs, weak), refs=refs)
 
 
 # ==================== 统一入口 ====================

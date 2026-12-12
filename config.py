@@ -215,6 +215,16 @@ QUERY_LEXICON_DIR = os.environ.get(
 QUERY_REWRITE_MAX_SYMPTOMS = int(os.environ.get("QUERY_REWRITE_MAX_SYMPTOMS", "6"))
 QUERY_REWRITE_MAX_DISEASES = int(os.environ.get("QUERY_REWRITE_MAX_DISEASES", "3"))
 
+# 口语修饰词隔字容错(电话/语音场景 P0-2)。
+# 词典扫描原本是「连续子串最长匹配」,口语插一个程度/语气字就整词 miss:
+# 实测「头很痛,有什么办法缓解一下」术语为空 -> term_hit 豁免拿不到入场券 -> 零命中拒答,
+# 而打字用的「头痛怎么缓解」能命中 3 条。开启后对去掉填充字的压缩副本再扫一遍。
+# 注意:这不是补别名,是修匹配机制;关掉即完整回到 11-29 的行为。
+QUERY_REWRITE_FILLER_TOLERANCE = os.environ.get(
+    "QUERY_REWRITE_FILLER_TOLERANCE", "true").strip().lower() in ("1", "true", "yes", "on")
+# 允许插入的填充字上限:跨度差 > 该值的命中一律丢弃,防止把相隔很远的字拼成假词。
+QUERY_REWRITE_MAX_FILLER_GAP = int(os.environ.get("QUERY_REWRITE_MAX_FILLER_GAP", "2"))
+
 # ==================== 双路召回(精编库 + MedlinePlus 科普库) ====================
 # A 路: data/knowledge 的 12 篇中文精编(medical_knowledge,问诊导向:鉴别/处理)
 # B 路: MedlinePlus 1017 主题中译(medical_knowledge_medline,覆盖面:病种百科)
@@ -263,6 +273,26 @@ DUAL_RECALL_MEDLINE_MIN_SCORE = float(
 # true: B 路仅在 A 路不足 top_k 时才补位(保守);false: 两路始终融合排序。
 DUAL_RECALL_SUPPLEMENT_ONLY = os.environ.get(
     "DUAL_RECALL_SUPPLEMENT_ONLY", "false").strip().lower() in ("1", "true", "yes", "on")
+
+# ==================== 药品说明书补召回(电话咨询 P0-1) ====================
+# drug_labels(28 味药 / 252 个章节块)原本只服务拍照识别,问答的 kb_search 完全不查它。
+# 「药名 + 身体感受」是电话咨询最高频问法,双路零命中就直吐"知识库未覆盖"。
+# 这里按「用户词面点名了药 -> 只在该药章节里检索」补一路,结果置顶、数量封顶。
+# 关掉即完整回退到原有两路,不影响 vision / resolve_drug 等既有调用方。
+ENABLE_DRUG_RECALL = os.environ.get(
+    "ENABLE_DRUG_RECALL", "true").strip().lower() in ("1", "true", "yes", "on")
+
+# 一次最多补几条说明书章节。说明书章节短、信息密度高,2 条足够且不挤掉正文依据。
+DRUG_RECALL_TOP_K = int(os.environ.get("DRUG_RECALL_TOP_K", "2"))
+# 一次最多识别几味药(「对乙酰氨基酚和布洛芬能一起吃吗」这类会命中两味)。
+DRUG_RECALL_MAX_DRUGS = int(os.environ.get("DRUG_RECALL_MAX_DRUGS", "2"))
+# 药品路的证据门槛(相似度 = 1 - cosine_distance)。
+# 标定依据:实测「吃了那个布洛芬以后胃不舒服,还能不能吃」命中
+# 「布洛芬·常见不良反应」0.496;低于 0.40 的章节与问题基本无关,不进引用池。
+DRUG_RECALL_MIN_SCORE = float(os.environ.get("DRUG_RECALL_MIN_SCORE", "0.40"))
+# 定向检索的宽召回距离上限(相似度下限 = 1 - 该值),比 DEFAULT_DISTANCE 略宽,
+# 先给上层门槛留出候选,再由 DRUG_RECALL_MIN_SCORE 定最终取舍。
+DRUG_RECALL_MAX_DISTANCE = float(os.environ.get("DRUG_RECALL_MAX_DISTANCE", "0.65"))
 
 # ==================== 上下文记忆范围 ====================
 # 仅保留「本会话内」上下文记忆:短期 = session_messages(session_id 作用域),
@@ -447,6 +477,24 @@ ASR_CHUNK_MAX_SECONDS = int(os.environ.get("ASR_CHUNK_MAX_SECONDS", "20"))
 # 小程序以 format=PCM 录音时产出的裸流参数(必须与前端 RecorderManager.start 一致)
 ASR_PCM_SAMPLE_RATE = int(os.environ.get("ASR_PCM_SAMPLE_RATE", "16000"))
 ASR_PCM_CHANNELS = int(os.environ.get("ASR_PCM_CHANNELS", "1"))
+
+# ---------- 静音/噪声重复幻觉过滤(2026-11-30) ----------
+# Whisper 系列在「纯静音 / 极短噪声」窗口上会进入自回归循环,吐出
+# 「肩膀肩膀肩膀…」「3,2,1,2,1…」「体肤肤肤肤…」这类重复串。
+# 这不是同音错字,拼音纠错与 LLM 纠错都修不回来,只能确定性丢弃。
+ASR_HALLUCINATION_FILTER = os.environ.get("ASR_HALLUCINATION_FILTER", "true").strip().lower() in (
+    "1", "true", "yes", "on")
+# 分段级判据(faster-whisper Segment 属性),超过任一阈值即丢弃该分段。
+# 取值与 faster-whisper 默认阈值一致,正常语音不会命中。
+ASR_NO_SPEECH_MAX = float(os.environ.get("ASR_NO_SPEECH_MAX", "0.6"))
+ASR_COMPRESSION_RATIO_MAX = float(os.environ.get("ASR_COMPRESSION_RATIO_MAX", "2.4"))
+ASR_AVG_LOGPROB_MIN = float(os.environ.get("ASR_AVG_LOGPROB_MIN", "-1.0"))
+# 增量链路是否开 temperature fallback:默认**关**。
+# 实测开启会把单片从 0.9s 拖到 15s 且文本为空(每轮重解码都要重编码热词 prompt),
+# 正是真机 uploadFile:fail time out 的根因。抑制重复幻觉改由
+# 「增量不注入热词 + 分段/文本确定性过滤」承担,不牺牲实时性。
+ASR_CHUNK_TEMPERATURE_FALLBACK = os.environ.get("ASR_CHUNK_TEMPERATURE_FALLBACK", "false").strip().lower() in (
+    "1", "true", "yes", "on")
 
 # ---------- 讯飞语音听写(流式版)WebAPI ----------
 # 两条使用路径:

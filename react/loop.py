@@ -14,6 +14,7 @@
 """
 
 import asyncio
+import hashlib
 import json
 import logging
 import re
@@ -292,6 +293,30 @@ async def stream_qa_with_react(
         no_evidence = False
     out_of_scope = no_evidence and _is_out_of_scope(user_input)
     if no_evidence:
+        # ---------- 零命中结构化留痕 ----------
+        # 此前拒答只有一条 STEP_FINAL(error=no_evidence),没有候选数/分数/术语数,
+        # 既统计不了零结果率,也分不清「库里没数据」「改写没命中」「被门槛砍掉」。
+        # 只记脱敏特征:用户原文不出域,用 sha1 前 8 位作不可逆的题目指纹便于同题聚类。
+        try:
+            import query_rewrite as _qr  # 函数内导入,避免模块级循环依赖
+
+            _rw = _qr.rewrite(user_input)
+            _term_n = len(_rw.symptoms) + len(_rw.diseases)
+            _scores = [float(r.score) for r in refs]
+            logger.warning(
+                "[react][no_evidence] session=%s turn=%s branch=direct_qa "
+                "q_len=%d q_sha1=%s raw_refs=%d strong_refs=%d max_score=%.3f "
+                "floor=%.2f rewrite_terms=%d out_of_scope=%s strict=%s",
+                getattr(session, "session_id", ""), turn_index,
+                len(user_input or ""),
+                hashlib.sha1((user_input or "").encode("utf-8")).hexdigest()[:8],
+                len(refs), len(_strong_kb_refs(refs)),
+                max(_scores) if _scores else 0.0,
+                _score_floor(), _term_n,
+                out_of_scope, config.REACT_NO_EVIDENCE_STRICT,
+            )
+        except Exception as e:  # noqa: BLE001 —— 日志失败绝不能影响作答
+            logger.warning(f"[react] 零命中日志写入失败: {e}")
         head = (config.REACT_OUT_OF_SCOPE_REPLY if out_of_scope
                 else config.REACT_NO_EVIDENCE_REPLY)
         for ev in _emit(Step(

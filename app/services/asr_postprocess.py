@@ -212,6 +212,103 @@ def correct(text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# 静音/噪声诱发的自回归重复幻觉过滤(确定性、零 LLM 开销)
+# ---------------------------------------------------------------------------
+# 为什么需要它:
+#   Whisper 在纯静音短窗口上没有声学约束,解码器会进入自回归循环,吐出
+#   「肩膀肩膀肩膀…」「3,2,1,2,1…」「体肤肤肤肤…」这类重复串。
+#   这不是同音错字 —— 拼音纠错与 LLM 纠错永远修不回来,反而会把几百字垃圾
+#   喂给 LLM 再浪费一次调用。必须在进入 UI 与问诊上下文**之前**直接判定无效。
+#
+# 被三处共用,规则必须完全一致:
+#   · asr_service._transcribe_local()      -> 解码后立刻清洗(含增量 /api/asr/chunk)
+#   · asr_postprocess.postprocess()        -> 定稿链路(含讯飞/OpenAI 后端)
+#   · app/routers/consultation.py /api/chat -> 兜底闸门:非法输入不进问诊状态机
+# 前端 miniapp/src/services/asrStream.ts 的 isGarbageAsrText() 是同一套判据的 JS 版。
+# ---------------------------------------------------------------------------
+
+# 连续重复单元(1~3 个实义字符)重复 >= 4 次 = 循环幻觉
+_REPEAT_UNIT_RE = re.compile(r"(.{1,3}?)\1{3,}")
+# 实义字符(汉字/数字/字母),用于字符多样性判定
+_MEANINGFUL_RE = re.compile(r"[\u4e00-\u9fff0-9a-zA-Z]")
+# 含汉字或字母 = 有语义内容
+_HAS_WORD_RE = re.compile(r"[\u4e00-\u9fff A-Za-z]")
+
+# 保守优先:宁可放过一段可疑文本,也不误杀用户真实口述
+HALLUCINATION_MIN_LEN = 6            # 太短不做重复/多样性判定(「好好好好」是真实口语)
+HALLUCINATION_UNIQUE_RATIO = 0.18   # 实义字符种类 / 实义字符总数 低于此值
+# 多样性判定只对短分片有效:中文常用字有限,几百字以上的正常长文本
+# 种类占比天然偏低,继续用这个判据会误杀用户粘贴的完整病历/描述。
+# 长文本里的循环幻觉由 ① repeat_unit 承担。
+HALLUCINATION_VARIETY_MAX_LEN = 200
+# 与 ChatRequest.message 的 max_length 对齐:超长由 schema 拦截,
+# 这里不额外收紧,避免误拦用户粘贴的长病历/长描述。
+HALLUCINATION_MAX_INPUT_LEN = 2000
+
+
+def hallucination_reason(text: str) -> str:
+    """
+    判定一段识别文本是否为「静音/噪声重复幻觉」。
+
+    Returns:
+        ""    -> 文本有效
+        非空  -> 判定为幻觉的原因(用于日志),调用方应丢弃该文本
+    """
+    if not text:
+        return "empty"
+    s = text.strip()
+    if not s:
+        return "empty"
+    if len(s) > HALLUCINATION_MAX_INPUT_LEN:
+        return f"too_long({len(s)})"
+
+    # ① 连续/交替重复单元。先去标点空白,覆盖「3,2,1,2,1,2,1…」这类带分隔符的循环串。
+    #    设长度下限:「好好好好」「哈哈哈哈」是真实口语,不该被当成幻觉。
+    compact = re.sub(r"[\s,，、。.！!？?;；:：\-—…]+", "", s)
+    if len(compact) >= HALLUCINATION_MIN_LEN and _REPEAT_UNIT_RE.search(compact):
+        return "repeat_unit"
+
+    meaningful = _MEANINGFUL_RE.findall(s)
+    if not meaningful:
+        return "no_meaningful_char"
+    # ② 纯数字/标点长串,例如「3,2,1,2,1,2,1…」
+    if len(compact) >= HALLUCINATION_MIN_LEN and not _HAS_WORD_RE.search(s):
+        return "numeric_only"
+    # ③ 字符种类极少:整屏只有一个「肤」字(只判短分片,见常量注释)
+    if HALLUCINATION_MIN_LEN <= len(meaningful) <= HALLUCINATION_VARIETY_MAX_LEN:
+        unique = len(set(meaningful))
+        if unique / len(meaningful) < HALLUCINATION_UNIQUE_RATIO:
+            return f"low_variety({unique}/{len(meaningful)})"
+    return ""
+
+
+def is_hallucination(text: str) -> bool:
+    """是否是静音/噪声重复幻觉(布尔版)"""
+    return bool(hallucination_reason(text))
+
+
+def clean_hallucination(text: str) -> str:
+    """
+    整段幻觉 -> 返回 "";有效文本 -> 原样返回。
+
+    刻意**不做局部删改**:口述里偶尔的重复(「我我我想问」)是真实语言现象,
+    局部改写反而会篡改用户原话;宁可整段判空让前端提示「没听清」。
+    """
+    reason = hallucination_reason(text)
+    if not reason:
+        return text
+    logger.info("ASR 幻觉文本已丢弃: reason=%s len=%d preview=%r", reason, len(text), text[:30])
+    return ""
+
+
+def is_valid_user_input(text: str) -> bool:
+    """/api/chat 的输入闸门:空 / 幻觉 / 超长一律不接受,不推进问诊阶段。"""
+    if not text or not text.strip():
+        return False
+    return hallucination_reason(text) == ""
+
+
+# ---------------------------------------------------------------------------
 # L3: LLM 语义纠错(可选,要求 ASR_CORRECT_MODEL 非空)
 # ---------------------------------------------------------------------------
 _CORRECT_SYSTEM = """你是医疗问诊语音转写的校对助手。输入是语音识别结果,可能带有方言口音导致的同音错别字。
@@ -260,7 +357,10 @@ def correct_with_llm(text: str) -> str:
 
 def postprocess(text: str, *, use_llm: bool | None = None) -> str:
     """
-    完整后处理链:L2 拼音纠错 -> (可选)L3 LLM 纠错。
+    完整后处理链:L0 幻觉过滤 -> L2 拼音纠错 -> (可选)L3 LLM 纠错。
+
+    L0 必须排在最前:重复串不是同音错字,后续两级既修不回来,又会把几百字
+    垃圾喂给 LLM。定稿链路(含讯飞/OpenAI 后端)在这里统一兜住。
 
     Args:
         use_llm: 是否启用 L3。None 表示按方言档位自动决定
@@ -268,6 +368,10 @@ def postprocess(text: str, *, use_llm: bool | None = None) -> str:
     """
     if not text:
         return text
+    if getattr(config, "ASR_HALLUCINATION_FILTER", True):
+        text = clean_hallucination(text)
+        if not text:
+            return ""
     fixed = correct(text)
     if use_llm is None:
         use_llm = (
